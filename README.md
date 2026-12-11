@@ -54,7 +54,11 @@ SITE_URL=https://www.example.com npm run build
 - `llms.txt` and `llms-full.txt` generated from the same data as the pages.
 - E-E-A-T: About page with editorial standards, image licensing, comparison methodology, conflict-of-interest disclosure and corrections policy; visible "Updated" dates.
 - Performance: self-hosted variable Figtree with `font-display: swap`, WebP images with width/height, lazy loading below the fold, preloaded hero image, no client framework (two small scripts: artwork loupe and quiz).
-- Security and cache headers in `public/_headers` (Netlify / Cloudflare Pages format).
+- Security and cache headers in `vercel.json` (Vercel, the host) and the same rules in `public/_headers` (Netlify / Cloudflare Pages format).
+
+## Deployment (Vercel)
+
+The site is deployed on Vercel from the `main` branch. `vercel.json` sets the build, the trailing-slash redirects (`/about` → `/about/`) and the response headers. In the Vercel project, set the environment variable `SITE_URL` to the production domain (for example `https://artura.app`, no trailing slash) and redeploy after any change to it. Every push to `main` deploys to production; other branches get preview URLs.
 
 ## Before going live
 
