@@ -1,0 +1,51 @@
+---
+import Base from '../../layouts/Base.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import Cta from '../../components/Cta.astro';
+import { SITE } from '../../config';
+import { movements, inMovement, byFame } from '../../lib/catalog';
+import { MOVEMENT_INTROS } from '../../data/movements';
+import { breadcrumbs, abs } from '../../lib/schema';
+
+const site = Astro.site!;
+const title = 'Art Movements Explained: 29 Periods of Art History | Artura';
+const description = 'A plain-English guide to 29 art movements, from the ancient world and the Renaissance to Impressionism, Cubism and abstraction, with their key works explained.';
+const rows = movements.map((m) => ({ m, list: inMovement(m.id), top: byFame(inMovement(m.id))[0] }));
+const graph = [
+  breadcrumbs(site, [{ name: 'Home', path: '/' }, { name: 'Movements', path: '/movements/' }]),
+  {
+    '@type': 'CollectionPage', '@id': abs(site, '/movements/#page'), url: abs(site, '/movements/'), name: title, description,
+    isPartOf: { '@id': abs(site, '/#website') }, inLanguage: 'en-US', dateModified: SITE.updated,
+    mainEntity: { '@type': 'ItemList', numberOfItems: movements.length, itemListElement: movements.map((m, i) => ({ '@type': 'ListItem', position: i + 1, url: abs(site, `/movements/${m.slug}/`), name: m.name })) },
+  },
+];
+---
+<Base title={title} description={description} graph={graph} remoteImages>
+  <header class="wrap page-head">
+    <Breadcrumbs items={[{ name: 'Home', path: '/' }, { name: 'Movements' }]} />
+    <div class="stack">
+      <p class="kicker">Art history in 29 rooms · Updated December 11, 2026</p>
+      <h1 class="h1">Art movements, from the ancient world to the avant-garde</h1>
+      <p class="article-summary">An art movement is a style or approach shared by a group of artists at a given time and place. The Artura catalog is organized into 29 of them, in rough chronological order, from Egyptian sculpture around 2600 BC to the abstract and Dada experiments of the 1920s. Each page below explains the movement in plain words and lists its key works.</p>
+    </div>
+  </header>
+
+  <section class="wrap" aria-label="All movements" style="padding-bottom:120px">
+    <ol style="border-top:2px solid var(--ink)">
+      {rows.map(({ m, list, top }, i) => (
+        <li style="border-bottom:1px solid var(--line)">
+          <a href={`/movements/${m.slug}/`} class="plain" style="display:grid;grid-template-columns:56px 88px minmax(0,1fr);gap:24px;align-items:center;padding:22px 0">
+            <span class="num">{String(i + 1).padStart(2, '0')}</span>
+            <img src={top.image.thumb} alt="" width="88" height="88" loading="lazy" decoding="async" style={`width:88px;height:88px;object-fit:cover;border-radius:8px;background:var(--wall);object-position:${Math.round(top.focus[0] * 100)}% ${Math.round(top.focus[1] * 100)}%`} />
+            <span>
+              <span style="display:block;font-weight:900;font-size:26px;line-height:1.15;letter-spacing:-0.02em">{m.name}</span>
+              <span class="small muted" style="display:block;margin-top:4px">{m.period} · {list.length} works · {MOVEMENT_INTROS[m.id][0]}</span>
+            </span>
+          </a>
+        </li>
+      ))}
+    </ol>
+  </section>
+
+  <Cta />
+</Base>

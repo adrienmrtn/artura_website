@@ -1,0 +1,82 @@
+---
+import Base from '../layouts/Base.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import Cta from '../components/Cta.astro';
+import { SITE, APP } from '../config';
+import { artworks, movements, artistsOf } from '../lib/catalog';
+import { breadcrumbs, abs } from '../lib/schema';
+
+const site = Astro.site!;
+const path = '/about/';
+const licenses = new Map<string, number>();
+artworks.forEach((a) => licenses.set(a.license, (licenses.get(a.license) ?? 0) + 1));
+const pd = licenses.get('Public domain') ?? 0;
+const cc0 = licenses.get('CC0') ?? 0;
+const cc = artworks.length - pd - cc0;
+const title = 'About Artura: Who We Are and How We Write Lessons';
+const description = 'Who makes Artura, how the lessons are written and checked, where the artwork images come from, how we compare apps, and how to report a mistake.';
+const graph = [
+  breadcrumbs(site, [{ name: 'Home', path: '/' }, { name: 'About', path }]),
+  { '@type': 'AboutPage', '@id': abs(site, path) + '#page', url: abs(site, path), name: title, description, inLanguage: 'en-US', dateModified: SITE.updated, about: { '@id': abs(site, '/#organization') }, isPartOf: { '@id': abs(site, '/#website') } },
+];
+---
+<Base title={title} description={description} graph={graph}>
+  <header class="wrap page-head">
+    <Breadcrumbs items={[{ name: 'Home', path: '/' }, { name: 'About' }]} />
+    <div class="stack" style="max-width:900px">
+      <p class="kicker">About · Updated December 11, 2026</p>
+      <h1 class="h1">About Artura</h1>
+      <p class="article-summary">Artura is a mobile app that teaches art history one masterpiece a day, made by {SITE.publisher}. This page explains who we are, how the lessons are written, where the images come from, how we compare other apps and how to tell us about a mistake.</p>
+    </div>
+  </header>
+
+  <section class="wrap" style="padding-bottom:120px">
+    <div class="story">
+      <nav class="toc" aria-label="On this page">
+        <ol>
+          <li><a href="#who">Who we are</a></li>
+          <li><a href="#lessons">How lessons are written</a></li>
+          <li><a href="#images">Images and licenses</a></li>
+          <li><a href="#catalog">The catalog</a></li>
+          <li><a href="#comparisons">Comparisons</a></li>
+          <li><a href="#corrections">Corrections</a></li>
+          <li><a href="#data">Your data</a></li>
+        </ol>
+      </nav>
+      <div class="prose">
+        <h2 id="who" style="margin-top:0">Who makes Artura?</h2>
+        <p>Artura is published by {SITE.publisher}. The app is available on iPhone ({APP.ios}) and Android ({APP.android}). Its interface is translated into {APP.uiLanguages} languages. You can reach the team at <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.</p>
+        <p>We built Artura for people who like art but never studied it: the kind of visitor who stops in front of a painting, senses there is a story, and has nobody to tell it. Our aim is simple: one work a day, explained clearly enough that you would recognize it, and remember why it matters, a year later.</p>
+
+        <h2 id="lessons">How are the lessons written?</h2>
+        <p>Every lesson follows the same editorial rules:</p>
+        <ul class="list">
+          <li><strong>Written for beginners.</strong> Plain American English, short sentences, no jargon. When a technical term matters, the lesson shows it on the work itself.</li>
+          <li><strong>Looking comes first.</strong> Every zoom is tied to the text around it: the paragraph before raises a question, the zoom answers it, the paragraph after builds on what you just saw. Detail positions are set by looking at the image itself.</li>
+          <li><strong>More than a description.</strong> A lesson mixes how the work was made, the artist’s life at that moment, technique and materials, how people reacted and what happened to the work later.</li>
+          <li><strong>Only what we are confident is true.</strong> No invented quotes, dates or anecdotes. A claim we are not certain of is either left out or flagged for a second check.</li>
+          <li><strong>Fair quizzes.</strong> Every quiz question can be answered from the lesson itself.</li>
+        </ul>
+        <p>The title, artist, date and collection of each work come from its catalog record, which links to Wikidata.</p>
+
+        <h2 id="images">Where do the artwork images come from?</h2>
+        <p>Every image comes from Wikimedia Commons. Of the {artworks.length} works, {pd} are in the public domain, {cc0} are released under CC0, and {cc} are photographs shared under Creative Commons licenses that require credit. Each artwork page names its license and links to the source file, with the author’s credit where the license asks for it.</p>
+
+        <h2 id="catalog">How was the catalog chosen?</h2>
+        <p>The catalog holds {artworks.length} works by {artistsOf(artworks).length} artists, grouped into {movements.length} movements from the ancient world to the 1920s. It covers paintings, sculptures and prints from Europe, the Americas, Africa and Asia. Works still under copyright are not included, which is why Picasso, Braque or Dalí are missing.</p>
+        <p>When a page lists the “most widely documented” works of a movement, we rank them by the number of Wikipedia language editions that have an article about them, as recorded in Wikidata. It is a measure of how widely a work is known, not of its quality.</p>
+
+        <h2 id="comparisons">How do we compare other apps?</h2>
+        <p>Our <a href="/best-art-history-apps/">comparison of art history apps</a> includes Artura, which is our own app. We say so at the top of every comparison. Other apps are described from their App Store and Google Play listings and their publishers’ websites, with the date of the last check. No one paid to appear, there are no affiliate links, and we recommend another app whenever it fits a goal better. We do not list prices, because they vary by country and change often.</p>
+
+        <h2 id="corrections">How do we handle corrections?</h2>
+        <p>If you spot a factual mistake in a lesson, a date, a credit or a comparison, write to <a href={`mailto:${SITE.email}?subject=Correction`}>{SITE.email}</a>. We check it, fix the page and update the date shown at the top.</p>
+
+        <h2 id="data">What happens to your data?</h2>
+        <p>The Artura app shows no ads, and your progress is stored on your device. This website uses no cookies and no analytics trackers.</p>
+      </div>
+    </div>
+  </section>
+
+  <Cta />
+</Base>

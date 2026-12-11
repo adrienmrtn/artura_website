@@ -1,0 +1,140 @@
+---
+import Base from '../layouts/Base.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import Faq from '../components/Faq.astro';
+import Cta from '../components/Cta.astro';
+import { SITE } from '../config';
+import { CHECKED_LABEL } from '../data/competitors';
+import { getArtwork, cropStyle } from '../lib/catalog';
+import { breadcrumbs, faqPage, abs, SPEAKABLE } from '../lib/schema';
+
+const site = Astro.site!;
+const path = '/artura-vs-dailyart/';
+const starry = getArtwork('gogh-the-starry-night')!;
+const church = starry.lesson.flatMap((b) => b.spots ?? []).find((s) => /church/i.test(s.title))!;
+const steeple = starry.lesson.filter((b) => b.type === 'fact').map((b) => b.text!).find((t) => /spire|steeple/i.test(t)) ?? starry.lesson.find((b) => b.type === 'fact')!.text;
+const title = 'Artura vs DailyArt: Which Art App Should You Choose?';
+const description = 'Artura or DailyArt? Both show one artwork a day. DailyArt tells its story in a minute; Artura turns it into a lesson, then helps you remember it. Compare them.';
+
+const forDaily = [
+  'you want a beautiful artwork and a short text each day, in a minute',
+  'a huge catalog matters to you: more than 4,000 works',
+  'ads do not bother you, or you plan to go Premium',
+];
+const forArtura = [
+  'you want to learn how to look at a painting, detail by detail',
+  'you want to remember what you read, with a quiz, review cards and games',
+  'you want an app with no ads, written for beginners',
+];
+const rows = [
+  { k: 'The idea', us: 'One artwork a day, turned into a guided lesson', them: 'One artwork a day, with a short text', win: 'Depends on you', c: 'eq' },
+  { k: 'Time per day', us: 'About 5 minutes, lesson and game included', them: 'One to two minutes of reading', win: 'DailyArt', c: 'wd' },
+  { k: 'Catalog', us: '560 works explained in depth, 29 movements', them: 'More than 4,000 works and 1,200 artist biographies', win: 'DailyArt', c: 'wd' },
+  { k: 'Learning to look', us: 'The camera zooms into the details that matter', them: 'The full image, to explore on your own', win: 'Artura', c: 'wa' },
+  { k: 'Remembering', us: 'End-of-lesson quiz, daily review cards and 4 games', them: 'No memory tools put forward', win: 'Artura', c: 'wa' },
+  { k: 'Ads', us: 'None', them: 'In the free version', win: 'Artura', c: 'wa' },
+  { k: 'Free version', us: 'One full lesson a day', them: 'The daily artwork, with ads', win: 'Depends on you', c: 'eq' },
+  { k: 'Platforms', us: 'iPhone (with widget), Android', them: 'iPhone, Android', win: 'Tie', c: 'eq' },
+];
+const faq = [
+  { q: 'Is Artura an alternative to DailyArt?', a: 'Yes. Both give you one artwork a day. Artura adds a guided lesson that zooms into the details, an end-of-lesson quiz, daily review cards and four games to help you remember.' },
+  { q: 'Are Artura and DailyArt free?', a: 'Both have a free version. Artura’s gives you one full lesson a day, with no ads. DailyArt’s gives you the artwork of the day, with ads. Each offers a paid subscription for more; prices vary by country and are shown in the stores.' },
+  { q: 'Which one has more artworks?', a: 'DailyArt, with more than 4,000 works. Artura explains fewer, 560, but each one in depth, with its own lesson and quiz.' },
+  { q: 'Can I use both?', a: 'Yes, they work well together: DailyArt to browse widely, Artura to go deeper and remember.' },
+];
+const graph = [
+  breadcrumbs(site, [{ name: 'Home', path: '/' }, { name: 'Compare apps', path: '/best-art-history-apps/' }, { name: 'Artura vs DailyArt', path }]),
+  {
+    '@type': 'Article', '@id': abs(site, path) + '#article', headline: 'Artura vs DailyArt: which art app should you choose?', description,
+    datePublished: SITE.published, dateModified: SITE.updated, author: { '@id': abs(site, '/#organization') }, publisher: { '@id': abs(site, '/#organization') },
+    mainEntityOfPage: abs(site, path), inLanguage: 'en-US', isAccessibleForFree: true, image: abs(site, '/img/starry-night.webp'), speakable: SPEAKABLE,
+    about: [{ '@id': abs(site, '/#app') }, { '@type': 'MobileApplication', name: 'DailyArt' }],
+  },
+  faqPage(site, path, faq),
+];
+---
+<Base title={title} description={description} type="article" graph={graph} published={SITE.published} modified={SITE.updated}>
+  <header class="wrap page-head">
+    <Breadcrumbs items={[{ name: 'Home', path: '/' }, { name: 'Compare apps', path: '/best-art-history-apps/' }, { name: 'Artura vs DailyArt' }]} />
+    <div class="stack" style="max-width:900px">
+      <p class="kicker">Head to head · Updated December 11, 2026</p>
+      <h1 class="h1">Artura or DailyArt: which one should you choose to learn about art?</h1>
+      <p class="article-summary">Both show you one artwork a day. DailyArt tells you its story in about a minute and has a much larger catalog. Artura turns it into a five-minute lesson that zooms into the details, then helps you remember it with a quiz, review cards and games. Pick DailyArt to browse, Artura to learn.</p>
+      <div class="byline"><span>By the <a class="u" href="/about/">Artura team</a>, who make Artura</span><span>6 min read</span></div>
+    </div>
+  </header>
+
+  <section class="wrap" aria-labelledby="t-verdict" style="padding-bottom:96px">
+    <h2 id="t-verdict" class="h2" style="margin-bottom:32px">The verdict in 30 seconds</h2>
+    <div class="verdict">
+      <div>
+        <h3 class="h3">Choose DailyArt if…</h3>
+        <ol>{forDaily.map((t, i) => <li><span class="num">{String(i + 1).padStart(2, '0')}</span><span>{t}</span></li>)}</ol>
+      </div>
+      <div class="us">
+        <h3 class="h3">Choose Artura if…</h3>
+        <ol>{forArtura.map((t, i) => <li><span class="num">{String(i + 1).padStart(2, '0')}</span><span>{t}</span></li>)}</ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec on-wall" aria-labelledby="t-duel">
+    <div class="wrap">
+      <div class="g g-5-7 end-y" style="margin-bottom:40px">
+        <h2 id="t-duel" class="h2">How do Artura and DailyArt compare, point by point?</h2>
+        <p class="sub">Eight criteria, from the time it takes each day to the free version. The last column says who does better, including when it is not us.</p>
+      </div>
+      <div class="card-table table-scroll" style="padding:0 24px">
+        <table class="ct" style="min-width:720px">
+          <caption class="vh">Artura and DailyArt compared on eight criteria</caption>
+          <thead><tr><th scope="col" style="width:18%;padding-top:24px">Criterion</th><th scope="col" class="us" style="padding-top:24px">Artura</th><th scope="col" style="padding-top:24px">DailyArt</th><th scope="col" style="width:16%;padding-top:24px">Advantage</th></tr></thead>
+          <tbody>
+            {rows.map((r) => <tr><th scope="row">{r.k}</th><td class="us">{r.us}</td><td>{r.them}</td><td class={r.c}>{r.win}</td></tr>)}
+          </tbody>
+        </table>
+      </div>
+      <p class="source">Sources: both apps’ App Store listings and their publishers’ websites, checked on {CHECKED_LABEL}.</p>
+    </div>
+  </section>
+
+  <section class="sec wrap" aria-labelledby="t-story">
+    <div class="g g-7-5">
+      <div class="prose">
+        <h2 id="t-story" style="margin-top:0">Same ritual, two approaches</h2>
+        <p>Both apps start from the same good idea: one artwork a day, so that art takes a small place in your routine. The difference is in what happens next.</p>
+        <p>DailyArt shows you the work and tells its story in a few paragraphs. It is quick and pleasant, and the catalog is huge: more than 4,000 masterpieces and 1,200 artist biographies.</p>
+        <p>Artura turns the work of the day into a lesson. You move through it one short block at a time, the camera goes to the detail the text describes (a star, a reflection, a hidden symbol), and a quiz at the end checks what you understood.</p>
+        <h2>Why does Artura help you remember more?</h2>
+        <p>Reading a good story is not enough to remember it a week later. Every day, Artura’s review brings back cards drawn from the lessons you have already read, a little at a time, so names, dates and ideas stay with you. The four games, Mystery Zoom, Timeline, True or False and Palette, train your eye on the works of the catalog.</p>
+        <h2>Why not use both?</h2>
+        <p>They complement each other well: DailyArt to browse widely, Artura to go deeper and remember. If you keep only one and your goal is to learn, choose the one that brings you back to what you read. For the full picture, see our <a href="/best-art-history-apps/">comparison of the 8 best art history apps</a>.</p>
+      </div>
+      <aside aria-label="Example of a detail from an Artura lesson" class="stack">
+        <figure style="width:100%">
+          <div class="frame" style="position:relative">
+            <img src="/img/starry-night.webp" alt="The Starry Night by Vincent van Gogh" width="1200" height="950" loading="lazy" decoding="async" />
+            <span class="crop lg" aria-hidden="true" style={`position:absolute;right:-18px;bottom:-30px;width:150px;height:150px;${cropStyle(starry, church, '/img/starry-night-hd.webp', 1.4)}`}></span>
+          </div>
+          <figcaption class="cartel" style="margin-top:44px">
+            <div style="font-weight:600">Vincent van Gogh</div>
+            <div><i>The Starry Night</i>, 1889</div>
+            <div class="muted small">Oil on canvas, 73.7 × 92.1 cm · Museum of Modern Art, New York</div>
+            <p class="small" style="margin-top:10px">{church.title}: {church.text}</p>
+          </figcaption>
+        </figure>
+        <div class="box box-fact"><div class="box-label">Did you know?</div>{steeple}</div>
+        <a class="u" href="/artworks/gogh-the-starry-night/" style="font-weight:600">Read the full Starry Night lesson</a>
+      </aside>
+    </div>
+  </section>
+
+  <Faq qa={faq} title="Questions about Artura and DailyArt">
+    <p class="kicker" style="margin-top:24px">Read next</p>
+    <ul class="stack-sm" style="font-weight:600">
+      <li><a class="u" href="/best-art-history-apps/">The 8 best apps to learn art history</a></li>
+      <li><a class="u" href="/artworks/gogh-the-starry-night/"><i>The Starry Night</i>, explained</a></li>
+    </ul>
+  </Faq>
+
+  <Cta title="Try it on <i>The Starry Night</i>." text="One full lesson a day is free, with no ads." />
+</Base>

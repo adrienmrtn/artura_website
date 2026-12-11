@@ -1,0 +1,78 @@
+// One place for every fact the pages repeat. Update here, not in the pages.
+
+export const SITE = {
+  name: 'Artura',
+  appName: 'Artura - Art Learning',
+  tagline: 'Discover art differently',
+  description:
+    'Artura is an iPhone and Android app that teaches art history one masterpiece a day, with short guided lessons, zoomed details, quizzes, review cards and games.',
+  locale: 'en_US',
+  lang: 'en',
+  publisher: 'Vik Studios',
+  email: 'support@vikstudios.com',
+  /** Date the facts on the site were last checked (ISO). */
+  updated: '2026-12-11',
+  /** Date the site was first published (ISO). */
+  published: '2026-12-11',
+};
+
+export const APP = {
+  bundleId: 'com.vikstudios.artura',
+  /** App Store URL. Leave null until the app is live: the button then reads "Coming soon". */
+  appStore: null as string | null,
+  /** Google Play URL. Set to null if the listing is not public yet. */
+  googlePlay: 'https://play.google.com/store/apps/details?id=com.vikstudios.artura' as string | null,
+  ios: 'iOS 17 or later',
+  android: 'Android 8 or later',
+  uiLanguages: 30,
+  translatedLessons: 100,
+  dailyReviewCards: 10,
+  games: [
+    { name: 'Mystery Zoom', text: 'Guess the artwork from a tiny detail.', img: '/img/game-mystery-zoom.webp' },
+    { name: 'Timeline', text: 'Put paintings in the right order.', img: '/img/game-timeline.webp' },
+    { name: 'True or False', text: 'Test the stories you thought you knew.', img: '/img/game-true-or-false.webp' },
+    { name: 'Palette', text: 'Spot the colors behind the masterpiece.', img: '/img/game-palette.webp' },
+  ],
+};
+
+/** Host of the artwork images (public storage of the app's catalog). */
+export const IMAGE_HOST = 'https://dsbhaddvzpswkjzqskhv.supabase.co';
+
+export const NAV = [
+  { href: '/#how-it-works', label: 'How it works' },
+  { href: '/artworks/', label: 'Artworks' },
+  { href: '/movements/', label: 'Movements' },
+  { href: '/best-art-history-apps/', label: 'Compare apps' },
+  { href: '/about/', label: 'About' },
+];
+
+export const FEATURED = [
+  'gogh-the-starry-night',
+  'vinci-mona-lisa',
+  'vermeer-girl-with-a-pearl-earring',
+  'klimt-the-kiss',
+  'hokusai-the-great-wave-off-kanagawa',
+  'velazquez-las-meninas',
+  'monet-impression-sunrise',
+  'millet-the-gleaners',
+  'seurat-a-sunday-on-la-grande-jatte',
+  'caillebotte-the-floor-scrapers',
+  'gogh-sunflowers',
+  'monet-water-lilies',
+];
+
+/** Local copies of the featured works (fast, no third-party request on the home page). */
+export const LOCAL_IMG: Record<string, { src: string; w: number; h: number }> = {
+  'gogh-the-starry-night': { src: '/img/starry-night-thumb.webp', w: 600, h: 475 },
+  'vinci-mona-lisa': { src: '/img/mona-lisa.webp', w: 700, h: 1043 },
+  'vermeer-girl-with-a-pearl-earring': { src: '/img/girl-with-a-pearl-earring.webp', w: 700, h: 829 },
+  'klimt-the-kiss': { src: '/img/the-kiss-klimt.webp', w: 700, h: 701 },
+  'hokusai-the-great-wave-off-kanagawa': { src: '/img/great-wave.webp', w: 900, h: 605 },
+  'velazquez-las-meninas': { src: '/img/las-meninas.webp', w: 700, h: 805 },
+  'monet-impression-sunrise': { src: '/img/impression-sunrise.webp', w: 900, h: 700 },
+  'millet-the-gleaners': { src: '/img/the-gleaners.webp', w: 900, h: 673 },
+  'seurat-a-sunday-on-la-grande-jatte': { src: '/img/grande-jatte.webp', w: 900, h: 599 },
+  'caillebotte-the-floor-scrapers': { src: '/img/floor-scrapers.webp', w: 900, h: 632 },
+  'gogh-sunflowers': { src: '/img/sunflowers.webp', w: 700, h: 883 },
+  'monet-water-lilies': { src: '/img/water-lilies.webp', w: 900, h: 864 },
+};

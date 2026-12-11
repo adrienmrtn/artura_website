@@ -1,0 +1,166 @@
+---
+import Base from '../layouts/Base.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import Faq from '../components/Faq.astro';
+import Cta from '../components/Cta.astro';
+import { SITE } from '../config';
+import { APPS, BRIEF, PROFILES, CRITERIA, CHECKED_LABEL, strong, weak } from '../data/competitors';
+import { breadcrumbs, faqPage, abs, SPEAKABLE } from '../lib/schema';
+
+const site = Astro.site!;
+const path = '/best-art-history-apps/';
+const title = 'The 8 Best Apps to Learn Art History in 2026 | Artura';
+const description = 'We compared 8 apps to learn art history: Artura, DailyArt, Google Arts & Culture, Artly, Smartify, Paintly, Artips and Smarthistory. Which one fits your goal?';
+const cls = (v: string) => (strong(v) ? 'y' : weak(v) ? 'n' : undefined);
+
+const faq = [
+  { q: 'What is the best app to learn art history?', a: 'It depends on your goal. To learn step by step and remember what you read, Artura, which combines five-minute guided lessons, a quiz, daily review cards and games. To simply discover one artwork a day, DailyArt. To explore museum collections for free, Google Arts &amp; Culture. For in-depth courses, Smarthistory.' },
+  { q: 'Is there a free app to learn art history?', a: 'Yes. Google Arts &amp; Culture and Smarthistory are entirely free, and Artips is a free newsletter. Artura, DailyArt and Paintly have free versions: Artura gives you one full lesson a day with no ads, while the free versions of DailyArt and Paintly show ads.' },
+  { q: 'Which art history app is best for beginners?', a: 'Artura is written for complete beginners: short sentences, no jargon, and every technical word shown on the painting itself. DailyArt and Paintly are also easy to start with, but they do not teach you how to look at a work or help you remember it.' },
+  { q: 'What is the best alternative to DailyArt?', a: 'If you like DailyArt’s one-artwork-a-day ritual but want to learn more and remember it, Artura is the closest alternative. Paintly is a shorter take on the same idea, and Google Arts &amp; Culture is a free way to explore much further. <a class="u" href="/artura-vs-dailyart/">See Artura vs DailyArt</a>.' },
+  { q: 'Can you learn art history in five minutes a day?', a: 'Yes, if you come back to what you read. One short lesson a day, followed by regular review, is enough to recognize the major works, their artists and their movements within a few weeks. Reading without review is pleasant, but most of it fades within days.' },
+  { q: 'Which app helps you remember paintings?', a: 'Among the eight apps compared here, Artura is the only one that combines an end-of-lesson quiz, daily review cards drawn from the lessons you have read, and games. Artly is useful to test yourself with a quiz.' },
+];
+
+const graph = [
+  breadcrumbs(site, [{ name: 'Home', path: '/' }, { name: 'Compare apps', path }]),
+  {
+    '@type': 'Article', '@id': abs(site, path) + '#article', headline: 'The 8 best apps to learn art history in 2026', description,
+    datePublished: SITE.published, dateModified: SITE.updated, author: { '@id': abs(site, '/#organization') }, publisher: { '@id': abs(site, '/#organization') },
+    mainEntityOfPage: abs(site, path), inLanguage: 'en-US', isAccessibleForFree: true, image: abs(site, '/og-default.jpg'), speakable: SPEAKABLE,
+    mainEntity: {
+      '@type': 'ItemList', name: 'Apps to learn art history', numberOfItems: APPS.length,
+      itemListElement: APPS.map((a, i) => ({ '@type': 'ListItem', position: i + 1, name: a.name, url: abs(site, `${path}#${a.id}`) })),
+    },
+  },
+  faqPage(site, path, faq.map((x) => ({ q: x.q, a: x.a.replace(/<[^>]+>/g, '').replace(/&amp;/g, '&') }))),
+];
+---
+<Base title={title} description={description} type="article" graph={graph} published={SITE.published} modified={SITE.updated}>
+  <header class="wrap page-head">
+    <Breadcrumbs items={[{ name: 'Home', path: '/' }, { name: 'Compare apps' }]} />
+    <div class="art-head">
+      <div class="stack">
+        <p class="kicker">Comparison · Updated December 11, 2026</p>
+        <h1 class="h1">The 8 best apps to learn art history in 2026</h1>
+        <p class="article-summary">The best app to learn art history depends on what you want. To learn step by step and remember it, pick Artura. For one artwork and a short text a day, DailyArt. To explore museums for free, Google Arts &amp; Culture. For an in-depth course, Smarthistory. Here is how all eight compare.</p>
+        <div class="byline"><span>By the <a class="u" href="/about/">Artura team</a></span><span>9 min read</span><span>Facts checked <time datetime={SITE.updated}>December 11, 2026</time></span></div>
+      </div>
+      <aside class="cartel" aria-labelledby="t-brief">
+        <h2 id="t-brief">In short</h2>
+        <dl>{BRIEF.map((b) => <div><dt>{b.need}</dt><dd>{b.app}</dd></div>)}</dl>
+      </aside>
+    </div>
+    <p class="disclosure"><strong>Full disclosure:</strong> Artura is our app, and it is part of this ranking. The other apps are described from their official store listings and websites, and we recommend them when they do something better. <a class="u" href="#methodology">How we compared</a></p>
+  </header>
+
+  <section class="wrap" aria-labelledby="t-list" style="padding-bottom:72px">
+    <h2 id="t-list" class="kicker" style="margin-bottom:12px">The 8 apps in this comparison</h2>
+    <ol class="ix" style="font-size:34px">{APPS.map((a) => <li><a href={`#${a.id}`}>{a.name}</a></li>)}</ol>
+  </section>
+
+  <section class="sec on-wall" aria-labelledby="t-table">
+    <div class="wrap">
+      <div class="g g-5-7 end-y" style="margin-bottom:40px">
+        <h2 id="t-table" class="h2">How do the 8 apps compare?</h2>
+        <p class="sub">“Yes” when the publisher puts the feature forward, “Partly” when it exists in another form, “No” when it is not what the app is for.</p>
+      </div>
+      <div class="card-table table-scroll">
+        <table class="ct" style="min-width:920px">
+          <caption class="vh">Comparison of 8 art history apps</caption>
+          <thead><tr>
+            <th scope="col" style="width:16%">App</th><th scope="col">One artwork a day</th><th scope="col">Guided lessons</th><th scope="col">Quiz or games</th><th scope="col">Review</th><th scope="col">Museum visits</th><th scope="col">Free version</th>
+          </tr></thead>
+          <tbody>
+            {APPS.map((a) => (
+              <tr class={a.us ? 'us' : undefined}>
+                <th scope="row"><a class="plain" href={`#${a.id}`}>{a.name}</a></th>
+                <td class={cls(a.row.daily)}>{a.row.daily}</td>
+                <td class={cls(a.row.lessons)}>{a.row.lessons}</td>
+                <td class={cls(a.row.games)}>{a.row.games}</td>
+                <td class={cls(a.row.review)}>{a.row.review}</td>
+                <td class={cls(a.row.museums)}>{a.row.museums}</td>
+                <td>{a.row.free}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p class="source">Checked on the App Store and Google Play listings and the publishers’ websites on {CHECKED_LABEL}. Features change: tell us if something is out of date.</p>
+    </div>
+  </section>
+
+  <section class="sec wrap" aria-labelledby="t-apps">
+    <div class="g g-5-7 end-y" style="margin-bottom:40px">
+      <h2 id="t-apps" class="h2">The 8 apps in detail</h2>
+      <p class="sub">From the most complete for learning to the most specialized. For each one: what it is for, what it does well, what is missing, and what you get for free.</p>
+    </div>
+    <div class="entries">
+      {APPS.map((a, i) => (
+        <article id={a.id} class={`entry${a.us ? ' us' : ''}`}>
+          <div class="n">{String(i + 1).padStart(2, '0')}</div>
+          <div>
+            <h3>{a.name}</h3>
+            <p class="best">{a.best}</p>
+            <p>{a.desc}</p>
+          </div>
+          <dl class="pc">
+            <dt class="pro">Pros</dt><dd>{a.pros}</dd>
+            <dt class="con">Cons</dt><dd>{a.cons}</dd>
+          </dl>
+          <dl class="facts">
+            <dt>Free version</dt><dd>{a.free}</dd>
+            <dt>Platforms</dt><dd>{a.platforms}</dd>
+          </dl>
+        </article>
+      ))}
+    </div>
+  </section>
+
+  <section id="who-should-pick-what" class="sec on-wall" aria-labelledby="t-who">
+    <div class="wrap g g-4-8">
+      <div class="stack-sm">
+        <h2 id="t-who" class="h2">Which art history app should you choose?</h2>
+        <p class="sub">Start from what you want to do, not from a list of features.</p>
+      </div>
+      <div>
+        <div class="who-row head"><span>Your situation</span><span>Our pick</span></div>
+        <ul class="who" style="border-top-width:2px">
+          {PROFILES.map((p) => (
+            <li class="who-row">
+              <div class="need">{p.need}</div>
+              <div><div class="pick">{p.pick}</div><p class="muted" style="margin-top:4px">{p.why}</p></div>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="methodology" class="sec wrap" aria-labelledby="t-method">
+    <div class="g g-4-8">
+      <h2 id="t-method" class="h2">How we compared them</h2>
+      <div>
+        <p class="sub">We looked at each app through the eyes of a curious beginner with five minutes a day, using five criteria.</p>
+        <ol class="crit">
+          {CRITERIA.map((c) => <li><span class="num">{c.n}</span><div class="name">{c.name}</div><p>{c.desc}</p></li>)}
+        </ol>
+        <div class="prose">
+          <p>Features come from each app’s App Store and Google Play listings and its publisher’s website, checked on {CHECKED_LABEL}. We do not list prices: they differ by country and change often, so check the store before you subscribe. No publisher paid to appear here, and none of the links are affiliate links.</p>
+          <p>Artura is our own app. To keep the comparison fair, we list its limits as plainly as the others’, and we recommend another app whenever it fits a goal better. Spotted a mistake or a new feature? Write to <a href={`mailto:${SITE.email}`}>{SITE.email}</a> and we will update the page and its date. Read more about <a href="/about/">how we work</a>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <Faq qa={faq} title="Questions about art history apps">
+    <p class="kicker" style="margin-top:24px">Read next</p>
+    <ul class="stack-sm" style="font-weight:600">
+      <li><a class="u" href="/artura-vs-dailyart/">Artura vs DailyArt</a></li>
+      <li><a class="u" href="/artworks/gogh-the-starry-night/"><i>The Starry Night</i>, explained</a></li>
+      <li><a class="u" href="/movements/">Art movements, explained</a></li>
+    </ul>
+  </Faq>
+
+  <Cta title="Try the method on one masterpiece." text="One full lesson a day is free, with no ads." />
+</Base>

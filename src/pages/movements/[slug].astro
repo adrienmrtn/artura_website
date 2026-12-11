@@ -1,0 +1,119 @@
+---
+import Base from '../../layouts/Base.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import Cta from '../../components/Cta.astro';
+import ArtCard from '../../components/ArtCard.astro';
+import { SITE } from '../../config';
+import { movements, inMovement, byFame, artistsOf, formatYear, maker, type Movement } from '../../lib/catalog';
+import { MOVEMENT_INTROS } from '../../data/movements';
+import { breadcrumbs, faqPage, abs, SPEAKABLE } from '../../lib/schema';
+
+export function getStaticPaths() {
+  return movements.map((m) => ({ params: { slug: m.slug }, props: { m } }));
+}
+const { m } = Astro.props as { m: Movement };
+const site = Astro.site!;
+const path = `/movements/${m.slug}/`;
+const list = inMovement(m.id);
+const famous = byFame(list).slice(0, 3);
+const artists = artistsOf(list);
+const named = artists.filter((x) => maker(x.works[0]).known);
+const intro = MOVEMENT_INTROS[m.id];
+const idx = movements.findIndex((x) => x.id === m.id);
+const prev = movements[idx - 1];
+const next = movements[idx + 1];
+const listNames = (xs: string[]) => xs.length < 2 ? xs.join('') : `${xs.slice(0, -1).join(', ')} and ${xs[xs.length - 1]}`;
+const workName = (a: (typeof list)[number]) => `${a.title} (${maker(a).known ? (maker(a).prep === 'after' ? 'after ' : '') + maker(a).name + ', ' : ''}${formatYear(a.year)})`;
+
+const faq = [
+  { q: `What is ${m.name}?`, a: intro[0] },
+  { q: `When was ${m.name}?`, a: `The works grouped under ${m.name} in Artura date from ${m.period.replace('-', ' to ')}.` },
+  ...(named.length ? [{ q: `Who are the main ${m.name} artists?`, a: `In the Artura catalog, the artists with the most works in ${m.name} are ${listNames(named.slice(0, 5).map((x) => x.name))}.` }] : []),
+  { q: `What are the most famous ${m.name} works?`, a: `Among the ${list.length} works in this section, the most widely documented are ${listNames(famous.map(workName))}.` },
+];
+
+const title = (() => {
+  const c = [`${m.name}: Key Artworks and Artists Explained | Artura`, `${m.name}: Key Artworks Explained | Artura`, `${m.name} Art Explained | Artura`, `${m.name} | Artura`];
+  return c.find((t) => t.length <= 60) ?? c[c.length - 1];
+})();
+const description = (() => {
+  const d = `${intro[0]} Discover ${list.length} key works with their stories.`;
+  return d.length <= 160 ? d : d.slice(0, 159).replace(/\s+\S*$/, '') + '…';
+})();
+const graph = [
+  breadcrumbs(site, [{ name: 'Home', path: '/' }, { name: 'Movements', path: '/movements/' }, { name: m.name, path }]),
+  {
+    '@type': 'Article', '@id': abs(site, path) + '#article', headline: `${m.name} (${m.period})`, description,
+    datePublished: SITE.published, dateModified: SITE.updated, author: { '@id': abs(site, '/#organization') }, publisher: { '@id': abs(site, '/#organization') },
+    mainEntityOfPage: abs(site, path), inLanguage: 'en-US', isAccessibleForFree: true, image: famous[0]?.image.large, speakable: SPEAKABLE,
+    about: { '@type': 'Thing', name: m.name },
+    mentions: famous.map((a) => ({ '@type': 'VisualArtwork', name: a.title, url: abs(site, `/artworks/${a.slug}/`) })),
+  },
+  faqPage(site, path, faq),
+];
+---
+<Base title={title} description={description} type="article" graph={graph} image={famous[0]?.image.large} remoteImages published={SITE.published} modified={SITE.updated}>
+  <header class="wrap page-head">
+    <Breadcrumbs items={[{ name: 'Home', path: '/' }, { name: 'Movements', path: '/movements/' }, { name: m.name }]} />
+    <div class="art-head">
+      <div class="stack">
+        <p class="kicker">Movement {String(idx + 1).padStart(2, '0')} of {movements.length} · {m.period}</p>
+        <h1 class="h1">{m.name}</h1>
+        <p class="article-summary">{intro[0]}</p>
+        <p class="sub" style="max-width:36em">{intro[1]}</p>
+        <div class="byline"><span>By the <a class="u" href="/about/">Artura team</a></span><span>Updated <time datetime={SITE.updated}>December 11, 2026</time></span></div>
+      </div>
+      <aside class="cartel" aria-labelledby="t-brief">
+        <h2 id="t-brief">In short</h2>
+        <dl>
+          <div><dt>Period</dt><dd>{m.period.replace('-', '–')}</dd></div>
+          <div><dt>Works in Artura</dt><dd>{list.length}</dd></div>
+          {named.length > 0 && <div><dt>Main artists</dt><dd>{named.slice(0, 4).map((x) => x.name).join(', ')}</dd></div>}
+          <div><dt>Start with</dt><dd><a class="u" href={`/artworks/${famous[0].slug}/`}><i>{famous[0].title}</i></a></dd></div>
+        </dl>
+      </aside>
+    </div>
+  </header>
+
+  <section class="sec-sm on-wall" aria-labelledby="t-works">
+    <div class="wrap">
+      <div class="head-row">
+        <h2 id="t-works" class="h2">The {list.length} {m.name} works in Artura</h2>
+        <p class="sub">In order of date. Each one has a full lesson: its story, its details up close and a short quiz.</p>
+      </div>
+      <div class="gallery">{list.map((a, i) => <ArtCard a={a} eager={i < 4} />)}</div>
+    </div>
+  </section>
+
+  {named.length > 1 && (
+    <section class="sec wrap" aria-labelledby="t-artists">
+      <div class="g g-4-8">
+        <h2 id="t-artists" class="h2">Who are the {m.name} artists?</h2>
+        <ul class="worklist" style="border-top:2px solid var(--ink)">
+          {named.map((x) => (
+            <li><a href={`/artworks/${x.works[0].slug}/`} style="grid-template-columns:minmax(0,1fr) auto">
+              <span class="t"><span style="font-weight:700;font-size:17px;color:var(--ink)">{x.name}</span><span>{x.works.length} {x.works.length > 1 ? 'works' : 'work'}, including <i>{x.works[0].title}</i></span></span>
+              <svg class="arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14m-5-5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+            </a></li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  )}
+
+  <section id="faq" class="sec rule-top" aria-labelledby="t-faq">
+    <div class="wrap g g-4-8">
+      <div class="stack-sm">
+        <h2 id="t-faq" class="h2">Questions about {m.name}</h2>
+        <nav aria-label="Other movements" class="stack-sm" style="margin-top:16px">
+          {prev && <a class="u" href={`/movements/${prev.slug}/`}>Previous: {prev.name}</a>}
+          {next && <a class="u" href={`/movements/${next.slug}/`}>Next: {next.name}</a>}
+          <a class="u" href="/movements/">All 29 movements</a>
+        </nav>
+      </div>
+      <div class="faq">{faq.map((x) => <div class="faq-item"><h3>{x.q}</h3><p>{x.a}</p></div>)}</div>
+    </div>
+  </section>
+
+  <Cta />
+</Base>

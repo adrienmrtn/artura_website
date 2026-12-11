@@ -1,0 +1,20 @@
+{
+  "name": "artura-website",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Marketing website for Artura, the app that teaches art history one masterpiece a day.",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "sync-catalog": "node scripts/sync-catalog.mjs"
+  },
+  "engines": {
+    "node": ">=22.23.4"
+  },
+  "dependencies": {
+    "@astrojs/sitemap": "^3.7.7",
+    "astro": "^7.5.0"
+  }
+}

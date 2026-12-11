@@ -1,0 +1,265 @@
+---
+import Base from '../layouts/Base.astro';
+import StoreButtons from '../components/StoreButtons.astro';
+import Faq from '../components/Faq.astro';
+import Cta from '../components/Cta.astro';
+import { SITE, APP, FEATURED, LOCAL_IMG } from '../config';
+import { movements, artworks, getArtwork, inMovement, formatYear } from '../lib/catalog';
+import { faqPage, abs } from '../lib/schema';
+import { HOME_FAQ } from '../data/faq';
+import { APPS } from '../data/competitors';
+
+const starry = getArtwork('gogh-the-starry-night')!;
+const firstSentence = (s = '') => (s.match(/^.*?[.!?](\s|$)/)?.[0] ?? s).trim();
+const tour = starry.lesson.find((b) => b.type === 'tour')!;
+const find = starry.lesson.find((b) => b.type === 'find')!;
+const explore = starry.lesson.find((b) => b.type === 'explore')!;
+const moon = tour.spots![0];
+const venus = find.spots![0];
+const church = explore.spots!.find((s) => /church/i.test(s.title))!;
+// Loupe positions in % of the figure width (image ratio 1800/1425 => height = 79.17% of width).
+const H = 79.17;
+const spots = [
+  { cls: 'sp1', label: 'The moon', s: moon, lx: 64, ly: 31.67 },
+  { cls: 'sp2', label: 'The morning star', s: venus, lx: 62, ly: 23.75 },
+  { cls: 'sp3', label: 'The church', s: church, lx: 80, ly: 39.58 },
+].map((p) => ({ ...p, x: +(p.s.x * 100).toFixed(2), y: +(p.s.y * H).toFixed(2) }));
+
+const intro = firstSentence(starry.lesson.find((b) => b.type === 'text' && /June/.test(b.text ?? ''))?.text ?? starry.lesson[1].text);
+const fact = firstSentence(starry.lesson.find((b) => b.type === 'fact')!.text!);
+const key = firstSentence(starry.lesson.find((b) => b.type === 'key')!.text);
+const quiz = starry.quiz[1];
+const sunflowers = getArtwork('gogh-sunflowers')!;
+
+const featured = FEATURED.map((s) => getArtwork(s)!).filter(Boolean);
+const wallCols = [
+  ['/img/mona-lisa.webp', '/img/great-wave.webp', '/img/the-gleaners.webp'],
+  ['/img/starry-night-thumb.webp', '/img/girl-with-a-pearl-earring.webp', '/img/floor-scrapers.webp'],
+  ['/img/the-kiss-klimt.webp', '/img/impression-sunrise.webp', '/img/las-meninas.webp'],
+  ['/img/sunflowers.webp', '/img/grande-jatte.webp', '/img/water-lilies.webp'],
+];
+const teaserApps = APPS.filter((a) => ['artura', 'dailyart', 'google-arts-culture', 'smartify'].includes(a.id));
+
+const title = 'Artura: Learn Art History, One Masterpiece a Day';
+const description = 'Artura is a free iPhone and Android app that turns one masterpiece a day into a five-minute lesson, with zoomed details, a quiz, review cards and games.';
+const site = Astro.site!;
+const graph = [
+  { '@type': 'WebPage', '@id': abs(site, '/#webpage'), url: abs(site, '/'), name: title, description, isPartOf: { '@id': abs(site, '/#website') }, about: { '@id': abs(site, '/#app') }, inLanguage: 'en-US', dateModified: SITE.updated, primaryImageOfPage: abs(site, '/img/starry-night.webp') },
+  faqPage(site, '/', HOME_FAQ.map((x) => ({ q: x.q, a: x.a.replace(/<[^>]+>/g, '') }))),
+];
+---
+<Base title={title} description={description} graph={graph} preloadImage="/img/starry-night.webp">
+  <header class="hero">
+    <div class="hero-text">
+      <h1 class="display">
+        {'Learn art history, one masterpiece a day.'.split(' ').map((w, i) => <><span class="w" style={`animation-delay:${(i * 0.07).toFixed(2)}s`}>{w}</span>{' '}</>)}
+      </h1>
+      <p class="lead">Artura is a free iPhone and Android app that turns one masterpiece a day into a five-minute lesson. You read its story, the camera zooms into its details, then a quiz, review cards and games help you remember it.</p>
+      <StoreButtons />
+      <ul class="facts-line">
+        <li>No ads</li>
+        <li>5 minutes a day</li>
+        <li>560 artworks, 29 movements</li>
+      </ul>
+    </div>
+
+    <figure class="hero-fig">
+      <div class="hero-art">
+        <img src="/img/starry-night.webp" srcset="/img/starry-night.webp 1200w, /img/starry-night-hd.webp 1800w" sizes="(max-width: 960px) 100vw, 55vw" width="1200" height="950" alt="The Starry Night by Vincent van Gogh: a swirling night sky over a village, with a dark cypress in the foreground" fetchpriority="high" decoding="async" />
+        {spots.map((p) => (
+          <div class={`sp ${p.cls}`} aria-hidden="true" style={`--x:${p.x};--y:${p.y};--lx:${p.lx};--ly:${p.ly}`}>
+            <div class="ring"></div>
+            <div class="lens"><img src="/img/starry-night-hd.webp" alt="" width="1800" height="1425" loading="lazy" decoding="async" /></div>
+            <div class="tag pill">{p.label}</div>
+          </div>
+        ))}
+        <div class="lesson-card">
+          <div class="bar"><span class="progress"><span style="width:56%"></span></span>5 / 9</div>
+          <div class="slides">
+            {spots.map((p) => (
+              <div class={`sp ${p.cls}`}>
+                <div class="t">{p.s.title}</div>
+                <p>{firstSentence(p.s.text)}</p>
+              </div>
+            ))}
+          </div>
+          <a class="bp" href="/artworks/gogh-the-starry-night/">Read the lesson</a>
+        </div>
+      </div>
+      <figcaption class="hero-cap"><strong>Vincent van Gogh</strong>, <i>The Starry Night</i>, June 1889. Oil on canvas, 73.7 × 92.1 cm. Museum of Modern Art, New York.</figcaption>
+    </figure>
+  </header>
+
+  <section class="wall-sec" aria-labelledby="t-wall">
+    <div class="wrap g g-5-7">
+      <div class="stack">
+        <h2 id="t-wall" class="h2">From Leonardo to Klimt.</h2>
+        <p class="sub">560 masterpieces, from ancient Egypt to the first abstract paintings, from Florence to Edo. Every day, Artura picks one and tells you what it hides.</p>
+        <a class="u" href="/artworks/" style="font-weight:600">Browse all 560 artworks</a>
+      </div>
+      <div class="wall" aria-hidden="true">
+        <div class="wall-inner">
+          {wallCols.map((col, i) => (
+            <div class={`col ${i % 2 ? 'col-down' : 'col-up'}`}>
+              {[...col, ...col].map((src) => <div class="frame"><img src={src} alt="" width="300" height="300" loading="lazy" decoding="async" style="height:auto" /></div>)}
+            </div>
+          ))}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="how-it-works" class="sec wrap" aria-labelledby="t-lesson">
+    <div class="g g-5-7 center-y">
+      <div class="phone-wrap">
+        <div class="phone" role="img" aria-label="An Artura lesson on The Starry Night, as it appears on a phone">
+          <div class="screen">
+            <div class="notch"></div>
+            <div class="top">
+              <svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16"><path d="M15 5l-7 7 7 7" fill="none" stroke="#2D2C2B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+              <span class="progress"><span style="width:56%"></span></span>5 / 9
+            </div>
+            <div><div class="ttl">The Starry Night</div><div class="meta">Vincent van Gogh · 1889 · Museum of Modern Art, New York</div></div>
+            <img class="crop" src="/img/starry-night-thumb.webp" alt="" width="600" height="475" loading="lazy" decoding="async" />
+            <p>{intro}</p>
+            <div class="dyk"><b>Did you know?</b>{fact}</div>
+            <div class="go">Continue</div>
+          </div>
+        </div>
+        <div class="note"><b>Key takeaway</b>{key}</div>
+      </div>
+      <div class="stack">
+        <h2 id="t-lesson" class="h2">Five minutes, three steps.</h2>
+        <p class="sub">An Artura lesson feels like looking at a painting with a friend who knows it well.</p>
+        <ol class="steps" style="width:100%">
+          <li><span class="num">01</span><div><h3>Read</h3><p>The story of the work, one short block at a time. Plain words, no jargon: when a technique matters, you see it on the painting.</p></div></li>
+          <li><span class="num">02</span><div><h3>Look</h3><p>The camera moves to the detail the text is talking about: a star, a reflection, a symbol hidden in a corner.</p></div></li>
+          <li><span class="num">03</span><div><h3>Remember</h3><p>A quiz at the end, then review cards that bring the work back on the days that follow, and games to train your eye.</p></div></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap" aria-labelledby="t-keep" style="padding-bottom:128px">
+    <div class="head-row">
+      <h2 id="t-keep" class="h2">Made to stick.</h2>
+      <p class="sub">A good story fades in a week. Artura brings you back to it, a few playful minutes a day.</p>
+    </div>
+    <div class="bento">
+      <article class="tile tile-wall span-5">
+        <h3>A quiz after every lesson</h3>
+        <p>Four to six questions on what you just read and saw, each with its explanation.</p>
+        <div class="quiz-demo" role="img" aria-label="Quiz question from the Starry Night lesson, with the correct answer highlighted">
+          <div class="q">{quiz.question}</div>
+          {quiz.options.map((o, i) => i === quiz.answer
+            ? <div class="opt ok">{o}<svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#00804A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
+            : <div class="opt">{o}</div>)}
+          <div class="ok-text">{quiz.explanation}</div>
+        </div>
+      </article>
+      <article class="tile tile-mist span-7 review">
+        <div class="stack-sm">
+          <h3>Review, a little every day</h3>
+          <p>Review brings back cards from the lessons you have read, so names, dates and ideas stay with you. Want more? Practice freely on any movement or artist.</p>
+          <p class="small" style="font-weight:600;color:var(--blue-text);margin-top:8px">{APP.dailyReviewCards} cards in today’s review</p>
+        </div>
+        <div class="cards" aria-hidden="true">
+          <div class="c c1"></div><div class="c c2"></div>
+          <div class="c c3">
+            <img src="/img/the-kiss-klimt.webp" alt="" width="700" height="701" loading="lazy" decoding="async" />
+            <div style="font-weight:800;font-size:17px;line-height:1.3">Who painted <i>The Kiss</i>?</div>
+            <div class="small muted" style="margin-top:auto">Tap to flip the card</div>
+          </div>
+        </div>
+      </article>
+      <article class="tile tile-line span-8">
+        <div style="max-width:30em"><h3>Four two-minute games</h3><p>Quick rounds drawn from the whole catalog, to train your eye between lessons.</p></div>
+        <div class="games" style="margin-top:14px">
+          {APP.games.map((g) => (
+            <div>
+              <img src={g.img} alt={`${g.name} game screen`} width="600" height="600" loading="lazy" decoding="async" />
+              <h4>{g.name}</h4>
+              <p>{g.text}</p>
+            </div>
+          ))}
+        </div>
+      </article>
+      <article class="tile tile-night span-4">
+        <h3>The artwork of the day on your Home Screen</h3>
+        <p>A widget for the Home Screen and Lock Screen, so you meet it without opening the app.</p>
+        <div class="widget" style="margin-top:auto">
+          <img src="/img/sunflowers.webp" alt="" width="700" height="883" loading="lazy" decoding="async" />
+          <div>
+            <div class="k">Artwork of the day</div>
+            <div class="t"><i>Sunflowers</i></div>
+            <div class="muted">Vincent van Gogh · 1888</div>
+            <div style="margin-top:8px">{sunflowers.teaser}</div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="movements" class="sec rule-top" aria-labelledby="t-index">
+    <div class="wrap">
+      <div class="g g-7-5 end-y" style="margin-bottom:44px">
+        <h2 id="t-index" class="h2">29 movements, from the ancient world to the avant-garde.</h2>
+        <p class="sub">Each movement has its own page: its dates, its artists, its key works and the lessons to read in the app.</p>
+      </div>
+      <ul class="ix">
+        {movements.map((m) => <li><a href={`/movements/${m.slug}/`}>{m.name}</a></li>)}
+      </ul>
+      <div style="margin-top:72px">
+        <h3 class="kicker" style="margin-bottom:8px">Featured artworks</h3>
+        <ol class="worklist">
+          {featured.map((a) => (
+            <li><a href={`/artworks/${a.slug}/`}>
+              <img src={LOCAL_IMG[a.slug].src} alt="" width="56" height="56" loading="lazy" decoding="async" />
+              <span class="t"><i>{a.title}</i><span>{a.artist}, {formatYear(a.year)}</span></span>
+              <svg class="arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14m-5-5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+            </a></li>
+          ))}
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec on-wall" aria-labelledby="t-choose">
+    <div class="wrap g g-5-7">
+      <div class="stack">
+        <h2 id="t-choose" class="h2">Which art app should you choose?</h2>
+        <p class="sub">We compared eight apps for learning art history. One of them is ours: we say so, and we recommend the others when they do something better.</p>
+        <ul class="stack-sm" style="font-weight:600">
+          <li><a class="u" href="/best-art-history-apps/">The 8 best apps to learn art history</a></li>
+          <li><a class="u" href="/artura-vs-dailyart/">Artura vs DailyArt</a></li>
+          <li><a class="u" href="/best-art-history-apps/#who-should-pick-what">Which app for which goal</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="table-scroll">
+          <table class="ct" style="min-width:560px">
+            <caption class="vh">Four art apps compared on daily artwork, guided lessons and review</caption>
+            <thead><tr><th scope="col" style="width:34%">App</th><th scope="col">One artwork a day</th><th scope="col">Guided lessons</th><th scope="col">Review</th></tr></thead>
+            <tbody>
+              {teaserApps.map((a) => (
+                <tr class={a.us ? 'us' : undefined}>
+                  <th scope="row">{a.name}</th>
+                  <td class={/^Yes/.test(a.row.daily) ? 'y' : 'n'}>{a.row.daily}</td>
+                  <td class={/^Yes/.test(a.row.lessons) ? 'y' : 'n'}>{a.row.lessons}</td>
+                  <td class={/^Yes/.test(a.row.review) ? 'y' : 'n'}>{a.row.review}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p class="source">Checked on each app’s store listing and website on December 11, 2026.</p>
+      </div>
+    </div>
+  </section>
+
+  <Faq qa={HOME_FAQ}>
+    <p class="muted">Another question? <a class="u" href={`mailto:${SITE.email}`}>{SITE.email}</a></p>
+  </Faq>
+
+  <Cta />
+</Base>

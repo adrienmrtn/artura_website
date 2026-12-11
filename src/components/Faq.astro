@@ -1,0 +1,20 @@
+---
+interface Props { qa: { q: string; a: string }[]; title?: string; id?: string }
+const { qa, title = 'Frequently asked questions', id = 'faq' } = Astro.props;
+---
+<section id={id} class="sec rule-top" aria-labelledby={`t-${id}`}>
+  <div class="wrap g g-4-8">
+    <div class="stack-sm">
+      <h2 id={`t-${id}`} class="h2">{title}</h2>
+      <slot />
+    </div>
+    <div class="faq">
+      {qa.map((x) => (
+        <div class="faq-item">
+          <h3>{x.q}</h3>
+          <p set:html={x.a} />
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

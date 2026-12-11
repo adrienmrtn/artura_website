@@ -1,0 +1,12 @@
+---
+import type { Artwork } from '../lib/catalog';
+import { formatYear } from '../lib/catalog';
+interface Props { a: Artwork; eager?: boolean }
+const { a, eager = false } = Astro.props;
+const fx = Math.round((a.focus?.[0] ?? 0.5) * 100);
+const fy = Math.round((a.focus?.[1] ?? 0.5) * 100);
+---
+<a href={`/artworks/${a.slug}/`}>
+  <div class="pic"><img src={a.image.thumb} alt={`${a.title}, ${a.artist}`} width="400" height="400" loading={eager ? 'eager' : 'lazy'} decoding="async" style={`object-position:${fx}% ${fy}%`} /></div>
+  <div class="cap"><strong>{a.artist}</strong><i>{a.title}</i>, {formatYear(a.year)}</div>
+</a>

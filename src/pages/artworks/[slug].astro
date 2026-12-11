@@ -1,0 +1,352 @@
+---
+import Base from '../../layouts/Base.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import Cta from '../../components/Cta.astro';
+import ArtCard from '../../components/ArtCard.astro';
+import { SITE } from '../../config';
+import {
+  artworks, movementOf, related, formatYear, summary, whereSentence, kindPhrase, kindLabel, keyTakeaway,
+  wordCount, viewerSpots, cropStyle, LICENSE_URLS, readingMinutes, pickTitle, clip, maker, byLine, type Artwork,
+} from '../../lib/catalog';
+import { breadcrumbs, faqPage, abs, SPEAKABLE } from '../../lib/schema';
+
+export function getStaticPaths() {
+  return artworks.map((a) => ({ params: { slug: a.slug }, props: { a } }));
+}
+
+const { a } = Astro.props as { a: Artwork };
+const site = Astro.site!;
+const m = movementOf(a);
+const path = `/artworks/${a.slug}/`;
+const year = formatYear(a.year);
+const ratio = a.image.width && a.image.height ? a.image.height / a.image.width : 0.75;
+const imgW = 1200;
+const imgH = Math.round(imgW * ratio);
+const spots = viewerSpots(a);
+const key = keyTakeaway(a);
+const words = wordCount(a);
+const minutes = readingMinutes(words);
+const verb = kindPhrase(a) === 'a painting' ? 'painted' : 'made';
+const mk = maker(a);
+const by = byLine(a);
+const when = /^\d/.test(year) ? `in ${year}` : `around ${year}`;
+const whoAnswer = !mk.known
+  ? `The artist's name is not recorded. ${a.title} is the work of ${mk.name}, ${when}.`
+  : mk.prep === 'after'
+    ? `${a.title} is a copy after ${mk.name}, dated ${year} in the Artura catalog.`
+    : `${a.artist} ${verb} ${a.title} ${when}.`;
+const isCC = a.license !== 'Public domain';
+const licenseUrl = LICENSE_URLS[a.license];
+const firstSentence = (s = '') => (s.match(/^.*?[.!?](\s|$)/)?.[0] ?? s).trim();
+const COLORS = ['#0061EF', '#FFB000', '#FF6800', '#00804A'];
+
+// Table of contents and headings.
+const toc = [
+  { id: 'look-closer', label: 'Look closer' },
+  { id: 'story', label: 'The story' },
+  { id: 'quiz', label: 'Quiz' },
+  { id: 'faq', label: 'Questions' },
+  { id: 'more', label: `More ${m.name}` },
+];
+
+const faq = [
+  { q: `Who ${verb} ${a.title}?`, a: whoAnswer },
+  { q: `Where is ${a.title} today?`, a: whereSentence(a) },
+  { q: `What art movement is ${a.title}?`, a: `${a.title} belongs to ${m.name} (${m.period}) in the Artura catalog, which holds ${artworks.filter((x) => x.movementId === m.id).length} works from that movement.` },
+  ...(key ? [{ q: `What should you remember about ${a.title}?`, a: key }] : []),
+  { q: `Can I use this image of ${a.title}?`, a: isCC
+      ? `The photograph shown here is under a ${a.license} license from Wikimedia Commons. You can reuse it if you credit its author and keep the same license terms where required.`
+      : a.license === 'CC0'
+        ? 'The photograph shown here is released under CC0 on Wikimedia Commons: you can reuse it freely, without asking permission.'
+        : 'The image shown here is in the public domain, as listed on Wikimedia Commons. Check the rules of your country before reusing it commercially.' },
+];
+
+const title = pickTitle([
+  `${a.title} ${by}: Story and Details | Artura`,
+  `${a.title} ${by}, Explained | Artura`,
+  `${a.title} ${by} | Artura`,
+  `${a.title}, Explained | Artura`,
+  `${a.title} | Artura`,
+  a.title,
+]);
+const description = clip(`${a.title} (${year}) ${by}, explained. ${a.teaser} See ${spots.length} details up close, then test yourself with a short quiz.`, 160);
+const lead = `${summary(a)} ${a.teaser}`;
+
+const pageId = abs(site, path);
+const graph = [
+  breadcrumbs(site, [
+    { name: 'Home', path: '/' },
+    { name: 'Artworks', path: '/artworks/' },
+    { name: m.name, path: `/movements/${m.slug}/` },
+    { name: a.title, path },
+  ]),
+  {
+    '@type': 'Article',
+    '@id': pageId + '#article',
+    headline: `${a.title} ${by}, explained`,
+    description,
+    image: a.image.large,
+    datePublished: SITE.published,
+    dateModified: SITE.updated,
+    author: { '@id': abs(site, '/#organization') },
+    publisher: { '@id': abs(site, '/#organization') },
+    mainEntityOfPage: pageId,
+    inLanguage: 'en-US',
+    isAccessibleForFree: true,
+    wordCount: words,
+    about: { '@id': pageId + '#artwork' },
+    isPartOf: { '@id': abs(site, '/#website') },
+    speakable: SPEAKABLE,
+  },
+  {
+    '@type': a.kind === 'sculpture' ? 'Sculpture' : kindPhrase(a) === 'a painting' ? 'Painting' : 'VisualArtwork',
+    '@id': pageId + '#artwork',
+    name: a.title,
+    ...(mk.person ? { creator: { '@type': 'Person', name: mk.person } } : {}),
+    ...(Number(a.year) > 0 ? { dateCreated: a.year } : {}),
+    artform: kindLabel(a),
+    image: a.image.large,
+    ...(a.wikidata ? { sameAs: [`https://www.wikidata.org/wiki/${a.wikidata}`] } : {}),
+    genre: m.name,
+  },
+  faqPage(site, path, faq),
+];
+---
+<Base title={title} description={description} type="article" graph={graph} image={a.image.large} imageAlt={`${a.title} ${by}`} preloadImage={a.image.large} remoteImages published={SITE.published} modified={SITE.updated}>
+  <header class="wrap page-head">
+    <Breadcrumbs items={[{ name: 'Home', path: '/' }, { name: 'Artworks', path: '/artworks/' }, { name: m.name, path: `/movements/${m.slug}/` }, { name: a.title }]} />
+    <div class="art-head">
+      <div class="stack">
+        <p class="kicker">Artwork lesson · {m.name}</p>
+        <h1 class="h1"><i>{a.title}</i> {by}</h1>
+        <p class="article-summary">{lead}</p>
+        <div class="byline">
+          <span>By the <a class="u" href="/about/">Artura team</a></span>
+          <span>{minutes} min read</span>
+          <span>Updated <time datetime={SITE.updated}>December 11, 2026</time></span>
+        </div>
+      </div>
+      <aside class="cartel" aria-labelledby="t-brief">
+        <h2 id="t-brief">In short</h2>
+        <dl>
+          <div><dt>Artist</dt><dd>{a.artist}</dd></div>
+          <div><dt>Date</dt><dd>{year}</dd></div>
+          <div><dt>Movement</dt><dd><a class="u" href={`/movements/${m.slug}/`}>{m.name}</a></dd></div>
+          <div><dt>Collection</dt><dd>{a.museum}</dd></div>
+          <div><dt>Type</dt><dd>{kindLabel(a)}</dd></div>
+          <div><dt>Image</dt><dd>{a.license}</dd></div>
+        </dl>
+      </aside>
+    </div>
+  </header>
+
+  <section id="look-closer" class="sec viewer-sec" aria-labelledby="t-look">
+    <div class="wrap">
+      <div class="head-row">
+        <h2 id="t-look" class="h2">Look closer: {spots.length} details to see</h2>
+        <p class="sub">Pick a detail to move the loupe. The same details appear in the Artura lesson, where the camera zooms in on each one.</p>
+      </div>
+      <div class="viewer" data-viewer data-img={a.image.large}>
+        <div class="stage">
+          <figure class="frame">
+            <div class="canvas">
+              <img src={a.image.large} alt={`${a.title} ${by}, ${year}`} width={imgW} height={imgH} fetchpriority="high" decoding="async" />
+              {spots.map((s, i) => (
+                <button type="button" class="hot" style={`left:${(s.x * 100).toFixed(2)}%;top:${(s.y * 100).toFixed(2)}%`} data-x={s.x} data-y={s.y} data-zoom={s.zoom} aria-pressed="false" aria-label={`Detail ${i + 1}: ${s.title}`}>{i + 1}</button>
+              ))}
+              <div class="loupe" aria-hidden="true"></div>
+            </div>
+          </figure>
+          <p class="credit" style="margin-top:14px"><strong style="color:var(--ink)">{a.artist}</strong>, <i>{a.title}</i>, {year}. {a.museum}.</p>
+        </div>
+        <ol class="details">
+          {spots.map((s, i) => (
+            <li>
+              <button type="button" data-i={i}>
+                <span class="crop" style={cropStyle(a, s)} aria-hidden="true"></span>
+                <span><span class="t">{i + 1}. {s.title}</span><span class="d" style="display:block">{s.text}</span></span>
+              </button>
+            </li>
+          ))}
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec wrap" aria-labelledby="story">
+    <div class="story">
+      <nav class="toc" aria-label="On this page">
+        <p class="kicker" style="margin-bottom:8px">On this page</p>
+        <ol>{toc.map((t) => <li><a href={`#${t.id}`}>{t.label}</a></li>)}</ol>
+      </nav>
+      <article class="lesson">
+        <h2 id="story" class="h2">What is the story behind <i>{a.title}</i>?</h2>
+        {a.lesson.map((b) => {
+          if (b.type === 'text') return <p>{b.text}</p>;
+          if (b.type === 'fact') return <aside class="box box-fact"><div class="box-label">Did you know?</div>{b.text}</aside>;
+          if (b.type === 'key') return <aside class="box box-key key-takeaway"><div class="box-label">Key takeaway</div>{b.text}</aside>;
+          if ((b.type === 'tour' || b.type === 'find') && b.spots?.length) return (
+            <section class="closer">
+              <div class="box-label">{b.type === 'find' ? 'Find it' : 'Look closer'}</div>
+              {b.title && <h3>{b.title}</h3>}
+              {b.text && (b.type === 'find' ? <h3>{b.text}</h3> : <p>{b.text}</p>)}
+              <ul>
+                {b.spots.map((s) => (
+                  <li>
+                    <span class="crop lg" style={cropStyle(a, s)} role="img" aria-label={`Detail: ${s.title}`}></span>
+                    <div><div class="t">{s.title}</div><div class="d">{s.text}</div></div>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          );
+          if (b.type === 'lines' && b.lines?.length) return (
+            <section class="closer">
+              <div class="box-label">Lines of the composition</div>
+              {b.text && <p>{b.text}</p>}
+              <figure class="frame lines-fig">
+                <img src={a.image.large} alt={`${a.title} with ${b.lines.length} lines drawn over its composition`} width={imgW} height={imgH} loading="lazy" decoding="async" />
+                <svg class="ov" viewBox={`0 0 1000 ${Math.round(1000 * ratio)}`} preserveAspectRatio="none" aria-hidden="true">
+                  {b.lines.map((l, i) => {
+                    const pts = l.points.map(([x, y]) => `${(x * 1000).toFixed(1)},${(y * 1000 * ratio).toFixed(1)}`).join(' ');
+                    return l.closed
+                      ? <g><polygon points={pts} fill="none" stroke="#fff" stroke-width="7" vector-effect="non-scaling-stroke" stroke-linejoin="round" /><polygon points={pts} fill="none" stroke={COLORS[i % 4]} stroke-width="4" vector-effect="non-scaling-stroke" stroke-linejoin="round" /></g>
+                      : <g><polyline points={pts} fill="none" stroke="#fff" stroke-width="7" vector-effect="non-scaling-stroke" stroke-linecap="round" stroke-linejoin="round" /><polyline points={pts} fill="none" stroke={COLORS[i % 4]} stroke-width="4" vector-effect="non-scaling-stroke" stroke-linecap="round" stroke-linejoin="round" /></g>;
+                  })}
+                </svg>
+              </figure>
+              <ol class="lines-legend">
+                {b.lines.map((l, i) => <li><span class="sw" style={`background:${COLORS[i % 4]}`}></span><span><strong>{l.label}.</strong> {l.text}</span></li>)}
+              </ol>
+            </section>
+          );
+          return null;
+        })}
+
+        <section id="quiz" aria-labelledby="t-quiz" style="margin-top:72px" data-quiz>
+          <h2 id="t-quiz" class="h2">Test yourself on <i>{a.title}</i></h2>
+          <p class="muted" style="margin-top:12px">{a.quiz.length} questions, answered in the story above. Pick an answer, or open “Show the answer”.</p>
+          <div class="quiz" style="margin-top:24px">
+            {a.quiz.map((q, i) => (
+              <div class="qq" data-answer={q.answer}>
+                <fieldset>
+                  <legend>{i + 1}. {q.question}</legend>
+                  <div class="opts">{q.options.map((o) => <button type="button" class="o">{o}</button>)}</div>
+                </fieldset>
+                <details><summary>Show the answer</summary><p style="margin-top:6px"><strong style="color:var(--ink)">{q.options[q.answer]}.</strong> {q.explanation}</p></details>
+              </div>
+            ))}
+          </div>
+          <h3 class="h3" style="margin-top:48px">True or false?</h3>
+          <div class="quiz" style="margin-top:16px">
+            {a.facts.map((f) => (
+              <div class="qq" data-answer={f.isTrue ? 0 : 1}>
+                <fieldset>
+                  <legend>{f.text}</legend>
+                  <div class="tf"><button type="button" class="o">True</button><button type="button" class="o">False</button></div>
+                </fieldset>
+                <details><summary>Show the answer</summary><p style="margin-top:6px"><strong style="color:var(--ink)">{f.isTrue ? 'True' : 'False'}.</strong> {f.explanation}</p></details>
+              </div>
+            ))}
+          </div>
+          <p class="score" aria-live="polite"></p>
+        </section>
+      </article>
+    </div>
+  </section>
+
+  <section id="faq" class="sec rule-top" aria-labelledby="t-faq">
+    <div class="wrap g g-4-8">
+      <div class="stack-sm">
+        <h2 id="t-faq" class="h2">Questions about <i>{a.title}</i></h2>
+        <p class="muted">Quick answers, from the lesson and the catalog record.</p>
+      </div>
+      <div class="faq">
+        {faq.map((x) => <div class="faq-item"><h3>{x.q}</h3><p>{x.a}</p></div>)}
+      </div>
+    </div>
+  </section>
+
+  <section id="more" class="sec on-wall" aria-labelledby="t-more">
+    <div class="wrap">
+      <div class="head-row">
+        <h2 id="t-more" class="h2">More from {m.name}</h2>
+        <a class="u" href={`/movements/${m.slug}/`} style="font-weight:600">All {m.name} works</a>
+      </div>
+      <div class="gallery">{related(a).map((r) => <ArtCard a={r} />)}</div>
+      <p class="credit" style="margin-top:48px;max-width:60em">
+        Image: <a class="u" href={a.commonsPage} rel="nofollow">Wikimedia Commons</a>,
+        {licenseUrl ? <a class="u" href={licenseUrl} rel="license nofollow">{a.license}</a> : a.license}{a.imageAuthor && isCC ? `, author: ${a.imageAuthor}` : ''}{a.credit && isCC ? ` (${a.credit})` : ''}.
+        {a.wikidata && <>Catalog record: <a class="u" href={`https://www.wikidata.org/wiki/${a.wikidata}`} rel="nofollow">Wikidata {a.wikidata}</a>.</>}
+        Spotted a mistake? <a class="u" href={`mailto:${SITE.email}?subject=${encodeURIComponent('Correction: ' + a.title)}`}>Tell us</a>.
+      </p>
+    </div>
+  </section>
+
+  <Cta title={`Read <i>${a.title.replace(/&/g, '&amp;').replace(/</g, '&lt;')}</i> in Artura.`} text={firstSentence(a.teaser) + ' One full lesson a day is free, with no ads.'} />
+</Base>
+
+<script>
+  // Loupe over the painting: moves to the detail chosen in the list or on the painting.
+  function initViewer(v: HTMLElement) {
+    const canvas = v.querySelector<HTMLElement>('.canvas')!;
+    const loupe = v.querySelector<HTMLElement>('.loupe')!;
+    const hots = [...v.querySelectorAll<HTMLButtonElement>('.hot')];
+    const items = [...v.querySelectorAll<HTMLLIElement>('.details li')];
+    const url = v.dataset.img!;
+    let current = -1;
+    loupe.style.backgroundImage = `url("${url}")`;
+    function show(i: number, scroll = false) {
+      const b = hots[i];
+      if (!b) return;
+      current = i;
+      const x = +b.dataset.x!, y = +b.dataset.y!, z = Math.max(1.6, +b.dataset.zoom!);
+      const W = canvas.clientWidth, H = canvas.clientHeight, L = loupe.offsetWidth;
+      const cx = Math.min(Math.max(x * W, L / 2), W - L / 2);
+      const cy = Math.min(Math.max(y * H, L / 2), H - L / 2);
+      loupe.style.left = `${cx}px`;
+      loupe.style.top = `${cy}px`;
+      loupe.style.backgroundSize = `${W * z}px ${H * z}px`;
+      loupe.style.backgroundPosition = `${L / 2 - x * W * z}px ${L / 2 - y * H * z}px`;
+      loupe.classList.add('on');
+      hots.forEach((h, j) => h.setAttribute('aria-pressed', String(j === i)));
+      items.forEach((it, j) => it.classList.toggle('on', j === i));
+      if (scroll) {
+        const r = canvas.getBoundingClientRect();
+        if (r.top < 0 || r.bottom > innerHeight) canvas.scrollIntoView({ block: 'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+      }
+    }
+    hots.forEach((h, i) => h.addEventListener('click', () => show(i)));
+    items.forEach((it, i) => it.querySelector('button')!.addEventListener('click', () => show(i, true)));
+    const img = canvas.querySelector('img')!;
+    const start = () => show(0);
+    if (img.complete) start(); else img.addEventListener('load', start, { once: true });
+    addEventListener('resize', () => { if (current >= 0) show(current); });
+  }
+
+  function initQuiz(root: HTMLElement) {
+    const qs = [...root.querySelectorAll<HTMLElement>('.qq')];
+    const score = root.querySelector<HTMLElement>('.score');
+    let done = 0, right = 0;
+    qs.forEach((q) => {
+      const answer = +q.dataset.answer!;
+      const opts = [...q.querySelectorAll<HTMLButtonElement>('.o')];
+      opts.forEach((o, i) => o.addEventListener('click', () => {
+        if (q.dataset.done) return;
+        q.dataset.done = '1';
+        done++;
+        if (i === answer) right++;
+        opts.forEach((p, j) => {
+          p.disabled = true;
+          if (j === answer) p.classList.add('right');
+          else if (j === i) p.classList.add('wrong');
+        });
+        q.querySelector('details')!.open = true;
+        if (score && done === qs.length) score.textContent = `You got ${right} out of ${qs.length}. In the Artura app, review cards bring questions like these back on the following days.`;
+      }));
+    });
+  }
+
+  document.querySelectorAll<HTMLElement>('[data-viewer]').forEach(initViewer);
+  document.querySelectorAll<HTMLElement>('[data-quiz]').forEach(initQuiz);
+</script>

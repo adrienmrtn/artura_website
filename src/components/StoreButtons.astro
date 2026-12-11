@@ -1,0 +1,13 @@
+---
+import { APP } from '../config';
+interface Props { onWhite?: boolean }
+const { onWhite = false } = Astro.props;
+---
+<div class="row">
+  {APP.appStore
+    ? <a class="bp" href={APP.appStore}>Download on the App Store</a>
+    : <span class="soon"><b>App Store</b>Coming soon</span>}
+  {APP.googlePlay && (
+    <a class={APP.appStore ? `bq${onWhite ? ' on-white' : ''}` : 'bp'} href={APP.googlePlay}>Get it on Google Play</a>
+  )}
+</div>

@@ -1,0 +1,73 @@
+---
+import Base from '../../layouts/Base.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import Cta from '../../components/Cta.astro';
+import ArtCard from '../../components/ArtCard.astro';
+import { SITE, FEATURED } from '../../config';
+import { movements, artworks, inMovement, getArtwork, formatYear, artistsOf } from '../../lib/catalog';
+import { breadcrumbs, abs } from '../../lib/schema';
+
+const site = Astro.site!;
+const featured = FEATURED.slice(0, 8).map((s) => getArtwork(s)!);
+const title = '560 Famous Artworks Explained, by Movement | Artura';
+const description = 'Every artwork in the Artura app, from ancient Egypt to the first abstract paintings: 560 famous works in 29 movements, each with its story, details and a quiz.';
+const graph = [
+  breadcrumbs(site, [{ name: 'Home', path: '/' }, { name: 'Artworks', path: '/artworks/' }]),
+  {
+    '@type': 'CollectionPage', '@id': abs(site, '/artworks/#page'), url: abs(site, '/artworks/'), name: title, description,
+    isPartOf: { '@id': abs(site, '/#website') }, inLanguage: 'en-US', dateModified: SITE.updated,
+    mainEntity: { '@type': 'ItemList', numberOfItems: artworks.length, itemListElement: featured.map((a, i) => ({ '@type': 'ListItem', position: i + 1, url: abs(site, `/artworks/${a.slug}/`), name: a.title })) },
+  },
+];
+---
+<Base title={title} description={description} graph={graph} remoteImages>
+  <header class="wrap page-head">
+    <Breadcrumbs items={[{ name: 'Home', path: '/' }, { name: 'Artworks' }]} />
+    <div class="g g-7-5 end-y">
+      <div class="stack">
+        <p class="kicker">The Artura catalog · Updated December 11, 2026</p>
+        <h1 class="h1">560 artworks, explained one at a time</h1>
+        <p class="article-summary">This is every work in the Artura app: {artworks.length} paintings, sculptures and prints by {artistsOf(artworks).length} artists, grouped into {movements.length} movements from ancient Egypt to the early 20th-century avant-garde. Each page tells the work’s story, shows its key details up close and ends with a short quiz.</p>
+      </div>
+      <aside class="cartel" aria-labelledby="t-brief">
+        <h2 id="t-brief">In short</h2>
+        <dl>
+          <div><dt>Artworks</dt><dd>{artworks.length}</dd></div>
+          <div><dt>Movements</dt><dd>{movements.length}</dd></div>
+          <div><dt>Artists</dt><dd>{artistsOf(artworks).length}</dd></div>
+          <div><dt>Images</dt><dd>Public domain or open licenses</dd></div>
+        </dl>
+      </aside>
+    </div>
+  </header>
+
+  <section class="sec-sm on-wall" aria-labelledby="t-start">
+    <div class="wrap">
+      <h2 id="t-start" class="h2" style="margin-bottom:36px">Where to start</h2>
+      <div class="gallery">{featured.map((a, i) => <ArtCard a={a} eager={i < 4} />)}</div>
+    </div>
+  </section>
+
+  <section class="sec wrap" aria-labelledby="t-all">
+    <h2 id="t-all" class="h2">All artworks by movement</h2>
+    <ul class="ix" style="margin-top:28px;font-size:22px">
+      {movements.map((m) => <li><a href={`#${m.slug}`}>{m.name}</a></li>)}
+    </ul>
+    {movements.map((m) => {
+      const list = inMovement(m.id);
+      return (
+        <section id={m.slug} aria-labelledby={`t-${m.slug}`} style="margin-top:72px">
+          <div class="head-row" style="margin-bottom:20px">
+            <h3 id={`t-${m.slug}`} class="h3" style="font-size:32px;font-weight:900;letter-spacing:-0.025em">{m.name} <span class="muted" style="font-weight:600;font-size:18px;letter-spacing:0">{m.period} · {list.length} works</span></h3>
+            <a class="u" href={`/movements/${m.slug}/`} style="font-weight:600">About {m.name}</a>
+          </div>
+          <ul class="worklist text">
+            {list.map((a) => <li><a href={`/artworks/${a.slug}/`}><span class="t"><i>{a.title}</i><span>{a.artist}, {formatYear(a.year)}</span></span></a></li>)}
+          </ul>
+        </section>
+      );
+    })}
+  </section>
+
+  <Cta />
+</Base>

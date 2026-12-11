@@ -1,0 +1,18 @@
+---
+import StoreButtons from './StoreButtons.astro';
+interface Props { title?: string; text?: string }
+const { title = 'Your first masterpiece is waiting.', text = 'One full lesson a day is free, with no ads.' } = Astro.props;
+---
+<section id="get-the-app" class="cta" aria-labelledby="t-cta">
+  <div class="wrap g g-7-5">
+    <div class="cta-text">
+      <div class="bubble">
+        <h2 id="t-cta"><Fragment set:html={title} /></h2>
+        <p>{text}</p>
+        <svg aria-hidden="true" viewBox="0 0 60 44"><path d="M0 0h60L14 44z" fill="#0061EF"></path></svg>
+      </div>
+      <StoreButtons onWhite />
+    </div>
+    <img class="mascot" src="/img/mona-mascot.webp" alt="Mona, the Artura mascot, inspired by the Mona Lisa" width="800" height="800" loading="lazy" decoding="async" />
+  </div>
+</section>
