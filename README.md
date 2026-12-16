@@ -30,7 +30,7 @@ npm run build      # static site in dist/
 npm run preview
 ```
 
-Set the final domain with `SITE_URL` (default `https://artura.app`), used for canonical URLs, the sitemap, Open Graph, JSON-LD, robots.txt and llms.txt:
+The production domain is `https://artura-app.com`, set in `astro.config.mjs` and used for canonical URLs, the sitemap, Open Graph, JSON-LD, robots.txt and llms.txt. To build for another domain, override it with `SITE_URL`:
 
 ```bash
 SITE_URL=https://www.example.com npm run build
@@ -58,11 +58,11 @@ SITE_URL=https://www.example.com npm run build
 
 ## Deployment (Vercel)
 
-The site is deployed on Vercel from the `main` branch. `vercel.json` sets the build, the trailing-slash redirects (`/about` → `/about/`) and the response headers. In the Vercel project, set the environment variable `SITE_URL` to the production domain (for example `https://artura.app`, no trailing slash) and redeploy after any change to it. Every push to `main` deploys to production; other branches get preview URLs.
+The site is deployed on Vercel from the `main` branch. `vercel.json` sets the build, the trailing-slash redirects (`/about` → `/about/`) and the response headers. The domain `artura-app.com` (registered at IONOS) points to Vercel; `www.artura-app.com` redirects to it. No environment variable is needed. Every push to `main` deploys to production; other branches get preview URLs.
 
 ## Before going live
 
-- [ ] Final domain in `SITE_URL`, then submit the sitemap to Google Search Console and Bing Webmaster Tools.
+- [ ] Submit `https://artura-app.com/sitemap-index.xml` to Google Search Console and Bing Webmaster Tools.
 - [ ] App Store URL in `src/config.ts`; confirm the Google Play listing is public.
 - [ ] Add a privacy policy page (and link it from the footer) — required by the stores anyway.
 - [ ] If the domain is behind Cloudflare, turn off "Block AI bots" / managed robots.txt, or it will override `robots.txt`.

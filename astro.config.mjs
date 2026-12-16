@@ -2,8 +2,8 @@
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 
-// Set SITE_URL in the hosting environment once the domain is final.
-const site = process.env.SITE_URL || 'https://artura.app';
+// Production domain. SITE_URL can override it (for example to test another domain).
+const site = process.env.SITE_URL || 'https://artura-app.com';
 
 export default defineConfig({
   site,
