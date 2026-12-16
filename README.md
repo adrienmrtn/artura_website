@@ -42,7 +42,7 @@ SITE_URL=https://www.example.com npm run build
 - **Artwork images** are loaded from the app's public Supabase storage. Credits and licenses come from the manifest and are shown on every artwork page.
 - **Movement introductions**: `src/data/movements.ts`.
 - **App comparison facts**: `src/data/competitors.ts` (date of the last check at the top). Update the date when you re-check.
-- **Shared facts** (store links, publisher, email, dates, OS versions): `src/config.ts`. Set `APP.appStore` once the App Store listing is live; the button shows "Coming soon" until then.
+- **Shared facts** (store links, publisher, email, dates, OS versions): `src/config.ts`. Setting `APP.appStore` to null shows "Coming soon" in place of the App Store button.
 - **Default share image**: `public/og-default.jpg`, made by `scripts/make-og.mjs` (needs the Figtree TTF installed).
 
 ## SEO / GEO checklist (what is done)
@@ -63,7 +63,7 @@ The site is deployed on Vercel from the `main` branch. `vercel.json` sets the bu
 ## Before going live
 
 - [ ] Submit `https://artura-app.com/sitemap-index.xml` to Google Search Console and Bing Webmaster Tools.
-- [ ] App Store URL in `src/config.ts`; confirm the Google Play listing is public.
+- [x] App Store and Google Play links in `src/config.ts`.
 - [ ] Add a privacy policy page (and link it from the footer) — required by the stores anyway.
 - [ ] If the domain is behind Cloudflare, turn off "Block AI bots" / managed robots.txt, or it will override `robots.txt`.
 - [ ] Re-check competitor facts in `src/data/competitors.ts` and update the date.

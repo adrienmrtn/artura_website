@@ -1,6 +1,6 @@
 ---
 import '../styles/global.css';
-import { SITE, NAV, IMAGE_HOST } from '../config';
+import { SITE, NAV, IMAGE_HOST, APP } from '../config';
 import { baseGraph } from '../lib/schema';
 import Footer from '../components/Footer.astro';
 
@@ -44,6 +44,7 @@ const current = (href: string) => (href !== '/' && !href.includes('#') && path.s
   <link rel="canonical" href={canonical} />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
   <meta name="theme-color" content="#ffffff" />
+  {APP.appStoreId && <meta name="apple-itunes-app" content={`app-id=${APP.appStoreId}`} />}
   <link rel="icon" type="image/png" href="/favicon.png" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   <link rel="sitemap" type="application/xml" href="/sitemap-index.xml" />

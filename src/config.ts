@@ -18,8 +18,10 @@ export const SITE = {
 
 export const APP = {
   bundleId: 'com.vikstudios.artura',
-  /** App Store URL. Leave null until the app is live: the button then reads "Coming soon". */
-  appStore: null as string | null,
+  /** App Store URL, without a country code so Apple opens the visitor's own store. Set to null to show "Coming soon". */
+  appStore: 'https://apps.apple.com/app/artura-art-learning/id6767235995' as string | null,
+  /** App Store id, for the Safari Smart App Banner. */
+  appStoreId: '6767235995' as string | null,
   /** Google Play URL. Set to null if the listing is not public yet. */
   googlePlay: 'https://play.google.com/store/apps/details?id=com.vikstudios.artura' as string | null,
   ios: 'iOS 17 or later',

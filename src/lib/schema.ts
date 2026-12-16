@@ -53,7 +53,7 @@ export function baseGraph(site: URL | string) {
         'Artwork of the day widget for the Home Screen and Lock Screen',
         'No ads',
       ],
-      ...(APP.googlePlay ? { downloadUrl: APP.googlePlay, installUrl: APP.googlePlay } : {}),
+      ...(sameAs.length ? { downloadUrl: sameAs, installUrl: sameAs, sameAs } : {}),
     },
   };
 }
