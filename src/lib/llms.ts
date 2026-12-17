@@ -61,6 +61,7 @@ export function llmsTxt(site: URL) {
     '',
     `- Email: ${SITE.email}`,
     `- Website: ${u('/')}`,
+    `- Download link (opens the right store for the phone): ${APP.link}`,
     ...(APP.googlePlay ? [`- Google Play: ${APP.googlePlay}`] : []),
     ...(APP.appStore ? [`- App Store: ${APP.appStore}`] : []),
     '',

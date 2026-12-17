@@ -249,6 +249,16 @@ cite { font-style: italic; }
 .bubble h2 { font-size: clamp(40px, 4.4vw, 64px); line-height: 1; font-weight: 900; letter-spacing: -0.04em; }
 .bubble p { margin-top: 12px; font-size: 19px; color: var(--mist); }
 .bubble svg { position: absolute; right: 64px; bottom: -40px; width: 60px; height: 44px; }
+.qr { display: flex; align-items: center; gap: 18px; max-width: 360px; color: var(--ink-2); text-decoration: none; font-size: 15px; line-height: 1.45; }
+.qr:hover { color: var(--ink); }
+.qr img { flex: none; width: 116px; height: 116px; padding: 6px; background: #fff; border-radius: 14px; box-shadow: 0 4px 0 var(--lip); }
+.qr b { display: block; color: var(--ink); }
+.get-touch { display: none; }
+@media (max-width: 960px), (hover: none) {
+  .qr { display: none; }
+  .site-nav .get-touch { display: inline-flex; }
+  .site-nav .get-desk { display: none; }
+}
 .mascot { width: 100%; max-width: 420px; justify-self: center; margin-bottom: -6px; }
 
 /* ---------- Footer ---------- */

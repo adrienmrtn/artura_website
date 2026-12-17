@@ -42,7 +42,7 @@ SITE_URL=https://www.example.com npm run build
 - **Artwork images** are loaded from the app's public Supabase storage. Credits and licenses come from the manifest and are shown on every artwork page.
 - **Movement introductions**: `src/data/movements.ts`.
 - **App comparison facts**: `src/data/competitors.ts` (date of the last check at the top). Update the date when you re-check.
-- **Shared facts** (store links, publisher, email, dates, OS versions): `src/config.ts`. Setting `APP.appStore` to null shows "Coming soon" in place of the App Store button.
+- **Shared facts** (store links, publisher, email, dates, OS versions): `src/config.ts`. Setting `APP.appStore` to null shows "Coming soon" in place of the App Store button. `APP.link` (https://taap.it/artura) opens the right store for the phone: the header button uses it on phones and tablets, and `public/img/qr-get-the-app.svg` encodes it for visitors on a computer. Regenerate that QR code if the link changes.
 - **Default share image**: `public/og-default.jpg`, made by `scripts/make-og.mjs` (needs the Figtree TTF installed).
 
 ## SEO / GEO checklist (what is done)

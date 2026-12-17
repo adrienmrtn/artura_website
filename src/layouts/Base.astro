@@ -79,7 +79,8 @@ const current = (href: string) => (href !== '/' && !href.includes('#') && path.s
       <div class="nl">
         {NAV.map((n) => <a href={n.href} aria-current={current(n.href)}>{n.label}</a>)}
       </div>
-      <a class="bp sm" href="#get-the-app">Get the app</a>
+      <a class="bp sm get-touch" href={APP.link}>Get the app</a>
+      <a class="bp sm get-desk" href="#get-the-app">Get the app</a>
     </div>
   </nav>
   <main id="main">

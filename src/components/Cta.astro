@@ -1,5 +1,6 @@
 ---
 import StoreButtons from './StoreButtons.astro';
+import { APP } from '../config';
 interface Props { title?: string; text?: string }
 const { title = 'Your first masterpiece is waiting.', text = 'One full lesson a day is free, with no ads.' } = Astro.props;
 ---
@@ -12,6 +13,10 @@ const { title = 'Your first masterpiece is waiting.', text = 'One full lesson a 
         <svg aria-hidden="true" viewBox="0 0 60 44"><path d="M0 0h60L14 44z" fill="#0061EF"></path></svg>
       </div>
       <StoreButtons onWhite />
+      <a class="qr" href={APP.link}>
+        <img src="/img/qr-get-the-app.svg" alt="QR code that opens Artura in your phone's app store" width="116" height="116" loading="lazy" decoding="async" />
+        <span><b>On a computer?</b> Scan this code with your phone’s camera to get the app.</span>
+      </a>
     </div>
     <img class="mascot" src="/img/mona-mascot.webp" alt="Mona, the Artura mascot, inspired by the Mona Lisa" width="800" height="800" loading="lazy" decoding="async" />
   </div>
