@@ -1,7 +1,7 @@
 // The web lessons for Artura Pro members (src/pages/learn.astro): who is this browser, is Artura Pro active,
 // then the library by movement and the lesson player of the app (src/scripts/lesson.ts).
 
-import { type AccountConfig, type WebUser, mountEmailAuth, platform, proStatus, providers, renderGoogle, prepareApple, savedUser, saveUser, signInWithApple } from './account';
+import { type AccountConfig, type ProStatus, type WebUser, mountEmailAuth, platform, proStatus, providers, renderGoogle, prepareApple, savedUser, saveUser, signInWithApple } from './account';
 import { type LessonData, playLesson } from './lesson';
 
 type Index = {
@@ -22,8 +22,15 @@ try { done = JSON.parse(localStorage.getItem(DONE_KEY) || '[]'); } catch { /* pr
 
 function view(name: string) {
   $$('[data-view]').forEach((v) => (v.hidden = v.dataset.view !== name));
+  // The tabs of the header (a bar at the bottom on a phone): Lessons for the library and a lesson, Profile.
+  document.body.dataset.screen = name;
+  const tab = name === 'profile' ? 'profile' : 'library';
+  $$('[data-tab]').forEach((t) => (t.dataset.tab === tab ? t.setAttribute('aria-current', 'page') : t.removeAttribute('aria-current')));
   window.scrollTo(0, 0);
 }
+
+let currentUser: WebUser | null = null;
+let currentStatus: ProStatus | null = null;
 
 // ---------- Who is this browser, and is Artura Pro active
 
@@ -34,28 +41,85 @@ function fillAppGuide(user: WebUser | null) {
   $('[data-app-qr]')!.hidden = os !== 'desktop';
   const name = user?.account === 'apple' ? 'Apple' : user?.account === 'google' ? 'Google' : '';
   const safe = (t: string) => t.replace(/[<>&"]/g, '');
-  if (user?.account === 'email') {
-    $('[data-app-step2]')!.innerHTML = `Open it, tap <b>I already have an account</b>, then <b>Sign in with email</b> (${safe(user.email || '')}) with your password.`;
-    return;
-  }
-  $('[data-app-step2]')!.innerHTML = name
-    ? `Open it and choose <b>Continue with ${name}</b>${user?.email ? ` (${user.email.replace(/[<>&"]/g, '')})` : ''}.`
-    : 'Open the e-mail receipt <b>on your phone</b> and tap the link that unlocks the app.';
+  const html = user?.account === 'email'
+    ? `Open it, tap <b>I already have an account</b>, then <b>Sign in with email</b> (${safe(user.email || '')}) with your password.`
+    : name
+      ? `Open it and choose <b>Continue with ${name}</b>${user?.email ? ` (${safe(user.email)})` : ''}.`
+      : 'Open the e-mail receipt <b>on your phone</b> and tap the link that unlocks the app.';
+  $('[data-app-step2]')!.innerHTML = html;
+  $('[data-pf-app-step]')!.innerHTML = `Artura Pro works in the app too, with your reminders and the daily widget. ${html}`;
+}
+
+// ---------- Profile (#profile)
+
+const STORES: Record<string, string> = {
+  app_store: 'App Store', mac_app_store: 'App Store', play_store: 'Google Play',
+  rc_billing: 'artura-app.com', stripe: 'artura-app.com', paddle: 'artura-app.com', promotional: 'Offered by Artura',
+};
+
+function planName(product: string | null, store: string | null) {
+  const p = (product || '').toLowerCase();
+  if (store === 'promotional') return 'Artura Pro access';
+  if (/lifetime/.test(p)) return 'Lifetime';
+  if (/annual|year|12m|p1y/.test(p)) return 'Yearly';
+  if (/month|p1m/.test(p)) return 'Monthly';
+  if (/week|p1w/.test(p)) return 'Weekly';
+  return 'Artura Pro';
+}
+
+function fillProfile(user: WebUser | null, status: ProStatus | null) {
+  const email = user?.email || '';
+  $('[data-pf-name]')!.textContent = email || 'Artura member';
+  $('[data-pf-initial]')!.textContent = (email.trim()[0] || 'A').toUpperCase();
+  $('[data-pf-method]')!.textContent = user?.account === 'apple' ? 'Signed in with Apple'
+    : user?.account === 'google' ? 'Signed in with Google'
+      : user?.account === 'email' ? 'Signed in with e-mail'
+        : 'Purchase made in this browser';
+
+  const pro = !!status?.pro;
+  const badge = $('[data-pf-badge]')!;
+  badge.textContent = pro ? 'Active' : 'Inactive';
+  badge.classList.toggle('off', !pro);
+  const row = (k: string, value: string) => {
+    $(`[data-pf-row="${k}"]`)!.hidden = !value;
+    const dd = $(`[data-pf-${k}]`);
+    if (dd) dd.textContent = value;
+  };
+  const date = (d: Date | null) => (d ? new Date(d).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }) : '');
+  row('plan', pro ? planName(status!.product, status!.store) : '');
+  $('[data-pf-renews-label]')!.textContent = status?.willRenew ? 'Renews on' : 'Ends on';
+  row('renews', pro ? date(status!.expires) : '');
+  row('store', pro && status!.store ? STORES[status!.store] ?? '' : '');
+
+  // A web subscription is managed on the payment page; one bought in the app, in the settings of the phone.
+  const manage = $<HTMLAnchorElement>('[data-manage]')!;
+  const storeBought = pro && ['app_store', 'mac_app_store', 'play_store'].includes(status!.store || '');
+  manage.hidden = !(status?.manage && (status.web || storeBought));
+  if (status?.manage) manage.href = status.manage;
+  const note = $('[data-pf-store-note]')!;
+  note.hidden = !storeBought;
+  if (storeBought) note.textContent = status!.store === 'play_store'
+    ? 'Bought in the app: change or cancel it in Google Play, under Payments & subscriptions.'
+    : 'Bought in the app: change or cancel it on your iPhone, in Settings, your name, Subscriptions.';
+
+  const count = done.length;
+  $('[data-pf-done]')!.textContent = String(count);
+  $('[data-pf-done-label]')!.textContent = `${count === 1 ? 'lesson' : 'lessons'} completed on the web`;
 }
 
 async function check(user: WebUser) {
   view('loading');
   try {
     const status = await proStatus(config, user.id);
-    $('[data-menu]')!.hidden = false;
-    const manage = $<HTMLAnchorElement>('[data-manage]')!;
-    // The link manages a subscription bought on the web; one bought in the app is managed by the App Store or Google Play.
-    if (status.manage && status.web) { manage.href = status.manage; manage.hidden = false; manage.target = '_blank'; }
+    currentUser = user;
+    currentStatus = status;
     if (!status.pro) {
       if (!user.account) $('[data-nopro-text]')!.textContent = 'The purchase made in this browser is no longer active. Sign in with the account you use in the app, or subscribe again.';
       return view('nopro');
     }
+    $('[data-menu]')!.hidden = false;
     fillAppGuide(user);
+    fillProfile(user, status);
     await openLibrary();
   } catch (e) {
     console.error(e);
@@ -89,7 +153,10 @@ function showSignIn(message = '') {
 
 $$('[data-signout]').forEach((b) => b.addEventListener('click', () => {
   saveUser(null);
+  currentUser = null;
+  currentStatus = null;
   $('[data-menu]')!.hidden = true;
+  if (location.hash) history.replaceState(null, '', location.pathname + location.search);
   showSignIn();
 }));
 
@@ -138,8 +205,6 @@ async function openLibrary() {
 function refreshLibrary() {
   if (!index) return;
   $$('.lr-card').forEach((c) => c.classList.toggle('done', done.includes(c.dataset.slug!)));
-  const total = index.lessons.length;
-  $('[data-progress-line]')!.textContent = `${done.length} of ${total} lessons done. One painting a day is plenty.`;
   const next = index.lessons.find((l) => !done.includes(l.slug)) ?? index.lessons[0];
   const today = $<HTMLAnchorElement>('[data-today]')!;
   today.href = `#${next.slug}`;
@@ -181,6 +246,7 @@ async function openLesson(slug: string) {
 
 function route() {
   const slug = decodeURIComponent(location.hash.slice(1));
+  if (slug === 'profile') { fillProfile(currentUser, currentStatus); return view('profile'); }
   if (slug && index?.lessons.some((l) => l.slug === slug)) return void openLesson(slug);
   refreshLibrary();
   view('library');
@@ -191,6 +257,13 @@ $('[data-back-library]')!.addEventListener('click', () => { location.hash = ''; 
 // ---------- Start
 
 const user = savedUser();
-if (preview) { $('[data-menu]')!.hidden = false; fillAppGuide(user); void openLibrary(); }
+if (preview) {
+  // A made-up yearly web subscription, to see the profile off the production domain.
+  currentUser = user ?? { id: 'preview', account: 'email', email: 'reader@example.com' };
+  currentStatus = { pro: true, manage: 'https://example.com', web: true, store: 'rc_billing', product: 'artura_pro_annual', willRenew: true, expires: new Date(Date.now() + 200 * 864e5), since: new Date() };
+  $('[data-menu]')!.hidden = false;
+  fillAppGuide(currentUser);
+  void openLibrary();
+}
 else if (user) void check(user);
 else showSignIn();

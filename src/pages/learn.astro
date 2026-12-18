@@ -31,9 +31,15 @@ const config = {
 <body class="fn lr" data-config={JSON.stringify(config)}>
   <header class="lr-top">
     <a class="fn-brand" href="/learn/"><img src="/img/icon-192.png" alt="" width="28" height="28" />Artura</a>
-    <nav class="lr-menu" data-menu hidden>
-      <a href="#" data-manage hidden>Manage subscription</a>
-      <button type="button" data-signout>Sign out</button>
+    <nav class="lr-tabs" data-menu aria-label="Artura" hidden>
+      <a href="#" data-tab="library">
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 5.5A1.5 1.5 0 0 1 5.5 4H10v16H5.5A1.5 1.5 0 0 1 4 18.5v-13ZM14 4h4.5A1.5 1.5 0 0 1 20 5.5v13a1.5 1.5 0 0 1-1.5 1.5H14V4Z"/></svg>
+        <span>Lessons</span>
+      </a>
+      <a href="#profile" data-tab="profile">
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4.5 20c1.2-3.6 4-5.5 7.5-5.5s6.3 1.9 7.5 5.5"/></svg>
+        <span>Profile</span>
+      </a>
     </nav>
   </header>
 
@@ -73,7 +79,7 @@ const config = {
     <!-- The library -->
     <section data-view="library" hidden>
       <h1 class="lr-h1 left">Your lessons</h1>
-      <p class="sub left" data-progress-line></p>
+      <p class="sub left">One painting a day is plenty.</p>
       <a class="lr-today" href="#" data-today>
         <img alt="" data-today-img />
         <span><small>Next lesson</small><b data-today-title></b><span data-today-meta></span></span>
@@ -99,6 +105,50 @@ const config = {
       <input class="lr-search" type="search" placeholder="Search a painting or an artist" aria-label="Search a painting or an artist" data-search />
       <div data-movements></div>
       <p class="fn-note lr-foot">A question? <a href={`mailto:${SITE.email}`}>{SITE.email}</a> · <a href={APP.link} target="_blank" rel="noopener">Get the app</a></p>
+    </section>
+
+    <!-- Profile: the account, Artura Pro, the app, help -->
+    <section data-view="profile" class="lr-profile" hidden>
+      <div class="pf-head">
+        <span class="pf-avatar" data-pf-initial aria-hidden="true">A</span>
+        <div>
+          <h1 class="pf-name" data-pf-name>Your account</h1>
+          <p class="pf-sub" data-pf-method></p>
+        </div>
+      </div>
+
+      <section class="pf-card pf-pro" aria-labelledby="t-pro">
+        <div class="pf-pro-top">
+          <h2 id="t-pro">Artura Pro</h2>
+          <span class="pf-badge" data-pf-badge>Active</span>
+        </div>
+        <dl class="pf-rows">
+          <div data-pf-row="plan"><dt>Plan</dt><dd data-pf-plan></dd></div>
+          <div data-pf-row="renews"><dt data-pf-renews-label>Renews on</dt><dd data-pf-renews></dd></div>
+          <div data-pf-row="store"><dt>Bought on</dt><dd data-pf-store></dd></div>
+        </dl>
+        <a class="bq pf-manage" href="#" target="_blank" rel="noopener" data-manage hidden>Manage my subscription</a>
+        <p class="pf-note" data-pf-store-note hidden></p>
+      </section>
+
+      <section class="pf-card" aria-labelledby="t-progress">
+        <h2 id="t-progress">My progress</h2>
+        <div class="pf-stat"><b data-pf-done>0</b><span data-pf-done-label>lessons completed in this browser</span></div>
+        <p class="pf-note">Your progress in the app stays in the app.</p>
+      </section>
+
+      <section class="pf-card" aria-labelledby="t-get-app">
+        <h2 id="t-get-app">Artura on your phone</h2>
+        <p class="pf-note" data-pf-app-step></p>
+        <a class="bp pf-app" href={APP.link} target="_blank" rel="noopener">Get the app</a>
+      </section>
+
+      <nav class="pf-list" aria-label="Help and account">
+        <a href={`mailto:${SITE.email}`}><span>Help &amp; contact</span><small>{SITE.email}</small></a>
+        <a href={FUNNEL.terms} target="_blank" rel="noopener"><span>Terms of use</span></a>
+        <a href={FUNNEL.privacy} target="_blank" rel="noopener"><span>Privacy</span></a>
+        <button type="button" class="pf-signout" data-signout><span>Sign out</span></button>
+      </nav>
     </section>
 
     <!-- One lesson -->

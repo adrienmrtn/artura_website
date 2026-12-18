@@ -276,7 +276,13 @@ export function providers(c: AccountConfig, preview = false): { apple: boolean; 
 }
 
 /** Is Artura Pro active for this RevenueCat customer? Also gives the link that manages a web subscription. */
-export async function proStatus(c: AccountConfig, userId: string): Promise<{ pro: boolean; manage: string | null; web: boolean }> {
+/** What the profile shows about Artura Pro: the store it was bought in, the plan, the next renewal or the end. */
+export type ProStatus = {
+  pro: boolean; manage: string | null; web: boolean;
+  store: string | null; product: string | null; willRenew: boolean; expires: Date | null; since: Date | null;
+};
+
+export async function proStatus(c: AccountConfig, userId: string): Promise<ProStatus> {
   const { Purchases } = await import('@revenuecat/purchases-js');
   const purchases = Purchases.isConfigured()
     ? Purchases.getSharedInstance()
@@ -284,5 +290,14 @@ export async function proStatus(c: AccountConfig, userId: string): Promise<{ pro
   if (purchases.getAppUserId() !== userId) await purchases.changeUser(userId);
   const info = await purchases.getCustomerInfo();
   const premium = info.entitlements.active['premium'];
-  return { pro: !!premium, manage: info.managementURL, web: !!premium && ['rc_billing', 'stripe', 'paddle'].includes(String(premium.store)) };
+  return {
+    pro: !!premium,
+    manage: info.managementURL,
+    web: !!premium && ['rc_billing', 'stripe', 'paddle'].includes(String(premium.store)),
+    store: premium ? String(premium.store) : null,
+    product: premium?.productIdentifier ?? null,
+    willRenew: !!premium?.willRenew,
+    expires: premium?.expirationDate ?? null,
+    since: premium?.originalPurchaseDate ?? null,
+  };
 }
