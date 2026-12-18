@@ -65,7 +65,7 @@ export const FUNNEL = {
    */
   supabaseUrl: 'https://dsbhaddvzpswkjzqskhv.supabase.co',
   /** Publishable (anon) key of the app's Supabase project: Supabase › Project Settings › API keys. */
-  supabaseKey: '',
+  supabaseKey: 'sb_publishable_11sS24eqeei_oxKwtMOn9g_1ZljvIwT',
   /** Google OAuth web client, the one the Android app signs in with. Its "Authorized JavaScript origins" must list this site. */
   googleClientId: '518521814725-jvnj3vg5qrlnf0pihr65shud3bv903ps.apps.googleusercontent.com',
   /** Apple Services ID made for this site (not the app's bundle id); also listed in Supabase › Authentication › Apple. */
