@@ -32,6 +32,7 @@ const courses = FUNNEL.courses
     lesson: previewBlocks(a.lesson as Block[]),
   }));
 const faq = FUNNEL.faq.map((f) => ({ q: f.q, a: f.a.replaceAll('{refund}', String(FUNNEL.refundDays)) }));
+import PayMethods from '../components/PayMethods.astro';
 ---
 <!doctype html>
 <html lang="en">
@@ -287,6 +288,7 @@ const faq = FUNNEL.faq.map((f) => ({ q: f.q, a: f.a.replaceAll('{refund}', Strin
       <div class="assure">
         <span>✓ Cancel anytime</span><span>✓ {FUNNEL.refundDays}-day money-back</span><span>✓ Secure payment</span>
       </div>
+      <PayMethods />
 
       <h3 class="fn-h3">Free or Pro</h3>
       <table class="compare">
@@ -319,7 +321,8 @@ const faq = FUNNEL.faq.map((f) => ({ q: f.q, a: f.a.replaceAll('{refund}', Strin
 
       <div class="fn-cta">
         <button class="bp" type="button" data-buy>Get Artura Pro</button>
-        <p class="fn-note">Secure payment by Stripe. The subscription renews until cancelled; cancel anytime from the link in your receipt.
+        <PayMethods />
+        <p class="fn-note">Secure payment by Stripe. Pay with Apple Pay, Google Pay, Link or a card. The subscription renews until cancelled; cancel anytime from the link in your receipt.
           <a href={FUNNEL.terms} target="_blank" rel="noopener">Terms</a> · <a href={FUNNEL.privacy} target="_blank" rel="noopener">Privacy Policy</a></p>
       </div>
     </section>
