@@ -16,8 +16,9 @@ Static site built with [Astro](https://astro.build), in English, designed for se
 | About (editorial standards, images, corrections) | `/about/` | `src/pages/about.astro` |
 | `robots.txt`, `llms.txt`, `llms-full.txt` | | `src/pages/*.txt.ts` |
 | Sitemap | `/sitemap-index.xml` | `@astrojs/sitemap` |
+| Paid path for ads (not indexed) | `/start/` | `src/pages/start.astro`, `src/scripts/funnel.ts` |
 
-There is deliberately **no pricing section** and no prices anywhere: they vary by country and change often.
+There is deliberately **no pricing section** and no prices on the content pages: they vary by country and change often. The only place a price shows is the last step of `/start/`, where it is read live from RevenueCat.
 
 ## Commands
 
@@ -55,6 +56,17 @@ SITE_URL=https://www.example.com npm run build
 - E-E-A-T: About page with editorial standards, image licensing, comparison methodology, conflict-of-interest disclosure and corrections policy; visible "Updated" dates.
 - Performance: self-hosted variable Figtree with `font-display: swap`, WebP images with width/height, lazy loading below the fold, preloaded hero image, no client framework (two small scripts: artwork loupe and quiz).
 - Security and cache headers in `vercel.json` (Vercel, the host) and the same rules in `public/_headers` (Netlify / Cloudflare Pages format).
+
+## The paid path (`/start/`)
+
+Where ads land. It retells the app's onboarding for the web (questions, a five-painting test, a program), asks for an e-mail address, then sells Artura Pro. It is kept apart from the rest of the site: not indexed, not in the sitemap, no navigation.
+
+- **Payment**: RevenueCat Web Billing (Stripe behind it), with `@revenuecat/purchases-js`. Plans and prices come from the RevenueCat offering `web` (packages Annual and Monthly); a free trial shows by itself if the product has one. Settings are in `FUNNEL` in `src/config.ts`.
+- **Keys**: the production key is used on `artura-app.com` only. Vercel previews and `localhost` use the sandbox key (test cards, nothing charged). `?preview` shows sample prices without calling RevenueCat.
+- **Into the app**: after the payment the page shows RevenueCat's redemption link, which opens the app and gives it Artura Pro. Redemption links must be enabled in the Web Billing settings of RevenueCat, and the app must be a version that handles them.
+- **Meta pixel**: off until `FUNNEL.metaPixel` is set. It then loads only after the visitor accepts the banner.
+- **Headers**: `/start/` has its own Content-Security-Policy in `vercel.json` (Stripe, RevenueCat, Meta); every other page keeps the strict one.
+- **Legal**: the terms (with the 14-day refund the page promises) and the privacy policy are on vikstudios.com.
 
 ## Deployment (Vercel)
 

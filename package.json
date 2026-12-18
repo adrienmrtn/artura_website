@@ -15,6 +15,7 @@
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.7",
+    "@revenuecat/purchases-js": "^1.84.1",
     "astro": "^7.5.0"
   }
 }

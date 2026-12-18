@@ -39,6 +39,32 @@ export const APP = {
   ],
 };
 
+/**
+ * The paid path at /start/, where ads land: a short quiz, then Artura Pro bought on the web (RevenueCat Web
+ * Billing, paid through Stripe) and unlocked in the app by the link shown after the payment.
+ */
+export const FUNNEL = {
+  /**
+   * Public Web Billing key of the RevenueCat project "Artura" (starts with rcb_, safe to ship).
+   * Empty: the page works as a preview, with the sample prices below and no payment.
+   */
+  rcKey: 'rcb_uEuGOuGhAfprsmAEiofTMeemZRdL',
+  /** Sandbox key of the same app (test cards, nothing charged): used everywhere but on the production domain. */
+  rcSandboxKey: 'rcb_sb_OMCxNKeBrLmlNUEvEioawAOoU',
+  /** Where rcKey is used. Vercel previews and localhost get the sandbox key. */
+  liveHosts: ['artura-app.com', 'www.artura-app.com'],
+  /** RevenueCat offering holding the web plans (packages Annual and Monthly). */
+  offering: 'web',
+  /** Shown only while rcKey is empty. */
+  sample: { yearly: 29.99, monthly: 6.99, currency: 'EUR', trialDays: 0 },
+  /** Meta pixel id. Empty: no pixel and no consent banner. */
+  metaPixel: '',
+  /** Days during which a web purchase is refunded on request (section "Right of withdrawal" of the terms). */
+  refundDays: 14,
+  terms: 'https://vikstudios.com/artura/terms',
+  privacy: 'https://vikstudios.com/artura',
+};
+
 /** Host of the artwork images (public storage of the app's catalog). */
 export const IMAGE_HOST = 'https://dsbhaddvzpswkjzqskhv.supabase.co';
 

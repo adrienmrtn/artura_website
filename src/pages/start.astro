@@ -1,0 +1,281 @@
+---
+/**
+ * The paid path, where ads land: the app's onboarding retold for the web (a few questions, a short test,
+ * a program), then Artura Pro bought here and unlocked in the app. One page, one step shown at a time
+ * (src/scripts/funnel.ts). Not indexed, not in the sitemap, no site navigation: nothing to click but "Continue".
+ */
+import '../styles/global.css';
+import '../styles/funnel.css';
+import { SITE, APP, FUNNEL } from '../config';
+
+const quiz = [
+  { img: '/img/starry-night-thumb.webp', alt: 'A night sky of swirling blue and yellow above a village', answer: 'Vincent van Gogh', options: ['Claude Monet', 'Vincent van Gogh', 'Edvard Munch'] },
+  { img: '/img/girl-with-a-pearl-earring.webp', alt: 'A girl in a blue and yellow turban looking over her shoulder', answer: 'Johannes Vermeer', options: ['Johannes Vermeer', 'Rembrandt', 'Leonardo da Vinci'] },
+  { img: '/img/the-kiss-klimt.webp', alt: 'A couple embracing, wrapped in gold', answer: 'Gustav Klimt', options: ['Egon Schiele', 'Alphonse Mucha', 'Gustav Klimt'] },
+  { img: '/img/las-meninas.webp', alt: 'A young princess surrounded by her maids in a large dark room', answer: 'Diego Velázquez', options: ['Francisco Goya', 'Diego Velázquez', 'El Greco'] },
+  { img: '/img/floor-scrapers.webp', alt: 'Three shirtless men scraping a wooden floor', answer: 'Gustave Caillebotte', options: ['Gustave Caillebotte', 'Edgar Degas', 'Gustave Courbet'] },
+];
+const config = { rcKey: FUNNEL.rcKey, rcSandboxKey: FUNNEL.rcSandboxKey, liveHosts: FUNNEL.liveHosts, offering: FUNNEL.offering, sample: FUNNEL.sample, metaPixel: FUNNEL.metaPixel };
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Finally learn art, 5 minutes a day | {SITE.name}</title>
+  <meta name="description" content="Answer a few questions and get your art program: one masterpiece a day, in 5 minutes." />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#ffffff" />
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="preload" href="/fonts/figtree-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <meta property="og:title" content="Finally learn art, 5 minutes a day" />
+  <meta property="og:image" content={new URL('/og-default.jpg', Astro.site).toString()} />
+</head>
+<body class="fn" data-config={JSON.stringify(config)}>
+  <header class="fn-top">
+    <button class="fn-back" type="button" data-back aria-label="Back" hidden>
+      <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /></svg>
+    </button>
+    <div class="fn-bar" role="progressbar" aria-label="Progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i data-bar></i></div>
+    <span class="fn-brand"><img src="/img/icon-192.png" alt="" width="28" height="28" />Artura</span>
+  </header>
+
+  <main id="main" class="fn-main">
+    <!-- 1. Welcome -->
+    <section class="step" data-step="welcome">
+      <div class="fn-hero">
+        <img class="fn-frame" src="/img/starry-night-thumb.webp" alt="The Starry Night by Vincent van Gogh" width="600" height="475" fetchpriority="high" />
+        <img class="fn-mascot" src="/img/mona-mascot.webp" alt="" width="160" height="160" />
+      </div>
+      <h1>Finally learn art</h1>
+      <p class="lede">One masterpiece a day, in 5 minutes. Answer a few questions and get a program made for you.</p>
+      <div class="fn-cta">
+        <button class="bp" type="button" data-next>Get started</button>
+        <p class="fn-note">Takes about a minute</p>
+      </div>
+    </section>
+
+    <!-- 2. Questions -->
+    <section class="step" data-step="motivation" hidden>
+      <h2>What brings you here?</h2>
+      <p class="sub">Choose as many as you like.</p>
+      <div class="choices" data-multi="goals">
+        <button type="button" data-value="Learn about art">Learn about art</button>
+        <button type="button" data-value="Become more cultured">Become more cultured</button>
+        <button type="button" data-value="Have new things to talk about">Have new things to talk about</button>
+        <button type="button" data-value="Prepare for an exam">Prepare for an exam</button>
+        <button type="button" data-value="Just for fun">Just for fun</button>
+      </div>
+      <div class="fn-cta"><button class="bp" type="button" data-next disabled>Continue</button></div>
+    </section>
+
+    <section class="step" data-step="recognize" hidden>
+      <h2>Do you often see artworks you can't name?</h2>
+      <p class="sub">In a movie, on a poster, at a friend's place.</p>
+      <div class="choices" data-single="recognize">
+        <button type="button" data-value="All the time">All the time</button>
+        <button type="button" data-value="Sometimes">Sometimes</button>
+        <button type="button" data-value="Rarely">Rarely</button>
+      </div>
+    </section>
+
+    <section class="step" data-step="knowledge" hidden>
+      <h2>How well do you know art history?</h2>
+      <p class="sub">So we know where to start.</p>
+      <div class="choices" data-single="knowledge">
+        <button type="button" data-value="Beginner"><b>Beginner</b><span>Starting from scratch, and that's perfectly fine.</span></button>
+        <button type="button" data-value="Enthusiast"><b>Enthusiast</b><span>I know a few artists and movements.</span></button>
+        <button type="button" data-value="Connoisseur"><b>Connoisseur</b><span>I can tell a Monet from a Manet.</span></button>
+      </div>
+    </section>
+
+    <section class="step" data-step="museum" hidden>
+      <h2>Do you go to museums often?</h2>
+      <div class="choices" data-single="museum">
+        <button type="button" data-value="Almost never">Almost never</button>
+        <button type="button" data-value="Once or twice a year">Once or twice a year</button>
+        <button type="button" data-value="A few times a year">A few times a year</button>
+        <button type="button" data-value="Every chance I get">Every chance I get</button>
+      </div>
+    </section>
+
+    <!-- 3. Why -->
+    <section class="step" data-step="study" hidden>
+      <p class="kicker">A study at the Art Institute of Chicago</p>
+      <p class="fn-big">26 seconds</p>
+      <h2>in front of a painting</h2>
+      <p class="sub">That's how long a visitor looks at a masterpiece, on average. Barely enough to read the label.</p>
+      <div class="fn-cta"><button class="bp" type="button" data-next>Continue</button></div>
+    </section>
+
+    <!-- 4. Test -->
+    <section class="step" data-step="test-intro" hidden>
+      <img class="fn-mascot solo" src="/img/mona-mascot.webp" alt="" width="160" height="160" />
+      <h2>Let's see what you already know</h2>
+      <p class="sub">Five paintings, from the most famous to the hardest. Who painted them?</p>
+      <div class="fn-cta"><button class="bp" type="button" data-next>I'm ready</button></div>
+    </section>
+
+    <section class="step" data-step="test" hidden>
+      <p class="kicker" data-quiz-count>Painting 1 of {quiz.length}</p>
+      <h2>Who painted this?</h2>
+      {quiz.map((q, i) => (
+        <div class="quiz" data-quiz={i} data-answer={q.answer} hidden={i > 0}>
+          <img class="fn-frame" src={q.img} alt={q.alt} loading="lazy" />
+          <div class="choices">
+            {q.options.map((o) => <button type="button" data-value={o}>{o}</button>)}
+          </div>
+        </div>
+      ))}
+    </section>
+
+    <section class="step" data-step="test-result" hidden>
+      <p class="fn-big"><span data-score>0</span> / {quiz.length}</p>
+      <h2 data-score-title>Good start</h2>
+      <p class="sub" data-score-text>In a month, you'll name them all, and you'll know the story behind each one.</p>
+      <div class="fn-cta"><button class="bp" type="button" data-next>Continue</button></div>
+    </section>
+
+    <section class="step" data-step="abilities" hidden>
+      <h2>Looking can be learned</h2>
+      <p class="sub">Nobody is born knowing how to read a painting. Every day, Artura shows you where to rest your eyes.</p>
+      <ul class="cards">
+        <li><b>Look</b><span>Spot what matters in a painting, even one you've never seen.</span></li>
+        <li><b>Understand</b><span>Who painted it, when, and why it changed everything.</span></li>
+        <li><b>Talk about it</b><span>Have something to say at the museum, or over dinner.</span></li>
+      </ul>
+      <div class="fn-cta"><button class="bp" type="button" data-next>Continue</button></div>
+    </section>
+
+    <!-- 5. Phone time -->
+    <section class="step" data-step="phone" hidden>
+      <h2>How much time do you spend on your phone each day?</h2>
+      <p class="fn-big"><span data-hours-label>4h</span></p>
+      <p class="sub">per day</p>
+      <input class="fn-range" type="range" min="1" max="10" step="0.5" value="4" data-hours aria-label="Hours per day on your phone" />
+      <div class="fn-cta"><button class="bp" type="button" data-next>Continue</button></div>
+    </section>
+
+    <section class="step" data-step="phone-result" hidden>
+      <p class="kicker">Over a year, that's</p>
+      <p class="fn-big"><span data-days>61</span> days</p>
+      <h2>Your phone takes your attention. Art gives it back.</h2>
+      <p class="sub">Artura asks for 5 minutes of it. A single painting, and everything slows down.</p>
+      <div class="fn-cta"><button class="bp" type="button" data-next>Continue</button></div>
+    </section>
+
+    <section class="step" data-step="minutes" hidden>
+      <h2>How long would you like to learn each day?</h2>
+      <p class="sub">You can change it anytime.</p>
+      <div class="choices" data-single="minutes">
+        <button type="button" data-value="5"><b>5 minutes</b><span>One lesson</span></button>
+        <button type="button" data-value="10"><b>10 minutes</b><span>A lesson and its review cards</span></button>
+        <button type="button" data-value="15"><b>15 minutes</b><span>A lesson, the review and a game</span></button>
+      </div>
+    </section>
+
+    <!-- 6. Program -->
+    <section class="step" data-step="loading" data-auto hidden>
+      <h2>Building your program</h2>
+      <p class="sub">Based on your answers, just for you.</p>
+      <ul class="checks" data-checks>
+        <li>Analyzing your answers</li>
+        <li>Setting your starting level</li>
+        <li>Choosing your first lesson</li>
+        <li>Planning your first 30 days</li>
+      </ul>
+    </section>
+
+    <section class="step" data-step="plan" hidden>
+      <p class="kicker">Your program is ready</p>
+      <h2>In 30 days</h2>
+      <p class="sub">Here's where you'll be, at your own pace.</p>
+      <div class="stats">
+        <div><b>30</b><span>artworks</span></div>
+        <div><b data-plan-hours>2 h 30</b><span>of looking</span></div>
+        <div><b>3</b><span>movements</span></div>
+      </div>
+      <dl class="recap">
+        <div><dt>Goal</dt><dd data-plan-goal>Learn about art</dd></div>
+        <div><dt>Starting level</dt><dd data-plan-level>Beginner</dd></div>
+        <div><dt>Every day</dt><dd data-plan-minutes>5 min</dd></div>
+      </dl>
+      <div class="fn-cta"><button class="bp" type="button" data-next>Sounds good</button></div>
+    </section>
+
+    <!-- 7. E-mail -->
+    <section class="step" data-step="email" hidden>
+      <h2>Where should we send your program?</h2>
+      <p class="sub">Your receipt and the link that unlocks the app arrive at this address.</p>
+      <form class="fn-form" data-email-form novalidate>
+        <label for="fn-email">E-mail address</label>
+        <input id="fn-email" name="email" type="email" inputmode="email" autocomplete="email" placeholder="you@example.com" required />
+        <p class="fn-error" data-email-error hidden>Please enter a valid e-mail address.</p>
+        <div class="fn-cta"><button class="bp" type="submit">Continue</button></div>
+        <p class="fn-note">No newsletter. See our <a href={FUNNEL.privacy} target="_blank" rel="noopener">Privacy Policy</a>.</p>
+      </form>
+    </section>
+
+    <!-- 8. Offer -->
+    <section class="step" data-step="offer" hidden>
+      <h2 data-offer-title>Unlock Artura Pro</h2>
+      <ul class="ticks">
+        <li>Every lesson, as many as you like each day</li>
+        <li>The quiz at the end of each lesson</li>
+        <li>All games and training</li>
+        <li>The artwork of the day widget</li>
+      </ul>
+      <ol class="timeline" data-timeline hidden>
+        <li><b>Today</b><span>All of Artura unlocks, no limits.</span></li>
+        <li><b data-tl-end>Day 3</b><span data-tl-text>Your subscription starts. Cancel before then and you pay nothing.</span></li>
+      </ol>
+      <div class="plans" role="radiogroup" aria-label="Plan">
+        <button type="button" role="radio" aria-checked="true" data-plan="yearly">
+          <span><b>Yearly</b><em data-yearly-badge hidden></em></span>
+          <span class="price"><b data-yearly-price>…</b><small data-yearly-day></small></span>
+        </button>
+        <button type="button" role="radio" aria-checked="false" data-plan="monthly">
+          <span><b>Monthly</b></span>
+          <span class="price"><b data-monthly-price>…</b></span>
+        </button>
+      </div>
+      <p class="fn-error" data-offer-error hidden></p>
+      <div class="fn-cta">
+        <button class="bp" type="button" data-buy>Continue</button>
+        <p class="guarantee">{FUNNEL.refundDays}-day money-back guarantee</p>
+        <p class="fn-note" data-terms-line></p>
+        <p class="fn-note">Secure payment by Stripe. The subscription renews until cancelled; cancel anytime from the link in your receipt. Not happy in the first {FUNNEL.refundDays} days? Write to us and we refund you.
+          <a href={FUNNEL.terms} target="_blank" rel="noopener">Terms</a> · <a href={FUNNEL.privacy} target="_blank" rel="noopener">Privacy Policy</a></p>
+      </div>
+    </section>
+
+    <!-- 9. After the payment -->
+    <section class="step" data-step="done" hidden>
+      <img class="fn-mascot solo" src="/img/mona-mascot.webp" alt="" width="160" height="160" />
+      <h2>Welcome to Artura Pro</h2>
+      <p class="sub">Two steps left, on your phone.</p>
+      <ol class="todo">
+        <li>
+          <b>Download Artura</b>
+          <span>Free on iPhone and Android.</span>
+          <a class="bp" href={APP.link} target="_blank" rel="noopener">Download the app</a>
+        </li>
+        <li>
+          <b>Unlock Artura Pro</b>
+          <span>Once the app is installed, tap this button on the same phone.</span>
+          <a class="bq" href="#" data-redeem>Unlock in the app</a>
+          <span class="fn-note" data-redeem-note>The same link is in your receipt e-mail, if you're reading this on a computer.</span>
+        </li>
+      </ol>
+      <p class="fn-note">A question? <a href={`mailto:${SITE.email}`}>{SITE.email}</a></p>
+    </section>
+  </main>
+
+  <div class="fn-consent" data-consent hidden>
+    <p>We use a Meta cookie to measure which ads bring people here. <a href={FUNNEL.privacy} target="_blank" rel="noopener">Learn more</a></p>
+    <div><button class="bq sm" type="button" data-consent-no>Decline</button><button class="bp sm" type="button" data-consent-yes>Accept</button></div>
+  </div>
+
+  <script src="../scripts/funnel.ts"></script>
+</body>
+</html>

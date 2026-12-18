@@ -7,6 +7,13 @@
   Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
   Content-Security-Policy: default-src 'self'; img-src 'self' data: https://dsbhaddvzpswkjzqskhv.supabase.co; style-src 'self' 'unsafe-inline'; script-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests
 
+# The paid path: payment by Stripe through RevenueCat, and the Meta pixel (see vercel.json).
+/start/*
+  ! Permissions-Policy
+  ! Content-Security-Policy
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(self "https://js.stripe.com"), usb=()
+  Content-Security-Policy: default-src 'self'; img-src 'self' data: https://*.stripe.com https://sdk.revenuecat-static.com https://www.facebook.com; style-src 'self' 'unsafe-inline'; script-src 'self' https://js.stripe.com https://connect.facebook.net; font-src 'self' data: https://sdk.revenuecat-static.com; connect-src 'self' https://api.revenuecat.com https://e.revenue.cat https://api.stripe.com https://m.stripe.com https://www.facebook.com; frame-src https://js.stripe.com https://hooks.stripe.com https://m.stripe.network; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests
+
 /_astro/*
   Cache-Control: public, max-age=31536000, immutable
 
