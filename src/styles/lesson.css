@@ -100,3 +100,18 @@
 [data-view='lesson'] { max-width: 640px; margin: 0 auto; }
 [data-view='lesson'] .ls-cover { height: 240px; }
 .lr-credit { margin-top: 12px; }
+
+/* The way to the app, in the library */
+.lr-app { display: flex; gap: 20px; align-items: center; margin: 14px 0 18px; padding: 18px 20px; border-radius: 20px; background: #0f1d3d; color: #fff; text-align: left; }
+.lr-app h2 { margin: 0 0 8px; font-size: 20px; font-weight: 800; letter-spacing: -0.02em; }
+.lr-app ol { margin: 0 0 14px; padding-left: 20px; display: grid; gap: 6px; font-size: 15px; line-height: 1.45; color: #dfe6f5; }
+.lr-app ol b { color: #fff; }
+.lr-app-text { flex: 1; min-width: 0; }
+.lr-app-buttons { display: flex; flex-wrap: wrap; gap: 10px; }
+.lr-app-buttons .bp, .lr-app-buttons .bq { min-height: 44px; padding: 0 18px; font-size: 15px; }
+.lr-app-buttons [hidden] { display: none; }
+.lr-app-qr { flex: none; display: flex; flex-direction: column; align-items: center; gap: 6px; color: #dfe6f5; font-size: 12px; text-decoration: none; }
+.lr-app-qr img { width: 132px; height: 132px; padding: 8px; background: #fff; border-radius: 12px; }
+.lr-app-qr[hidden] { display: none; }
+@media (max-width: 560px) { .lr-app { flex-direction: column; align-items: stretch; } }
+.lr-app ol { list-style: decimal; } .lr-app ol li { display: list-item; } .lr-app ol li::marker { color: #8fb4ff; font-weight: 800; }

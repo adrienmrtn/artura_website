@@ -75,6 +75,24 @@ const config = {
         <img alt="" data-today-img />
         <span><small>Next lesson</small><b data-today-title></b><span data-today-meta></span></span>
       </a>
+      <section class="lr-app" data-app-guide aria-labelledby="t-app">
+        <div class="lr-app-text">
+          <h2 id="t-app">Artura Pro is in the app too</h2>
+          <ol>
+            <li><b>Get Artura</b> on your phone, it's free.</li>
+            <li data-app-step2>Open it and sign in with the same account.</li>
+            <li><b>Artura Pro unlocks on its own</b>, with your progress, reminders and the daily widget.</li>
+          </ol>
+          <div class="lr-app-buttons">
+            <a class="bp" href={APP.appStore} target="_blank" rel="noopener" data-store="ios">Download on the App Store</a>
+            <a class="bq" href={APP.googlePlay} target="_blank" rel="noopener" data-store="android">Get it on Google Play</a>
+          </div>
+        </div>
+        <a class="lr-app-qr" href={APP.link} target="_blank" rel="noopener" data-app-qr>
+          <img src="/img/qr-get-the-app.svg" alt="QR code that opens Artura in your phone's app store" width="132" height="132" />
+          <span>Scan with your phone's camera</span>
+        </a>
+      </section>
       <input class="lr-search" type="search" placeholder="Search a painting or an artist" aria-label="Search a painting or an artist" data-search />
       <div data-movements></div>
       <p class="fn-note lr-foot">A question? <a href={`mailto:${SITE.email}`}>{SITE.email}</a> · <a href={APP.link} target="_blank" rel="noopener">Get the app</a></p>

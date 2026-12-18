@@ -1,7 +1,7 @@
 // The web lessons for Artura Pro members (src/pages/learn.astro): who is this browser, is Artura Pro active,
 // then the library by movement and the lesson player of the app (src/scripts/lesson.ts).
 
-import { type AccountConfig, type WebUser, proStatus, providers, renderGoogle, prepareApple, savedUser, saveUser, signInWithApple } from './account';
+import { type AccountConfig, type WebUser, platform, proStatus, providers, renderGoogle, prepareApple, savedUser, saveUser, signInWithApple } from './account';
 import { type LessonData, playLesson } from './lesson';
 
 type Index = {
@@ -27,6 +27,17 @@ function view(name: string) {
 
 // ---------- Who is this browser, and is Artura Pro active
 
+/** The card that leads to the app: the store of this phone, or a QR code on a computer; the account to use. */
+function fillAppGuide(user: WebUser | null) {
+  const os = platform();
+  $$<HTMLElement>('[data-store]').forEach((a) => { a.hidden = os !== 'desktop' && a.dataset.store !== os; });
+  $('[data-app-qr]')!.hidden = os !== 'desktop';
+  const name = user?.account === 'apple' ? 'Apple' : user?.account === 'google' ? 'Google' : '';
+  $('[data-app-step2]')!.innerHTML = name
+    ? `Open it and choose <b>Continue with ${name}</b>${user?.email ? ` (${user.email.replace(/[<>&"]/g, '')})` : ''}.`
+    : 'Open the e-mail receipt <b>on your phone</b> and tap the link that unlocks the app.';
+}
+
 async function check(user: WebUser) {
   view('loading');
   try {
@@ -39,6 +50,7 @@ async function check(user: WebUser) {
       if (!user.account) $('[data-nopro-text]')!.textContent = 'The purchase made in this browser is no longer active. Sign in with the account you use in the app, or subscribe again.';
       return view('nopro');
     }
+    fillAppGuide(user);
     await openLibrary();
   } catch (e) {
     console.error(e);
@@ -173,6 +185,6 @@ $('[data-back-library]')!.addEventListener('click', () => { location.hash = ''; 
 // ---------- Start
 
 const user = savedUser();
-if (preview) { $('[data-menu]')!.hidden = false; void openLibrary(); }
+if (preview) { $('[data-menu]')!.hidden = false; fillAppGuide(user); void openLibrary(); }
 else if (user) void check(user);
 else showSignIn();
