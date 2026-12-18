@@ -17,6 +17,7 @@ Static site built with [Astro](https://astro.build), in English, designed for se
 | `robots.txt`, `llms.txt`, `llms-full.txt` | | `src/pages/*.txt.ts` |
 | Sitemap | `/sitemap-index.xml` | `@astrojs/sitemap` |
 | Paid path for ads (not indexed) | `/start/` | `src/pages/start.astro`, `src/scripts/funnel.ts` |
+| Lessons of Artura Pro members (not indexed) | `/learn/` | `src/pages/learn.astro`, `src/scripts/learn.ts`, `/learn/lessons/<slug>.json` |
 
 There is deliberately **no pricing section** and no prices on the content pages: they vary by country and change often. The only place a price shows is the last step of `/start/`, where it is read live from RevenueCat.
 
@@ -65,9 +66,17 @@ Where ads land. It retells the app's onboarding for the web (questions, a five-p
 - **Keys**: the production key is used on `artura-app.com` only. Vercel previews and `localhost` use the sandbox key (test cards, nothing charged). `?preview` shows sample prices without calling RevenueCat.
 - **Into the app**: after the payment the page shows RevenueCat's redemption link, which opens the app and gives it Artura Pro. Redemption links must be enabled in the Web Billing settings of RevenueCat, and the app must be a version that handles them.
 - **Account**: the e-mail step also offers "Continue with Apple" and "Continue with Google", the app's own sign-in (Supabase, by id token). The account id becomes the RevenueCat customer, so the app finds Artura Pro on sign-in, with no link. Each button shows once `FUNNEL.supabaseKey` and its id (`googleClientId`, `appleServicesId`) are set; the site's origin must be listed on the Google OAuth client, and on the Apple Services ID (also listed in Supabase › Authentication › Apple).
+- **Course preview**: after "Looking can be learned", the visitor picks one of `FUNNEL.courses` and plays the beginning of its lesson, as in the app's onboarding (`src/scripts/lesson.ts`, the same player as `/learn/`).
+- **Offer**: plans, Free or Pro (`FUNNEL.compare`), what happens after the payment, the money-back guarantee (`FUNNEL.refundDays`) and the questions (`FUNNEL.faq`). Keep the answers in line with the terms on vikstudios.com.
+- **After the payment**: the last screen adapts to the device: App Store or Google Play button on a phone, QR code on a computer; "sign in with the same account" after Apple or Google sign-in, the redemption link after an e-mail-only purchase; and a link to `/learn/`.
+- **Android**: the Android app signs in with Google only, so Android visitors are not offered Apple (they could not find their purchase in the app).
 - **Meta pixel**: `FUNNEL.metaPixel` (the dataset "Artura"); empty turns it off. It loads only after the visitor accepts the banner.
 - **Headers**: `/start/` has its own Content-Security-Policy in `vercel.json` (Stripe, RevenueCat, Meta, Google and Apple sign-in, Supabase); every other page keeps the strict one.
 - **Legal**: the terms (with the 14-day refund the page promises) and the privacy policy are on vikstudios.com.
+
+## The lessons of members (`/learn/`)
+
+The 560 lessons played as in the app (one step at a time, the camera on each detail, the quiz and true or false), with the library by movement, a search, the next lesson and progress kept in the browser. Access: sign in with the app's Apple or Google account, or the purchase made in the same browser; Artura Pro is read from RevenueCat (entitlement `premium`). The menu links to RevenueCat's page to manage a web subscription. The content itself is public (the indexed lessons are `/artworks/<slug>/`), so this page is a convenience for members, not a lock. `?preview` opens the library without an account, except on the production domain.
 
 ## Deployment (Vercel)
 

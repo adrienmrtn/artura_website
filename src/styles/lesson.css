@@ -1,0 +1,102 @@
+/* A lesson played on the web (src/scripts/lesson.ts): the course preview of /start/ and the lessons of /learn/. */
+
+.ls { display: flex; flex-direction: column; gap: 16px; text-align: left; }
+.ls-head { display: flex; flex-direction: column; gap: 6px; text-align: center; }
+.ls-pill { align-self: center; margin: 0 0 4px; padding: 4px 12px; border-radius: 999px; background: var(--mist); color: var(--blue-text); font-size: 13px; font-weight: 700; }
+.ls-cover { width: 100%; height: 190px; object-fit: cover; border-radius: 20px; background: var(--wall); }
+.ls-title { margin: 10px 0 0; font-size: clamp(24px, 6vw, 30px); line-height: 1.15; letter-spacing: -0.025em; font-weight: 800; }
+.ls-meta { margin: 0; color: var(--ink-2); font-size: 15px; }
+
+.ls-feed { display: flex; flex-direction: column; gap: 16px; padding-bottom: 8px; }
+.ls-in { animation: ls-in 0.35s ease-out; }
+@keyframes ls-in { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+.ls-text { margin: 0; font-size: 18px; line-height: 1.6; text-wrap: pretty; }
+.ls-box { margin: 0; padding: 16px 18px; border-radius: 18px; }
+.ls-box b { display: block; font-size: 12px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 4px; }
+.ls-box p { margin: 0; font-size: 17px; line-height: 1.55; }
+.ls-box.fact { background: var(--yellow-soft); }
+.ls-box.fact b { color: #8a5a00; }
+.ls-box.key { background: var(--mist); }
+.ls-box.key b { color: var(--blue-text); }
+
+.ls-card { display: flex; flex-direction: column; gap: 10px; padding: 16px; border-radius: 22px; background: var(--wall); scroll-margin-top: 76px; }
+.ls-card h3 { margin: 0; font-size: 20px; line-height: 1.3; font-weight: 800; }
+.ls-kicker { margin: 0; font-size: 12px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: var(--blue-text); }
+.ls-sub { margin: 0; color: var(--ink-2); font-size: 16px; line-height: 1.5; }
+.ls-part { margin: 18px 0 0; font-size: 24px; font-weight: 900; letter-spacing: -0.02em; }
+
+/* The painting under the camera */
+.ls-view { position: relative; overflow: hidden; margin: 4px auto; border-radius: 12px; background: var(--night); box-shadow: var(--shadow-art); }
+.ls-view.tappable { cursor: crosshair; }
+.ls-layer { position: absolute; inset: 0; transform-origin: 0 0; transition: transform 0.7s cubic-bezier(0.3, 0.7, 0.2, 1); --z: 1; }
+.ls-layer img { display: block; width: 100%; height: 100%; object-fit: cover; user-select: none; -webkit-user-drag: none; }
+.ls-ring { position: absolute; border-radius: 50%; border: calc(3px / var(--z)) solid #fff; box-shadow: 0 0 0 calc(2px / var(--z)) var(--blue), 0 0 0 999px rgba(20, 19, 18, 0.28); pointer-events: none; }
+.ls-ring[hidden] { display: none; }
+.ls-lines { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.ls-lines g { opacity: 0; transition: opacity 0.5s; }
+.ls-lines g.on { opacity: 1; }
+@media (prefers-reduced-motion: reduce) { .ls-layer { transition: none; } .ls-in { animation: none; } }
+
+.ls-cap { display: flex; flex-direction: column; gap: 4px; min-height: 24px; }
+.ls-cap b { font-size: 18px; }
+.ls-cap p { margin: 0; font-size: 17px; line-height: 1.55; }
+.ls-cap.done { opacity: 0.75; }
+.ls-count { font-size: 13px; font-weight: 700; color: var(--ink-2); }
+.ls-hint { color: var(--ink-2); font-size: 15px !important; }
+.ls-verdict { align-self: flex-start; padding: 2px 10px; border-radius: 999px; font-size: 13px; font-weight: 800; }
+.ls-verdict.right { background: var(--green-soft); color: var(--green); }
+.ls-verdict.wrong { background: var(--yellow-soft); color: #8a5a00; }
+.ls-legend { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; }
+.ls-legend li { display: flex; gap: 10px; font-size: 16px; line-height: 1.5; }
+.ls-legend .sw { flex: none; width: 14px; height: 14px; margin-top: 5px; border-radius: 50%; }
+
+/* Quiz */
+.ls-q .choices { margin: 0; }
+.ls-q .choices button { background: #fff; }
+.ls-why { margin: 0; padding: 12px 14px; border-radius: 14px; background: #fff; font-size: 16px; line-height: 1.5; }
+.ls-why[hidden] { display: none; }
+.ls-end { text-align: center; background: var(--mist); }
+.ls-score { margin: 0; font-size: 56px; font-weight: 900; letter-spacing: -0.04em; color: var(--blue); }
+
+/* The button that drives the lesson, kept at the bottom of the screen */
+.ls-bar { position: sticky; bottom: 0; z-index: 4; display: flex; flex-direction: column; gap: 10px; margin: 0 -20px; padding: 12px 20px calc(14px + env(safe-area-inset-bottom)); background: linear-gradient(to bottom, rgba(255, 255, 255, 0), var(--paper) 22%); }
+.ls-bar .bp { width: 100%; }
+.ls-progress { height: 6px; border-radius: 999px; background: var(--wall); overflow: hidden; }
+.ls-progress i { display: block; height: 100%; width: 0; background: var(--blue); border-radius: 999px; transition: width 0.3s; }
+
+/* /learn/: the library of a Pro member (src/pages/learn.astro) */
+.lr-top { position: sticky; top: 0; z-index: 5; display: flex; justify-content: space-between; align-items: center; gap: 12px; width: 100%; max-width: 960px; margin: 0 auto; padding: 12px 20px; background: var(--paper); }
+.lr-top .fn-brand { color: var(--ink); text-decoration: none; }
+.lr-menu { display: flex; align-items: center; gap: 16px; font-size: 14px; font-weight: 600; }
+.lr-menu[hidden] { display: none; }
+.lr-menu a, .lr-menu button { color: var(--ink-2); background: none; border: 0; font: inherit; cursor: pointer; padding: 6px 0; }
+.lr-menu a[hidden] { display: none; }
+.lr-main { width: 100%; max-width: 960px; margin: 0 auto; padding: 8px 20px 40px; }
+.lr-main > section[hidden] { display: none; }
+.lr-center { max-width: 480px; margin: 0 auto; display: flex; flex-direction: column; gap: 14px; text-align: center; padding-top: 12px; }
+.lr-h1 { margin: 8px 0 0; font-size: clamp(28px, 6vw, 38px); font-weight: 900; letter-spacing: -0.03em; line-height: 1.1; }
+.left { text-align: left; }
+.lr .sub { margin: 0; color: var(--ink-2); font-size: 17px; line-height: 1.5; }
+.lr-today { display: flex; align-items: center; gap: 16px; margin: 18px 0 8px; padding: 12px; border-radius: 20px; background: var(--mist); color: var(--ink); text-decoration: none; }
+.lr-today img { width: 84px; height: 84px; border-radius: 14px; object-fit: cover; background: var(--line); }
+.lr-today span { display: flex; flex-direction: column; gap: 2px; }
+.lr-today small { font-size: 12px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: var(--blue-text); }
+.lr-today b { font-size: 19px; }
+.lr-today span span { color: var(--ink-2); font-size: 15px; }
+.lr-search { width: 100%; min-height: 50px; margin: 10px 0 0; padding: 0 16px; border-radius: 14px; border: 2px solid var(--line); background: var(--wall); font: 500 16px var(--font); color: var(--ink); }
+.lr-search:focus { outline: none; border-color: var(--blue); background: #fff; }
+.lr-movement { margin-top: 30px; }
+.lr-movement[hidden] { display: none; }
+.lr-movement h2 { margin: 0; font-size: 22px; font-weight: 800; letter-spacing: -0.02em; }
+.lr-period { margin: 2px 0 12px; color: var(--ink-2); font-size: 14px; }
+.lr-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 14px; }
+.lr-card { position: relative; display: flex; flex-direction: column; gap: 3px; color: var(--ink); text-decoration: none; font-size: 14px; line-height: 1.3; }
+.lr-card[hidden] { display: none; }
+.lr-card img { width: 100%; aspect-ratio: 1; height: auto; object-fit: cover; border-radius: 14px; background: var(--line); margin-bottom: 4px; }
+.lr-card span { color: var(--ink-2); font-size: 13px; }
+.lr-card.done::after { content: '✓'; position: absolute; top: 8px; right: 8px; width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; background: var(--green); color: #fff; font-weight: 900; font-size: 14px; }
+.lr-foot { margin-top: 40px; text-align: center; }
+.lr-back { margin: 0 0 8px; padding: 8px 0; border: 0; background: none; color: var(--blue-text); font: 700 15px var(--font); cursor: pointer; }
+[data-view='lesson'] { max-width: 640px; margin: 0 auto; }
+[data-view='lesson'] .ls-cover { height: 240px; }
+.lr-credit { margin-top: 12px; }

@@ -14,8 +14,8 @@ export default defineConfig({
   vite: { build: { assetsInlineLimit: 0 } },
   integrations: [
     sitemap({
-      // /start/ is the landing page of the ads, not a page for search engines.
-      filter: (page) => !page.includes('/404') && !page.includes('/start'),
+      // /start/ is the landing page of the ads and /learn/ the lessons of members: not pages for search engines.
+      filter: (page) => !page.includes('/404') && !page.includes('/start') && !page.includes('/learn'),
       lastmod: new Date('2026-12-11'),
     }),
   ],

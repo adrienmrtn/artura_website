@@ -6,7 +6,10 @@
  */
 import '../styles/global.css';
 import '../styles/funnel.css';
+import '../styles/lesson.css';
 import { SITE, APP, FUNNEL } from '../config';
+import catalog from '../data/catalog.json';
+import { previewBlocks, type Block } from '../scripts/lesson';
 
 const quiz = [
   { img: '/img/starry-night-thumb.webp', alt: 'A night sky of swirling blue and yellow above a village', answer: 'Vincent van Gogh', options: ['Claude Monet', 'Vincent van Gogh', 'Edvard Munch'] },
@@ -17,7 +20,18 @@ const quiz = [
 ];
 const config = { rcKey: FUNNEL.rcKey, rcSandboxKey: FUNNEL.rcSandboxKey, liveHosts: FUNNEL.liveHosts, offering: FUNNEL.offering, sample: FUNNEL.sample, metaPixel: FUNNEL.metaPixel,
   supabaseUrl: FUNNEL.supabaseUrl, supabaseKey: FUNNEL.supabaseKey, googleClientId: FUNNEL.googleClientId, appleServicesId: FUNNEL.appleServicesId,
+  appleReturn: FUNNEL.appleReturn, appStore: APP.appStore, googlePlay: APP.googlePlay, appLink: APP.link,
 };
+// The course preview: only what it plays (the beginning of each lesson), not the whole catalog.
+const courses = FUNNEL.courses
+  .map((slug) => catalog.artworks.find((a) => a.slug === slug))
+  .filter((a) => !!a)
+  .map((a) => ({
+    slug: a.slug, title: a.title, artist: a.artist, year: a.year, focus: a.focus,
+    image: { large: a.image.large, thumb: a.image.thumb, width: a.image.width, height: a.image.height },
+    lesson: previewBlocks(a.lesson as Block[]),
+  }));
+const faq = FUNNEL.faq.map((f) => ({ q: f.q, a: f.a.replaceAll('{refund}', String(FUNNEL.refundDays)) }));
 ---
 <!doctype html>
 <html lang="en">
@@ -150,6 +164,26 @@ const config = { rcKey: FUNNEL.rcKey, rcSandboxKey: FUNNEL.rcSandboxKey, liveHos
       <div class="fn-cta"><button class="bp" type="button" data-next>Continue</button></div>
     </section>
 
+    <!-- 4b. A course, as in the app's onboarding: choose a painting, then the beginning of its lesson -->
+    <section class="step" data-step="course" hidden>
+      <h2>Choose your first lesson</h2>
+      <p class="sub">I'll show you how it works.</p>
+      <div class="choices courses" data-courses></div>
+      <div class="fn-cta"><button class="bp" type="button" data-next data-course-go disabled>Start the lesson</button></div>
+    </section>
+
+    <section class="step fn-lesson" data-step="lesson" hidden>
+      <div data-lesson></div>
+      <button class="fn-skip" type="button" data-lesson-skip>Skip the tour</button>
+    </section>
+
+    <section class="step" data-step="after-lesson" hidden>
+      <img class="fn-mascot solo" src="/img/mona-mascot.webp" alt="" width="160" height="160" />
+      <h2>This is how you'll learn from now on</h2>
+      <p class="sub">One painting a day, the details that matter, and a story you'll remember. Before we finish, let's build your program.</p>
+      <div class="fn-cta"><button class="bp" type="button" data-next>Build my program</button></div>
+    </section>
+
     <!-- 5. Phone time -->
     <section class="step" data-step="phone" hidden>
       <h2>How much time do you spend on your phone each day?</h2>
@@ -229,57 +263,97 @@ const config = { rcKey: FUNNEL.rcKey, rcSandboxKey: FUNNEL.rcSandboxKey, liveHos
     </section>
 
     <!-- 8. Offer -->
-    <section class="step" data-step="offer" hidden>
+    <section class="step fn-offer" data-step="offer" hidden>
+      <p class="kicker">Your program is ready</p>
       <h2 data-offer-title>Unlock Artura Pro</h2>
-      <ul class="ticks">
-        <li>Every lesson, as many as you like each day</li>
-        <li>The quiz at the end of each lesson</li>
-        <li>All games and training</li>
-        <li>The artwork of the day widget</li>
-      </ul>
+      <div class="chips"><span data-chip-minutes>5 min a day</span><span>30 artworks a month</span><span data-chip-level>Beginner</span></div>
       <ol class="timeline" data-timeline hidden>
         <li><b>Today</b><span>All of Artura unlocks, no limits.</span></li>
         <li><b data-tl-end>Day 3</b><span data-tl-text>Your subscription starts. Cancel before then and you pay nothing.</span></li>
       </ol>
       <div class="plans" role="radiogroup" aria-label="Plan">
         <button type="button" role="radio" aria-checked="true" data-plan="yearly">
-          <span><b>Yearly</b><em data-yearly-badge hidden></em></span>
+          <span><b>Yearly</b><em data-yearly-badge hidden></em><small data-yearly-month></small></span>
           <span class="price"><b data-yearly-price>…</b><small data-yearly-day></small></span>
         </button>
         <button type="button" role="radio" aria-checked="false" data-plan="monthly">
-          <span><b>Monthly</b></span>
-          <span class="price"><b data-monthly-price>…</b></span>
+          <span><b>Monthly</b><small>Flexible, cancel anytime</small></span>
+          <span class="price"><b data-monthly-price>…</b><small data-monthly-day></small></span>
         </button>
       </div>
       <p class="fn-error" data-offer-error hidden></p>
+      <button class="bp" type="button" data-buy>Get Artura Pro</button>
+      <p class="fn-note" data-terms-line></p>
+      <div class="assure">
+        <span>✓ Cancel anytime</span><span>✓ {FUNNEL.refundDays}-day money-back</span><span>✓ Secure payment</span>
+      </div>
+
+      <h3 class="fn-h3">Free or Pro</h3>
+      <table class="compare">
+        <thead><tr><th></th><th>Free</th><th>Pro</th></tr></thead>
+        <tbody>
+          {FUNNEL.compare.map((r) => (
+            <tr><td>{r.label}</td><td>{r.free ? <span class="yes" aria-label="Included">✓</span> : <span class="no" aria-label="Not included">–</span>}</td><td><span class="yes" aria-label="Included">✓</span></td></tr>
+          ))}
+        </tbody>
+      </table>
+
+      <h3 class="fn-h3">After the payment</h3>
+      <ol class="howto">
+        <li><b>Download Artura</b><span>Free on iPhone and Android.</span></li>
+        <li><b>Sign in with the same account</b><span>Or open the button in your receipt e-mail on your phone.</span></li>
+        <li><b>Artura Pro is there</b><span>On your phone, and on the web.</span></li>
+      </ol>
+
+      <div class="promise">
+        <b>{FUNNEL.refundDays}-day money-back guarantee</b>
+        <p>Not for you? Write to <a href={`mailto:${SITE.email}`}>{SITE.email}</a> within {FUNNEL.refundDays} days of your first payment and we refund you in full.</p>
+      </div>
+
+      <h3 class="fn-h3">Questions</h3>
+      <div class="faq">
+        {faq.map((f) => (
+          <details><summary>{f.q}</summary><p>{f.a}</p></details>
+        ))}
+      </div>
+
       <div class="fn-cta">
-        <button class="bp" type="button" data-buy>Continue</button>
-        <p class="guarantee">{FUNNEL.refundDays}-day money-back guarantee</p>
-        <p class="fn-note" data-terms-line></p>
-        <p class="fn-note">Secure payment by Stripe. The subscription renews until cancelled; cancel anytime from the link in your receipt. Not happy in the first {FUNNEL.refundDays} days? Write to us and we refund you.
+        <button class="bp" type="button" data-buy>Get Artura Pro</button>
+        <p class="fn-note">Secure payment by Stripe. The subscription renews until cancelled; cancel anytime from the link in your receipt.
           <a href={FUNNEL.terms} target="_blank" rel="noopener">Terms</a> · <a href={FUNNEL.privacy} target="_blank" rel="noopener">Privacy Policy</a></p>
       </div>
     </section>
 
-    <!-- 9. After the payment -->
-    <section class="step" data-step="done" hidden>
+    <!-- 9. After the payment: how to get Pro in the app, for this phone or for a computer (funnel.ts fillDone) -->
+    <section class="step fn-done" data-step="done" data-done hidden>
       <img class="fn-mascot solo" src="/img/mona-mascot.webp" alt="" width="160" height="160" />
-      <h2>Welcome to Artura Pro</h2>
-      <p class="sub">Two steps left, on your phone.</p>
+      <h2 data-done-title>Welcome to Artura Pro</h2>
+      <p class="sub" data-done-sub>Your payment went through. Two steps and you're in.</p>
       <ol class="todo">
         <li>
-          <b>Download Artura</b>
-          <span>Free on iPhone and Android.</span>
-          <a class="bp" href={APP.link} target="_blank" rel="noopener">Download the app</a>
+          <b>Get the app</b>
+          <span class="only-phone">Free on iPhone and Android.</span>
+          <span class="only-desktop">Scan this code with your phone's camera. It opens the App Store or Google Play.</span>
+          <img class="qr only-desktop" src="/img/qr-get-the-app.svg" alt="QR code that opens Artura in your phone's app store" width="160" height="160" />
+          <a class="bp" href={APP.link} target="_blank" rel="noopener" data-store>Download Artura</a>
+          <span class="stores only-desktop">
+            {APP.appStore && <a href={APP.appStore} target="_blank" rel="noopener">App Store</a>}
+            {APP.googlePlay && <a href={APP.googlePlay} target="_blank" rel="noopener">Google Play</a>}
+          </span>
         </li>
         <li>
-          <b>Unlock Artura Pro</b>
-          <span data-redeem-how>Once the app is installed, tap this button on the same phone.</span>
+          <b>Unlock Artura Pro in the app</b>
+          <span data-unlock-how>Open Artura and sign in with the same account.</span>
           <a class="bq" href="#" data-redeem>Unlock in the app</a>
-          <span class="fn-note" data-redeem-note>The same link is in your receipt e-mail, if you're reading this on a computer.</span>
+          <span class="fn-note" data-redeem-note></span>
+        </li>
+        <li>
+          <b>Or start right now, here</b>
+          <span>Every lesson is also on the web, with your progress.</span>
+          <a class="bq" href="/learn/">Open the lessons</a>
         </li>
       </ol>
-      <p class="fn-note">A question? <a href={`mailto:${SITE.email}`}>{SITE.email}</a></p>
+      <p class="fn-note">Your receipt is on its way by e-mail, with the link to manage or cancel your subscription.<br />A question? <a href={`mailto:${SITE.email}`}>{SITE.email}</a></p>
     </section>
   </main>
 
@@ -288,6 +362,7 @@ const config = { rcKey: FUNNEL.rcKey, rcSandboxKey: FUNNEL.rcSandboxKey, liveHos
     <div><button class="bq sm" type="button" data-consent-no>Decline</button><button class="bp sm" type="button" data-consent-yes>Accept</button></div>
   </div>
 
+  <script type="application/json" id="fn-courses" set:html={JSON.stringify(courses).replaceAll('<', '\\u003c')}></script>
   <script src="../scripts/funnel.ts"></script>
 </body>
 </html>

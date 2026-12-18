@@ -136,3 +136,51 @@
 .fn-consent div { display: flex; gap: 8px; }
 .fn-consent .bq { background: #3b3734; color: #f3efec; box-shadow: none; }
 .fn-consent .bp { box-shadow: none; }
+
+/* Course preview (the lesson itself: lesson.css) */
+.courses button.course { flex-direction: row; align-items: center; justify-content: flex-start; gap: 14px; padding: 10px 16px 10px 10px; }
+.courses button.course img { flex: none; width: 56px; height: 56px; border-radius: 12px; object-fit: cover; background: var(--line); }
+.courses button.course > span { display: flex; flex-direction: column; gap: 2px; }
+.courses button.course b { font-size: 16px; }
+.fn-lesson { gap: 0; }
+.fn-skip { align-self: center; margin: 6px 0 0; border: 0; background: none; color: var(--ink-2); font: 600 14px var(--font); text-decoration: underline; cursor: pointer; padding: 8px; }
+
+/* Offer: what you get, the guarantee and the questions under the plans */
+.fn-offer { gap: 12px; }
+.chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+.chips span { padding: 6px 12px; border-radius: 999px; background: var(--mist); color: var(--blue-text); font-size: 14px; font-weight: 700; }
+.plans small { font-size: 13px; color: var(--ink-2); font-weight: 500; }
+.assure { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 14px; font-size: 14px; font-weight: 600; color: var(--green); }
+.fn-h3 { margin: 22px 0 0; font-size: 21px; font-weight: 800; letter-spacing: -0.015em; text-align: left; }
+.compare { width: 100%; border-collapse: collapse; text-align: left; font-size: 15px; background: var(--wall); border-radius: 16px; overflow: hidden; }
+.compare th { padding: 12px 10px; font-size: 13px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--ink-2); text-align: center; }
+.compare th:last-child { color: var(--blue-text); }
+.compare td { padding: 11px 10px; border-top: 1px solid var(--line); }
+.compare td:first-child { padding-left: 16px; }
+.compare td:not(:first-child) { width: 56px; text-align: center; }
+.compare .yes { color: var(--green); font-weight: 900; }
+.compare .no { color: var(--sep); }
+.howto { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; text-align: left; counter-reset: howto; }
+.howto li { position: relative; padding: 2px 0 2px 44px; display: flex; flex-direction: column; counter-increment: howto; }
+.howto li::before { content: counter(howto); position: absolute; left: 0; top: 0; width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; background: var(--blue); color: #fff; font-weight: 800; font-size: 15px; }
+.howto span { color: var(--ink-2); font-size: 15px; }
+.promise { margin-top: 18px; padding: 16px 18px; border-radius: 16px; background: var(--green-soft); text-align: left; }
+.promise b { color: var(--green); font-size: 17px; }
+.promise p { margin: 4px 0 0; font-size: 15px; line-height: 1.5; }
+.promise a { color: inherit; }
+.fn .faq { display: flex; flex-direction: column; gap: 8px; text-align: left; border-top: 0; }
+.faq details { border-radius: 14px; background: var(--wall); }
+.faq summary { padding: 14px 44px 14px 16px; font-weight: 700; cursor: pointer; list-style: none; position: relative; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: '+'; position: absolute; right: 16px; top: 50%; transform: translateY(-50%); font-size: 22px; font-weight: 500; color: var(--ink-2); }
+.faq details[open] summary::after { content: '–'; }
+.faq p { margin: 0; padding: 0 16px 14px; color: var(--ink-2); font-size: 15px; line-height: 1.55; }
+
+/* After the payment: phone or computer */
+.fn-done .only-desktop { display: none; }
+.fn-done[data-os='desktop'] .only-desktop { display: flex; }
+.fn-done[data-os='desktop'] .only-phone { display: none; }
+.fn-done .qr { align-self: center; width: 160px; height: 160px; background: #fff; padding: 8px; border-radius: 12px; }
+.fn-done .stores { justify-content: center; gap: 16px; font-size: 15px; font-weight: 600; }
+.todo .fn-note { font-size: 13px; }
+.todo .bq[hidden] { display: none; }

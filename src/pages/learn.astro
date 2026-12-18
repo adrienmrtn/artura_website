@@ -1,0 +1,93 @@
+---
+/**
+ * The lessons of Artura on the web, for Artura Pro members: the library by movement and the lesson player of the app
+ * (src/scripts/learn.ts, src/scripts/lesson.ts). Sign-in with the app's account, or the purchase made in this browser.
+ * Not indexed: the public, indexed version of each lesson is /artworks/<slug>/.
+ */
+import '../styles/global.css';
+import '../styles/funnel.css';
+import '../styles/lesson.css';
+import { SITE, APP, FUNNEL } from '../config';
+
+const config = {
+  rcKey: FUNNEL.rcKey, rcSandboxKey: FUNNEL.rcSandboxKey, liveHosts: FUNNEL.liveHosts,
+  supabaseUrl: FUNNEL.supabaseUrl, supabaseKey: FUNNEL.supabaseKey, googleClientId: FUNNEL.googleClientId,
+  appleServicesId: FUNNEL.appleServicesId, appleReturn: FUNNEL.appleReturn,
+};
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Your lessons | {SITE.name}</title>
+  <meta name="description" content="The Artura lessons on the web, for Artura Pro members." />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#ffffff" />
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="preload" href="/fonts/figtree-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+</head>
+<body class="fn lr" data-config={JSON.stringify(config)}>
+  <header class="lr-top">
+    <a class="fn-brand" href="/learn/"><img src="/img/icon-192.png" alt="" width="28" height="28" />Artura</a>
+    <nav class="lr-menu" data-menu hidden>
+      <a href="#" data-manage hidden>Manage subscription</a>
+      <button type="button" data-signout>Sign out</button>
+    </nav>
+  </header>
+
+  <main id="main" class="lr-main">
+    <section data-view="loading" class="lr-center"><p class="sub">Loading your lessons…</p></section>
+
+    <!-- Not signed in -->
+    <section data-view="signin" class="lr-center" hidden>
+      <img class="fn-mascot solo" src="/img/mona-mascot.webp" alt="" width="160" height="160" />
+      <h1 class="lr-h1">Your Artura lessons</h1>
+      <p class="sub">Sign in with the account you use in the app.</p>
+      <div class="fn-social">
+        <button class="fn-apple" type="button" data-apple hidden>
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M16.37 12.6c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.77-3.32-1.8-1.41-.14-2.76.83-3.47.83-.72 0-1.83-.81-3-.79-1.55.02-2.97.9-3.77 2.28-1.6 2.79-.41 6.91 1.15 9.17.77 1.11 1.68 2.35 2.87 2.3 1.15-.05 1.59-.74 2.98-.74 1.39 0 1.78.74 3 .72 1.24-.02 2.02-1.13 2.78-2.24.88-1.28 1.24-2.52 1.26-2.59-.03-.01-2.42-.93-2.44-3.68ZM14.1 5.86c.63-.77 1.06-1.83.94-2.89-.91.04-2.02.61-2.67 1.37-.59.68-1.1 1.76-.96 2.8 1.02.08 2.05-.52 2.69-1.28Z"/></svg>
+          Continue with Apple
+        </button>
+        <div class="fn-google" data-google hidden></div>
+        <p class="fn-error" data-error hidden></p>
+      </div>
+      <p class="fn-note">Paid with your e-mail address? Open this page in the browser you paid with, or unlock Artura Pro in the app with the button in your receipt e-mail.</p>
+      <p class="fn-note">Not a member yet? <a href="/start/">Get Artura Pro</a></p>
+    </section>
+
+    <!-- Signed in, without Artura Pro -->
+    <section data-view="nopro" class="lr-center" hidden>
+      <img class="fn-mascot solo" src="/img/mona-mascot.webp" alt="" width="160" height="160" />
+      <h1 class="lr-h1">Artura Pro isn't on this account yet</h1>
+      <p class="sub" data-nopro-text>The web lessons come with Artura Pro. If you subscribed with another account, sign out and use that one.</p>
+      <div class="fn-cta">
+        <a class="bp" href="/start/">Get Artura Pro</a>
+        <button class="bq" type="button" data-signout>Use another account</button>
+      </div>
+    </section>
+
+    <!-- The library -->
+    <section data-view="library" hidden>
+      <h1 class="lr-h1 left">Your lessons</h1>
+      <p class="sub left" data-progress-line></p>
+      <a class="lr-today" href="#" data-today>
+        <img alt="" data-today-img />
+        <span><small>Next lesson</small><b data-today-title></b><span data-today-meta></span></span>
+      </a>
+      <input class="lr-search" type="search" placeholder="Search a painting or an artist" aria-label="Search a painting or an artist" data-search />
+      <div data-movements></div>
+      <p class="fn-note lr-foot">A question? <a href={`mailto:${SITE.email}`}>{SITE.email}</a> · <a href={APP.link} target="_blank" rel="noopener">Get the app</a></p>
+    </section>
+
+    <!-- One lesson -->
+    <section data-view="lesson" hidden>
+      <button class="lr-back" type="button" data-back-library>← All lessons</button>
+      <div data-lesson></div>
+      <p class="fn-note lr-credit" data-credit></p>
+    </section>
+  </main>
+
+  <script src="../scripts/learn.ts"></script>
+</body>
+</html>

@@ -72,6 +72,29 @@ export const FUNNEL = {
   appleServicesId: 'com.vikstudios.artura.web',
   /** Days during which a web purchase is refunded on request (section "Right of withdrawal" of the terms). */
   refundDays: 14,
+  /** Page Apple sends the visitor back to after "Continue with Apple": must be a Return URL of the Services ID. */
+  appleReturn: 'https://artura-app.com/start/',
+  /** Paintings offered for the course preview of /start/ (lessons with a guided tour), as in the app's onboarding. */
+  courses: ['gogh-the-starry-night', 'vermeer-girl-with-a-pearl-earring', 'hokusai-the-great-wave-off-kanagawa', 'vinci-mona-lisa'],
+  /** Free and Pro, as the app limits them (LessonPaywall). Shown on the offer. */
+  compare: [
+    { label: 'One lesson a day', free: true },
+    { label: 'Every lesson, as many as you like', free: false },
+    { label: 'The quiz at the end of each lesson', free: false },
+    { label: 'All games and training', free: false },
+    { label: 'The artwork of the day widget', free: false },
+    { label: 'The lessons on the web too', free: false },
+  ],
+  /** Questions under the offer. {refund} becomes refundDays. Keep the answers in line with the terms. */
+  faq: [
+    { q: 'How do I get Artura Pro in the app?', a: 'Download Artura on your iPhone or Android phone. If you signed in with Apple or Google here, sign in to the app with the same account: Artura Pro is already there. If you used your e-mail address, open the button in your receipt e-mail on your phone and the app opens with Artura Pro unlocked.' },
+    { q: 'Can I cancel anytime?', a: 'Yes, in two clicks, with the "Manage subscription" link in your receipt e-mail or on artura-app.com/learn. You keep Artura Pro until the end of the period you paid for, and nothing more is charged.' },
+    { q: 'What if Artura is not for me?', a: 'Write to us within {refund} days of your first payment and we refund you in full. No form, no questions.' },
+    { q: 'Will I be charged automatically?', a: 'Yes. The subscription renews at the end of each period, monthly or yearly, until you cancel. You get a receipt by e-mail each time.' },
+    { q: 'Does it work on iPhone and Android?', a: 'Yes, on both, and on the web. One subscription covers all of them when you use the same account.' },
+    { q: 'I already pay for Artura Pro in the app.', a: 'Then you already have everything: no need to pay again. A subscription bought in the app is managed in the settings of the App Store or Google Play.' },
+    { q: 'Is the payment secure?', a: 'Payments are handled by Stripe, used by millions of businesses. Your card number never reaches us. Prices include VAT.' },
+  ],
   terms: 'https://vikstudios.com/artura/terms',
   privacy: 'https://vikstudios.com/artura',
 };
