@@ -1,7 +1,7 @@
 // The web lessons for Artura Pro members (src/pages/learn.astro): who is this browser, is Artura Pro active,
 // then the library by movement and the lesson player of the app (src/scripts/lesson.ts).
 
-import { type AccountConfig, type WebUser, proStatus, providers, renderGoogle, savedUser, saveUser, signInWithApple } from './account';
+import { type AccountConfig, type WebUser, proStatus, providers, renderGoogle, prepareApple, savedUser, saveUser, signInWithApple } from './account';
 import { type LessonData, playLesson } from './lesson';
 
 type Index = {
@@ -59,6 +59,7 @@ function showSignIn(message = '') {
   const failed = (e: unknown) => { console.error(e); showSignIn('Sign-in did not work. Please try again.'); };
   const apple = $<HTMLButtonElement>('[data-apple]')!;
   apple.hidden = !which.apple;
+  if (which.apple) prepareApple(config).catch((e) => console.error(e));
   apple.addEventListener('click', async () => {
     apple.disabled = true;
     try { const u = await signInWithApple(config); if (u) onUser(u); } catch (e) { failed(e); } finally { apple.disabled = false; }

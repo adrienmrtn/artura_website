@@ -1,7 +1,7 @@
 // The paid path at /start/ (src/pages/start.astro): shows one step at a time, keeps the answers, then sells
 // Artura Pro with RevenueCat Web Billing and hands the purchase to the app with RevenueCat's redemption link.
 
-import { type AccountConfig, type WebUser, platform, proStatus, providers, rcKey, renderGoogle, saveUser, signInWithApple } from './account';
+import { type AccountConfig, type WebUser, inAppBrowser, platform, proStatus, providers, rcKey, renderGoogle, prepareApple, saveUser, signInWithApple } from './account';
 import { type LessonData, playLesson, previewBlocks } from './lesson';
 
 type Config = AccountConfig & {
@@ -293,6 +293,8 @@ async function showAccounts() {
   if (accountsShown) return;
   accountsShown = true;
   const which = providers(config, previewMode);
+  // In Instagram's or Facebook's browser, the e-mail only: the app then unlocks with the link sent by e-mail.
+  if (inAppBrowser() && !previewMode) return;
   if (!which.apple && !which.google) return;
   $('[data-social]')!.hidden = false;
   $('[data-account-sub]')!.textContent = 'Use the account you will sign in to the app with: Artura Pro unlocks there on its own.';
@@ -302,6 +304,7 @@ async function showAccounts() {
   googleRow.hidden = !which.google;
   const sample = () => accountError('Preview: sign-in is not connected yet.');
 
+  if (which.apple && !previewMode) prepareApple(config).catch((e) => console.error(e));
   if (which.apple) appleButton.addEventListener('click', async () => {
     if (previewMode) return sample();
     appleButton.disabled = true;

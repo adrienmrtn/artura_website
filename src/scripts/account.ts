@@ -69,18 +69,38 @@ async function exchange(c: AccountConfig, provider: Provider, idToken: string, n
 
 export const signInReady = (c: AccountConfig) => !!(c.supabaseUrl && c.supabaseKey);
 
-/** Signs in with Apple in a popup. Resolves null when the visitor closes the window. */
+type AppleAuth = { auth: { init(o: object): void; signIn(): Promise<{ authorization: { id_token: string } }> } };
+let applePrep: Promise<{ raw: string; hashed: string }> | null = null;
+let appleNonce: { raw: string; hashed: string } | null = null;
+
+/**
+ * Loads Apple's script and sets it up ahead of the tap. Safari only opens Apple's window when it opens straight
+ * from the tap: loading the script or hashing the nonce after it made Safari block the window.
+ */
+export function prepareApple(c: AccountConfig): Promise<{ raw: string; hashed: string }> {
+  applePrep ??= (async () => {
+    const w = window as unknown as { AppleID?: AppleAuth };
+    if (!w.AppleID) await loadScript('https://appleid.cdn-apple.com/appleauth/static/jsapi/appleid/1/en_US/appleid.auth.js');
+    const nonce = await makeNonce();
+    w.AppleID!.auth.init({ clientId: c.appleServicesId, scope: 'email', redirectURI: c.appleReturn, usePopup: true, nonce: nonce.hashed });
+    appleNonce = nonce;
+    return nonce;
+  })();
+  applePrep.catch(() => { applePrep = null; });
+  return applePrep;
+}
+
+/** Signs in with Apple in a popup. Resolves null when the visitor closes the window. Call [prepareApple] first. */
 export async function signInWithApple(c: AccountConfig): Promise<WebUser | null> {
-  type AppleAuth = { auth: { init(o: object): void; signIn(): Promise<{ authorization: { id_token: string } }> } };
   const w = window as unknown as { AppleID?: AppleAuth };
-  if (!w.AppleID) await loadScript('https://appleid.cdn-apple.com/appleauth/static/jsapi/appleid/1/en_US/appleid.auth.js');
-  const nonce = await makeNonce();
-  w.AppleID!.auth.init({ clientId: c.appleServicesId, scope: 'email', redirectURI: c.appleReturn, usePopup: true, nonce: nonce.hashed });
+  // Ready: the window opens now, within the tap. Not ready yet (slow network): set up, then try.
+  const nonce = appleNonce && w.AppleID ? appleNonce : await prepareApple(c);
   try {
     const result = await w.AppleID!.auth.signIn();
     return await exchange(c, 'apple', result.authorization.id_token, nonce.raw);
   } catch (e) {
-    if ((e as { error?: string })?.error === 'popup_closed_by_user') return null;
+    const code = (e as { error?: string })?.error;
+    if (code === 'popup_closed_by_user' || code === 'user_cancelled_authorize') return null;
     throw e;
   }
 }
@@ -98,6 +118,12 @@ export async function renderGoogle(c: AccountConfig, el: HTMLElement, onUser: (u
   });
   g.renderButton(el, { type: 'standard', theme: 'outline', size: 'large', shape: 'pill', text: 'continue_with', logo_alignment: 'center', locale: 'en', width: Math.min(400, el.clientWidth || 320) });
 }
+
+/**
+ * The browser built into Instagram, Facebook, Messenger or TikTok, where ads open the site. Google refuses to sign in
+ * there and Apple's window often fails: those visitors continue with their e-mail.
+ */
+export const inAppBrowser = () => /FBAN|FBAV|FB_IAB|FBIOS|Instagram|Messenger|BytedanceWebview|musical_ly|TikTok/i.test(navigator.userAgent);
 
 /**
  * Which buttons to offer. The Android app signs in with Google only, so an Android visitor is not offered Apple:
