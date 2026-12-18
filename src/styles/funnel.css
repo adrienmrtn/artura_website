@@ -52,7 +52,7 @@
 .choices button:focus-visible, .plans button:focus-visible, .fn-back:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; }
 
 /* Test */
-.quiz { display: flex; flex-direction: column; gap: 8px; }
+.fn .quiz { display: flex; flex-direction: column; gap: 8px; border-top: 0; }
 .quiz[hidden] { display: none; }
 .quiz .fn-frame { width: auto; max-width: 100%; max-height: 34dvh; margin: 4px auto 6px; object-fit: contain; }
 
