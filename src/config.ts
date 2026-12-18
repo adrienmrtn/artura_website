@@ -69,7 +69,7 @@ export const FUNNEL = {
   /** Google OAuth web client, the one the Android app signs in with. Its "Authorized JavaScript origins" must list this site. */
   googleClientId: '518521814725-jvnj3vg5qrlnf0pihr65shud3bv903ps.apps.googleusercontent.com',
   /** Apple Services ID made for this site (not the app's bundle id); also listed in Supabase › Authentication › Apple. */
-  appleServicesId: '',
+  appleServicesId: 'com.vikstudios.artura.web',
   /** Days during which a web purchase is refunded on request (section "Right of withdrawal" of the terms). */
   refundDays: 14,
   terms: 'https://vikstudios.com/artura/terms',
