@@ -15,7 +15,9 @@ const quiz = [
   { img: '/img/las-meninas.webp', alt: 'A young princess surrounded by her maids in a large dark room', answer: 'Diego Velázquez', options: ['Francisco Goya', 'Diego Velázquez', 'El Greco'] },
   { img: '/img/floor-scrapers.webp', alt: 'Three shirtless men scraping a wooden floor', answer: 'Gustave Caillebotte', options: ['Gustave Caillebotte', 'Edgar Degas', 'Gustave Courbet'] },
 ];
-const config = { rcKey: FUNNEL.rcKey, rcSandboxKey: FUNNEL.rcSandboxKey, liveHosts: FUNNEL.liveHosts, offering: FUNNEL.offering, sample: FUNNEL.sample, metaPixel: FUNNEL.metaPixel };
+const config = { rcKey: FUNNEL.rcKey, rcSandboxKey: FUNNEL.rcSandboxKey, liveHosts: FUNNEL.liveHosts, offering: FUNNEL.offering, sample: FUNNEL.sample, metaPixel: FUNNEL.metaPixel,
+  supabaseUrl: FUNNEL.supabaseUrl, supabaseKey: FUNNEL.supabaseKey, googleClientId: FUNNEL.googleClientId, appleServicesId: FUNNEL.appleServicesId,
+};
 ---
 <!doctype html>
 <html lang="en">
@@ -203,10 +205,19 @@ const config = { rcKey: FUNNEL.rcKey, rcSandboxKey: FUNNEL.rcSandboxKey, liveHos
       <div class="fn-cta"><button class="bp" type="button" data-next>Sounds good</button></div>
     </section>
 
-    <!-- 7. E-mail -->
+    <!-- 7. Account: the Apple or Google account of the app, or an e-mail address -->
     <section class="step" data-step="email" hidden>
-      <h2>Where should we send your program?</h2>
-      <p class="sub">Your receipt and the link that unlocks the app arrive at this address.</p>
+      <h2>Save your program</h2>
+      <p class="sub" data-account-sub>Your receipt and the link that unlocks the app arrive at this address.</p>
+      <div class="fn-social" data-social hidden>
+        <button class="fn-apple" type="button" data-apple hidden>
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M16.37 12.6c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.77-3.32-1.8-1.41-.14-2.76.83-3.47.83-.72 0-1.83-.81-3-.79-1.55.02-2.97.9-3.77 2.28-1.6 2.79-.41 6.91 1.15 9.17.77 1.11 1.68 2.35 2.87 2.3 1.15-.05 1.59-.74 2.98-.74 1.39 0 1.78.74 3 .72 1.24-.02 2.02-1.13 2.78-2.24.88-1.28 1.24-2.52 1.26-2.59-.03-.01-2.42-.93-2.44-3.68ZM14.1 5.86c.63-.77 1.06-1.83.94-2.89-.91.04-2.02.61-2.67 1.37-.59.68-1.1 1.76-.96 2.8 1.02.08 2.05-.52 2.69-1.28Z"/></svg>
+          Continue with Apple
+        </button>
+        <div class="fn-google" data-google hidden></div>
+        <p class="fn-error" data-social-error hidden></p>
+        <p class="fn-or"><span>or</span></p>
+      </div>
       <form class="fn-form" data-email-form novalidate>
         <label for="fn-email">E-mail address</label>
         <input id="fn-email" name="email" type="email" inputmode="email" autocomplete="email" placeholder="you@example.com" required />
@@ -262,7 +273,7 @@ const config = { rcKey: FUNNEL.rcKey, rcSandboxKey: FUNNEL.rcSandboxKey, liveHos
         </li>
         <li>
           <b>Unlock Artura Pro</b>
-          <span>Once the app is installed, tap this button on the same phone.</span>
+          <span data-redeem-how>Once the app is installed, tap this button on the same phone.</span>
           <a class="bq" href="#" data-redeem>Unlock in the app</a>
           <span class="fn-note" data-redeem-note>The same link is in your receipt e-mail, if you're reading this on a computer.</span>
         </li>

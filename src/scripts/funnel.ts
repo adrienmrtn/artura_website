@@ -8,10 +8,16 @@ type Config = {
   offering: string;
   sample: { yearly: number; monthly: number; currency: string; trialDays: number };
   metaPixel: string;
+  supabaseUrl: string;
+  supabaseKey: string;
+  googleClientId: string;
+  appleServicesId: string;
 };
 type Answers = {
   goals: string[]; recognize?: string; knowledge?: string; museum?: string; minutes?: string;
   hours: number; score: number; email?: string; redeem?: string; userId?: string;
+  /** Signed in with this provider: userId is then the account id, the one the app gives to RevenueCat. */
+  account?: 'apple' | 'google';
 };
 type Plan = 'yearly' | 'monthly';
 // What the offer screen needs from a RevenueCat package (or from the sample prices).
@@ -60,6 +66,7 @@ function enter(name: string) {
   if (name === 'phone-result') $('[data-days]')!.textContent = String(Math.round((answers.hours * 365) / 24));
   if (name === 'loading') runLoader();
   if (name === 'plan') { fillPlan(); void loadOffers(); }
+  if (name === 'email') void showAccounts();
   if (name === 'offer') void fillOffer();
   if (name === 'done') fillDone();
 }
@@ -191,6 +198,117 @@ $<HTMLFormElement>('[data-email-form]')!.addEventListener('submit', (e) => {
   next();
 });
 if (answers.email) $<HTMLInputElement>('#fn-email')!.value = answers.email;
+
+// ---------- Account: the Apple or Google account of the app (same Supabase sign-in as the app, by id token)
+
+const previewMode = new URLSearchParams(location.search).has('preview');
+let accountsShown = false;
+
+function script(src: string): Promise<void> {
+  return new Promise((resolve, reject) => {
+    const s = document.createElement('script');
+    s.src = src; s.async = true;
+    s.onload = () => resolve();
+    s.onerror = () => reject(new Error(`Could not load ${src}`));
+    document.head.append(s);
+  });
+}
+
+/** A random nonce and its SHA-256 (hex): the hash goes to Apple or Google, the raw one to Supabase. */
+async function makeNonce(): Promise<{ raw: string; hashed: string }> {
+  const hex = (bytes: Uint8Array) => [...bytes].map((b) => b.toString(16).padStart(2, '0')).join('');
+  const raw = hex(crypto.getRandomValues(new Uint8Array(16)));
+  const hashed = hex(new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(raw))));
+  return { raw, hashed };
+}
+
+function accountError(message: string) {
+  const error = $('[data-social-error]')!;
+  error.textContent = message;
+  error.hidden = !message;
+}
+
+/** Trades the provider's id token for the Supabase account, whose id becomes the RevenueCat customer. */
+async function signedIn(provider: 'apple' | 'google', idToken: string, nonce: string) {
+  accountError('');
+  try {
+    const res = await fetch(`${config.supabaseUrl}/auth/v1/token?grant_type=id_token`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', apikey: config.supabaseKey, Authorization: `Bearer ${config.supabaseKey}` },
+      body: JSON.stringify({ provider, id_token: idToken, nonce }),
+    });
+    const json = res.ok ? await res.json() : null;
+    const id: string | undefined = json?.user?.id;
+    if (!id) throw new Error(`Sign-in refused (${res.status})`);
+    answers.userId = id;
+    answers.account = provider;
+    answers.email = json.user.email || answers.email;
+    save();
+    // The prices may already be loaded for an anonymous customer: the purchase must go to the account.
+    await loading?.catch(() => {});
+    if (purchases && purchases.getAppUserId() !== id) await purchases.changeUser(id);
+    track('Lead');
+    next();
+  } catch (e) {
+    console.error(e);
+    accountError('Sign-in did not work. Try again, or continue with your e-mail address.');
+  }
+}
+
+/** Shows the buttons that are configured (src/config.ts); with ?preview, both, connected to nothing. */
+async function showAccounts() {
+  if (accountsShown) return;
+  accountsShown = true;
+  const ready = !!(config.supabaseUrl && config.supabaseKey);
+  const google = previewMode || (ready && !!config.googleClientId);
+  const apple = previewMode || (ready && !!config.appleServicesId);
+  if (!google && !apple) return;
+  $('[data-social]')!.hidden = false;
+  $('[data-account-sub]')!.textContent = 'Use the account you will sign in to the app with: Artura Pro unlocks there on its own.';
+  const appleButton = $<HTMLButtonElement>('[data-apple]')!;
+  const googleRow = $('[data-google]')!;
+  appleButton.hidden = !apple;
+  googleRow.hidden = !google;
+  const sample = () => accountError('Preview: sign-in is not connected yet.');
+
+  if (apple) appleButton.addEventListener('click', async () => {
+    if (previewMode) return sample();
+    appleButton.disabled = true;
+    try {
+      type AppleAuth = { auth: { init(o: object): void; signIn(): Promise<{ authorization: { id_token: string } }> } };
+      const w = window as unknown as { AppleID?: AppleAuth };
+      if (!w.AppleID) await script('https://appleid.cdn-apple.com/appleauth/static/jsapi/appleid/1/en_US/appleid.auth.js');
+      const nonce = await makeNonce();
+      w.AppleID!.auth.init({ clientId: config.appleServicesId, scope: 'email', redirectURI: `${location.origin}/start/`, usePopup: true, nonce: nonce.hashed });
+      const result = await w.AppleID!.auth.signIn();
+      await signedIn('apple', result.authorization.id_token, nonce.raw);
+    } catch (e) {
+      // Closing Apple's window is not an error to show.
+      if ((e as { error?: string })?.error !== 'popup_closed_by_user') { console.error(e); accountError('Sign-in did not work. Try again, or continue with your e-mail address.'); }
+    } finally {
+      appleButton.disabled = false;
+    }
+  });
+
+  if (google && previewMode) {
+    const b = document.createElement('button');
+    b.type = 'button'; b.className = 'fn-google-sample'; b.textContent = 'Continue with Google';
+    b.addEventListener('click', sample);
+    googleRow.append(b);
+  } else if (google) {
+    try {
+      type Gsi = { accounts: { id: { initialize(o: object): void; renderButton(el: HTMLElement, o: object): void } } };
+      await script('https://accounts.google.com/gsi/client');
+      const nonce = await makeNonce();
+      const g = (window as unknown as { google: Gsi }).google.accounts.id;
+      g.initialize({ client_id: config.googleClientId, nonce: nonce.hashed, callback: (r: { credential: string }) => void signedIn('google', r.credential, nonce.raw) });
+      g.renderButton(googleRow, { type: 'standard', theme: 'outline', size: 'large', shape: 'pill', text: 'continue_with', logo_alignment: 'center', locale: 'en', width: Math.min(400, googleRow.clientWidth) });
+    } catch (e) {
+      console.error(e);
+      googleRow.hidden = true;
+    }
+  }
+}
 
 // ---------- Offer (RevenueCat Web Billing)
 
@@ -345,6 +463,10 @@ try {
 
 function fillDone() {
   const link = $<HTMLAnchorElement>('[data-redeem]')!;
+  if (answers.account) {
+    const name = answers.account === 'apple' ? 'Apple' : 'Google';
+    $('[data-redeem-how]')!.textContent = `Sign in to the app with the same ${name} account and Artura Pro is there. Or tap this button on the phone where the app is installed.`;
+  }
   if (answers.redeem) {
     link.href = answers.redeem;
   } else {

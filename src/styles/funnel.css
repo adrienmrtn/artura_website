@@ -114,6 +114,16 @@
 .fn-form input:focus { outline: none; border-color: var(--blue); background: #fff; }
 .fn-form .fn-note { text-align: center; }
 
+/* Apple and Google, above the e-mail field */
+.fn-social { display: flex; flex-direction: column; gap: 12px; margin-bottom: 18px; }
+.fn-apple { display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 56px; border: 0; border-radius: 999px; background: #000; color: #fff; font: 600 17px var(--font); cursor: pointer; }
+.fn-apple:disabled { opacity: .6; cursor: default; }
+/* Google draws its own button (an iframe, 44px high at most): centred in a row of the same width. */
+.fn-google { display: flex; justify-content: center; min-height: 44px; }
+.fn-google-sample { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 44px; border: 1px solid var(--line); border-radius: 999px; background: #fff; color: var(--ink); font: 600 15px var(--font); cursor: pointer; }
+.fn-or { display: flex; align-items: center; gap: 12px; margin: 4px 0 0; font-size: 14px; color: var(--ink-2); }
+.fn-or::before, .fn-or::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+
 /* Cookie consent (only when a Meta pixel is configured) */
 .fn-consent {
   position: fixed; left: 12px; right: 12px; bottom: calc(12px + env(safe-area-inset-bottom)); z-index: 10; max-width: 536px; margin: 0 auto;

@@ -57,8 +57,19 @@ export const FUNNEL = {
   offering: 'web',
   /** Shown only while rcKey is empty. */
   sample: { yearly: 29.99, monthly: 6.99, currency: 'EUR', trialDays: 0 },
-  /** Meta pixel id. Empty: no pixel and no consent banner. */
-  metaPixel: '',
+  /** Meta pixel id (dataset "Artura", the one the app reports to). Empty: no pixel and no consent banner. */
+  metaPixel: '1048866718250020',
+  /**
+   * Sign-in with the account used in the app: Artura Pro bought here then unlocks there on sign-in, with no link.
+   * All public values. A button shows only when its id and supabaseKey are set; the e-mail field always stays.
+   */
+  supabaseUrl: 'https://dsbhaddvzpswkjzqskhv.supabase.co',
+  /** Publishable (anon) key of the app's Supabase project: Supabase › Project Settings › API keys. */
+  supabaseKey: '',
+  /** Google OAuth web client, the one the Android app signs in with. Its "Authorized JavaScript origins" must list this site. */
+  googleClientId: '518521814725-jvnj3vg5qrlnf0pihr65shud3bv903ps.apps.googleusercontent.com',
+  /** Apple Services ID made for this site (not the app's bundle id); also listed in Supabase › Authentication › Apple. */
+  appleServicesId: '',
   /** Days during which a web purchase is refunded on request (section "Right of withdrawal" of the terms). */
   refundDays: 14,
   terms: 'https://vikstudios.com/artura/terms',
