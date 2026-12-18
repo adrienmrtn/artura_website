@@ -1,0 +1,91 @@
+---
+/**
+ * "Forgot password?": the link of the e-mail sent by Supabase lands here (#access_token=…&type=recovery),
+ * for the app and the site alike. The visitor chooses a new password; nothing else. Not indexed.
+ */
+import '../styles/global.css';
+import '../styles/funnel.css';
+import { SITE, FUNNEL } from '../config';
+
+const config = { supabaseUrl: FUNNEL.supabaseUrl, supabaseKey: FUNNEL.supabaseKey };
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>New password | {SITE.name}</title>
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="referrer" content="no-referrer" />
+  <meta name="theme-color" content="#ffffff" />
+  <link rel="icon" type="image/png" href="/favicon.png" />
+</head>
+<body class="fn" data-config={JSON.stringify(config)}>
+  <main class="rs">
+    <a class="fn-brand" href="/"><img src="/img/icon-192.png" alt="" width="28" height="28" />Artura</a>
+    <img class="fn-mascot solo" src="/img/mona-mascot.webp" alt="" width="140" height="140" />
+
+    <section data-rs="form" hidden>
+      <h1>Choose a new password</h1>
+      <p class="sub">For your Artura account. You'll use it to sign in to the app and on the web.</p>
+      <form class="fn-form" data-rs-form novalidate>
+        <label for="rs-password">New password</label>
+        <input id="rs-password" type="password" autocomplete="new-password" minlength="6" required />
+        <label for="rs-again">Type it again</label>
+        <input id="rs-again" type="password" autocomplete="new-password" minlength="6" required />
+        <p class="fn-error" data-rs-error hidden></p>
+        <div class="fn-cta"><button class="bp" type="submit">Save the new password</button></div>
+      </form>
+    </section>
+
+    <section data-rs="done" hidden>
+      <h1>Your password is changed</h1>
+      <p class="sub">Go back to Artura and sign in with your e-mail and your new password.</p>
+      <div class="fn-cta"><a class="bp" href="/learn/">Open my lessons on the web</a></div>
+    </section>
+
+    <section data-rs="expired" hidden>
+      <h1>This link has expired</h1>
+      <p class="sub">Links to reset a password work once and for one hour. In Artura, tap “Forgot password?” again to get a new one.</p>
+      <p class="fn-note">Need help? Write to <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.</p>
+    </section>
+  </main>
+
+  <script>
+    import { updatePassword, emailMessages, emailProblem } from '../scripts/account';
+
+    const config = JSON.parse(document.body.dataset.config || '{}');
+    const params = new URLSearchParams(location.hash.slice(1));
+    const token = params.get('access_token');
+    // The token stays out of the address bar, the history and any later referrer.
+    history.replaceState(null, '', location.pathname);
+    const show = (name: string) => document.querySelectorAll<HTMLElement>('[data-rs]').forEach((s) => (s.hidden = s.dataset.rs !== name));
+    show(token && !params.get('error') ? 'form' : 'expired');
+
+    const form = document.querySelector<HTMLFormElement>('[data-rs-form]')!;
+    const error = document.querySelector<HTMLElement>('[data-rs-error]')!;
+    const say = (t: string) => { error.textContent = t; error.hidden = !t; };
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const password = (document.getElementById('rs-password') as HTMLInputElement).value;
+      const again = (document.getElementById('rs-again') as HTMLInputElement).value;
+      if (password.length < 6) return say('The password needs at least 6 characters.');
+      if (password !== again) return say('The two passwords are not the same.');
+      say('');
+      const button = form.querySelector<HTMLButtonElement>('button')!;
+      button.disabled = true;
+      try {
+        await updatePassword(config, token!, password);
+        show('done');
+      } catch (err) {
+        console.error(err);
+        const status = (err as { status?: number }).status;
+        if (status === 401 || status === 403) show('expired');
+        else say(emailMessages[emailProblem(err)]);
+      } finally {
+        button.disabled = false;
+      }
+    });
+  </script>
+</body>
+</html>

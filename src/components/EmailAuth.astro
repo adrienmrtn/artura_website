@@ -1,0 +1,19 @@
+---
+/**
+ * E-mail and password, the same account as in the app (src/scripts/account.ts, mountEmailAuth).
+ * `id` keeps the labels unique when the page has more than one form.
+ */
+interface Props { id: string; hidden?: boolean }
+const { id, hidden = false } = Astro.props;
+---
+<form class="fn-form ea" data-ea novalidate hidden={hidden}>
+  <label for={`${id}-email`}>E-mail address</label>
+  <input id={`${id}-email`} data-ea-email type="email" inputmode="email" autocomplete="email" autocapitalize="off" spellcheck="false" placeholder="you@example.com" required />
+  <label for={`${id}-password`}>Password</label>
+  <input id={`${id}-password`} data-ea-password type="password" autocomplete="new-password" minlength="6" required />
+  <p class="ea-hint" data-ea-hint>At least 6 characters. You'll use it to sign in to the app.</p>
+  <p class="fn-error" data-ea-error hidden></p>
+  <p class="ea-ok" data-ea-ok hidden></p>
+  <div class="fn-cta"><button class="bp" type="submit" data-ea-submit>Continue</button></div>
+  <button class="ea-link" type="button" data-ea-forgot>Forgot password?</button>
+</form>

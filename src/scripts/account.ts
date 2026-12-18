@@ -12,7 +12,7 @@ export type AccountConfig = {
   /** Page Apple sends the visitor back to; registered on the Services ID. */
   appleReturn: string;
 };
-export type Provider = 'apple' | 'google';
+export type Provider = 'apple' | 'google' | 'email';
 /** Who this browser is, for RevenueCat: the account id once signed in, or the id of an anonymous purchase. */
 export type WebUser = { id: string; account?: Provider; email?: string };
 
@@ -68,6 +68,144 @@ async function exchange(c: AccountConfig, provider: Provider, idToken: string, n
 }
 
 export const signInReady = (c: AccountConfig) => !!(c.supabaseUrl && c.supabaseKey);
+
+// ---------- E-mail and password (the same Supabase account as in the app; no confirmation e-mail)
+
+/** A refusal from Supabase Auth, with its message (for emailProblem). */
+export class AuthError extends Error {
+  constructor(public status: number, message: string) { super(message); }
+}
+
+async function auth(c: AccountConfig, path: string, body: object, bearer = c.supabaseKey) {
+  const res = await fetch(`${c.supabaseUrl}/auth/v1/${path}`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', apikey: c.supabaseKey, Authorization: `Bearer ${bearer}` },
+    body: JSON.stringify(body),
+  });
+  const json = await res.json().catch(() => ({}));
+  if (!res.ok) throw new AuthError(res.status, json.error_description || json.msg || json.message || json.error_code || `HTTP ${res.status}`);
+  return json;
+}
+
+const emailUser = (json: { user?: { id?: string } }, email: string): WebUser => {
+  const id = json.user?.id;
+  if (!id) throw new AuthError(0, 'No user');
+  return { id, account: 'email', email };
+};
+
+export async function emailSignIn(c: AccountConfig, email: string, password: string): Promise<WebUser> {
+  return emailUser(await auth(c, 'token?grant_type=password', { email, password }), email);
+}
+
+/** Creates the account. 'confirm' when Supabase still asks for the address to be confirmed (no session). */
+export async function emailSignUp(c: AccountConfig, email: string, password: string): Promise<WebUser | 'confirm'> {
+  const json = await auth(c, 'signup', { email, password });
+  return json.access_token ? emailUser(json, email) : 'confirm';
+}
+
+/** The "reset your password" e-mail; its link opens /reset/ on this site. */
+export async function sendPasswordReset(c: AccountConfig, email: string) {
+  await auth(c, `recover?redirect_to=${encodeURIComponent(`${location.origin}/reset/`)}`, { email });
+}
+
+/** Sets a new password with the access token of a recovery link (/reset/). */
+export async function updatePassword(c: Pick<AccountConfig, 'supabaseUrl' | 'supabaseKey'>, accessToken: string, password: string) {
+  const res = await fetch(`${c.supabaseUrl}/auth/v1/user`, {
+    method: 'PUT',
+    headers: { 'Content-Type': 'application/json', apikey: c.supabaseKey, Authorization: `Bearer ${accessToken}` },
+    body: JSON.stringify({ password }),
+  });
+  const json = await res.json().catch(() => ({}));
+  if (!res.ok) throw new AuthError(res.status, json.msg || json.message || json.error_description || `HTTP ${res.status}`);
+}
+
+export type EmailProblem = 'wrong' | 'exists' | 'weak' | 'invalid' | 'busy' | 'confirm' | 'network' | 'other';
+
+export function emailProblem(e: unknown): EmailProblem {
+  if (!(e instanceof AuthError)) return e instanceof TypeError ? 'network' : 'other';
+  const m = e.message.toLowerCase();
+  if (m.includes('invalid login') || m.includes('invalid_credentials')) return 'wrong';
+  if (m.includes('already')) return 'exists';
+  if (m.includes('password')) return 'weak';
+  if (m.includes('not confirmed')) return 'confirm';
+  if (e.status === 429 || m.includes('rate limit') || m.includes('security purposes')) return 'busy';
+  if (m.includes('email') || m.includes('valid')) return 'invalid';
+  return 'other';
+}
+
+export const emailMessages: Record<EmailProblem, string> = {
+  wrong: 'Wrong e-mail or password.',
+  exists: 'This e-mail already has an account. Check the password, or tap “Forgot password?”.',
+  weak: 'Choose a stronger password (at least 6 characters).',
+  invalid: 'Please enter a valid e-mail address.',
+  busy: 'Too many attempts. Please wait a minute and try again.',
+  confirm: 'Confirm your e-mail with the link we sent you, then sign in.',
+  network: 'No connection. Check your internet and try again.',
+  other: 'That did not work. Please try again.',
+};
+
+/**
+ * The e-mail form of src/components/EmailAuth.astro. mode 'auto' creates the account, or signs in when the address
+ * already has one; mode 'signin' only signs in. onUser gets the account; onConfirm (optional) is called when Supabase
+ * still wants the address confirmed, with the e-mail typed.
+ */
+export function mountEmailAuth(root: HTMLElement, c: AccountConfig, mode: 'auto' | 'signin',
+  onUser: (u: WebUser) => void | Promise<void>, onConfirm?: (email: string) => void) {
+  const q = <T extends HTMLElement>(s: string) => root.querySelector<T>(s)!;
+  const email = q<HTMLInputElement>('[data-ea-email]');
+  const password = q<HTMLInputElement>('[data-ea-password]');
+  const error = q('[data-ea-error]');
+  const ok = q('[data-ea-ok]');
+  const submit = q<HTMLButtonElement>('[data-ea-submit]');
+  const say = (el: HTMLElement, text: string) => { el.textContent = text; el.hidden = !text; };
+  const valid = () => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email.value.trim());
+  if (mode === 'signin') {
+    password.autocomplete = 'current-password';
+    q('[data-ea-hint]').hidden = true;
+    submit.textContent = 'Sign in';
+  }
+  root.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    say(error, ''); say(ok, '');
+    const address = email.value.trim().toLowerCase();
+    if (!valid()) { say(error, emailMessages.invalid); return email.focus(); }
+    if (password.value.length < 6) { say(error, 'The password needs at least 6 characters.'); return password.focus(); }
+    submit.disabled = true;
+    try {
+      let user: WebUser | 'confirm';
+      if (mode === 'signin') user = await emailSignIn(c, address, password.value);
+      else {
+        try { user = await emailSignUp(c, address, password.value); }
+        catch (err) {
+          // The address has an account already: the same password signs in.
+          if (emailProblem(err) !== 'exists') throw err;
+          try { user = await emailSignIn(c, address, password.value); }
+          catch (err2) { throw emailProblem(err2) === 'wrong' ? new AuthError(400, 'already registered') : err2; }
+        }
+      }
+      if (user === 'confirm') {
+        if (onConfirm) return onConfirm(address);
+        return say(error, emailMessages.confirm);
+      }
+      await onUser(user);
+    } catch (err) {
+      console.error(err);
+      say(error, emailMessages[emailProblem(err)]);
+    } finally {
+      submit.disabled = false;
+    }
+  });
+  q('[data-ea-forgot]').addEventListener('click', async () => {
+    say(error, ''); say(ok, '');
+    if (!valid()) { say(error, 'Enter your e-mail address above, then tap “Forgot password?”.'); return email.focus(); }
+    try {
+      await sendPasswordReset(c, email.value.trim().toLowerCase());
+      say(ok, 'Check your inbox: we sent you a link to choose a new password.');
+    } catch (err) {
+      say(error, emailMessages[emailProblem(err)]);
+    }
+  });
+}
 
 type AppleAuth = { auth: { init(o: object): void; signIn(): Promise<{ authorization: { id_token: string } }> } };
 let applePrep: Promise<{ raw: string; hashed: string }> | null = null;

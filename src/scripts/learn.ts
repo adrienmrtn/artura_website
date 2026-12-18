@@ -1,7 +1,7 @@
 // The web lessons for Artura Pro members (src/pages/learn.astro): who is this browser, is Artura Pro active,
 // then the library by movement and the lesson player of the app (src/scripts/lesson.ts).
 
-import { type AccountConfig, type WebUser, platform, proStatus, providers, renderGoogle, prepareApple, savedUser, saveUser, signInWithApple } from './account';
+import { type AccountConfig, type WebUser, mountEmailAuth, platform, proStatus, providers, renderGoogle, prepareApple, savedUser, saveUser, signInWithApple } from './account';
 import { type LessonData, playLesson } from './lesson';
 
 type Index = {
@@ -33,6 +33,11 @@ function fillAppGuide(user: WebUser | null) {
   $$<HTMLElement>('[data-store]').forEach((a) => { a.hidden = os !== 'desktop' && a.dataset.store !== os; });
   $('[data-app-qr]')!.hidden = os !== 'desktop';
   const name = user?.account === 'apple' ? 'Apple' : user?.account === 'google' ? 'Google' : '';
+  const safe = (t: string) => t.replace(/[<>&"]/g, '');
+  if (user?.account === 'email') {
+    $('[data-app-step2]')!.innerHTML = `Open it, tap <b>I already have an account</b>, then <b>Sign in with email</b> (${safe(user.email || '')}) with your password.`;
+    return;
+  }
   $('[data-app-step2]')!.innerHTML = name
     ? `Open it and choose <b>Continue with ${name}</b>${user?.email ? ` (${user.email.replace(/[<>&"]/g, '')})` : ''}.`
     : 'Open the e-mail receipt <b>on your phone</b> and tap the link that unlocks the app.';
@@ -76,6 +81,7 @@ function showSignIn(message = '') {
     apple.disabled = true;
     try { const u = await signInWithApple(config); if (u) onUser(u); } catch (e) { failed(e); } finally { apple.disabled = false; }
   });
+  mountEmailAuth($<HTMLFormElement>('[data-ea]')!, config, 'signin', onUser);
   const google = $('[data-google]')!;
   google.hidden = !which.google;
   if (which.google) renderGoogle(config, google, onUser, failed).catch((e) => { console.error(e); google.hidden = true; });

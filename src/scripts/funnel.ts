@@ -1,7 +1,7 @@
 // The paid path at /start/ (src/pages/start.astro): shows one step at a time, keeps the answers, then sells
 // Artura Pro with RevenueCat Web Billing and hands the purchase to the app with RevenueCat's redemption link.
 
-import { type AccountConfig, type WebUser, inAppBrowser, platform, proStatus, providers, rcKey, renderGoogle, prepareApple, saveUser, signInWithApple } from './account';
+import { type AccountConfig, type WebUser, inAppBrowser, mountEmailAuth, platform, proStatus, providers, rcKey, renderGoogle, prepareApple, saveUser, signInWithApple } from './account';
 import { type LessonData, playLesson, previewBlocks } from './lesson';
 
 type Config = AccountConfig & {
@@ -16,7 +16,7 @@ type Answers = {
   goals: string[]; recognize?: string; knowledge?: string; museum?: string; minutes?: string;
   hours: number; score: number; results?: boolean[]; email?: string; redeem?: string; userId?: string;
   /** Signed in with this provider: userId is then the account id, the one the app gives to RevenueCat. */
-  account?: 'apple' | 'google';
+  account?: 'apple' | 'google' | 'email';
   /** Signed in with an account that already has Artura Pro: nothing was bought here. */
   already?: boolean;
   /** Painting of the course preview. */
@@ -223,20 +223,21 @@ function fillPlan() {
 
 // ---------- E-mail
 
-$<HTMLFormElement>('[data-email-form]')!.addEventListener('submit', (e) => {
-  e.preventDefault();
-  const input = $<HTMLInputElement>('#fn-email')!;
-  const email = input.value.trim();
-  const valid = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email);
-  $('[data-email-error]')!.hidden = valid;
-  input.setAttribute('aria-invalid', String(!valid));
-  if (!valid) return input.focus();
+// E-mail and password: the same account as in the app (src/components/EmailAuth.astro). If Supabase still asks for
+// the address to be confirmed, the visitor goes on without an account: the receipt's link unlocks the app.
+const emailForm = $<HTMLFormElement>('[data-ea]')!;
+mountEmailAuth(emailForm, config, 'auto', (u) => signedIn(u), (email) => {
   answers.email = email;
   save();
   track('Lead');
   next();
 });
-if (answers.email) $<HTMLInputElement>('#fn-email')!.value = answers.email;
+if (answers.email) $<HTMLInputElement>('[data-ea-email]')!.value = answers.email;
+$('[data-ea-reveal]')!.addEventListener('click', (e) => {
+  (e.currentTarget as HTMLElement).hidden = true;
+  emailForm.hidden = false;
+  $<HTMLInputElement>('[data-ea-email]')!.focus();
+});
 
 // ---------- Course preview: choose a painting, then the beginning of its lesson, as in the app's onboarding
 
@@ -292,7 +293,7 @@ function accountError(message: string) {
   error.textContent = message;
   error.hidden = !message;
 }
-const SIGN_IN_FAILED = 'Sign-in did not work. Try again, or continue with your e-mail address.';
+const SIGN_IN_FAILED = 'Sign-in did not work. Try again, or continue with your e-mail.';
 /** The reason, in small, so that a screenshot tells what went wrong. */
 const why = (e: unknown) => {
   const code = (e as { error?: string })?.error || (e instanceof Error ? e.message : String(e));
@@ -332,10 +333,12 @@ async function showAccounts() {
   accountsShown = true;
   const which = providers(config, previewMode);
   // In Instagram's or Facebook's browser, the e-mail only: the app then unlocks with the link sent by e-mail.
+  // In Instagram's or Facebook's browser, Apple and Google don't work: the e-mail form only.
   if (inAppBrowser() && !previewMode) return;
   if (!which.apple && !which.google) return;
   $('[data-social]')!.hidden = false;
-  $('[data-account-sub]')!.textContent = 'Use the account you will sign in to the app with: Artura Pro unlocks there on its own.';
+  // Apple and Google first; the e-mail form opens from the small link under them.
+  $('[data-ea]')!.hidden = true;
   const appleButton = $<HTMLButtonElement>('[data-apple]')!;
   const googleRow = $('[data-google]')!;
   appleButton.hidden = !which.apple;
@@ -546,10 +549,15 @@ function fillDone() {
   else store.href = config.appLink;
   // 2. Pro in the app: the same account, or the redemption link of an anonymous purchase.
   const name = answers.account === 'apple' ? 'Apple' : 'Google';
+  const viaEmail = answers.account === 'email';
   const how = $('[data-unlock-how]')!;
   const link = $<HTMLAnchorElement>('[data-redeem]')!;
   const note = $('[data-redeem-note]')!;
-  if (answers.account) {
+  if (viaEmail) {
+    how.textContent = `Open Artura, tap “I already have an account”, then “Sign in with email” with ${answers.email} and your password. Artura Pro is already there.`;
+    link.hidden = true;
+    note.textContent = 'Already past the welcome screens? Go to Profile, then Sign in, then “or continue with email”.';
+  } else if (answers.account) {
     how.textContent = `Open Artura and choose “Continue with ${name}” with the same account${answers.email ? ` (${answers.email})` : ''}. Artura Pro is already there.`;
     link.hidden = true;
     note.textContent = `Already past the welcome screens? Go to Profile, then Account, then “Continue with ${name}”.`;

@@ -8,6 +8,7 @@ import '../styles/global.css';
 import '../styles/funnel.css';
 import '../styles/lesson.css';
 import { SITE, APP, FUNNEL } from '../config';
+import EmailAuth from '../components/EmailAuth.astro';
 
 const config = {
   rcKey: FUNNEL.rcKey, rcSandboxKey: FUNNEL.rcSandboxKey, liveHosts: FUNNEL.liveHosts,
@@ -51,8 +52,10 @@ const config = {
         </button>
         <div class="fn-google" data-google hidden></div>
         <p class="fn-error" data-error hidden></p>
+        <p class="fn-or"><span>or with your e-mail</span></p>
       </div>
-      <p class="fn-note">Paid with your e-mail address? Open this page in the browser you paid with, or unlock Artura Pro in the app with the button in your receipt e-mail.</p>
+      <EmailAuth id="lr-ea" />
+      <p class="fn-note">Paid without an account? Open this page in the browser you paid with, or unlock Artura Pro in the app with the button in your receipt e-mail.</p>
       <p class="fn-note">Not a member yet? <a href="/start/">Get Artura Pro</a></p>
     </section>
 
