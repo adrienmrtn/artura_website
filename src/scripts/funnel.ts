@@ -14,7 +14,7 @@ type Config = AccountConfig & {
 };
 type Answers = {
   goals: string[]; recognize?: string; knowledge?: string; museum?: string; minutes?: string;
-  hours: number; score: number; email?: string; redeem?: string; userId?: string;
+  hours: number; score: number; results?: boolean[]; email?: string; redeem?: string; userId?: string;
   /** Signed in with this provider: userId is then the account id, the one the app gives to RevenueCat. */
   account?: 'apple' | 'google';
   /** Signed in with an account that already has Artura Pro: nothing was bought here. */
@@ -66,7 +66,8 @@ const next = () => show(index + 1);
 function enter(name: string) {
   if (name === 'test') startQuiz();
   if (name === 'test-result') showScore();
-  if (name === 'phone-result') $('[data-days]')!.textContent = String(Math.round((answers.hours * 365) / 24));
+  if (name === 'phone-result') showYear();
+  countUp(name);
   if (name === 'loading') runLoader();
   if (name === 'plan') { fillPlan(); void loadOffers(); }
   if (name === 'email') void showAccounts();
@@ -121,6 +122,7 @@ let question = 0;
 function startQuiz() {
   question = 0;
   answers.score = 0;
+  answers.results = [];
   $$('.quiz').forEach((q, i) => {
     q.hidden = i !== 0;
     $$<HTMLButtonElement>('button', q).forEach((b) => { b.className = ''; b.disabled = false; });
@@ -130,6 +132,7 @@ function startQuiz() {
 $$('.quiz').forEach((q) => $$('button', q).forEach((b) => b.addEventListener('click', () => {
   const right = b.dataset.value === q.dataset.answer;
   if (right) answers.score += 1;
+  (answers.results ??= [])[question] = right;
   $$<HTMLButtonElement>('button', q).forEach((o) => {
     o.disabled = true;
     if (o.dataset.value === q.dataset.answer) o.className = 'right';
@@ -148,6 +151,10 @@ $$('.quiz').forEach((q) => $$('button', q).forEach((b) => b.addEventListener('cl
 function showScore() {
   const total = $$('.quiz').length;
   $('[data-score]')!.textContent = String(answers.score);
+  $$<HTMLElement>('[data-score-row] li').forEach((li, i) => {
+    li.className = answers.results?.[i] ? 'ok' : 'no';
+    li.style.setProperty('--i', String(i));
+  });
   const [title, text] = answers.score === total
     ? ['Impressive', 'You know the names. Artura gives you what is behind them: the details, the stories, the why.']
     : answers.score >= 3
@@ -155,6 +162,32 @@ function showScore() {
       : ['Good start', 'In a month, you will name them all, and you will know the story behind each one.'];
   $('[data-score-title]')!.textContent = title;
   $('[data-score-text]')!.textContent = text;
+}
+
+/** Numbers that count up when their step shows ("26 seconds"). */
+function countUp(name: string) {
+  const step = steps[names.indexOf(name)];
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  $$<HTMLElement>('[data-count]', step).forEach((el) => {
+    const to = Number(el.dataset.count);
+    if (still) { el.textContent = String(to); return; }
+    const start = performance.now();
+    const tick = (t: number) => {
+      const k = Math.min(1, (t - start - 300) / 1900);
+      el.textContent = String(Math.round(to * (k <= 0 ? 0 : 1 - (1 - k) ** 3)));
+      if (k < 1) requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick);
+  });
+}
+
+/** A year of days: the phone's share in blue, 5 minutes a day of art in gold. */
+function showYear() {
+  const phone = Math.round((answers.hours * 365) / 24);
+  const art = Math.max(1, Math.round((5 * 365) / (60 * 24)));
+  $('[data-days]')!.textContent = String(phone);
+  $('[data-year]')!.innerHTML = Array.from({ length: 365 }, (_, i) =>
+    i < phone ? `<i class="p" style="--i:${i}"></i>` : i < phone + art ? '<i class="a"></i>' : '<i></i>').join('');
 }
 
 // ---------- Phone time
@@ -260,6 +293,11 @@ function accountError(message: string) {
   error.hidden = !message;
 }
 const SIGN_IN_FAILED = 'Sign-in did not work. Try again, or continue with your e-mail address.';
+/** The reason, in small, so that a screenshot tells what went wrong. */
+const why = (e: unknown) => {
+  const code = (e as { error?: string })?.error || (e instanceof Error ? e.message : String(e));
+  return `${SIGN_IN_FAILED} (${String(code).slice(0, 80)})`;
+};
 
 /** Signed in: the account id becomes the RevenueCat customer, so the app finds Artura Pro on sign-in. */
 async function signedIn(user: WebUser) {
@@ -313,7 +351,7 @@ async function showAccounts() {
       if (user) await signedIn(user);
     } catch (e) {
       console.error(e);
-      accountError(SIGN_IN_FAILED);
+      accountError(why(e));
     } finally {
       appleButton.disabled = false;
     }
@@ -325,7 +363,7 @@ async function showAccounts() {
     b.addEventListener('click', sample);
     googleRow.append(b);
   } else if (which.google) {
-    renderGoogle(config, googleRow, (u) => void signedIn(u), (e) => { console.error(e); accountError(SIGN_IN_FAILED); })
+    renderGoogle(config, googleRow, (u) => void signedIn(u), (e) => { console.error(e); accountError(why(e)); })
       .catch((e) => { console.error(e); googleRow.hidden = true; });
   }
 }

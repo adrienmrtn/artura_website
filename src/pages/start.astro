@@ -119,8 +119,13 @@ import PayMethods from '../components/PayMethods.astro';
 
     <!-- 3. Why -->
     <section class="step" data-step="study" hidden>
+      <div class="ill-watch" aria-hidden="true">
+        <img src="/img/mona-lisa.webp" alt="" width="240" height="320" />
+        <div class="watch"><svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="28" class="track"/><circle cx="32" cy="32" r="28" class="run"/></svg><span data-count="26">0</span><small>sec</small></div>
+        <p class="label"><b>Mona Lisa</b>Leonardo da Vinci, c. 1503</p>
+      </div>
       <p class="kicker">A study at the Art Institute of Chicago</p>
-      <p class="fn-big">26 seconds</p>
+      <p class="fn-big"><span data-count="26">0</span> seconds</p>
       <h2>in front of a painting</h2>
       <p class="sub">That's how long a visitor looks at a masterpiece, on average. Barely enough to read the label.</p>
       <div class="fn-cta"><button class="bp" type="button" data-next>Continue</button></div>
@@ -148,6 +153,9 @@ import PayMethods from '../components/PayMethods.astro';
     </section>
 
     <section class="step" data-step="test-result" hidden>
+      <ul class="ill-score" data-score-row aria-hidden="true">
+        {quiz.map((q) => <li><img src={q.img} alt="" width="120" height="120" /><i></i></li>)}
+      </ul>
       <p class="fn-big"><span data-score>0</span> / {quiz.length}</p>
       <h2 data-score-title>Good start</h2>
       <p class="sub" data-score-text>In a month, you'll name them all, and you'll know the story behind each one.</p>
@@ -155,12 +163,17 @@ import PayMethods from '../components/PayMethods.astro';
     </section>
 
     <section class="step" data-step="abilities" hidden>
+      <div class="ill-look" aria-hidden="true">
+        <img src="/img/great-wave.webp" alt="" width="400" height="270" />
+        <span class="ring r1"></span><span class="ring r2"></span><span class="ring r3"></span>
+        <span class="tag t1">Mount Fuji</span><span class="tag t2">The wave's claws</span>
+      </div>
       <h2>Looking can be learned</h2>
       <p class="sub">Nobody is born knowing how to read a painting. Every day, Artura shows you where to rest your eyes.</p>
       <ul class="cards">
-        <li><b>Look</b><span>Spot what matters in a painting, even one you've never seen.</span></li>
-        <li><b>Understand</b><span>Who painted it, when, and why it changed everything.</span></li>
-        <li><b>Talk about it</b><span>Have something to say at the museum, or over dinner.</span></li>
+        <li><em aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></em><div><b>Look</b><span>Spot what matters in a painting, even one you've never seen.</span></div></li>
+        <li><em aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5h6a4 4 0 0 1 4 4v11a3 3 0 0 0-3-3H2zM22 5h-6a4 4 0 0 0-4 4v11a3 3 0 0 1 3-3h7z"/></svg></em><div><b>Understand</b><span>Who painted it, when, and why it changed everything.</span></div></li>
+        <li><em aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L3 21l1.9-6.4A8 8 0 1 1 21 12Z"/></svg></em><div><b>Talk about it</b><span>Have something to say at the museum, or over dinner.</span></div></li>
       </ul>
       <div class="fn-cta"><button class="bp" type="button" data-next>Continue</button></div>
     </section>
@@ -195,6 +208,7 @@ import PayMethods from '../components/PayMethods.astro';
     </section>
 
     <section class="step" data-step="phone-result" hidden>
+      <div class="ill-year" aria-hidden="true"><div class="dots" data-year></div><p><i class="k-phone"></i>On your phone <i class="k-art"></i>5 minutes of art a day</p></div>
       <p class="kicker">Over a year, that's</p>
       <p class="fn-big"><span data-days>61</span> days</p>
       <h2>Your phone takes your attention. Art gives it back.</h2>

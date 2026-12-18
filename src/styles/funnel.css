@@ -193,3 +193,85 @@
 .pay-visa { color: #1A1F71; font-style: italic; font-weight: 900; letter-spacing: .5px; }
 .pay-amex { background: #2E77BC; border-color: #2E77BC; color: #fff; font-weight: 800; font-size: 11px; letter-spacing: .5px; }
 .pay .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+
+/* ---------- Illustrations of the info steps */
+.step:not([hidden]) > * { animation: fn-up .5s ease-out both; }
+.step:not([hidden]) > :nth-child(2) { animation-delay: .08s; }
+.step:not([hidden]) > :nth-child(3) { animation-delay: .16s; }
+.step:not([hidden]) > :nth-child(4) { animation-delay: .24s; }
+.step:not([hidden]) > :nth-child(5) { animation-delay: .32s; }
+.step:not([hidden]) > .fn-cta { animation-delay: .1s; }
+@keyframes fn-up { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+
+/* 26 seconds: a painting, a stopwatch running beside it */
+.ill-watch { position: relative; align-self: center; margin-top: 6px; }
+.ill-watch img { display: block; width: 150px; height: 200px; object-fit: cover; border-radius: 6px; border: 6px solid #3a2a1c; box-shadow: 0 0 0 2px #c9a86a, 0 14px 30px rgba(0,0,0,.18); }
+.ill-watch .label { position: absolute; left: 50%; bottom: -14px; transform: translateX(-50%); margin: 0; padding: 4px 10px; background: #fff; border-radius: 6px; box-shadow: 0 2px 10px rgba(0,0,0,.12); font-size: 11px; line-height: 1.3; color: var(--ink-2); white-space: nowrap; text-align: left; }
+.ill-watch .label b { display: block; color: var(--ink); font-size: 12px; }
+.watch { position: absolute; right: -58px; top: -6px; width: 76px; height: 76px; border-radius: 50%; background: #fff; box-shadow: 0 6px 18px rgba(0,0,0,.14); display: grid; place-items: center; align-content: center; font-variant-numeric: tabular-nums; }
+.watch svg { position: absolute; inset: 6px; width: 64px; height: 64px; transform: rotate(-90deg); }
+.watch circle { fill: none; stroke-width: 5; }
+.watch .track { stroke: var(--wall); }
+.watch .run { stroke: var(--blue); stroke-linecap: round; stroke-dasharray: 176; stroke-dashoffset: 176; }
+.step:not([hidden]) .watch .run { animation: fn-watch 2.2s .3s cubic-bezier(.3,.6,.4,1) forwards; }
+@keyframes fn-watch { to { stroke-dashoffset: 54; } }
+.watch span { font-size: 22px; font-weight: 900; line-height: 1; color: var(--ink); }
+.watch small { font-size: 10px; color: var(--ink-2); font-weight: 600; }
+
+/* Score: the five paintings, right or wrong */
+.ill-score { list-style: none; margin: 8px 0 0; padding: 0; display: flex; justify-content: center; gap: 8px; }
+.ill-score li { position: relative; width: 56px; height: 56px; }
+.ill-score img { width: 100%; height: 100%; object-fit: cover; border-radius: 12px; }
+.ill-score li.no img { filter: grayscale(1) opacity(.55); }
+.ill-score i { position: absolute; right: -5px; bottom: -5px; width: 22px; height: 22px; border-radius: 50%; border: 2px solid #fff; display: grid; place-items: center; font: 800 12px/1 var(--font); font-style: normal; color: #fff; transform: scale(0); }
+.ill-score li.ok i { background: var(--green); }
+.ill-score li.ok i::after { content: "✓"; }
+.ill-score li.no i { background: #c9403a; }
+.ill-score li.no i::after { content: "✕"; }
+.step:not([hidden]) .ill-score i { animation: fn-pop .35s cubic-bezier(.3,1.6,.5,1) forwards; animation-delay: calc(.35s + var(--i) * .15s); }
+@keyframes fn-pop { to { transform: scale(1); } }
+
+/* Days: a year of days, the phone's share in blue */
+.ill-year { margin-top: 4px; }
+.ill-year .dots { display: grid; grid-template-columns: repeat(28, 1fr); gap: 3px; max-width: 320px; margin: 0 auto; }
+.ill-year .dots i { aspect-ratio: 1; border-radius: 50%; background: var(--wall); }
+.ill-year .dots i.p { background: var(--wall); }
+.step:not([hidden]) .ill-year .dots i.p { animation: fn-fill .2s ease-out forwards; animation-delay: calc(.3s + var(--i) * 12ms); }
+@keyframes fn-fill { to { background: var(--blue); } }
+.ill-year .dots i.a { background: #e8b44a; }
+.ill-year p { margin: 10px 0 0; display: flex; justify-content: center; align-items: center; gap: 6px; flex-wrap: wrap; font-size: 12px; color: var(--ink-2); }
+.ill-year p i { width: 9px; height: 9px; border-radius: 50%; display: inline-block; }
+.ill-year .k-phone { background: var(--blue); }
+.ill-year .k-art { background: #e8b44a; margin-left: 8px; }
+
+/* Looking can be learned: a painting being read */
+.ill-look { position: relative; align-self: center; width: min(100%, 270px); margin-top: 4px; }
+.ill-look img { display: block; width: 100%; height: auto; border-radius: 14px; box-shadow: 0 12px 28px rgba(0,0,0,.16); }
+.ill-look .ring { position: absolute; width: 56px; height: 56px; margin: -28px 0 0 -28px; border-radius: 50%; border: 3px solid #fff; box-shadow: 0 0 0 999px rgba(0,0,0,0); opacity: 0; }
+.ill-look .r1 { left: 63%; top: 60%; } .ill-look .r2 { left: 30%; top: 22%; } .ill-look .r3 { left: 50%; top: 78%; }
+.step:not([hidden]) .ill-look .ring { animation: fn-ring 4.5s ease-in-out infinite; }
+.step:not([hidden]) .ill-look .r2 { animation-delay: 1.5s; } .step:not([hidden]) .ill-look .r3 { animation-delay: 3s; }
+@keyframes fn-ring { 0%, 100% { opacity: 0; transform: scale(1.4); } 10%, 28% { opacity: 1; transform: scale(1); } 36% { opacity: 0; transform: scale(.9); } }
+.ill-look .tag { position: absolute; padding: 4px 10px; border-radius: 999px; background: var(--blue); color: #fff; font-size: 12px; font-weight: 700; opacity: 0; white-space: nowrap; }
+.ill-look .t1 { left: 50%; top: 76%; } .ill-look .t2 { left: 6%; top: 6%; }
+.step:not([hidden]) .ill-look .t1 { animation: fn-tag 4.5s 1.5s ease-in-out infinite; }
+.step:not([hidden]) .ill-look .t2 { animation: fn-tag 4.5s 1.5s ease-in-out infinite; animation-name: fn-tag2; }
+@keyframes fn-tag { 0%, 100% { opacity: 0; } 2%, 28% { opacity: 1; } 36% { opacity: 0; } }
+@keyframes fn-tag2 { 0%, 100% { opacity: 0; } 2%, 28% { opacity: 1; } 36% { opacity: 0; } }
+.cards li:has(em) { flex-direction: row; align-items: flex-start; gap: 14px; }
+.cards li > div { display: flex; flex-direction: column; gap: 4px; }
+.cards em { flex: none; width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; background: #dbe8fd; color: var(--blue); }
+.step:not([hidden]) .cards li { animation: fn-up .45s ease-out both; }
+.step:not([hidden]) .cards li:nth-child(2) { animation-delay: .5s; } .step:not([hidden]) .cards li:nth-child(3) { animation-delay: .65s; } .step:not([hidden]) .cards li:nth-child(1) { animation-delay: .35s; }
+
+/* Sign-in buttons: same size, side by side with Google's */
+.fn-social { align-items: center; }
+.fn-social > * { width: 100%; max-width: 400px; }
+.fn-apple { min-height: 40px; height: 40px; font-size: 15px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .step:not([hidden]) > *, .step:not([hidden]) .cards li, .ill-look .ring, .ill-look .tag { animation: none !important; }
+  .ill-look .r1, .ill-look .t1 { opacity: 1; }
+  .watch .run { stroke-dashoffset: 54; } .ill-score i { transform: none; }
+  .ill-year .dots i.p { background: var(--blue); }
+}
