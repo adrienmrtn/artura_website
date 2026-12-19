@@ -1,0 +1,43 @@
+{
+  "about": {
+    "title": "Sobre o Artura: quem somos e como fazemos as aulas",
+    "description": "Quem faz o Artura, como as aulas são escritas e conferidas, de onde vêm as imagens das obras, como comparamos apps e como avisar sobre um erro.",
+    "kicker": "Sobre",
+    "h1": "Sobre o Artura",
+    "summary": "O Artura é um app que ensina história da arte com uma obra-prima por dia, feito por {publisher}. Esta página explica quem somos, como as aulas são escritas, de onde vêm as imagens, como comparamos outros apps e como você pode nos avisar sobre um erro.",
+    "tocLabel": "Nesta página",
+    "toc": {
+      "who": "Quem somos",
+      "lessons": "Como as aulas são escritas",
+      "images": "Imagens e licenças",
+      "catalog": "O acervo",
+      "comparisons": "Comparativos",
+      "corrections": "Correções",
+      "data": "Seus dados"
+    },
+    "whoTitle": "Quem faz o Artura?",
+    "who1": "O Artura é publicado por {publisher}. O app está disponível para iPhone ({ios}) e Android ({android}). A interface está traduzida para {uiLanguages} idiomas. Para falar com a equipe, escreva para <a href=\"mailto:{email}\">{email}</a>.",
+    "who2": "Criamos o Artura para quem gosta de arte, mas nunca a estudou: aquela pessoa que para diante de um quadro, sente que há uma história ali e não tem ninguém para contá-la. Nosso objetivo é simples: uma obra por dia, explicada com clareza suficiente para você reconhecê-la e lembrar, um ano depois, por que ela importa.",
+    "lessonsTitle": "Como as aulas são escritas?",
+    "lessonsIntro": "Todas as aulas seguem as mesmas regras editoriais:",
+    "rules": [
+      "<strong>Escritas para iniciantes.</strong> Inglês simples e claro, frases curtas, sem jargão. Quando um termo técnico importa, a aula mostra o conceito na própria obra.",
+      "<strong>Primeiro, olhar.</strong> Cada zoom está ligado ao texto ao redor: o parágrafo anterior levanta uma pergunta, o zoom responde e o parágrafo seguinte continua a partir do que você acabou de ver. A posição dos detalhes é definida olhando a própria imagem.",
+      "<strong>Mais do que uma descrição.</strong> Uma aula combina como a obra foi feita, a vida do artista naquele momento, técnica e materiais, como o público reagiu e o que aconteceu com a obra depois.",
+      "<strong>Só o que temos confiança de que é verdade.</strong> Nada de citações, datas ou anedotas inventadas. Uma afirmação da qual não temos certeza é cortada ou marcada para uma segunda checagem.",
+      "<strong>Quizzes justos.</strong> Toda pergunta de quiz pode ser respondida com o que está na própria aula."
+    ],
+    "lessonsSource": "O título, o artista, a data e o acervo de cada obra vêm do registro dela no catálogo, que tem link para o Wikidata.",
+    "imagesTitle": "De onde vêm as imagens das obras?",
+    "images": "Todas as imagens vêm do Wikimedia Commons. Das {artworks} obras, {pd} estão em domínio público, {cc0} foram liberadas em CC0 e {cc} são fotografias compartilhadas sob licenças Creative Commons que exigem crédito. A página de cada obra informa a licença e traz um link para o arquivo original, com o crédito do autor quando a licença pede.",
+    "catalogTitle": "Como o acervo foi escolhido?",
+    "catalog1": "O acervo reúne {artworks} obras de {artists} artistas, organizadas em {movements} movimentos, do mundo antigo até a década de 1920. Inclui pinturas, esculturas e gravuras da Europa, das Américas, da África e da Ásia. Obras ainda protegidas por direitos autorais ficam de fora, e é por isso que Picasso, Braque e Dalí não aparecem.",
+    "catalog2": "Quando uma página lista as obras “mais documentadas” de um movimento, elas são ordenadas pelo número de edições da Wikipédia, em diferentes idiomas, que têm um artigo sobre a obra, conforme registrado no Wikidata. É uma medida do quanto a obra é conhecida, não da sua qualidade.",
+    "comparisonsTitle": "Como comparamos outros apps?",
+    "comparisons": "Nosso <a href=\"{compareUrl}\">comparativo de apps de história da arte</a> inclui o Artura, que é o nosso próprio app. Dizemos isso no início de cada comparativo. Os outros apps são descritos a partir das páginas na App Store e no Google Play e dos sites de seus desenvolvedores, com a data da última checagem. Ninguém pagou para aparecer, não há links de afiliado e recomendamos outro app sempre que ele servir melhor a um objetivo. Não listamos preços, porque variam de país para país e mudam com frequência.",
+    "correctionsTitle": "Como lidamos com correções?",
+    "corrections": "Se você encontrar um erro numa aula, numa data, num crédito ou num comparativo, escreva para <a href=\"mailto:{email}?subject=Correction\">{email}</a>. Nós conferimos, corrigimos a página e atualizamos a data exibida no topo.",
+    "dataTitle": "O que acontece com os seus dados?",
+    "data": "O app Artura não exibe anúncios, e o seu progresso fica salvo no seu aparelho. Este site não usa cookies nem rastreadores de análise."
+  }
+}

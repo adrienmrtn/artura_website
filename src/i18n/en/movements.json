@@ -1,0 +1,157 @@
+{
+  "movements": {
+    "title": "Art Movements Explained: {movements} Periods of Art History | Artura",
+    "description": "A plain-English guide to {movements} art movements, from the ancient world and the Renaissance to Impressionism, Cubism and abstraction, with their key works explained.",
+    "kicker": "Art history in {movements} rooms",
+    "h1": "Art movements, from the ancient world to the avant-garde",
+    "summary": "An art movement is a style or approach shared by a group of artists at a given time and place. The Artura catalog is organized into {movements} of them, in rough chronological order, from Egyptian sculpture around 2600 BC to the abstract and Dada experiments of the 1920s. Each page below explains the movement in plain words and lists its key works.",
+    "allLabel": "All movements",
+    "list": {
+      "antiquity": {
+        "name": "Ancient World",
+        "period": "2600 BC-300 AD",
+        "intro": "The Ancient World section covers art made in Egypt, Mesopotamia, Greece and Rome, from about 2600 BC to AD 300."
+      },
+      "gothic": {
+        "name": "Gothic & Proto-Renaissance",
+        "period": "1280-1430",
+        "intro": "Gothic and Proto-Renaissance painting is the art of Italy and northern Europe between about 1280 and 1430, when painters began to give sacred figures weight, space and feeling."
+      },
+      "early_netherlandish": {
+        "name": "Early Netherlandish",
+        "period": "1420-1500",
+        "intro": "Early Netherlandish painting is the art of Flanders and the Low Countries between about 1420 and 1500, famous for its oil technique and its microscopic detail."
+      },
+      "renaissance": {
+        "name": "Italian Renaissance",
+        "period": "1420-1570",
+        "intro": "The Italian Renaissance is the period from about 1420 to 1570 when artists in Florence, Rome and Venice rebuilt painting and sculpture on the study of nature, anatomy, perspective and ancient Rome."
+      },
+      "northern_renaissance": {
+        "name": "Northern Renaissance",
+        "period": "1490-1570",
+        "intro": "The Northern Renaissance is the art of Germany, the Netherlands and their neighbors between about 1490 and 1570, when Italian ideas met the northern taste for exact detail."
+      },
+      "mannerism": {
+        "name": "Mannerism",
+        "period": "1520-1610",
+        "intro": "Mannerism is the style that followed the High Renaissance in Italy, from about 1520 to 1610, when artists stretched bodies, twisted poses and chose strange colors on purpose."
+      },
+      "baroque": {
+        "name": "Baroque",
+        "period": "1600-1700",
+        "intro": "Baroque art is the dramatic style of 17th-century Europe, built on strong light and shadow, movement and emotion meant to move the viewer."
+      },
+      "siecledor": {
+        "name": "Dutch Golden Age",
+        "period": "1600-1700",
+        "intro": "The Dutch Golden Age is the 17th century in the Dutch Republic, when a rich trading nation bought paintings of everyday life, portraits, landscapes and still lifes on an open market."
+      },
+      "rococo": {
+        "name": "Rococo & 18th Century",
+        "period": "1715-1790",
+        "intro": "Rococo and 18th-century painting covers the light, playful art of about 1715 to 1790, from the elegant parties of Watteau to the portraits and city views of the Enlightenment."
+      },
+      "neoclassicism": {
+        "name": "Neoclassicism",
+        "period": "1760-1860",
+        "intro": "Neoclassicism is the movement from about 1760 to 1860 that turned back to ancient Greece and Rome for clear lines, calm order and moral subjects."
+      },
+      "romanticism": {
+        "name": "Romanticism",
+        "period": "1780-1860",
+        "intro": "Romanticism is the movement from about 1780 to 1860 that put emotion, imagination and the power of nature above reason and rules."
+      },
+      "ukiyoe": {
+        "name": "Ukiyo-e",
+        "period": "1680-1860",
+        "intro": "Ukiyo-e, \"pictures of the floating world,\" is the Japanese art of woodblock prints and paintings made mainly in Edo (Tokyo) from the late 1600s to the mid-1800s."
+      },
+      "east_asian": {
+        "name": "Chinese & Japanese Painting",
+        "period": "750-1720",
+        "intro": "Chinese and Japanese painting in Artura spans about 750 to 1720, from Tang dynasty horses to monumental Song landscapes and golden Japanese screens."
+      },
+      "realism": {
+        "name": "Realism",
+        "period": "1845-1890",
+        "intro": "Realism is the movement from about 1845 to 1890 that chose to paint ordinary people and modern life as they really were, without idealizing them."
+      },
+      "american": {
+        "name": "American Painting",
+        "period": "1780-1930",
+        "intro": "American painting in Artura covers about 1780 to 1930, from the first painters of the new nation to the landscapes, portraits and city scenes of a fast-changing country."
+      },
+      "preraphaelite": {
+        "name": "Pre-Raphaelites & Victorian",
+        "period": "1848-1900",
+        "intro": "The Pre-Raphaelites were a group of young English painters founded in 1848 who rejected academic rules and looked back to art made before Raphael for bright color and sharp detail."
+      },
+      "academic": {
+        "name": "Academic Art",
+        "period": "1830-1900",
+        "intro": "Academic art is the polished style taught by official art schools and shown at the Paris Salon in the 19th century, prized for perfect drawing, smooth finish and noble subjects."
+      },
+      "impressionnisme": {
+        "name": "Impressionism",
+        "period": "1867-1910",
+        "intro": "Impressionism is the movement born in France in the 1860s and 1870s whose painters worked fast, often outdoors, to capture light, weather and modern life in visible brushstrokes."
+      },
+      "neo_impressionism": {
+        "name": "Neo-Impressionism",
+        "period": "1884-1910",
+        "intro": "Neo-Impressionism is the movement launched by Georges Seurat in the mid-1880s that replaced quick Impressionist brushstrokes with small dots of pure color placed according to theories of optics."
+      },
+      "postimp": {
+        "name": "Post-Impressionism",
+        "period": "1885-1910",
+        "intro": "Post-Impressionism is the name given to painters of the 1880s and 1890s who started from Impressionism and went in very personal directions, toward structure, emotion or symbol."
+      },
+      "symbolism": {
+        "name": "Symbolism",
+        "period": "1860-1915",
+        "intro": "Symbolism is the movement of about 1860 to 1915 that turned away from the visible world to paint dreams, myths, desire, anxiety and death."
+      },
+      "secession": {
+        "name": "Art Nouveau & Vienna Secession",
+        "period": "1890-1918",
+        "intro": "Art Nouveau and the Vienna Secession are the decorative movements of about 1890 to 1918 that broke with historical styles and used curving lines, ornament and nature in painting, posters and design."
+      },
+      "fauvism": {
+        "name": "Fauvism",
+        "period": "1904-1917",
+        "intro": "Fauvism is the short-lived French movement, at its height from 1905 to 1908, whose painters used pure, unnatural color straight from the tube to express feeling rather than describe reality."
+      },
+      "expressionism": {
+        "name": "Expressionism",
+        "period": "1903-1925",
+        "intro": "Expressionism is the movement, strongest in Germany and Austria between about 1903 and 1925, that distorted form and color to show inner emotion and the anxiety of modern life."
+      },
+      "cubism": {
+        "name": "Cubism",
+        "period": "1909-1925",
+        "intro": "Cubism is the movement begun in Paris around 1907 to 1909 that broke objects into planes and showed them from several angles at once."
+      },
+      "futurism": {
+        "name": "Futurism",
+        "period": "1909-1920",
+        "intro": "Futurism is the Italian avant-garde movement launched in 1909 that celebrated speed, machines, cities and violence and tried to paint movement itself."
+      },
+      "abstraction": {
+        "name": "Abstraction & Avant-Garde",
+        "period": "1907-1930",
+        "intro": "Abstraction and the early avant-garde cover the years around 1907 to 1930 when artists first made paintings that represent nothing recognizable at all."
+      },
+      "dada_surrealism": {
+        "name": "Dada & Early Surrealism",
+        "period": "1912-1930",
+        "intro": "Dada and early Surrealism are the movements of about 1912 to 1930 that mocked reason and art itself after the First World War and then turned to dreams and the unconscious."
+      },
+      "world": {
+        "name": "Africa, Asia & the Americas",
+        "period": "1200 BC-1600",
+        "intro": "Africa, Asia and the Americas gathers masterpieces made outside the European tradition, from an Olmec colossal head and the Terracotta Army to a Chola bronze, an ivory mask from Benin and a moai from Rapa Nui."
+      }
+    }
+  }
+}

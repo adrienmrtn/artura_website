@@ -1,9 +1,11 @@
 ---
 import { APP } from '../config';
-interface Props { onWhite?: boolean }
-const { onWhite = false } = Astro.props;
+import { getDict } from '../i18n';
+interface Props { onWhite?: boolean; lang?: string }
+const { onWhite = false, lang = 'en' } = Astro.props;
+const t = getDict(lang).nav;
 ---
 <div class="row">
-  <a class="bp" href="/start/">Start now</a>
-  <a class={`bq${onWhite ? ' on-white' : ''}`} href={APP.link}>Download now</a>
+  <a class="bp" href="/start/">{t.start}</a>
+  <a class={`bq${onWhite ? ' on-white' : ''}`} href={APP.link}>{t.download}</a>
 </div>

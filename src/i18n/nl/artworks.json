@@ -1,0 +1,18 @@
+{
+  "artworks": {
+    "title": "{artworks} beroemde kunstwerken uitgelegd | Artura",
+    "description": "Alle kunstwerken in de Artura-app, van het oude Egypte tot de eerste abstracte schilderijen: {artworks} beroemde werken uit {movements} stromingen, met verhaal, details en quiz.",
+    "kicker": "De catalogus van Artura",
+    "h1": "{artworks} kunstwerken, stuk voor stuk uitgelegd",
+    "summary": "Dit zijn alle werken in de Artura-app: {artworks} schilderijen, beelden en prenten van {artists} kunstenaars, verdeeld over {movements} stromingen, van het oude Egypte tot de avant-garde van het begin van de 20e eeuw. Op elke pagina lees je het verhaal van het werk, zie je de belangrijkste details van dichtbij en maak je een korte quiz.",
+    "inShort": "Kort samengevat",
+    "labelArtworks": "Kunstwerken",
+    "labelMovements": "Stromingen",
+    "labelArtists": "Kunstenaars",
+    "labelImages": "Afbeeldingen",
+    "imagesValue": "Publiek domein of open licenties",
+    "start": "Waar begin je?",
+    "all": "Alle kunstwerken per stroming",
+    "aboutMovement": "Over {name}"
+  }
+}

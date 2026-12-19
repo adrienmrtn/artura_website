@@ -1,0 +1,18 @@
+{
+  "artworks": {
+    "title": "{artworks} Famous Artworks Explained, by Movement | Artura",
+    "description": "Every artwork in the Artura app, from ancient Egypt to the first abstract paintings: {artworks} famous works in {movements} movements, each with its story, details and a quiz.",
+    "kicker": "The Artura catalog",
+    "h1": "{artworks} artworks, explained one at a time",
+    "summary": "This is every work in the Artura app: {artworks} paintings, sculptures and prints by {artists} artists, grouped into {movements} movements from ancient Egypt to the early 20th-century avant-garde. Each page tells the work’s story, shows its key details up close and ends with a short quiz.",
+    "inShort": "In short",
+    "labelArtworks": "Artworks",
+    "labelMovements": "Movements",
+    "labelArtists": "Artists",
+    "labelImages": "Images",
+    "imagesValue": "Public domain or open licenses",
+    "start": "Where to start",
+    "all": "All artworks by movement",
+    "aboutMovement": "About {name}"
+  }
+}

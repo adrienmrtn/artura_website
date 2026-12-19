@@ -1,0 +1,79 @@
+{
+  "site": {
+    "description": "Artura es una app para iPhone y Android que enseña historia del arte con una obra maestra al día: lecciones guiadas cortas, detalles ampliados, tests, tarjetas de repaso y juegos.",
+    "ogImageAlt": "La noche estrellada de Vincent van Gogh, con la app de Artura",
+    "features": [
+      "Una obra al día con una lección guiada breve",
+      "Detalles ampliados dentro de cada cuadro",
+      "Test al final de cada lección",
+      "Tarjetas de repaso diarias",
+      "Juegos: Zoom misterioso, Línea del tiempo, Verdadero o falso, Paleta",
+      "Widget de la obra del día para la pantalla de inicio y la pantalla de bloqueo",
+      "Sin anuncios"
+    ]
+  },
+  "platform": {
+    "ios": "iOS 17 o posterior",
+    "android": "Android 8 o posterior"
+  },
+  "nav": {
+    "skip": "Saltar al contenido",
+    "main": "Principal",
+    "brand": "Artura, inicio",
+    "howItWorks": "Cómo funciona",
+    "artworks": "Obras",
+    "movements": "Movimientos",
+    "compare": "Comparar apps",
+    "about": "Acerca de",
+    "start": "Empezar ahora",
+    "download": "Descargar ahora"
+  },
+  "crumbs": {
+    "label": "Ruta de navegación",
+    "home": "Inicio"
+  },
+  "footer": {
+    "tagline": "Una obra maestra al día, su historia en cinco minutos y una forma de recordarla.",
+    "app": "La app",
+    "getApp": "Consigue la app",
+    "faq": "Preguntas frecuentes",
+    "aboutArtura": "Acerca de Artura",
+    "contact": "Contacto",
+    "comparisons": "Comparativas",
+    "bestApps": "Mejores apps de historia del arte",
+    "versus": "Artura vs DailyArt",
+    "whichApp": "Qué app elegir",
+    "artworks": "Obras",
+    "starryNight": "La noche estrellada",
+    "monaLisa": "La Gioconda",
+    "theKiss": "El beso",
+    "allArtworks": "Todas las obras",
+    "allMovements": "Todos los movimientos",
+    "cartelTeam": "El equipo de Artura",
+    "cartelTitle": "<i>La web de Artura</i>, 2026",
+    "cartelMedium": "HTML, CSS y obras maestras de dominio público en pantalla",
+    "cartelSize": "Dimensiones variables",
+    "cartelGift": "Donación de los autores a tu curiosidad",
+    "legalImages": "Imágenes de las obras: dominio público o Creative Commons, con el crédito en cada página",
+    "legalTrademarks": "Los nombres de otras apps son marcas de sus propietarios y no tienen relación con Artura.",
+    "languages": "Idiomas"
+  },
+  "cta": {
+    "title": "Tu primera obra maestra te está esperando.",
+    "text": "Una lección completa al día es gratis y sin anuncios.",
+    "qrAlt": "Código QR que abre Artura en la tienda de aplicaciones de tu móvil",
+    "qrText": "<b>¿Estás en el ordenador?</b> Escanea este código con la cámara del móvil para conseguir la app.",
+    "mascotAlt": "Mona, la mascota de Artura, inspirada en La Gioconda"
+  },
+  "faqTitle": "Preguntas frecuentes",
+  "updated": "Actualizado el {date}",
+  "works": "{n} obras",
+  "year": {
+    "bc": "{n} a. C.",
+    "ad": "{n} d. C."
+  },
+  "englishOnly": {
+    "artworks": "Por ahora, la página de cada obra solo está en inglés.",
+    "movements": "Por ahora, la página de cada movimiento solo está en inglés."
+  }
+}

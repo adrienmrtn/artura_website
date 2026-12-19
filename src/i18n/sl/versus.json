@@ -1,0 +1,117 @@
+{
+  "versus": {
+    "title": "Artura ali DailyArt: katero umetniško aplikacijo izbrati?",
+    "description": "Artura ali DailyArt? Obe pokažeta eno delo na dan. DailyArt zgodbo pove v minuti, Artura jo spremeni v lekcijo in ti pomaga, da si jo zapomniš. Primerjava.",
+    "headline": "Artura ali DailyArt: katero umetniško aplikacijo izbrati?",
+    "crumb": "Artura ali DailyArt",
+    "kicker": "Iz oči v oči",
+    "h1": "Artura ali DailyArt: katera je boljša za učenje o umetnosti?",
+    "summary": "Obe ti pokažeta eno umetniško delo na dan. DailyArt ti njegovo zgodbo pove v približno minuti in ima precej večji katalog. Artura ga spremeni v petminutno lekcijo, ki se približa detajlom, nato pa ti s kvizom, karticami za ponavljanje in igrami pomaga, da si ga zapomniš. DailyArt izberi za brskanje, Arturo za učenje.",
+    "byline": "Piše <a class=\"u\" href=\"{aboutUrl}\">ekipa Artura</a>, ki izdeluje aplikacijo Artura",
+    "readTime": "6 min branja",
+    "verdictTitle": "Presoja v 30 sekundah",
+    "chooseDaily": "Izberi DailyArt, če …",
+    "chooseArtura": "Izberi Arturo, če …",
+    "forDaily": [
+      "želiš vsak dan lepo umetniško delo in kratko besedilo, v minuti",
+      "ti je pomemben ogromen katalog: več kot 4000 del",
+      "te oglasi ne motijo ali pa nameravaš preiti na Premium"
+    ],
+    "forArtura": [
+      "se želiš naučiti gledati sliko, detajl za detajlom",
+      "si želiš zapomniti prebrano, s kvizom, karticami za ponavljanje in igrami",
+      "želiš aplikacijo brez oglasov, napisano za začetnike"
+    ],
+    "duelTitle": "Kako se Artura in DailyArt primerjata, točko za točko?",
+    "duelText": "Osem meril, od časa na dan do brezplačne različice. Zadnji stolpec pove, kdo je boljši, tudi kadar to nismo mi.",
+    "duelCaption": "Primerjava Artura in DailyArt po osmih merilih",
+    "colCriterion": "Merilo",
+    "colAdvantage": "Prednost",
+    "rows": [
+      {
+        "k": "Zamisel",
+        "us": "Eno umetniško delo na dan, spremenjeno v vodeno lekcijo",
+        "them": "Eno umetniško delo na dan, s kratkim besedilom",
+        "win": "Odvisno od tebe"
+      },
+      {
+        "k": "Čas na dan",
+        "us": "Približno 5 minut, vključno z lekcijo in igro",
+        "them": "Ena do dve minuti branja",
+        "win": "DailyArt"
+      },
+      {
+        "k": "Katalog",
+        "us": "{artworks} poglobljeno razloženih del, {movements} umetnostnih smeri",
+        "them": "Več kot 4000 del in 1200 življenjepisov umetnikov",
+        "win": "DailyArt"
+      },
+      {
+        "k": "Učenje gledanja",
+        "us": "Kamera se približa detajlom, ki štejejo",
+        "them": "Cela slika, ki jo raziskuješ sam",
+        "win": "Artura"
+      },
+      {
+        "k": "Pomnjenje",
+        "us": "Kviz na koncu lekcije, dnevne kartice za ponavljanje in 4 igre",
+        "them": "Brez izpostavljenih pripomočkov za pomnjenje",
+        "win": "Artura"
+      },
+      {
+        "k": "Oglasi",
+        "us": "Brez",
+        "them": "V brezplačni različici",
+        "win": "Artura"
+      },
+      {
+        "k": "Brezplačna različica",
+        "us": "Ena celotna lekcija na dan",
+        "them": "Umetniško delo dneva, z oglasi",
+        "win": "Odvisno od tebe"
+      },
+      {
+        "k": "Platforme",
+        "us": "iPhone (s pripomočkom), Android",
+        "them": "iPhone, Android",
+        "win": "Neodločeno"
+      }
+    ],
+    "source": "Viri: vpisa obeh aplikacij v App Store in spletni strani izdajateljev, preverjeno {date}.",
+    "storyTitle": "Isti ritual, dva pristopa",
+    "story1": "Obe aplikaciji izhajata iz iste dobre zamisli: eno umetniško delo na dan, da umetnost dobi majhen prostor v tvoji vsakdanjosti. Razlika je v tem, kaj sledi.",
+    "story2": "DailyArt ti pokaže delo in njegovo zgodbo pove v nekaj odstavkih. Je hiter in prijeten, katalog pa je ogromen: več kot 4000 mojstrovin in 1200 življenjepisov umetnikov.",
+    "story3": "Artura delo dneva spremeni v lekcijo. Po njej se premikaš po kratkih odstavkih, kamera se pomakne k detajlu, ki ga opisuje besedilo (zvezdi, odsevu, skritemu simbolu), na koncu pa kviz preveri, kaj si razumel.",
+    "memoryTitle": "Zakaj ti Artura pomaga bolje pomniti?",
+    "memory": "Branje dobre zgodbe ne zadošča, da si jo čez teden dni še zapomniš. Ponavljanje v aplikaciji Artura ti vsak dan postopoma vrača kartice iz že prebranih lekcij, da ti imena, letnice in ideje ostanejo v glavi. Štiri igre, Skrivnostni detajl, Časovnica, Res ali ne in Paleta, urijo tvoje oko na delih iz kataloga.",
+    "bothTitle": "Zakaj ne bi uporabljal obeh?",
+    "both": "Odlično se dopolnjujeta: DailyArt za široko brskanje, Artura za poglabljanje in pomnjenje. Če obdržiš samo eno in je tvoj cilj učenje, izberi tisto, ki te vrača k prebranemu. Za celotno sliko si poglej našo <a href=\"{compareUrl}\">primerjavo 8 najboljših aplikacij za zgodovino umetnosti</a>.",
+    "asideLabel": "Primer detajla iz lekcije v aplikaciji Artura",
+    "imageAlt": "Zvezdna noč Vincenta van Gogha",
+    "cartelTitle": "<i>Zvezdna noč</i>, 1889",
+    "cartelMedium": "Olje na platnu, 73,7 × 92,1 cm · Museum of Modern Art, New York",
+    "detail": "Cerkev: njena okna ostajajo temna. Obrisi so narisani s trdimi, temnimi potezami, navado, ki jo je Van Gogh prevzel od japonskih grafik, ki jih je zbiral.",
+    "fact": "Koničast zvonik je bolj podoben cerkvam na Nizozemskem, kjer je Vincent odraščal, kot bolj čokatemu zvoniku v Saint-Rémyju. Severnjaški zvonik, ki ga je prevzela domotožnost, se je prikradel v provansalsko noč.",
+    "readFull": "Preberi celotno lekcijo o Zvezdni noči",
+    "faqTitle": "Vprašanja o aplikacijah Artura in DailyArt",
+    "faq": [
+      {
+        "q": "Ali je Artura alternativa DailyArt?",
+        "a": "Da. Obe ti ponudita eno umetniško delo na dan. Artura doda vodeno lekcijo, ki se približa detajlom, kviz na koncu lekcije, dnevne kartice za ponavljanje in štiri igre, ki ti pomagajo, da si zapomniš."
+      },
+      {
+        "q": "Ali sta Artura in DailyArt brezplačni?",
+        "a": "Obe imata brezplačno različico. Pri Arturi dobiš vsak dan eno celotno lekcijo, brez oglasov. Pri DailyArt dobiš umetniško delo dneva, z oglasi. Za več obe ponujata plačljivo naročnino; cene se razlikujejo po državah in so prikazane v trgovinah."
+      },
+      {
+        "q": "Katera ima več umetniških del?",
+        "a": "DailyArt, z več kot 4000 deli. Artura jih razloži manj, {artworks}, a vsako poglobljeno, z lastno lekcijo in kvizom."
+      },
+      {
+        "q": "Ali lahko uporabljam obe?",
+        "a": "Da, odlično se dopolnjujeta: DailyArt za široko brskanje, Artura za poglabljanje in pomnjenje."
+      }
+    ],
+    "ctaTitle": "Preizkusi jo na <i>Zvezdni noči</i>."
+  }
+}

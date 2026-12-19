@@ -4,6 +4,7 @@ import { artworks, movements, inMovement, getArtwork, formatYear, artistsOf, byL
 import { MOVEMENT_INTROS } from '../data/movements';
 import { HOME_FAQ } from '../data/faq';
 import { APPS, PROFILES, CHECKED } from '../data/competitors';
+import { TRANSLATED, lp } from '../i18n';
 
 const strip = (s: string) => s.replace(/<[^>]+>/g, '').replace(/&amp;/g, '&');
 
@@ -56,6 +57,12 @@ export function llmsTxt(site: URL) {
     '## Key facts',
     '',
     ...keyFacts(),
+    '',
+    '## Other languages',
+    '',
+    `The home page, the two lists (artworks, movements), the two comparisons and the About page exist in ${TRANSLATED.length} other languages, at the same paths under a language prefix. The pages of each artwork and each movement are in English only.`,
+    '',
+    ...TRANSLATED.map((l) => `- [${l.name}](${u(lp(l.code, '/'))})`),
     '',
     '## Contact',
     '',

@@ -1,0 +1,162 @@
+{
+  "home": {
+    "title": "Artura: tanulj művészettörténetet napi egy remekművel",
+    "description": "Az Artura ingyenes iPhone- és Android-app: napi egy remekműből ötperces leckét csinál nagyított részletekkel, kvízzel, ismétlőkártyákkal és játékokkal.",
+    "h1": "Tanulj művészettörténetet, naponta egy remekművel.",
+    "lead": "Az Artura ingyenes iPhone- és Android-app, amely naponta egy remekműből ötperces leckét készít. Elolvasod a történetét, a kamera ráközelít a részletekre, aztán kvíz, ismétlőkártyák és játékok segítenek megjegyezni.",
+    "facts": [
+      "Reklámmentes",
+      "Napi 5 perc",
+      "{artworks} műalkotás, {movements} irányzat"
+    ],
+    "heroAlt": "Vincent van Gogh: A csillagos éj. Örvénylő éjszakai égbolt egy falu fölött, az előtérben sötét ciprusfával",
+    "heroCaption": "<strong>Vincent van Gogh</strong>: <i>A csillagos éj</i>, 1889 júniusa. Olaj, vászon, 73,7 × 92,1 cm. Modern Művészeti Múzeum (MoMA), New York.",
+    "readLesson": "Olvasd el a leckét",
+    "spots": [
+      {
+        "label": "A Hold",
+        "title": "Hold vagy Nap?",
+        "text": "Egy narancssárga holdsarló ül egy sárga fénykorongban, amelyet halványzöld gyűrű vesz körül."
+      },
+      {
+        "label": "A hajnalcsillag",
+        "title": "A hajnalcsillag",
+        "text": "Közvetlenül a ciprus jobb oldalán, alacsonyan az égen."
+      },
+      {
+        "label": "A templom",
+        "title": "A templom",
+        "text": "Az ablakai sötétek maradnak."
+      }
+    ],
+    "wall": {
+      "title": "Leonardótól Klimtig.",
+      "text": "{artworks} remekmű az ókori Egyiptomtól az első absztrakt festményekig, Firenzétől Edóig. Az Artura minden nap kiválaszt egyet, és elmeséli, mit rejt.",
+      "link": "Böngészd át mind a {artworks} műalkotást"
+    },
+    "lesson": {
+      "phoneLabel": "Egy Artura-lecke A csillagos éjről, ahogy a telefonon megjelenik",
+      "artworkTitle": "A csillagos éj",
+      "artworkMeta": "Vincent van Gogh · 1889 · Modern Művészeti Múzeum (MoMA), New York",
+      "intro": "Júniusban festette, egy hónappal azután, hogy önként beköltözött a Saint-Rémy melletti Saint-Paul-de-Mausole elmegyógyintézetbe, Dél-Franciaországban.",
+      "didYouKnow": "Tudtad?",
+      "fact": "Van Goghnak nem engedték, hogy a hálószobájában fessen.",
+      "continue": "Tovább",
+      "keyLabel": "A lényeg",
+      "key": "Ez nem egy ablakból látott kilátás.",
+      "title": "Öt perc, három lépés.",
+      "text": "Egy Artura-lecke olyan, mintha egy festményt néznél egy barátoddal, aki jól ismeri.",
+      "steps": [
+        {
+          "name": "Olvasd",
+          "text": "A mű története, egy-egy rövid szövegblokkonként. Egyszerű szavakkal, szakzsargon nélkül: ha egy technika fontos, a festményen mutatjuk meg."
+        },
+        {
+          "name": "Nézd",
+          "text": "A kamera arra a részletre ugrik, amelyről a szöveg szól: egy csillagra, egy tükröződésre, egy sarokba rejtett jelképre."
+        },
+        {
+          "name": "Jegyezd meg",
+          "text": "A végén kvíz, aztán ismétlőkártyák, amelyek a következő napokban újra elétted idézik a művet, és játékok, amelyek edzik a szemed."
+        }
+      ]
+    },
+    "keep": {
+      "title": "Hogy valóban megmaradjon.",
+      "text": "Egy jó történet egy hét alatt elhalványul. Az Artura újra meg újra visszavisz hozzá, napi pár játékos percben.",
+      "quizTitle": "Kvíz minden lecke után",
+      "quizText": "Négy-hat kérdés arról, amit épp olvastál és láttál, mindegyikhez magyarázattal.",
+      "quizLabel": "Kvízkérdés A csillagos éj leckéjéből, a helyes válasz kiemelve",
+      "quizQuestion": "Mikor festette meg valójában az éjszakai égboltot?",
+      "quizOptions": [
+        "Éjjel, a szabadban, lámpafénynél",
+        "Éjjel, a hálószobája ablakából",
+        "Nappal, egy földszinti műteremben"
+      ],
+      "quizExplanation": "A hálószobájában nem festhetett, ezért nappal dolgozott, emlékezetből és vázlatok alapján.",
+      "reviewTitle": "Ismétlés, naponta egy kicsit",
+      "reviewText": "Az ismétlés visszahozza az elolvasott leckék kártyáit, így a nevek, évszámok és gondolatok megmaradnak. Szeretnél többet? Gyakorolj szabadon bármelyik irányzatból vagy művésztől.",
+      "reviewCount": "{n} kártya a mai ismétlésben",
+      "reviewCard": "Ki festette <i>A csókot</i>?",
+      "reviewFlip": "Koppints a kártya megfordításához",
+      "gamesTitle": "Négy kétperces játék",
+      "gamesText": "Gyors körök az egész katalógusból, hogy a leckék között is edzhesd a szemed.",
+      "gameAlt": "{name} játék képernyője",
+      "games": [
+        {
+          "name": "Titokzatos nagyítás",
+          "text": "Találd ki a művet egy apró részletből."
+        },
+        {
+          "name": "Idővonal",
+          "text": "Rakd a festményeket helyes sorrendbe."
+        },
+        {
+          "name": "Igaz vagy hamis",
+          "text": "Teszteld a történeteket, amelyeket már ismertél."
+        },
+        {
+          "name": "Paletta",
+          "text": "Fedezd fel a remekmű mögötti színeket."
+        }
+      ],
+      "widgetTitle": "A nap műalkotása a Főképernyőn",
+      "widgetText": "Widget a Főképernyőre és a Zárolási képernyőre, hogy az app megnyitása nélkül is találkozz vele.",
+      "widgetLabel": "A nap műalkotása",
+      "widgetArtwork": "Napraforgók",
+      "widgetTeaser": "Egy vendégszoba díszítésére festette. A vendég kilenc hétig maradt, és a falakat sosem felejtette el."
+    },
+    "index": {
+      "title": "{movements} irányzat az ókortól az avantgárdig.",
+      "text": "Minden irányzatnak saját oldala van: az időszaka, a művészei, a kulcsművei és az appban olvasható leckék.",
+      "featured": "Kiemelt műalkotások"
+    },
+    "choose": {
+      "title": "Melyik művészeti appot válaszd?",
+      "text": "Nyolc művészettörténeti appot hasonlítottunk össze. Az egyik a miénk: ezt nyíltan megmondjuk, és a többit is ajánljuk, ha valamiben jobbak.",
+      "linkBest": "A 8 legjobb app művészettörténet tanulásához",
+      "linkGoal": "Melyik app melyik célhoz való?",
+      "caption": "Négy művészeti app összehasonlítása: napi műalkotás, vezetett leckék, ismétlés",
+      "source": "Ellenőrizve az appok áruházi oldalain és weboldalain, {date}."
+    },
+    "faq": [
+      {
+        "q": "Mi az Artura?",
+        "a": "Az Artura iPhone-ra és Androidra készült app, amellyel napi nagyjából öt perc alatt tanulhatsz művészettörténetet. Naponta egy remekművet kapsz, amelynek történetét rövid, vezetett leckévé alakítja, utána kvíz, ismétlőkártyák és játékok segítenek megjegyezni."
+      },
+      {
+        "q": "Ingyenes az Artura?",
+        "a": "Igen. Az Artura ingyen letölthető, és naponta egy teljes leckét kapsz benne, reklámok nélkül. A választható Artura Pro előfizetéssel minden lecke, a leckék végi kvíz és az összes játék napi korlát nélkül elérhető. Az új előfizetők ingyenes próbaidőszakkal kezdhetnek."
+      },
+      {
+        "q": "Kell valamit tudnom a művészetről?",
+        "a": "Nem. A leckéket kíváncsi kezdőknek írtuk, egyszerű szavakkal. Ha egy szakkifejezés fontos, például az impasto vagy a chiaroscuro, a lecke magán a festményen mutatja meg."
+      },
+      {
+        "q": "Mennyi időt vesz igénybe naponta?",
+        "a": "Nagyjából öt percet. Egy leckét pár perc alatt elolvasol, egy-egy rövid blokkonként, egy játék pedig egy-két percig tart."
+      },
+      {
+        "q": "Milyen telefonokon működik az Artura?",
+        "a": "{ios} rendszerű iPhone-on, ahol „A nap műalkotása” widget is elérhető a Főképernyőre és a Zárolási képernyőre, valamint {android} rendszerű Android-telefonokon."
+      },
+      {
+        "q": "Hány műalkotás van az Arturában?",
+        "a": "{artworks} műalkotás {movements} irányzatból, az ókori Egyiptomtól a 20. század eleji absztrakt és dadaista avantgárdig. Mindegyikhez saját lecke tartozik, és minden kép közkincs vagy nyílt licenc alatt áll."
+      },
+      {
+        "q": "Milyen nyelveken érhető el az Artura?",
+        "a": "Maga az app {uiLanguages} nyelven érhető el. A leckéket angolul írtuk, és {translatedLessons} lecke további {otherLanguages} nyelvre is le van fordítva."
+      },
+      {
+        "q": "Miben más az Artura, mint a DailyArt?",
+        "a": "Mindkettő naponta egy műalkotást mutat. A DailyArt rövid szöveget ad hozzá, és hatalmas katalógusa van. Az Artura vezetett leckét csinál belőle, amely a részletekre közelít, majd kvízzel, napi ismétlőkártyákkal és négy játékkal segít megjegyezni. <a class=\"u\" href=\"{versusUrl}\">Olvasd el a teljes összehasonlítást</a>."
+      },
+      {
+        "q": "Hol tárolódik az előrehaladásom?",
+        "a": "Az előrehaladásod az eszközödön tárolódik. Az Arturában ráadásul nincsenek reklámok."
+      }
+    ],
+    "faqMore": "Van másik kérdésed?"
+  }
+}

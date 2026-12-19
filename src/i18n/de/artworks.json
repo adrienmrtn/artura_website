@@ -1,0 +1,18 @@
+{
+  "artworks": {
+    "title": "{artworks} berühmte Kunstwerke erklärt, nach Epoche | Artura",
+    "description": "Alle Kunstwerke der Artura-App, vom alten Ägypten bis zu den ersten abstrakten Bildern: {artworks} berühmte Werke in {movements} Epochen, jedes mit Geschichte, Details und Quiz.",
+    "kicker": "Der Artura-Katalog",
+    "h1": "{artworks} Kunstwerke, eines nach dem anderen erklärt",
+    "summary": "Hier findest du alle Werke der Artura-App: {artworks} Gemälde, Skulpturen und Druckgrafiken von {artists} Künstlern, geordnet in {movements} Epochen, vom alten Ägypten bis zur Avantgarde des frühen 20. Jahrhunderts. Jede Seite erzählt die Geschichte des Werks, zeigt seine wichtigsten Details aus der Nähe und endet mit einem kurzen Quiz.",
+    "inShort": "Kurz gesagt",
+    "labelArtworks": "Kunstwerke",
+    "labelMovements": "Epochen",
+    "labelArtists": "Künstler",
+    "labelImages": "Bilder",
+    "imagesValue": "Gemeinfrei oder unter offenen Lizenzen",
+    "start": "Hier kannst du anfangen",
+    "all": "Alle Kunstwerke nach Epoche",
+    "aboutMovement": "Mehr zu {name}"
+  }
+}

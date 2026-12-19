@@ -1,0 +1,18 @@
+{
+  "artworks": {
+    "title": "{artworks} kända konstverk förklarade | Artura",
+    "description": "Alla konstverk i Artura, från det forntida Egypten till de första abstrakta målningarna: {artworks} kända verk i {movements} konstriktningar, med berättelse, detaljer och quiz.",
+    "kicker": "Arturas samling",
+    "h1": "{artworks} konstverk, ett i taget",
+    "summary": "Här finns alla verk i appen Artura: {artworks} målningar, skulpturer och grafiska blad av {artists} konstnärer, ordnade i {movements} konstriktningar från det forntida Egypten till avantgardet i början av 1900-talet. Varje sida berättar om verket, visar de viktigaste detaljerna på nära håll och slutar med ett kort quiz.",
+    "inShort": "Kort sagt",
+    "labelArtworks": "Konstverk",
+    "labelMovements": "Konstriktningar",
+    "labelArtists": "Konstnärer",
+    "labelImages": "Bilder",
+    "imagesValue": "Allmän egendom eller öppna licenser",
+    "start": "Börja här",
+    "all": "Alla konstverk efter konstriktning",
+    "aboutMovement": "Om {name}"
+  }
+}

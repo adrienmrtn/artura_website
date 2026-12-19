@@ -1,0 +1,157 @@
+{
+  "movements": {
+    "title": "Mākslas virzieni: {movements} mākslas vēstures posmi | Artura",
+    "description": "Vienkāršs ceļvedis {movements} mākslas virzienos, no senās pasaules un renesanses līdz impresionismam, kubismam un abstrakcijai, ar svarīgāko darbu skaidrojumiem.",
+    "kicker": "Mākslas vēsture {movements} zālēs",
+    "h1": "Mākslas virzieni no senās pasaules līdz avangardam",
+    "summary": "Mākslas virziens ir stils vai pieeja, kas kādā laikā un vietā vieno mākslinieku grupu. Artura katalogs ir sadalīts {movements} virzienos aptuvenā hronoloģiskā secībā, no ēģiptiešu skulptūras ap 2600. gadu p.m.ē. līdz 20. gadsimta 20. gadu abstraktajiem un dadaisma eksperimentiem. Katra lapa zemāk vienkāršiem vārdiem izskaidro virzienu un uzskaita tā svarīgākos darbus.",
+    "allLabel": "Visi virzieni",
+    "list": {
+      "antiquity": {
+        "name": "Senā pasaule",
+        "period": "2600. g. p.m.ē.–300. g. m.ē.",
+        "intro": "Sadaļa „Senā pasaule” aptver mākslu, kas radīta Ēģiptē, Mezopotāmijā, Grieķijā un Romā, no aptuveni 2600. gada p.m.ē. līdz 300. gadam m.ē."
+      },
+      "gothic": {
+        "name": "Gotika un protorenesanse",
+        "period": "1280–1430",
+        "intro": "Gotikas un protorenesanses glezniecība ir Itālijas un Ziemeļeiropas māksla aptuveni no 1280. līdz 1430. gadam, kad gleznotāji sāka svētajām figūrām piešķirt smagumu, telpu un jūtas."
+      },
+      "early_netherlandish": {
+        "name": "Agrīnā nīderlandiešu glezniecība",
+        "period": "1420–1500",
+        "intro": "Agrīnā nīderlandiešu glezniecība ir Flandrijas un Zemo zemju māksla aptuveni no 1420. līdz 1500. gadam, slavena ar eļļas tehniku un mikroskopisko detaļu."
+      },
+      "renaissance": {
+        "name": "Itālijas renesanse",
+        "period": "1420–1570",
+        "intro": "Itālijas renesanse ir laiks aptuveni no 1420. līdz 1570. gadam, kad mākslinieki Florencē, Romā un Venēcijā pārbūvēja glezniecību un skulptūru, balstoties uz dabas, anatomijas, perspektīvas un senās Romas pētīšanu."
+      },
+      "northern_renaissance": {
+        "name": "Ziemeļu renesanse",
+        "period": "1490–1570",
+        "intro": "Ziemeļu renesanse ir Vācijas, Nīderlandes un kaimiņzemju māksla aptuveni no 1490. līdz 1570. gadam, kad itāļu idejas satika ziemeļnieku tieksmi pēc precīzas detaļas."
+      },
+      "mannerism": {
+        "name": "Manierisms",
+        "period": "1520–1610",
+        "intro": "Manierisms ir stils, kas Itālijā sekoja augstajai renesansei, aptuveni no 1520. līdz 1610. gadam, kad mākslinieki ar nolūku stiepa ķermeņus, locīja pozas un izvēlējās dīvainas krāsas."
+      },
+      "baroque": {
+        "name": "Baroks",
+        "period": "1600–1700",
+        "intro": "Baroks ir 17. gadsimta Eiropas dramatiskais stils, kas balstās uz spēcīgu gaismu un ēnu, kustību un emocijām, kam jāsatriec skatītājs."
+      },
+      "siecledor": {
+        "name": "Nīderlandes zelta laikmets",
+        "period": "1600–1700",
+        "intro": "Nīderlandes zelta laikmets ir 17. gadsimts Nīderlandes Republikā, kad bagāta tirdzniecības valsts brīvā tirgū pirka ikdienas dzīves ainas, portretus, ainavas un klusās dabas."
+      },
+      "rococo": {
+        "name": "Rokoko un 18. gadsimts",
+        "period": "1715–1790",
+        "intro": "Rokoko un 18. gadsimta glezniecība aptver vieglo, rotaļīgo mākslu aptuveni no 1715. līdz 1790. gadam, no Vato elegantajiem mielastiem līdz apgaismības laikmeta portretiem un pilsētu skatiem."
+      },
+      "neoclassicism": {
+        "name": "Neoklasicisms",
+        "period": "1760–1860",
+        "intro": "Neoklasicisms ir virziens aptuveni no 1760. līdz 1860. gadam, kas atgriezās pie senās Grieķijas un Romas, meklējot skaidras līnijas, mierīgu kārtību un morāliem sižetiem."
+      },
+      "romanticism": {
+        "name": "Romantisms",
+        "period": "1780–1860",
+        "intro": "Romantisms ir virziens aptuveni no 1780. līdz 1860. gadam, kas emocijas, iztēli un dabas spēku licis augstāk par saprātu un noteikumiem."
+      },
+      "ukiyoe": {
+        "name": "Ukijo-e",
+        "period": "1680–1860",
+        "intro": "Ukijo-e, „peldošās pasaules ainas”, ir japāņu koka grebuma estampu un gleznu māksla, kas galvenokārt radīta Edo (Tokijā) no 17. gadsimta beigām līdz 19. gadsimta vidum."
+      },
+      "east_asian": {
+        "name": "Ķīnas un Japānas glezniecība",
+        "period": "750–1720",
+        "intro": "Ķīnas un Japānas glezniecība Artura aptver laiku aptuveni no 750. līdz 1720. gadam, no Tan dinastijas zirgiem līdz monumentālajām Sun dinastijas ainavām un zeltītajiem japāņu aizslietņiem."
+      },
+      "realism": {
+        "name": "Reālisms",
+        "period": "1845–1890",
+        "intro": "Reālisms ir virziens aptuveni no 1845. līdz 1890. gadam, kas izvēlējās gleznot vienkāršus cilvēkus un mūsdienu dzīvi tādu, kāda tā ir, neidealizējot."
+      },
+      "american": {
+        "name": "Amerikas glezniecība",
+        "period": "1780–1930",
+        "intro": "Amerikas glezniecība Artura aptver laiku aptuveni no 1780. līdz 1930. gadam, no jaunās valsts pirmajiem gleznotājiem līdz strauji mainīgās zemes ainavām, portretiem un pilsētu ainām."
+      },
+      "preraphaelite": {
+        "name": "Prerafaelīti un Viktorijas laikmets",
+        "period": "1848–1900",
+        "intro": "Prerafaelīti bija 1848. gadā dibināta angļu jaunu gleznotāju grupa, kas atteicās no akadēmiskajiem noteikumiem un skatījās uz mākslu pirms Rafaēla, meklējot spilgtas krāsas un asu detaļu."
+      },
+      "academic": {
+        "name": "Akadēmiskā māksla",
+        "period": "1830–1900",
+        "intro": "Akadēmiskā māksla ir noslīpētais stils, ko 19. gadsimtā mācīja oficiālās mākslas skolas un rādīja Parīzes salonā, augstu vērtējot nevainojamu zīmējumu, gludu apdari un cildenus sižetus."
+      },
+      "impressionnisme": {
+        "name": "Impresionisms",
+        "period": "1867–1910",
+        "intro": "Impresionisms ir virziens, kas dzima Francijā 19. gadsimta 60. un 70. gados; tā gleznotāji strādāja ātri, bieži zem klajas debess, un ar redzamiem triepieniem tvēra gaismu, laikapstākļus un mūsdienu dzīvi."
+      },
+      "neo_impressionism": {
+        "name": "Neoimpresionisms",
+        "period": "1884–1910",
+        "intro": "Neoimpresionisms ir virziens, ko 19. gadsimta 80. gadu vidū aizsāka Žoržs Sērā un kas ātros impresionistu triepienus nomainīja ar mazām tīras krāsas punktiem, ievērojot optikas teorijas."
+      },
+      "postimp": {
+        "name": "Postimpresionisms",
+        "period": "1885–1910",
+        "intro": "Postimpresionisms ir nosaukums gleznotājiem no 19. gadsimta 80. un 90. gadiem, kuri sāka no impresionisma, bet devās ļoti personīgos virzienos: uz struktūru, emocijām vai simbolu."
+      },
+      "symbolism": {
+        "name": "Simbolisms",
+        "period": "1860–1915",
+        "intro": "Simbolisms ir virziens aptuveni no 1860. līdz 1915. gadam, kas novērsās no redzamās pasaules, lai gleznotu sapņus, mītus, kārības, trauksmi un nāvi."
+      },
+      "secession": {
+        "name": "Jūgendstils un Vīnes secesija",
+        "period": "1890–1918",
+        "intro": "Jūgendstils un Vīnes secesija ir dekoratīvie virzieni aptuveni no 1890. līdz 1918. gadam, kas lauza ar vēsturiskajiem stiliem un glezniecībā, plakātos un dizainā izmantoja liektas līnijas, ornamentu un dabu."
+      },
+      "fauvism": {
+        "name": "Fovisms",
+        "period": "1904–1917",
+        "intro": "Fovisms ir īslaicīgs franču virziens, kura uzplaukums bija no 1905. līdz 1908. gadam; tā gleznotāji lietoja tīras, nedabiskas krāsas tieši no tūbiņas, lai izteiktu jūtas, nevis aprakstītu īstenību."
+      },
+      "expressionism": {
+        "name": "Ekspresionisms",
+        "period": "1903–1925",
+        "intro": "Ekspresionisms ir virziens, spēcīgākais Vācijā un Austrijā aptuveni no 1903. līdz 1925. gadam, kas kropļoja formu un krāsu, lai parādītu iekšējās emocijas un mūsdienu dzīves trauksmi."
+      },
+      "cubism": {
+        "name": "Kubisms",
+        "period": "1909–1925",
+        "intro": "Kubisms ir virziens, kas sākās Parīzē ap 1907.–1909. gadu, sadalot priekšmetus plaknēs un rādot tos vienlaikus no vairākiem rakursiem."
+      },
+      "futurism": {
+        "name": "Futūrisms",
+        "period": "1909–1920",
+        "intro": "Futūrisms ir itāļu avangarda virziens, kas aizsākās 1909. gadā, slavināja ātrumu, mašīnas, pilsētas un vardarbību un centās gleznot pašu kustību."
+      },
+      "abstraction": {
+        "name": "Abstrakcionisms un avangards",
+        "period": "1907–1930",
+        "intro": "Abstrakcionisms un agrīnais avangards aptver laiku aptuveni no 1907. līdz 1930. gadam, kad mākslinieki pirmo reizi radīja gleznas, kas neatveido pilnīgi neko atpazīstamu."
+      },
+      "dada_surrealism": {
+        "name": "Dadaisms un agrīnais sirreālisms",
+        "period": "1912–1930",
+        "intro": "Dadaisms un agrīnais sirreālisms ir virzieni aptuveni no 1912. līdz 1930. gadam, kas pēc Pirmā pasaules kara izsmēja prātu un pašu mākslu, bet pēc tam pievērsās sapņiem un zemapziņai."
+      },
+      "world": {
+        "name": "Āfrika, Āzija un Amerika",
+        "period": "1200. g. p.m.ē.–1600",
+        "intro": "Āfrika, Āzija un Amerika vieno šedevrus, kas radīti ārpus Eiropas tradīcijas, no olmeku milzu galvas un terakotas armijas līdz Čolu bronzai, Beninas ziloņkaula maskai un moai no Rapanui."
+      }
+    }
+  }
+}

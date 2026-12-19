@@ -1,0 +1,117 @@
+{
+  "versus": {
+    "title": "Artura mı DailyArt mı? Hangi Sanat Uygulaması?",
+    "description": "Artura mı, DailyArt mı? İkisi de günde bir eser gösterir. DailyArt hikâyesini bir dakikada anlatır; Artura bir derse çevirir ve aklında tutmanı sağlar.",
+    "headline": "Artura mı DailyArt mı: hangi sanat uygulamasını seçmeli?",
+    "crumb": "Artura ve DailyArt",
+    "kicker": "Karşı karşıya",
+    "h1": "Artura mı DailyArt mı: sanatı öğrenmek için hangisini seçmeli?",
+    "summary": "İkisi de sana günde bir eser gösterir. DailyArt hikâyesini yaklaşık bir dakikada anlatır ve çok daha geniş bir kataloğa sahiptir. Artura ise eseri ayrıntılarına yakınlaşan beş dakikalık bir derse çevirir, sonra bir sınav, tekrar kartları ve oyunlarla aklında tutmana yardım eder. Göz gezdirmek için DailyArt’ı, öğrenmek için Artura’yı seç.",
+    "byline": "Artura’yı yapan <a class=\"u\" href=\"{aboutUrl}\">Artura ekibinden</a>",
+    "readTime": "6 dk okuma",
+    "verdictTitle": "30 saniyede karar",
+    "chooseDaily": "Şunları istiyorsan DailyArt’ı seç:",
+    "chooseArtura": "Şunları istiyorsan Artura’yı seç:",
+    "forDaily": [
+      "her gün bir dakikada güzel bir eser ve kısa bir metin",
+      "geniş bir katalog senin için önemli: 4.000’den fazla eser",
+      "reklamlar seni rahatsız etmiyor ya da Premium’a geçmeyi düşünüyorsun"
+    ],
+    "forArtura": [
+      "bir tabloya ayrıntı ayrıntı nasıl bakılacağını öğrenmek istiyorsun",
+      "okuduklarını bir sınav, tekrar kartları ve oyunlarla aklında tutmak istiyorsun",
+      "yeni başlayanlar için yazılmış, reklamsız bir uygulama istiyorsun"
+    ],
+    "duelTitle": "Artura ve DailyArt madde madde nasıl karşılaştırılır?",
+    "duelText": "Günlük süreden ücretsiz sürüme sekiz ölçüt. Son sütun hangisinin daha iyi olduğunu söyler; biz olmadığımızda da.",
+    "duelCaption": "Artura ve DailyArt sekiz ölçütte karşılaştırıldı",
+    "colCriterion": "Ölçüt",
+    "colAdvantage": "Avantaj",
+    "rows": [
+      {
+        "k": "Fikir",
+        "us": "Günde bir eser, rehberli bir derse dönüşür",
+        "them": "Günde bir eser, kısa bir metinle",
+        "win": "Sana bağlı"
+      },
+      {
+        "k": "Günlük süre",
+        "us": "Yaklaşık 5 dakika, ders ve oyun dahil",
+        "them": "Bir ila iki dakikalık okuma",
+        "win": "DailyArt"
+      },
+      {
+        "k": "Katalog",
+        "us": "Derinlemesine anlatılan {artworks} eser, {movements} akım",
+        "them": "4.000’den fazla eser ve 1.200 sanatçı biyografisi",
+        "win": "DailyArt"
+      },
+      {
+        "k": "Bakmayı öğrenme",
+        "us": "Kamera önemli ayrıntılara yakınlaşır",
+        "them": "Görselin tamamı, kendi başına keşfetmen için",
+        "win": "Artura"
+      },
+      {
+        "k": "Hatırlama",
+        "us": "Ders sonu sınavı, günlük tekrar kartları ve 4 oyun",
+        "them": "Öne çıkarılan bir hafıza aracı yok",
+        "win": "Artura"
+      },
+      {
+        "k": "Reklam",
+        "us": "Yok",
+        "them": "Ücretsiz sürümde var",
+        "win": "Artura"
+      },
+      {
+        "k": "Ücretsiz sürüm",
+        "us": "Günde bir tam ders",
+        "them": "Günün eseri, reklamlarla",
+        "win": "Sana bağlı"
+      },
+      {
+        "k": "Platformlar",
+        "us": "iPhone (widget’la), Android",
+        "them": "iPhone, Android",
+        "win": "Berabere"
+      }
+    ],
+    "source": "Kaynaklar: iki uygulamanın App Store sayfaları ve yayıncılarının web siteleri, {date} tarihinde kontrol edildi.",
+    "storyTitle": "Aynı ritüel, iki yaklaşım",
+    "story1": "İki uygulama da aynı güzel fikirden çıkıyor: günde bir eser, sanat gündelik rutinine küçük bir yer açsın diye. Fark, sonrasında olanlarda.",
+    "story2": "DailyArt sana eseri gösterir ve hikâyesini birkaç paragrafta anlatır. Hızlı ve keyiflidir; kataloğu da devasa: 4.000’den fazla başyapıt ve 1.200 sanatçı biyografisi.",
+    "story3": "Artura günün eserini bir derse dönüştürür. Kısa kısa bölümler halinde ilerlersin, kamera metnin anlattığı ayrıntıya gider (bir yıldız, bir yansıma, gizli bir simge) ve sondaki bir sınav ne anladığını yoklar.",
+    "memoryTitle": "Artura neden daha çok şey hatırlamana yardım eder?",
+    "memory": "İyi bir hikâyeyi okumak, bir hafta sonra hatırlamak için yetmez. Artura’nın tekrarı her gün, okuduğun derslerden seçilmiş kartları azar azar önüne getirir; böylece adlar, tarihler ve fikirler aklında kalır. Gizemli Yakınlaştırma, Zaman Çizelgesi, Doğru mu Yanlış mı ve Palet adlı dört oyun da gözünü katalogdaki eserler üzerinde eğitir.",
+    "bothTitle": "Neden ikisini birden kullanmayasın?",
+    "both": "İkisi birbirini iyi tamamlar: geniş geniş gezinmek için DailyArt, daha derine inmek ve hatırlamak için Artura. Yalnızca birini tutacaksan ve amacın öğrenmekse, okuduklarına seni geri getireni seç. Tüm tabloyu görmek için <a href=\"{compareUrl}\">en iyi 8 sanat tarihi uygulaması karşılaştırmamıza</a> bak.",
+    "asideLabel": "Bir Artura dersinden ayrıntı örneği",
+    "imageAlt": "Vincent van Gogh’un Yıldızlı Gece tablosu",
+    "cartelTitle": "<i>Yıldızlı Gece</i>, 1889",
+    "cartelMedium": "Tuval üzerine yağlıboya, 73,7 × 92,1 cm · Modern Sanat Müzesi, New York",
+    "detail": "Kilise: Kendi pencereleri karanlık kalıyor. Dış çizgiler sert, koyu fırça darbeleriyle çizilmiş; Van Gogh bu alışkanlığı biriktirdiği Japon baskılarından almıştı.",
+    "fact": "Sivri kule, Saint-Rémy’nin daha bodur çan kulesinden çok, Vincent’ın büyüdüğü Hollanda’nın kiliselerine benziyor. Özlem dolu bir kuzey çan kulesi, Provence gecesine karışmış.",
+    "readFull": "Yıldızlı Gece dersinin tamamını oku",
+    "faqTitle": "Artura ve DailyArt hakkında sorular",
+    "faq": [
+      {
+        "q": "Artura, DailyArt’a alternatif mi?",
+        "a": "Evet. İkisi de sana günde bir eser verir. Artura bunun üzerine ayrıntılara yakınlaşan rehberli bir ders, ders sonu sınavı, günlük tekrar kartları ve aklında tutmana yardım eden dört oyun ekler."
+      },
+      {
+        "q": "Artura ve DailyArt ücretsiz mi?",
+        "a": "İkisinin de ücretsiz sürümü var. Artura’nınki günde bir tam ders sunar, reklam yoktur. DailyArt’ınki günün eserini reklamlarla sunar. Her ikisi de daha fazlası için ücretli abonelik sunar; fiyatlar ülkeye göre değişir ve mağazalarda gösterilir."
+      },
+      {
+        "q": "Hangisinde daha çok eser var?",
+        "a": "DailyArt’ta, 4.000’den fazla eserle. Artura daha az eser anlatıyor, {artworks} tane; ama her birini kendi dersi ve sınavıyla derinlemesine."
+      },
+      {
+        "q": "İkisini birlikte kullanabilir miyim?",
+        "a": "Evet, birbirlerini iyi tamamlarlar: geniş geniş gezinmek için DailyArt, daha derine inmek ve hatırlamak için Artura."
+      }
+    ],
+    "ctaTitle": "<i>Yıldızlı Gece</i> üzerinde dene."
+  }
+}

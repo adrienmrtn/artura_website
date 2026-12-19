@@ -1,8 +1,11 @@
 ---
 import StoreButtons from './StoreButtons.astro';
 import { APP } from '../config';
-interface Props { title?: string; text?: string }
-const { title = 'Your first masterpiece is waiting.', text = 'One full lesson a day is free, with no ads.' } = Astro.props;
+import { getDict } from '../i18n';
+interface Props { title?: string; text?: string; lang?: string }
+const { lang = 'en' } = Astro.props;
+const t = getDict(lang).cta;
+const { title = t.title, text = t.text } = Astro.props;
 ---
 <section id="get-the-app" class="cta" aria-labelledby="t-cta">
   <div class="wrap g g-7-5">
@@ -12,12 +15,12 @@ const { title = 'Your first masterpiece is waiting.', text = 'One full lesson a 
         <p>{text}</p>
         <svg aria-hidden="true" viewBox="0 0 60 44"><path d="M0 0h60L14 44z" fill="#0061EF"></path></svg>
       </div>
-      <StoreButtons onWhite />
+      <StoreButtons onWhite lang={lang} />
       <a class="qr" href={APP.link}>
-        <img src="/img/qr-get-the-app.svg" alt="QR code that opens Artura in your phone's app store" width="116" height="116" loading="lazy" decoding="async" />
-        <span><b>On a computer?</b> Scan this code with your phone’s camera to get the app.</span>
+        <img src="/img/qr-get-the-app.svg" alt={t.qrAlt} width="116" height="116" loading="lazy" decoding="async" />
+        <span set:html={t.qrText} />
       </a>
     </div>
-    <img class="mascot" src="/img/mona-mascot.webp" alt="Mona, the Artura mascot, inspired by the Mona Lisa" width="800" height="800" loading="lazy" decoding="async" />
+    <img class="mascot" src="/img/mona-mascot.webp" alt={t.mascotAlt} width="800" height="800" loading="lazy" decoding="async" />
   </div>
 </section>

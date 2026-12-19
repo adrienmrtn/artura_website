@@ -1,0 +1,43 @@
+{
+  "about": {
+    "title": "Over Artura: wie we zijn en hoe we lessen schrijven",
+    "description": "Wie Artura maakt, hoe de lessen worden geschreven en gecontroleerd, waar de afbeeldingen vandaan komen, hoe we apps vergelijken en hoe je een fout meldt.",
+    "kicker": "Over ons",
+    "h1": "Over Artura",
+    "summary": "Artura is een mobiele app die kunstgeschiedenis leert met elke dag één meesterwerk, gemaakt door {publisher}. Op deze pagina lees je wie we zijn, hoe de lessen worden geschreven, waar de afbeeldingen vandaan komen, hoe we andere apps vergelijken en hoe je ons een fout laat weten.",
+    "tocLabel": "Op deze pagina",
+    "toc": {
+      "who": "Wie we zijn",
+      "lessons": "Hoe lessen worden geschreven",
+      "images": "Afbeeldingen en licenties",
+      "catalog": "De catalogus",
+      "comparisons": "Vergelijkingen",
+      "corrections": "Correcties",
+      "data": "Jouw gegevens"
+    },
+    "whoTitle": "Wie maakt Artura?",
+    "who1": "Artura wordt uitgegeven door {publisher}. De app is beschikbaar op iPhone ({ios}) en Android ({android}). De interface is vertaald in {uiLanguages} talen. Je bereikt het team via <a href=\"mailto:{email}\">{email}</a>.",
+    "who2": "We maakten Artura voor mensen die van kunst houden maar het nooit hebben gestudeerd: de bezoeker die voor een schilderij blijft staan, voelt dat er een verhaal achter zit en niemand heeft om het aan te vertellen. Ons doel is eenvoudig: elke dag één werk, zo helder uitgelegd dat je het herkent en nog weet waarom het ertoe doet, een jaar later.",
+    "lessonsTitle": "Hoe worden de lessen geschreven?",
+    "lessonsIntro": "Elke les volgt dezelfde redactionele regels:",
+    "rules": [
+      "<strong>Geschreven voor beginners.</strong> Eenvoudig Amerikaans Engels, korte zinnen, geen vakjargon. Als een vakterm ertoe doet, laat de les hem zien op het werk zelf.",
+      "<strong>Eerst kijken.</strong> Elke zoom hoort bij de tekst eromheen: de alinea ervoor stelt een vraag, de zoom beantwoordt haar, de alinea erna bouwt voort op wat je net zag. De plek van elk detail is bepaald door naar de afbeelding zelf te kijken.",
+      "<strong>Meer dan een beschrijving.</strong> Een les combineert hoe het werk is gemaakt, het leven van de kunstenaar op dat moment, techniek en materiaal, hoe mensen reageerden en wat er later met het werk gebeurde.",
+      "<strong>Alleen wat we zeker weten.</strong> Geen verzonnen citaten, jaartallen of anekdotes. Een bewering waar we niet zeker van zijn, laten we weg of markeren we voor een tweede controle.",
+      "<strong>Eerlijke quizzen.</strong> Elke quizvraag kun je beantwoorden met wat in de les staat."
+    ],
+    "lessonsSource": "Titel, kunstenaar, datering en collectie van elk werk komen uit de catalogusfiche, die linkt naar Wikidata.",
+    "imagesTitle": "Waar komen de afbeeldingen vandaan?",
+    "images": "Elke afbeelding komt van Wikimedia Commons. Van de {artworks} werken zijn er {pd} van het publiek domein, {cc0} uitgebracht onder CC0 en {cc} foto’s gedeeld onder Creative Commons-licenties die naamsvermelding vereisen. Op elke kunstwerkpagina staat de licentie en een link naar het bronbestand, met de naam van de maker waar de licentie dat vraagt.",
+    "catalogTitle": "Hoe is de catalogus samengesteld?",
+    "catalog1": "De catalogus bevat {artworks} werken van {artists} kunstenaars, verdeeld over {movements} stromingen, van de oudheid tot de jaren 1920. Hij omvat schilderijen, beelden en prenten uit Europa, Amerika, Afrika en Azië. Werken die nog onder het auteursrecht vallen, zijn niet opgenomen. Daarom ontbreken Picasso, Braque en Dalí.",
+    "catalog2": "Als een pagina de “best gedocumenteerde” werken van een stroming noemt, rangschikken we ze op het aantal Wikipedia-taalversies met een artikel erover, zoals vastgelegd in Wikidata. Dat zegt hoe bekend een werk is, niet hoe goed het is.",
+    "comparisonsTitle": "Hoe vergelijken we andere apps?",
+    "comparisons": "In onze <a href=\"{compareUrl}\">vergelijking van apps voor kunstgeschiedenis</a> staat ook Artura, onze eigen app. Dat zeggen we bovenaan elke vergelijking. De andere apps beschrijven we aan de hand van hun pagina’s in de App Store en Google Play en de websites van hun uitgevers, met de datum van de laatste controle. Niemand heeft betaald om erin te staan, er zijn geen affiliatelinks en we raden een andere app aan zodra die beter bij een doel past. We noemen geen prijzen, omdat ze per land verschillen en vaak veranderen.",
+    "correctionsTitle": "Hoe gaan we om met correcties?",
+    "corrections": "Zie je een feitelijke fout in een les, een jaartal, een bronvermelding of een vergelijking? Schrijf dan naar <a href=\"mailto:{email}?subject=Correction\">{email}</a>. Wij controleren het, passen de pagina aan en werken de datum bovenaan bij.",
+    "dataTitle": "Wat gebeurt er met jouw gegevens?",
+    "data": "De Artura-app toont geen advertenties en je voortgang wordt op je eigen apparaat opgeslagen. Deze website gebruikt geen cookies en geen analysetrackers."
+  }
+}

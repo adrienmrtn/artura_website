@@ -1,0 +1,266 @@
+{
+  "compare": {
+    "title": "8 najlepších aplikácií na dejiny umenia v roku 2026 | Artura",
+    "description": "Porovnali sme 8 aplikácií na dejiny umenia: Artura, DailyArt, Google Arts & Culture, Artly, Smartify, Paintly, Artips a Smarthistory. Ktorá sa hodí k tebe?",
+    "kicker": "Porovnanie",
+    "h1": "8 najlepších aplikácií na učenie dejín umenia v roku 2026",
+    "summary": "Najlepšia aplikácia na dejiny umenia závisí od toho, čo chceš. Ak sa chceš učiť postupne a zapamätať si to, vyber si Artura. Na jedno dielo a krátky text denne DailyArt. Na bezplatné objavovanie múzeí Google Arts &amp; Culture. Na hlbšie štúdium Smarthistory. Tu je porovnanie všetkých ôsmich.",
+    "byline": "Napísal <a class=\"u\" href=\"{aboutUrl}\">tím Artura</a>",
+    "readTime": "9 min čítania",
+    "checked": "Údaje overené {date}",
+    "inShort": "Stručne",
+    "brief": [
+      "Učiť sa postupne a zapamätať si",
+      "Jedno dielo a krátky text denne",
+      "Zadarmo objavovať múzeá celého sveta",
+      "Otestovať sa kvízom",
+      "Počas návštevy múzea",
+      "Príbehy o umení e-mailom",
+      "Hĺbkový kurz zadarmo"
+    ],
+    "disclosure": "<strong>Pre úplnú otvorenosť:</strong> Artura je naša aplikácia a je súčasťou tohto rebríčka. Ostatné aplikácie opisujeme podľa ich oficiálnych záznamov v obchodoch a webov, a odporúčame ich, keď niečo robia lepšie. <a class=\"u\" href=\"#methodology\">Ako sme porovnávali</a>",
+    "listTitle": "8 aplikácií v tomto porovnaní",
+    "tableTitle": "Ako si stoja tých 8 aplikácií?",
+    "tableText": "„Áno“ znamená, že vydavateľ funkciu zdôrazňuje, „Čiastočne“, že existuje v inej podobe, „Nie“, že na to aplikácia nie je určená.",
+    "tableCaption": "Porovnanie 8 aplikácií na dejiny umenia",
+    "listName": "Aplikácie na učenie dejín umenia",
+    "cols": {
+      "app": "Aplikácia",
+      "daily": "Jedno dielo denne",
+      "lessons": "Sprievodné lekcie",
+      "games": "Kvíz alebo hry",
+      "review": "Opakovanie",
+      "museums": "Návštevy múzeí",
+      "free": "Bezplatná verzia"
+    },
+    "tableSource": "Overené v záznamoch v App Store a Google Play a na weboch vydavateľov dňa {date}. Funkcie sa menia: daj nám vedieť, ak niečo nie je aktuálne.",
+    "detailTitle": "8 aplikácií podrobne",
+    "detailText": "Od tej najkomplexnejšej na učenie po najšpecializovanejšiu. U každej: načo slúži, v čom je dobrá, čo jej chýba a čo dostaneš zadarmo.",
+    "pros": "Plusy",
+    "cons": "Mínusy",
+    "platforms": "Platformy",
+    "apps": {
+      "artura": {
+        "best": "Najlepšia na učenie a zapamätanie (naša aplikácia)",
+        "desc": "Každý deň sa jedno dielo zmení na päťminútovú lekciu. Čítaš ju po krátkych blokoch, kým kamera približuje detaily, o ktorých text hovorí, a potom kvíz overí, čo si pochopil. Denné opakovacie karty ti diela pripomínajú a štyri hry trénujú oko.",
+        "pros": "Kompletná metóda: čítaj, pozeraj, zapamätaj si. Jednoduchý jazyk pre začiatočníkov, bez reklám a postup zostáva v tvojom zariadení.",
+        "cons": "Jedna bezplatná lekcia denne, zvyšok vyžaduje Artura Pro. Vybraný katalóg 560 diel, nie encyklopédia.",
+        "free": "Áno: jedna celá lekcia denne, bez reklám",
+        "platforms": "iPhone, Android",
+        "row": {
+          "daily": "Áno",
+          "lessons": "Áno, s priblíženými detailmi",
+          "games": "Áno, kvíz a 4 hry",
+          "review": "Áno, každý deň",
+          "museums": "Nie",
+          "free": "Jedna lekcia denne, bez reklám"
+        }
+      },
+      "dailyart": {
+        "best": "Najlepšia na ranný rituál s umením",
+        "desc": "Jedno dielo denne s krátkym príbehom, plus databáza viac ako 4 000 majstrovských diel a 1 200 životopisov umelcov na prezeranie.",
+        "pros": "Veľmi rozsiahly katalóg. Texty napísali historici umenia.",
+        "cons": "Reklamy v bezplatnej verzii. Čítaš, ale nič ti nepomáha zapamätať si to.",
+        "free": "Áno, s reklamami",
+        "platforms": "iPhone, Android",
+        "row": {
+          "daily": "Áno",
+          "lessons": "Nie, krátke texty",
+          "games": "Nie",
+          "review": "Nie",
+          "museums": "Nie",
+          "free": "Áno, s reklamami"
+        }
+      },
+      "google-arts-culture": {
+        "best": "Najlepšia na bezplatné objavovanie",
+        "desc": "Zbierky z viac ako 2 000 inštitúcií v 80 krajinách, virtuálne prehliadky, ilustrované príbehy a hravé nástroje ako Art Selfie.",
+        "pros": "Zadarmo a obrovská. Zábavné nástroje na ponor do múzejných zbierok.",
+        "cons": "Žiadna učebná osnova ani opakovanie. Keď začínaš, ľahko sa stratíš.",
+        "free": "Úplne zadarmo",
+        "platforms": "iPhone, Android, web",
+        "row": {
+          "daily": "Nie",
+          "lessons": "Čiastočne, príbehy",
+          "games": "Áno",
+          "review": "Nie",
+          "museums": "Áno, virtuálne prehliadky",
+          "free": "Úplne zadarmo"
+        }
+      },
+      "artly": {
+        "best": "Najlepšia na otestovanie vedomostí",
+        "desc": "Kvíz po úrovniach: hádaj autora slávnych diel a potom spoznávaj hlavné smery od renesancie po modernu.",
+        "pros": "Priamy a motivujúci herný formát.",
+        "cons": "Podľa viacerých recenzií používateľov málo historického kontextu.",
+        "free": "Áno, na viac je potrebné predplatné",
+        "platforms": "iPhone",
+        "row": {
+          "daily": "Nie",
+          "lessons": "Čiastočne, umelecké smery",
+          "games": "Áno",
+          "review": "Nie",
+          "museums": "Nie",
+          "free": "Áno, na viac je potrebné predplatné"
+        }
+      },
+      "smartify": {
+        "best": "Najlepšia počas návštevy múzea",
+        "desc": "Naskenuj dielo, rozpoznaj ho a vypočuj si audioprievodcov zo stoviek múzeí a pamiatok.",
+        "pros": "Veľmi užitočná priamo na mieste. Pre návštevníkov zadarmo.",
+        "cons": "Vytvorená na návštevy, nie na každodenné učenie. Niektorí prievodcovia sú platení.",
+        "free": "Áno, niektorí prievodcovia sú platení",
+        "platforms": "iPhone, Android",
+        "row": {
+          "daily": "Nie",
+          "lessons": "Čiastočne, audioprievodcovia",
+          "games": "Nie",
+          "review": "Nie",
+          "museums": "Áno, na mieste",
+          "free": "Áno, niektorí prievodcovia sú platení"
+        }
+      },
+      "paintly": {
+        "best": "Najlepšia na dve minúty denne",
+        "desc": "Jeden obraz denne na objavenie asi za dve minúty, s odporúčaniami a systémom sérií.",
+        "pros": "Veľmi krátka a ľahko sa dá dodržať.",
+        "cons": "Reklamy v bezplatnej verzii. Málo nástrojov, ktoré pomáhajú zapamätať si.",
+        "free": "Áno, s reklamami",
+        "platforms": "iPhone",
+        "row": {
+          "daily": "Áno",
+          "lessons": "Nie",
+          "games": "Nie",
+          "review": "Nie",
+          "museums": "Nie",
+          "free": "Áno, s reklamami"
+        }
+      },
+      "artips": {
+        "best": "Najlepšia na príbehy o umení e-mailom",
+        "desc": "Bezplatný e-mailový bulletin, ktorý vznikol vo Francúzsku a niekoľkokrát týždenne rozpráva príbeh jedného diela cez krátku anekdotu. Každý príbeh pred odoslaním skontrolujú odborníci.",
+        "pros": "Zadarmo, dobre napísaný, netreba nič inštalovať.",
+        "cons": "Len e-mail: žiadne cvičenia ani sledovanie postupu.",
+        "free": "Úplne zadarmo",
+        "platforms": "E-mail",
+        "row": {
+          "daily": "Čiastočne, e-mailom",
+          "lessons": "Nie",
+          "games": "Nie",
+          "review": "Nie",
+          "museums": "Nie",
+          "free": "Úplne zadarmo"
+        }
+      },
+      "smarthistory": {
+        "best": "Najlepšia na hlbšie štúdium",
+        "desc": "Tisíce videí a esejí od historikov umenia, zadarmo a bez reklám, dostupné aj cez Khan Academy.",
+        "pros": "Najhlbšia možnosť a zadarmo.",
+        "cons": "Formát kurzu, dlhší než päťminútová prestávka, a žiadny zabudovaný denný návyk.",
+        "free": "Úplne zadarmo, bez reklám",
+        "platforms": "Web, Khan Academy",
+        "row": {
+          "daily": "Nie",
+          "lessons": "Áno, videá a state",
+          "games": "Nie",
+          "review": "Nie",
+          "museums": "Nie",
+          "free": "Úplne zadarmo, bez reklám"
+        }
+      }
+    },
+    "whoTitle": "Akú aplikáciu na dejiny umenia si vybrať?",
+    "whoText": "Vychádzaj z toho, čo chceš robiť, nie zo zoznamu funkcií.",
+    "whoSituation": "Tvoja situácia",
+    "whoPick": "Náš tip",
+    "profiles": [
+      {
+        "need": "Začínaš od nuly a chceš si zapamätať, čo čítaš.",
+        "pick": "Artura",
+        "why": "Krátka lekcia, kvíz a potom denné opakovanie: je to jediná aplikácia v zozname, ktorá pokrýva celú cestu."
+      },
+      {
+        "need": "Chceš každé ráno len pekný obraz a príbeh.",
+        "pick": "DailyArt alebo Paintly",
+        "why": "Denný návyk bez námahy. DailyArt pre veľkosť katalógu, Paintly pre stručnosť."
+      },
+      {
+        "need": "Chceš zadarmo objavovať múzeá celého sveta.",
+        "pick": "Google Arts & Culture",
+        "why": "Tisíce inštitúcií, virtuálne prehliadky a hry, všetko zadarmo."
+      },
+      {
+        "need": "Tento víkend ideš do múzea.",
+        "pick": "Smartify",
+        "why": "Naskenuj diela pred sebou a vypočuj si ich audioprievodcu."
+      },
+      {
+        "need": "Pripravuješ sa na skúšku z dejín umenia.",
+        "pick": "Smarthistory a potom Artura",
+        "why": "Hĺbkové lekcie na Smarthistory a Artura na opakovanie kľúčových diel po troške každý deň."
+      },
+      {
+        "need": "Radšej si prečítaš e-mail, než by si inštaloval ďalšiu aplikáciu.",
+        "pick": "Artips",
+        "why": "Pútavo rozprávaná anekdota e-mailom, bez inštalácie."
+      }
+    ],
+    "methodTitle": "Ako sme ich porovnávali",
+    "methodText": "Na každú aplikáciu sme sa pozreli očami zvedavého začiatočníka s piatimi minútami denne, podľa piatich kritérií.",
+    "criteria": [
+      {
+        "name": "Formát",
+        "desc": "Čítanie, hranie, počúvanie alebo návšteva."
+      },
+      {
+        "name": "Denné úsilie",
+        "desc": "Koľko času od teba každý deň vyžaduje."
+      },
+      {
+        "name": "Pamäť",
+        "desc": "Kvízy, opakovanie a všetko, čo pomáha zapamätať si."
+      },
+      {
+        "name": "Bezplatná verzia",
+        "desc": "Čo dostaneš bez platenia a či sú tam reklamy."
+      },
+      {
+        "name": "Platformy",
+        "desc": "Telefón, web alebo e-mail."
+      }
+    ],
+    "method1": "Funkcie pochádzajú zo záznamov každej aplikácie v App Store a Google Play a z webu jej vydavateľa, overené dňa {date}. Ceny neuvádzame: líšia sa podľa krajiny a často sa menia, takže pred predplatením si pozri obchod. Nikto z vydavateľov nezaplatil za miesto tu a žiadny z odkazov nie je affiliate odkaz.",
+    "method2": "Artura je naša vlastná aplikácia. Aby bolo porovnanie férové, jej obmedzenia uvádzame rovnako otvorene ako pri ostatných a odporúčame inú aplikáciu vždy, keď sa k cieľu hodí lepšie. Všimol si si chybu alebo novú funkciu? Napíš na <a href=\"mailto:{email}\">{email}</a> a stránku aj jej dátum aktualizujeme. Viac o tom, <a href=\"{aboutUrl}\">ako pracujeme</a>.",
+    "faqTitle": "Otázky o aplikáciách na dejiny umenia",
+    "faq": [
+      {
+        "q": "Aká je najlepšia aplikácia na učenie dejín umenia?",
+        "a": "Závisí od tvojho cieľa. Ak sa chceš učiť postupne a zapamätať si, čo čítaš, Artura, ktorá spája päťminútové sprievodné lekcie, kvíz, denné opakovacie karty a hry. Ak chceš len objavovať jedno dielo denne, DailyArt. Na bezplatné objavovanie múzejných zbierok Google Arts &amp; Culture. Na hĺbkové kurzy Smarthistory."
+      },
+      {
+        "q": "Existuje bezplatná aplikácia na učenie dejín umenia?",
+        "a": "Áno. Google Arts &amp; Culture a Smarthistory sú úplne zadarmo a Artips je bezplatný bulletin. Artura, DailyArt a Paintly majú bezplatné verzie: Artura ti dá každý deň jednu celú lekciu bez reklám, kým bezplatné verzie DailyArt a Paintly zobrazujú reklamy."
+      },
+      {
+        "q": "Ktorá aplikácia na dejiny umenia je najlepšia pre začiatočníkov?",
+        "a": "Artura je písaná pre úplných začiatočníkov: krátke vety, žiadny žargón a každý odborný pojem ukázaný priamo na obraze. DailyArt a Paintly sa tiež ľahko začínajú používať, no neučia ťa, ako sa na dielo pozerať, ani ti nepomáhajú zapamätať si ho."
+      },
+      {
+        "q": "Aká je najlepšia alternatíva k DailyArt?",
+        "a": "Ak sa ti páči rituál DailyArt s jedným dielom denne, ale chceš sa dozvedieť viac a zapamätať si to, najbližšou alternatívou je Artura. Paintly je stručnejšia verzia rovnakého nápadu a Google Arts &amp; Culture je bezplatný spôsob, ako ísť oveľa ďalej. <a class=\"u\" href=\"{versusUrl}\">Pozri porovnanie Artura vs DailyArt</a>."
+      },
+      {
+        "q": "Dajú sa naučiť dejiny umenia za päť minút denne?",
+        "a": "Áno, ak sa k prečítanému vraciaš. Jedna krátka lekcia denne s pravidelným opakovaním stačí na to, aby si za pár týždňov rozpoznal hlavné diela, ich autorov a umelecké smery. Čítanie bez opakovania je príjemné, ale väčšina z neho za pár dní vyprchá."
+      },
+      {
+        "q": "Ktorá aplikácia pomáha zapamätať si obrazy?",
+        "a": "Spomedzi ôsmich porovnávaných aplikácií je Artura jediná, ktorá spája kvíz na konci lekcie, denné opakovacie karty z lekcií, ktoré si prečítal, a hry. Na otestovanie vedomostí kvízom je užitočná aj Artly."
+      }
+    ],
+    "readNext": "Čítaj ďalej",
+    "nextStarry": "<i>Hviezdnatá noc</i> s výkladom",
+    "nextMovements": "Umelecké smery s výkladom",
+    "ctaTitle": "Vyskúšaj metódu na jednom majstrovskom diele."
+  }
+}

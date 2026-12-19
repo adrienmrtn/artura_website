@@ -1,0 +1,43 @@
+{
+  "about": {
+    "title": "Artura Hakkında: Biz Kimiz, Dersleri Nasıl Yazıyoruz",
+    "description": "Artura’yı kimin yaptığı, derslerin nasıl yazıldığı, görsellerin nereden geldiği, uygulamaları nasıl karşılaştırdığımız ve bir hatanın nasıl bildirileceği.",
+    "kicker": "Hakkında",
+    "h1": "Artura hakkında",
+    "summary": "Artura, sanat tarihini günde bir başyapıtla öğreten bir mobil uygulama; {publisher} tarafından yapıldı. Bu sayfa kim olduğumuzu, dersleri nasıl yazdığımızı, görsellerin nereden geldiğini, diğer uygulamaları nasıl karşılaştırdığımızı ve bir hatayı bize nasıl bildireceğini anlatıyor.",
+    "tocLabel": "Bu sayfada",
+    "toc": {
+      "who": "Biz kimiz?",
+      "lessons": "Dersler nasıl yazılır?",
+      "images": "Görseller ve lisanslar",
+      "catalog": "Katalog",
+      "comparisons": "Karşılaştırmalar",
+      "corrections": "Düzeltmeler",
+      "data": "Verilerin"
+    },
+    "whoTitle": "Artura’yı kim yapıyor?",
+    "who1": "Artura’yı {publisher} yayımlıyor. Uygulama iPhone’da ({ios}) ve Android’de ({android}) kullanılabiliyor. Arayüzü {uiLanguages} dile çevrildi. Ekibe <a href=\"mailto:{email}\">{email}</a> adresinden ulaşabilirsin.",
+    "who2": "Artura’yı sanatı seven ama hiç okumamış insanlar için yaptık: bir tablonun önünde durup bir hikâyesi olduğunu sezen ama onu anlatacak kimsesi olmayan ziyaretçiler için. Amacımız basit: günde bir eser, bir yıl sonra bile tanıyabileceğin ve neden önemli olduğunu hatırlayabileceğin kadar açık anlatılsın.",
+    "lessonsTitle": "Dersler nasıl yazılıyor?",
+    "lessonsIntro": "Her ders aynı editöryal kurallara uyar:",
+    "rules": [
+      "<strong>Yeni başlayanlar için yazılır.</strong> Sade ve basit İngilizce, kısa cümleler, jargon yok. Bir terim önemliyse ders onu eserin üzerinde gösterir.",
+      "<strong>Önce bakmak gelir.</strong> Her yakınlaştırma çevresindeki metne bağlıdır: önceki paragraf bir soru sorar, yakınlaştırma yanıtlar, sonraki paragraf az önce gördüğün şeyin üzerine kurulur. Ayrıntıların konumu, görselin kendisine bakılarak belirlenir.",
+      "<strong>Bir betimlemeden fazlası.</strong> Bir ders eserin nasıl yapıldığını, sanatçının o andaki hayatını, tekniği ve malzemeleri, insanların nasıl karşıladığını ve eserin sonradan başına gelenleri bir araya getirir.",
+      "<strong>Yalnızca doğruluğundan emin olduklarımız.</strong> Uydurma söz, tarih ya da anekdot yok. Emin olmadığımız bir bilgi ya çıkarılır ya da ikinci bir kontrol için işaretlenir.",
+      "<strong>Adil sınavlar.</strong> Her sınav sorusu dersin kendisinden yanıtlanabilir."
+    ],
+    "lessonsSource": "Her eserin adı, sanatçısı, tarihi ve koleksiyonu, Wikidata’ya bağlanan katalog kaydından gelir.",
+    "imagesTitle": "Eser görselleri nereden geliyor?",
+    "images": "Her görsel Wikimedia Commons’tan gelir. {artworks} eserin {pd} tanesi kamu malı, {cc0} tanesi CC0 altında yayımlanmış, {cc} tanesi ise kaynak gösterilmesini isteyen Creative Commons lisanslarıyla paylaşılan fotoğraflardır. Her eser sayfası lisansını belirtir ve kaynak dosyaya bağlanır; lisans istiyorsa fotoğrafçının adı da yer alır.",
+    "catalogTitle": "Katalog nasıl seçildi?",
+    "catalog1": "Katalogda {artists} sanatçıdan {artworks} eser var; bunlar antik dünyadan 1920’lere uzanan {movements} akıma ayrılmış. Avrupa, Amerika kıtaları, Afrika ve Asya’dan resim, heykel ve baskıları kapsıyor. Telif hakkı süren eserler dahil değil; Picasso, Braque ya da Dalí’nin bulunmamasının nedeni bu.",
+    "catalog2": "Bir sayfa bir akımın “en çok belgelenmiş” eserlerini sıraladığında, onları Wikidata’da kayıtlı olduğu üzere hakkında maddesi bulunan Wikipedia dil sürümlerinin sayısına göre sıralıyoruz. Bu, bir eserin ne kadar yaygın bilindiğinin ölçüsüdür; kalitesinin değil.",
+    "comparisonsTitle": "Diğer uygulamaları nasıl karşılaştırıyoruz?",
+    "comparisons": "<a href=\"{compareUrl}\">Sanat tarihi uygulamaları karşılaştırmamız</a> kendi uygulamamız Artura’yı da içeriyor. Bunu her karşılaştırmanın başında söylüyoruz. Diğer uygulamalar App Store ve Google Play sayfalarından ve yayıncılarının web sitelerinden, son kontrol tarihiyle birlikte anlatılır. Kimse listede yer almak için ödeme yapmadı, bağlı kuruluş (affiliate) bağlantısı yok ve bir amaca başka bir uygulama daha uygunsa onu öneriyoruz. Fiyatları yazmıyoruz; çünkü ülkeye göre değişiyor ve sık sık güncelleniyor.",
+    "correctionsTitle": "Düzeltmeleri nasıl ele alıyoruz?",
+    "corrections": "Bir derste, bir tarihte, bir görsel kaynağında ya da bir karşılaştırmada gerçeğe aykırı bir şey görürsen <a href=\"mailto:{email}?subject=Correction\">{email}</a> adresine yaz. Kontrol eder, sayfayı düzeltir ve en üstte görünen tarihi güncelleriz.",
+    "dataTitle": "Verilerine ne oluyor?",
+    "data": "Artura uygulaması reklam göstermez ve ilerlemen cihazında saklanır. Bu web sitesi çerez ve analiz izleyicisi kullanmaz."
+  }
+}

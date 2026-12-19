@@ -1,0 +1,18 @@
+{
+  "artworks": {
+    "title": "{artworks} kuulsat kunstiteost selgitatud | Artura",
+    "description": "Kõik Artura rakenduse kunstiteosed Vana-Egiptusest esimeste abstraktsete maalideni: {artworks} kuulsat teost {movements} suunas, igaühel lugu, detailid ja viktoriin.",
+    "kicker": "Artura kataloog",
+    "h1": "{artworks} kunstiteost, üks korraga selgitatud",
+    "summary": "Siin on kõik Artura rakenduse teosed: {artworks} maali, skulptuuri ja trükigraafikat, mille autoreid on {artists}. Need on jaotatud {movements} kunstisuunda Vana-Egiptusest 20. sajandi alguse avangardini. Igal lehel on teose lugu, lähivaates olulisemad detailid ja lõpus lühike viktoriin.",
+    "inShort": "Lühidalt",
+    "labelArtworks": "Kunstiteoseid",
+    "labelMovements": "Kunstisuundi",
+    "labelArtists": "Kunstnikke",
+    "labelImages": "Pildid",
+    "imagesValue": "Avalik omand või avatud litsentsid",
+    "start": "Kust alustada",
+    "all": "Kõik kunstiteosed suundade kaupa",
+    "aboutMovement": "Suunast {name}"
+  }
+}

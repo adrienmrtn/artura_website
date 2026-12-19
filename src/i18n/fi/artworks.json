@@ -1,0 +1,18 @@
+{
+  "artworks": {
+    "title": "{artworks} kuuluisaa taideteosta selitettynä | Artura",
+    "description": "Arturan kaikki teokset muinaisesta Egyptistä abstraktiin taiteeseen: {artworks} kuuluisaa teosta {movements} suuntauksessa, jokaisella tarina ja tietovisa.",
+    "kicker": "Arturan teosluettelo",
+    "h1": "{artworks} teosta, yksi kerrallaan selitettynä",
+    "summary": "Tässä ovat kaikki Arturan teokset: {artworks} maalausta, veistosta ja grafiikan työtä {artists} taiteilijalta, jaettuna {movements} taidesuuntaukseen muinaisesta Egyptistä 1900-luvun alun avantgardeen. Jokainen sivu kertoo teoksen tarinan, näyttää sen tärkeimmät yksityiskohdat läheltä ja päättyy lyhyeen tietovisaan.",
+    "inShort": "Lyhyesti",
+    "labelArtworks": "Teokset",
+    "labelMovements": "Taidesuuntaukset",
+    "labelArtists": "Taiteilijat",
+    "labelImages": "Kuvat",
+    "imagesValue": "Yleinen omaisuus tai avoimet lisenssit",
+    "start": "Mistä aloittaa",
+    "all": "Kaikki teokset taidesuuntauksittain",
+    "aboutMovement": "Lisää aiheesta {name}"
+  }
+}

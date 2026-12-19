@@ -1,0 +1,43 @@
+{
+  "about": {
+    "title": "O Artura: kto sme a ako píšeme lekcie",
+    "description": "Kto robí Artura, ako vznikajú a overujú sa lekcie, odkiaľ sú obrázky diel, ako porovnávame aplikácie a ako nám nahlásiť chybu.",
+    "kicker": "O nás",
+    "h1": "O Artura",
+    "summary": "Artura je mobilná aplikácia, ktorá učí dejiny umenia jedným majstrovským dielom denne. Vytvára ju {publisher}. Na tejto stránke sa dozvieš, kto sme, ako píšeme lekcie, odkiaľ máme obrázky, ako porovnávame iné aplikácie a ako nám môžeš nahlásiť chybu.",
+    "tocLabel": "Na tejto stránke",
+    "toc": {
+      "who": "Kto sme",
+      "lessons": "Ako vznikajú lekcie",
+      "images": "Obrázky a licencie",
+      "catalog": "Katalóg",
+      "comparisons": "Porovnania",
+      "corrections": "Opravy",
+      "data": "Tvoje údaje"
+    },
+    "whoTitle": "Kto robí Artura?",
+    "who1": "Artura vydáva {publisher}. Aplikácia je dostupná pre iPhone ({ios}) a Android ({android}). Jej rozhranie je preložené do {uiLanguages} jazykov. Tím nájdeš na <a href=\"mailto:{email}\">{email}</a>.",
+    "who2": "Artura sme vytvorili pre ľudí, ktorí majú radi umenie, no nikdy ho neštudovali: pre tých, čo sa zastavia pred obrazom, tušia, že za ním je príbeh, a nemá im ho kto povedať. Cieľ je jednoduchý: jedno dielo denne, vysvetlené tak jasne, aby si ho spoznal a o rok si ešte pamätal, prečo je dôležité.",
+    "lessonsTitle": "Ako sa píšu lekcie?",
+    "lessonsIntro": "Každá lekcia sa riadi rovnakými redakčnými pravidlami:",
+    "rules": [
+      "<strong>Písané pre začiatočníkov.</strong> Jednoduchá americká angličtina, krátke vety, žiadny žargón. Keď na odbornom pojme záleží, lekcia ti ho ukáže priamo na diele.",
+      "<strong>Najprv sa pozeráme.</strong> Každé priblíženie súvisí s okolitým textom: odsek pred ním nastolí otázku, priblíženie na ňu odpovie a odsek po ňom nadväzuje na to, čo si práve videl. Polohu detailov určujeme pohľadom na samotný obraz.",
+      "<strong>Viac než popis.</strong> Lekcia spája to, ako dielo vzniklo, umelcov život v tom období, techniku a materiály, reakcie súčasníkov aj to, čo sa s dielom dialo neskôr.",
+      "<strong>Len to, čo vieme s istotou.</strong> Žiadne vymyslené citáty, dátumy ani historky. Tvrdenie, ktorým si nie sme istí, buď vynecháme, alebo ho označíme na druhú kontrolu.",
+      "<strong>Férové kvízy.</strong> Na každú otázku v kvíze sa dá odpovedať z lekcie samotnej."
+    ],
+    "lessonsSource": "Názov, autor, datovanie a zbierka každého diela pochádzajú z jeho katalógového záznamu, ktorý odkazuje na Wikidata.",
+    "imagesTitle": "Odkiaľ sú obrázky diel?",
+    "images": "Každý obrázok pochádza z Wikimedia Commons. Z {artworks} diel je {pd} vo verejnej doméne, {cc0} je uvoľnených pod CC0 a {cc} sú fotografie zdieľané pod licenciami Creative Commons, ktoré vyžadujú uvedenie autora. Stránka každého diela uvádza svoju licenciu a odkazuje na zdrojový súbor, spolu s menom autora všade, kde to licencia žiada.",
+    "catalogTitle": "Ako sme vybrali katalóg?",
+    "catalog1": "Katalóg obsahuje {artworks} diel od {artists} umelcov, zaradených do {movements} umeleckých smerov od staroveku po 20. roky 20. storočia. Nájdeš v ňom obrazy, sochy a grafiky z Európy, Ameriky, Afriky a Ázie. Diela, na ktoré sa ešte vzťahujú autorské práva, tu nie sú, preto chýbajú Picasso, Braque či Dalí.",
+    "catalog2": "Keď stránka uvádza „najlepšie zdokumentované“ diela určitého smeru, radíme ich podľa počtu jazykových verzií Wikipédie, ktoré o nich majú článok, tak ako je to zaznamenané vo Wikidata. Je to miera toho, ako široko je dielo známe, nie jeho kvality.",
+    "comparisonsTitle": "Ako porovnávame iné aplikácie?",
+    "comparisons": "V našom <a href=\"{compareUrl}\">porovnaní aplikácií na dejiny umenia</a> je aj Artura, teda naša vlastná aplikácia. Hovoríme to hneď na začiatku každého porovnania. Ostatné aplikácie opisujeme podľa ich záznamov v App Store a Google Play a podľa webov ich vydavateľov, s dátumom poslednej kontroly. Nikto nám nezaplatil za miesto v prehľade, nemáme žiadne affiliate odkazy a odporúčame inú aplikáciu vždy, keď sa k cieľu hodí lepšie. Ceny neuvádzame, pretože sa líšia podľa krajiny a často menia.",
+    "correctionsTitle": "Ako riešime opravy?",
+    "corrections": "Ak si v lekcii všimneš vecnú chybu, nesprávny dátum, zdroj obrázka alebo porovnanie, napíš na <a href=\"mailto:{email}?subject=Correction\">{email}</a>. Skontrolujeme to, stránku opravíme a upravíme dátum uvedený navrchu.",
+    "dataTitle": "Čo sa deje s tvojimi údajmi?",
+    "data": "Aplikácia Artura nezobrazuje reklamy a tvoj postup sa ukladá v tvojom zariadení. Tento web nepoužíva cookies ani analytické sledovače."
+  }
+}

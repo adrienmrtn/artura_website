@@ -1,0 +1,18 @@
+{
+  "artworks": {
+    "title": "{artworks} Ünlü Eser Akımlara Göre Anlatıldı | Artura",
+    "description": "Artura’daki tüm eserler, antik Mısır’dan ilk soyut resimlere: {movements} akımdan {artworks} ünlü eser, her birinin hikâyesi, ayrıntıları ve bir sınavıyla.",
+    "kicker": "Artura kataloğu",
+    "h1": "{artworks} eser, tek tek anlatıldı",
+    "summary": "Artura uygulamasındaki tüm eserler burada: antik Mısır’dan 20. yüzyıl başının avangardına uzanan {movements} akıma ayrılmış, {artists} sanatçıdan {artworks} resim, heykel ve baskı. Her sayfa eserin hikâyesini anlatır, önemli ayrıntılarını yakından gösterir ve kısa bir sınavla biter.",
+    "inShort": "Kısaca",
+    "labelArtworks": "Eser",
+    "labelMovements": "Akım",
+    "labelArtists": "Sanatçı",
+    "labelImages": "Görseller",
+    "imagesValue": "Kamu malı veya açık lisanslı",
+    "start": "Nereden başlamalı?",
+    "all": "Akımlara göre tüm eserler",
+    "aboutMovement": "{name} hakkında"
+  }
+}

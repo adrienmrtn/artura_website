@@ -1,0 +1,157 @@
+{
+  "movements": {
+    "title": "Umělecké směry: {movements} období dějin umění | Artura",
+    "description": "Srozumitelný průvodce {movements} uměleckými směry od starověku a renesance po impresionismus, kubismus a abstrakci, s vysvětlením jejich klíčových děl.",
+    "kicker": "Dějiny umění v {movements} sálech",
+    "h1": "Umělecké směry od starověku po avantgardu",
+    "summary": "Umělecký směr je styl nebo přístup, který sdílí skupina umělců v určité době a na určitém místě. Katalog Artury jich obsahuje {movements}, řazených zhruba chronologicky, od egyptského sochařství kolem roku 2600 př. n. l. po abstraktní a dadaistické experimenty dvacátých let 20. století. Každá stránka níže vysvětluje jeden směr jednoduchými slovy a uvádí jeho klíčová díla.",
+    "allLabel": "Všechny umělecké směry",
+    "list": {
+      "antiquity": {
+        "name": "Starověk",
+        "period": "2600 př. n. l.–300 n. l.",
+        "intro": "Starověk zahrnuje umění vzniklé v Egyptě, Mezopotámii, Řecku a Římě, zhruba od roku 2600 př. n. l. do roku 300 n. l."
+      },
+      "gothic": {
+        "name": "Gotika a protorenesance",
+        "period": "1280–1430",
+        "intro": "Gotické a protorenesanční malířství je umění Itálie a severní Evropy zhruba z let 1280 až 1430, kdy malíři začali posvátným postavám dávat váhu, prostor a cit."
+      },
+      "early_netherlandish": {
+        "name": "Raně nizozemské malířství",
+        "period": "1420–1500",
+        "intro": "Raně nizozemské malířství je umění Flander a nížinných zemí zhruba z let 1420 až 1500, proslulé technikou olejomalby a mikroskopickými detaily."
+      },
+      "renaissance": {
+        "name": "Italská renesance",
+        "period": "1420–1570",
+        "intro": "Italská renesance je období zhruba od roku 1420 do roku 1570, kdy umělci ve Florencii, Římě a Benátkách přebudovali malířství a sochařství na studiu přírody, anatomie, perspektivy a starověkého Říma."
+      },
+      "northern_renaissance": {
+        "name": "Severská renesance",
+        "period": "1490–1570",
+        "intro": "Severská renesance je umění Německa, Nizozemí a okolních zemí zhruba z let 1490 až 1570, kdy se italské myšlenky setkaly se severskou zálibou v přesných detailech."
+      },
+      "mannerism": {
+        "name": "Manýrismus",
+        "period": "1520–1610",
+        "intro": "Manýrismus je styl, který v Itálii následoval po vrcholné renesanci, zhruba v letech 1520 až 1610, kdy umělci záměrně prodlužovali těla, kroutili pózy a volili podivné barvy."
+      },
+      "baroque": {
+        "name": "Baroko",
+        "period": "1600–1700",
+        "intro": "Baroko je dramatický styl Evropy 17. století, založený na silném světle a stínu, pohybu a emocích, které mají diváka vtáhnout."
+      },
+      "siecledor": {
+        "name": "Nizozemský zlatý věk",
+        "period": "1600–1700",
+        "intro": "Nizozemský zlatý věk je 17. století v Nizozemské republice, kdy bohatý obchodnický národ kupoval na otevřeném trhu obrazy všedního života, portréty, krajiny a zátiší."
+      },
+      "rococo": {
+        "name": "Rokoko a 18. století",
+        "period": "1715–1790",
+        "intro": "Rokoko a malířství 18. století zahrnuje lehké, hravé umění zhruba z let 1715 až 1790, od elegantních slavností Antoina Watteaua po portréty a městské veduty osvícenství."
+      },
+      "neoclassicism": {
+        "name": "Klasicismus",
+        "period": "1760–1860",
+        "intro": "Klasicismus je směr zhruba z let 1760 až 1860, který se obrátil ke starověkému Řecku a Římu a hledal v nich jasné linie, klidný řád a mravní náměty."
+      },
+      "romanticism": {
+        "name": "Romantismus",
+        "period": "1780–1860",
+        "intro": "Romantismus je směr zhruba z let 1780 až 1860, který postavil cit, představivost a sílu přírody nad rozum a pravidla."
+      },
+      "ukiyoe": {
+        "name": "Ukiyo-e",
+        "period": "1680–1860",
+        "intro": "Ukiyo-e, „obrazy pomíjivého světa“, je japonské umění dřevořezů a maleb, které vznikalo hlavně v Edu (dnešním Tokiu) od konce 17. do poloviny 19. století."
+      },
+      "east_asian": {
+        "name": "Čínské a japonské malířství",
+        "period": "750–1720",
+        "intro": "Čínské a japonské malířství v Artuře zahrnuje období zhruba od roku 750 do roku 1720, od koní z doby dynastie Tchang přes monumentální krajiny dynastie Sung až po zlaté japonské paravány."
+      },
+      "realism": {
+        "name": "Realismus",
+        "period": "1845–1890",
+        "intro": "Realismus je směr zhruba z let 1845 až 1890, který se rozhodl malovat obyčejné lidi a moderní život takový, jaký doopravdy byl, bez idealizace."
+      },
+      "american": {
+        "name": "Americké malířství",
+        "period": "1780–1930",
+        "intro": "Americké malířství v Artuře zahrnuje období zhruba od roku 1780 do roku 1930, od prvních malířů nového státu po krajiny, portréty a městské výjevy rychle se měnící země."
+      },
+      "preraphaelite": {
+        "name": "Prerafaelité a viktoriánské umění",
+        "period": "1848–1900",
+        "intro": "Prerafaelité byli skupina mladých anglických malířů, založená roku 1848, která odmítla akademická pravidla a pro živé barvy a ostré detaily se ohlížela k umění z doby před Raffaelem."
+      },
+      "academic": {
+        "name": "Akademismus",
+        "period": "1830–1900",
+        "intro": "Akademismus je vybroušený styl, který se v 19. století vyučoval na oficiálních uměleckých školách a vystavoval na pařížském Salonu, ceněný pro dokonalou kresbu, hladké provedení a vznešená témata."
+      },
+      "impressionnisme": {
+        "name": "Impresionismus",
+        "period": "1867–1910",
+        "intro": "Impresionismus je směr, který vznikl ve Francii v šedesátých a sedmdesátých letech 19. století. Jeho malíři pracovali rychle, často venku, a viditelnými tahy štětce zachycovali světlo, počasí a moderní život."
+      },
+      "neo_impressionism": {
+        "name": "Neoimpresionismus",
+        "period": "1884–1910",
+        "intro": "Neoimpresionismus je směr, který v polovině osmdesátých let 19. století zahájil Georges Seurat. Rychlé impresionistické tahy nahradil malými tečkami čisté barvy, rozmístěnými podle teorií optiky."
+      },
+      "postimp": {
+        "name": "Postimpresionismus",
+        "period": "1885–1910",
+        "intro": "Postimpresionismus je název pro malíře osmdesátých a devadesátých let 19. století, kteří vyšli z impresionismu a vydali se velmi osobními směry, k pevné stavbě obrazu, emocím nebo symbolu."
+      },
+      "symbolism": {
+        "name": "Symbolismus",
+        "period": "1860–1915",
+        "intro": "Symbolismus je směr zhruba z let 1860 až 1915, který se odvrátil od viditelného světa a maloval sny, mýty, touhu, úzkost a smrt."
+      },
+      "secession": {
+        "name": "Secese a vídeňská secese",
+        "period": "1890–1918",
+        "intro": "Secese a vídeňská secese jsou dekorativní směry zhruba z let 1890 až 1918, které se rozešly s historickými slohy a v malbě, plakátech i designu používaly vlnité linie, ornament a motivy přírody."
+      },
+      "fauvism": {
+        "name": "Fauvismus",
+        "period": "1904–1917",
+        "intro": "Fauvismus je krátce trvající francouzský směr, na vrcholu v letech 1905 až 1908, jehož malíři používali čisté, nepřirozené barvy rovnou z tuby, aby vyjádřili pocit, a ne aby popsali skutečnost."
+      },
+      "expressionism": {
+        "name": "Expresionismus",
+        "period": "1903–1925",
+        "intro": "Expresionismus je směr, nejsilnější v Německu a Rakousku zhruba v letech 1903 až 1925, který deformoval tvar a barvu, aby ukázal vnitřní emoce a úzkost moderního života."
+      },
+      "cubism": {
+        "name": "Kubismus",
+        "period": "1909–1925",
+        "intro": "Kubismus je směr, který se v Paříži zrodil kolem let 1907 až 1909, rozkládal předměty na plochy a ukazoval je z několika úhlů najednou."
+      },
+      "futurism": {
+        "name": "Futurismus",
+        "period": "1909–1920",
+        "intro": "Futurismus je italské avantgardní hnutí, které vzniklo roku 1909, oslavovalo rychlost, stroje, města i násilí a snažilo se malovat samotný pohyb."
+      },
+      "abstraction": {
+        "name": "Abstrakce a avantgarda",
+        "period": "1907–1930",
+        "intro": "Abstrakce a raná avantgarda zahrnují roky kolem 1907 až 1930, kdy umělci poprvé vytvořili obrazy, které nezobrazují vůbec nic rozpoznatelného."
+      },
+      "dada_surrealism": {
+        "name": "Dada a raný surrealismus",
+        "period": "1912–1930",
+        "intro": "Dada a raný surrealismus jsou směry zhruba z let 1912 až 1930, které se po první světové válce vysmívaly rozumu i samotnému umění a poté se obrátily ke snům a nevědomí."
+      },
+      "world": {
+        "name": "Afrika, Asie a Amerika",
+        "period": "1200 př. n. l.–1600",
+        "intro": "Afrika, Asie a Amerika sdružují mistrovská díla vzniklá mimo evropskou tradici, od olmécké kolosální hlavy a Terakotové armády přes čólskou bronzovou sochu a slonovinovou masku z Beninu až po moai z Rapa Nui."
+      }
+    }
+  }
+}

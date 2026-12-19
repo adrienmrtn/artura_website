@@ -1,0 +1,162 @@
+{
+  "home": {
+    "title": "Artura: învață istoria artei, o capodoperă pe zi",
+    "description": "Aplicație gratuită pentru iPhone și Android: în fiecare zi, o capodoperă devine o lecție de 5 minute, cu detalii mărite, quiz, recapitulare și jocuri.",
+    "h1": "Învață istoria artei, o capodoperă pe zi.",
+    "lead": "Artura este o aplicație gratuită pentru iPhone și Android care transformă o capodoperă pe zi într-o lecție de cinci minute. Citești povestea operei, camera se apropie de detaliile ei, apoi un quiz, cardurile de recapitulare și jocurile te ajută să ții minte tot.",
+    "facts": [
+      "Fără reclame",
+      "5 minute pe zi",
+      "{artworks} de opere, {movements} curente"
+    ],
+    "heroAlt": "Noapte înstelată de Vincent van Gogh: un cer nocturn învolburat deasupra unui sat, cu un chiparos întunecat în prim-plan",
+    "heroCaption": "<strong>Vincent van Gogh</strong>, <i>Noapte înstelată</i>, iunie 1889. Ulei pe pânză, 73,7 × 92,1 cm. Muzeul de Artă Modernă, New York.",
+    "readLesson": "Citește lecția",
+    "spots": [
+      {
+        "label": "Luna",
+        "title": "Lună sau soare?",
+        "text": "Un semicerc portocaliu stă în mijlocul unui disc de lumină galbenă, înconjurat de un inel verde-pal."
+      },
+      {
+        "label": "Luceafărul de dimineață",
+        "title": "Luceafărul de dimineață",
+        "text": "Chiar în dreapta chiparosului, jos pe cer."
+      },
+      {
+        "label": "Biserica",
+        "title": "Biserica",
+        "text": "Ferestrele ei rămân întunecate."
+      }
+    ],
+    "wall": {
+      "title": "De la Leonardo la Klimt.",
+      "text": "{artworks} de capodopere, din Egiptul antic până la primele picturi abstracte, de la Florența până la Edo. În fiecare zi, Artura alege una și îți spune ce ascunde.",
+      "link": "Răsfoiește toate cele {artworks} de opere"
+    },
+    "lesson": {
+      "phoneLabel": "O lecție Artura despre Noapte înstelată, așa cum apare pe telefon",
+      "artworkTitle": "Noapte înstelată",
+      "artworkMeta": "Vincent van Gogh · 1889 · Muzeul de Artă Modernă, New York",
+      "intro": "A pictat-o în iunie, la o lună după ce se internase de bunăvoie în azilul Saint-Paul-de-Mausole, lângă Saint-Rémy, în sudul Franței.",
+      "didYouKnow": "Știai că…?",
+      "fact": "Van Gogh nu avea voie să picteze în dormitorul lui.",
+      "continue": "Continuă",
+      "keyLabel": "Ideea principală",
+      "key": "Nu e o priveliște văzută pe fereastră.",
+      "title": "Cinci minute, trei pași.",
+      "text": "O lecție Artura seamănă cu o vizită în fața unui tablou, alături de un prieten care îl cunoaște bine.",
+      "steps": [
+        {
+          "name": "Citești",
+          "text": "Povestea operei, bucată cu bucată. Cuvinte simple, fără jargon: când o tehnică contează, o vezi chiar pe tablou."
+        },
+        {
+          "name": "Privești",
+          "text": "Camera se apropie de detaliul despre care vorbește textul: o stea, o reflexie, un simbol ascuns într-un colț."
+        },
+        {
+          "name": "Ții minte",
+          "text": "La final, un quiz; apoi carduri de recapitulare care îți readuc opera în minte în zilele următoare și jocuri care îți antrenează privirea."
+        }
+      ]
+    },
+    "keep": {
+      "title": "Ca să rămână în minte.",
+      "text": "O poveste frumoasă se șterge într-o săptămână. Artura te readuce la ea, câteva minute jucăușe pe zi.",
+      "quizTitle": "Un quiz după fiecare lecție",
+      "quizText": "Patru până la șase întrebări despre ce ai citit și ai văzut, fiecare cu explicația ei.",
+      "quizLabel": "Întrebare de quiz din lecția Noapte înstelată, cu răspunsul corect evidențiat",
+      "quizQuestion": "Când a fost pictat, de fapt, cerul nocturn?",
+      "quizOptions": [
+        "Noaptea, afară, la lumina unei lămpi",
+        "Noaptea, de la fereastra dormitorului",
+        "Ziua, într-un atelier de la parter"
+      ],
+      "quizExplanation": "Nu avea voie să picteze în dormitor, așa că a lucrat ziua, din memorie și după schițe.",
+      "reviewTitle": "Recapitulare, puțin în fiecare zi",
+      "reviewText": "Recapitularea îți readuce carduri din lecțiile citite, ca numele, datele și ideile să rămână cu tine. Vrei mai mult? Exersează liber pe orice curent sau artist.",
+      "reviewCount": "{n} carduri în recapitularea de azi",
+      "reviewCard": "Cine a pictat <i>Sărutul</i>?",
+      "reviewFlip": "Atinge ca să întorci cardul",
+      "gamesTitle": "Patru jocuri de două minute",
+      "gamesText": "Runde rapide, alese din tot catalogul, ca să-ți antrenezi privirea între lecții.",
+      "gameAlt": "Ecranul jocului {name}",
+      "games": [
+        {
+          "name": "Zoom Misterios",
+          "text": "Ghicește opera după un detaliu minuscul."
+        },
+        {
+          "name": "Axa timpului",
+          "text": "Așază tablourile în ordine cronologică."
+        },
+        {
+          "name": "Adevărat sau fals",
+          "text": "Pune la încercare poveștile pe care credeai că le știi."
+        },
+        {
+          "name": "Paleta",
+          "text": "Recunoaște culorile din spatele capodoperei."
+        }
+      ],
+      "widgetTitle": "Opera zilei, pe ecranul principal",
+      "widgetText": "Un widget pentru ecranul principal și ecranul de blocare, ca să dai de ea fără să deschizi aplicația.",
+      "widgetLabel": "Opera zilei",
+      "widgetArtwork": "Floarea-soarelui",
+      "widgetTeaser": "Pictat ca să decoreze o cameră de oaspeți. Oaspetele a stat nouă săptămâni și n-a uitat niciodată pereții."
+    },
+    "index": {
+      "title": "{movements} curente, din lumea antică până la avangardă.",
+      "text": "Fiecare curent are pagina lui: datele, artiștii, operele-cheie și lecțiile de citit în aplicație.",
+      "featured": "Opere în prim-plan"
+    },
+    "choose": {
+      "title": "Ce aplicație de artă să alegi?",
+      "text": "Am comparat opt aplicații pentru învățat istoria artei. Una dintre ele este a noastră: o spunem deschis și le recomandăm pe celelalte când fac ceva mai bine.",
+      "linkBest": "Cele mai bune 8 aplicații pentru istoria artei",
+      "linkGoal": "Ce aplicație pentru ce scop",
+      "caption": "Patru aplicații de artă comparate după opera zilei, lecțiile ghidate și recapitulare",
+      "source": "Verificat pe pagina fiecărei aplicații din magazin și pe site-ul ei, la {date}."
+    },
+    "faq": [
+      {
+        "q": "Ce este Artura?",
+        "a": "Artura este o aplicație pentru iPhone și Android care te învață istoria artei în aproximativ cinci minute pe zi. În fiecare zi îți dă o capodoperă și îi transformă povestea într-o lecție scurtă ghidată, urmată de un quiz, carduri de recapitulare și jocuri care te ajută să ții minte."
+      },
+      {
+        "q": "Este Artura gratuită?",
+        "a": "Da. Artura se descarcă gratuit și îți oferă în fiecare zi o lecție completă, fără reclame. Un abonament opțional Artura Pro deblochează toate lecțiile, quizul de la finalul lecției și toate jocurile, fără limită zilnică. Abonații noi pot începe cu o perioadă de probă gratuită."
+      },
+      {
+        "q": "Trebuie să știu ceva despre artă?",
+        "a": "Nu. Lecțiile sunt scrise pentru începători curioși, cu cuvinte simple. Când un termen tehnic contează, de exemplu impasto sau chiaroscuro, lecția ți-l arată chiar pe tablou."
+      },
+      {
+        "q": "Cât timp îmi ia în fiecare zi?",
+        "a": "Aproximativ cinci minute. O lecție se citește bucată cu bucată în câteva minute, iar un joc durează unul sau două minute."
+      },
+      {
+        "q": "Pe ce telefoane funcționează Artura?",
+        "a": "Pe iPhone cu {ios}, inclusiv cu un widget „Opera zilei” pentru ecranul principal și ecranul de blocare, și pe telefoane Android cu {android}."
+      },
+      {
+        "q": "Câte opere are Artura?",
+        "a": "{artworks} de opere din {movements} curente, din Egiptul antic până la avangardele abstracte și dadaiste de la începutul secolului XX. Fiecare are lecția ei, iar fiecare imagine este în domeniul public sau sub o licență deschisă."
+      },
+      {
+        "q": "În ce limbi este disponibilă Artura?",
+        "a": "Aplicația în sine este disponibilă în {uiLanguages} de limbi. Lecțiile sunt scrise în engleză, iar {translatedLessons} dintre ele sunt traduse și în alte {otherLanguages} de limbi."
+      },
+      {
+        "q": "Prin ce diferă Artura de DailyArt?",
+        "a": "Ambele îți arată câte o operă pe zi. DailyArt o însoțește de un text scurt și are un catalog foarte mare. Artura o transformă într-o lecție ghidată care se apropie de detalii, apoi adaugă un quiz, carduri de recapitulare zilnice și patru jocuri care te ajută să ții minte. <a class=\"u\" href=\"{versusUrl}\">Citește comparația completă</a>."
+      },
+      {
+        "q": "Unde este salvat progresul meu?",
+        "a": "Progresul tău este salvat pe dispozitivul tău. Artura nu afișează nici reclame."
+      }
+    ],
+    "faqMore": "Ai altă întrebare?"
+  }
+}

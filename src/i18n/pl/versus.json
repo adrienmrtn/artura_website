@@ -1,0 +1,117 @@
+{
+  "versus": {
+    "title": "Artura czy DailyArt: którą aplikację o sztuce wybrać?",
+    "description": "Artura czy DailyArt? Obie pokazują jedno dzieło dziennie. DailyArt opowiada o nim w minutę, Artura zamienia je w lekcję i pomaga zapamiętać. Porównaj je.",
+    "headline": "Artura czy DailyArt: którą aplikację o sztuce wybrać?",
+    "crumb": "Artura czy DailyArt",
+    "kicker": "Starcie",
+    "h1": "Artura czy DailyArt: którą wybrać do nauki o sztuce?",
+    "summary": "Obie pokazują jedno dzieło dziennie. DailyArt opowiada jego historię w około minutę i ma znacznie większy katalog. Artura zamienia je w pięciominutową lekcję, która przybliża szczegóły, a potem pomaga zapamiętać dzięki quizowi, fiszkom i grom. Wybierz DailyArt, żeby przeglądać, Artura, żeby się uczyć.",
+    "byline": "Autor: <a class=\"u\" href=\"{aboutUrl}\">zespół Artury</a>, twórcy Artury",
+    "readTime": "6 min czytania",
+    "verdictTitle": "Werdykt w 30 sekund",
+    "chooseDaily": "Wybierz DailyArt, jeśli…",
+    "chooseArtura": "Wybierz Arturę, jeśli…",
+    "forDaily": [
+      "chcesz codziennie pięknego dzieła i krótkiego tekstu, w minutę",
+      "liczy się dla Ciebie ogromny katalog: ponad 4 000 dzieł",
+      "reklamy Ci nie przeszkadzają albo planujesz przejść na Premium"
+    ],
+    "forArtura": [
+      "chcesz nauczyć się patrzeć na obraz, szczegół po szczególe",
+      "chcesz zapamiętać to, co czytasz, dzięki quizowi, fiszkom i grom",
+      "chcesz aplikacji bez reklam, pisanej dla początkujących"
+    ],
+    "duelTitle": "Jak wypadają Artura i DailyArt, punkt po punkcie?",
+    "duelText": "Osiem kryteriów, od czasu potrzebnego każdego dnia po wersję darmową. Ostatnia kolumna mówi, kto wypada lepiej, także wtedy, gdy nie my.",
+    "duelCaption": "Artura i DailyArt porównane według ośmiu kryteriów",
+    "colCriterion": "Kryterium",
+    "colAdvantage": "Przewaga",
+    "rows": [
+      {
+        "k": "Pomysł",
+        "us": "Jedno dzieło dziennie, zamienione w lekcję z przewodnikiem",
+        "them": "Jedno dzieło dziennie, z krótkim tekstem",
+        "win": "Zależy od Ciebie"
+      },
+      {
+        "k": "Czas dziennie",
+        "us": "Około 5 minut, z lekcją i grą",
+        "them": "Jedna do dwóch minut czytania",
+        "win": "DailyArt"
+      },
+      {
+        "k": "Katalog",
+        "us": "{artworks} dzieł omówionych dogłębnie, {movements} kierunków",
+        "them": "Ponad 4 000 dzieł i 1 200 biografii artystów",
+        "win": "DailyArt"
+      },
+      {
+        "k": "Nauka patrzenia",
+        "us": "Kamera przybliża ważne szczegóły",
+        "them": "Cały obraz, do samodzielnego oglądania",
+        "win": "Artura"
+      },
+      {
+        "k": "Zapamiętywanie",
+        "us": "Quiz po lekcji, codzienne fiszki i 4 gry",
+        "them": "Brak wyraźnie podkreślanych narzędzi do zapamiętywania",
+        "win": "Artura"
+      },
+      {
+        "k": "Reklamy",
+        "us": "Brak",
+        "them": "W wersji darmowej",
+        "win": "Artura"
+      },
+      {
+        "k": "Wersja darmowa",
+        "us": "Jedna pełna lekcja dziennie",
+        "them": "Dzieło dnia, z reklamami",
+        "win": "Zależy od Ciebie"
+      },
+      {
+        "k": "Platformy",
+        "us": "iPhone (z widżetem), Android",
+        "them": "iPhone, Android",
+        "win": "Remis"
+      }
+    ],
+    "source": "Źródła: strony obu aplikacji w App Store i witryny ich wydawców, sprawdzone: {date}.",
+    "storyTitle": "Ten sam rytuał, dwa podejścia",
+    "story1": "Obie aplikacje wychodzą od tego samego dobrego pomysłu: jedno dzieło dziennie, żeby sztuka miała swoje małe miejsce w Twojej codzienności. Różnica zaczyna się w tym, co dzieje się dalej.",
+    "story2": "DailyArt pokazuje dzieło i opowiada jego historię w kilku akapitach. Jest szybko i przyjemnie, a katalog jest ogromny: ponad 4 000 arcydzieł i 1 200 biografii artystów.",
+    "story3": "Artura zamienia dzieło dnia w lekcję. Przechodzisz przez nią po jednym krótkim fragmencie, kamera sunie do szczegółu opisanego w tekście (gwiazdy, odbicia, ukrytego symbolu), a quiz na końcu sprawdza, co z tego zostało w głowie.",
+    "memoryTitle": "Dlaczego z Arturą więcej zapamiętasz?",
+    "memory": "Przeczytanie dobrej historii nie wystarczy, żeby pamiętać ją po tygodniu. Codziennie powtórki w Arturze przywołują fiszki z już przeczytanych lekcji, po trochu, żeby nazwiska, daty i pomysły zostały w głowie. Cztery gry, Tajemnicze zbliżenie, Oś czasu, Prawda czy fałsz i Paleta, ćwiczą oko na dziełach z katalogu.",
+    "bothTitle": "Dlaczego nie używać obu?",
+    "both": "Świetnie się uzupełniają: DailyArt do szerokiego przeglądania, Artura do pogłębiania wiedzy i zapamiętywania. Jeśli zostawisz tylko jedną, a Twoim celem jest nauka, wybierz tę, która sprawia, że wracasz do przeczytanego. Pełny obraz znajdziesz w naszym <a href=\"{compareUrl}\">porównaniu 8 najlepszych aplikacji do historii sztuki</a>.",
+    "asideLabel": "Przykład szczegółu z lekcji w Arturze",
+    "imageAlt": "„Gwiaździsta noc” Vincenta van Gogha",
+    "cartelTitle": "<i>Gwiaździsta noc</i>, 1889",
+    "cartelMedium": "Olej na płótnie, 73,7 × 92,1 cm · Museum of Modern Art, Nowy Jork",
+    "detail": "Kościół: jego własne okna pozostają ciemne. Kontury wyznaczają mocne, ciemne pociągnięcia, nawyk, który Van Gogh przejął z japońskich drzeworytów, jakie kolekcjonował.",
+    "fact": "Smukła iglica przypomina raczej kościoły Holandii, gdzie dorastał Vincent, niż przysadzistą dzwonnicę Saint-Rémy. Tęskna północna wieża wkradła się w prowansalską noc.",
+    "readFull": "Przeczytaj pełną lekcję o „Gwiaździstej nocy”",
+    "faqTitle": "Pytania o Arturę i DailyArt",
+    "faq": [
+      {
+        "q": "Czy Artura jest alternatywą dla DailyArt?",
+        "a": "Tak. Obie dają jedno dzieło dziennie. Artura dodaje lekcję z przewodnikiem, która przybliża szczegóły, quiz na końcu lekcji, codzienne fiszki i cztery gry, które pomagają zapamiętywać."
+      },
+      {
+        "q": "Czy Artura i DailyArt są darmowe?",
+        "a": "Obie mają wersję darmową. Artura daje jedną pełną lekcję dziennie, bez reklam. DailyArt daje dzieło dnia, z reklamami. Każda oferuje płatną subskrypcję z większymi możliwościami; ceny zależą od kraju i są widoczne w sklepach."
+      },
+      {
+        "q": "Która ma więcej dzieł?",
+        "a": "DailyArt, z ponad 4 000 dzieł. Artura omawia ich mniej, {artworks}, ale każde dogłębnie, z własną lekcją i quizem."
+      },
+      {
+        "q": "Czy mogę używać obu?",
+        "a": "Tak, świetnie się uzupełniają: DailyArt do szerokiego przeglądania, Artura do pogłębiania wiedzy i zapamiętywania."
+      }
+    ],
+    "ctaTitle": "Wypróbuj na <i>Gwiaździstej nocy</i>."
+  }
+}

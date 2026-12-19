@@ -1,0 +1,117 @@
+{
+  "versus": {
+    "title": "Artura vs DailyArt: kumpi taidesovellus sopii sinulle?",
+    "description": "Artura vai DailyArt? Molemmat näyttävät yhden teoksen päivässä. DailyArt kertoo tarinan minuutissa, Artura tekee oppitunnin ja auttaa muistamaan.",
+    "headline": "Artura vs DailyArt: kumpi taidesovellus sopii sinulle?",
+    "crumb": "Artura vs DailyArt",
+    "kicker": "Kasvokkain",
+    "h1": "Artura vai DailyArt: kumpi sopii taiteen oppimiseen paremmin?",
+    "summary": "Molemmat näyttävät yhden teoksen päivässä. DailyArt kertoo sen tarinan noin minuutissa, ja sen valikoima on paljon laajempi. Artura tekee teoksesta viiden minuutin oppitunnin, joka zoomaa yksityiskohtiin, ja auttaa sitten muistamaan tietovisan, kertauskorttien ja pelien avulla. Valitse DailyArt selailuun, Artura oppimiseen.",
+    "byline": "Kirjoittanut <a class=\"u\" href=\"{aboutUrl}\">Arturan tiimi</a>, joka tekee Arturaa",
+    "readTime": "6 min lukuaika",
+    "verdictTitle": "Tuomio 30 sekunnissa",
+    "chooseDaily": "Valitse DailyArt, jos…",
+    "chooseArtura": "Valitse Artura, jos…",
+    "forDaily": [
+      "haluat joka päivä kauniin teoksen ja lyhyen tekstin minuutissa",
+      "laaja valikoima on sinulle tärkeä: yli 4 000 teosta",
+      "mainokset eivät haittaa tai aiot ottaa Premiumin"
+    ],
+    "forArtura": [
+      "haluat oppia katsomaan maalausta yksityiskohta kerrallaan",
+      "haluat muistaa lukemasi tietovisan, kertauskorttien ja pelien avulla",
+      "haluat mainoksettoman sovelluksen, joka on kirjoitettu aloittelijoille"
+    ],
+    "duelTitle": "Miten Artura ja DailyArt eroavat kohta kohdalta?",
+    "duelText": "Kahdeksan kriteeriä päivittäisestä ajankäytöstä ilmaisversioon. Viimeisessä sarakkeessa kerrotaan, kumpi on parempi, myös silloin, kun se ei ole me.",
+    "duelCaption": "Arturan ja DailyArtin vertailu kahdeksalla kriteerillä",
+    "colCriterion": "Kriteeri",
+    "colAdvantage": "Etu",
+    "rows": [
+      {
+        "k": "Perusajatus",
+        "us": "Yksi teos päivässä, muutettuna opastetuksi oppitunniksi",
+        "them": "Yksi teos päivässä ja lyhyt teksti",
+        "win": "Riippuu sinusta"
+      },
+      {
+        "k": "Aika päivässä",
+        "us": "Noin 5 minuuttia, oppitunti ja peli mukaan lukien",
+        "them": "Minuutti tai pari lukemista",
+        "win": "DailyArt"
+      },
+      {
+        "k": "Valikoima",
+        "us": "{artworks} perusteellisesti selitettyä teosta, {movements} taidesuuntausta",
+        "them": "Yli 4 000 teosta ja 1 200 taiteilijaelämäkertaa",
+        "win": "DailyArt"
+      },
+      {
+        "k": "Katsomisen oppiminen",
+        "us": "Kamera zoomaa tärkeisiin yksityiskohtiin",
+        "them": "Koko kuva, jota tutkit itse",
+        "win": "Artura"
+      },
+      {
+        "k": "Muistaminen",
+        "us": "Oppitunnin päätteeksi tietovisa, päivittäiset kertauskortit ja 4 peliä",
+        "them": "Ei esiin nostettuja muistamisen työkaluja",
+        "win": "Artura"
+      },
+      {
+        "k": "Mainokset",
+        "us": "Ei lainkaan",
+        "them": "Ilmaisversiossa",
+        "win": "Artura"
+      },
+      {
+        "k": "Ilmainen versio",
+        "us": "Yksi kokonainen oppitunti päivässä",
+        "them": "Päivän teos mainoksilla",
+        "win": "Riippuu sinusta"
+      },
+      {
+        "k": "Alustat",
+        "us": "iPhone (widgetillä), Android",
+        "them": "iPhone, Android",
+        "win": "Tasapeli"
+      }
+    ],
+    "source": "Lähteet: molempien sovellusten App Store -sivut ja julkaisijoiden verkkosivut, tarkistettu {date}.",
+    "storyTitle": "Sama rituaali, kaksi lähestymistapaa",
+    "story1": "Molemmat sovellukset lähtevät samasta hyvästä ideasta: yksi teos päivässä, jotta taide saa pienen paikan arjessasi. Ero on siinä, mitä sen jälkeen tapahtuu.",
+    "story2": "DailyArt näyttää teoksen ja kertoo sen tarinan muutamassa kappaleessa. Se on nopeaa ja miellyttävää, ja valikoima on valtava: yli 4 000 mestariteosta ja 1 200 taiteilijaelämäkertaa.",
+    "story3": "Artura tekee päivän teoksesta oppitunnin. Etenet siinä yksi lyhyt pätkä kerrallaan, kamera siirtyy tekstin kuvaamaan yksityiskohtaan (tähteen, heijastukseen, kätkettyyn symboliin), ja lopuksi tietovisa tarkistaa, mitä ymmärsit.",
+    "memoryTitle": "Miksi Artura auttaa muistamaan enemmän?",
+    "memory": "Hyvän tarinan lukeminen ei riitä, jotta muistaisit sen viikon päästä. Arturan kertaus tuo joka päivä takaisin kortteja jo lukemistasi oppitunneista, vähän kerrallaan, jotta nimet, vuosiluvut ja ajatukset pysyvät mielessä. Neljä peliä, Mysteeriluuppi, Aikajana, Totta vai tarua ja Paletti, treenaavat silmääsi luettelon teoksilla.",
+    "bothTitle": "Miksei molempia?",
+    "both": "Ne täydentävät toisiaan hyvin: DailyArt laajaan selailuun, Artura syventymiseen ja muistamiseen. Jos pidät vain toisen ja tavoitteesi on oppia, valitse se, joka saa sinut palaamaan lukemaasi. Kokonaiskuvan saat <a href=\"{compareUrl}\">8 parhaan taidehistoriasovelluksen vertailusta</a>.",
+    "asideLabel": "Esimerkki yksityiskohdasta Arturan oppitunnilta",
+    "imageAlt": "Vincent van Goghin Tähtikirkas yö",
+    "cartelTitle": "<i>Tähtikirkas yö</i>, 1889",
+    "cartelMedium": "Öljy kankaalle, 73,7 × 92,1 cm · Museum of Modern Art, New York",
+    "detail": "Kirkko: sen omat ikkunat ovat pimeinä. Ääriviivat on vedetty napakoin tummin vedoin, tavan Van Gogh omaksui keräämistään japanilaisista puupiirroksista.",
+    "fact": "Terävä kirkontorni muistuttaa enemmän Alankomaiden kirkkoja, joissa Vincent varttui, kuin Saint-Rémyn tanakampaa kellotornia. Koti-ikävöivä pohjoinen huippu on livahtanut provencelaiseen yöhön.",
+    "readFull": "Lue koko Tähtikirkas yö -oppitunti",
+    "faqTitle": "Kysymyksiä Arturasta ja DailyArtista",
+    "faq": [
+      {
+        "q": "Onko Artura vaihtoehto DailyArtille?",
+        "a": "Kyllä. Molemmat antavat yhden teoksen päivässä. Artura lisää siihen opastetun oppitunnin, joka zoomaa yksityiskohtiin, oppitunnin päätteeksi tulevan tietovisan, päivittäiset kertauskortit ja neljä peliä, jotka auttavat muistamaan."
+      },
+      {
+        "q": "Ovatko Artura ja DailyArt ilmaisia?",
+        "a": "Molemmilla on ilmaisversio. Arturan ilmaisversio antaa joka päivä yhden kokonaisen oppitunnin ilman mainoksia. DailyArtin ilmaisversio antaa päivän teoksen mainoksilla. Kummallakin on maksullinen tilaus, jolla saa enemmän; hinnat vaihtelevat maittain ja näkyvät sovelluskaupoissa."
+      },
+      {
+        "q": "Kummassa on enemmän teoksia?",
+        "a": "DailyArtissa, yli 4 000 teosta. Artura selittää vähemmän, {artworks} teosta, mutta jokaisen perusteellisesti, omalla oppitunnillaan ja tietovisallaan."
+      },
+      {
+        "q": "Voinko käyttää molempia?",
+        "a": "Voit, ne toimivat hyvin yhdessä: DailyArt laajaan selailuun, Artura syventymiseen ja muistamiseen."
+      }
+    ],
+    "ctaTitle": "Kokeile <i>Tähtikirkkaaseen yöhön</i>."
+  }
+}

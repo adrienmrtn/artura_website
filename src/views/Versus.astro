@@ -1,0 +1,125 @@
+---
+import Base from '../layouts/Base.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import Faq from '../components/Faq.astro';
+import Cta from '../components/Cta.astro';
+import { SITE } from '../config';
+import { CHECKED } from '../data/competitors';
+import { artworks, movements, getArtwork, cropStyle } from '../lib/catalog';
+import { breadcrumbs, faqPage, abs, SPEAKABLE } from '../lib/schema';
+import { getDict, getLocale, fill, lp, longDate } from '../i18n';
+
+interface Props { lang?: string }
+const { lang = 'en' } = Astro.props;
+const t = getDict(lang);
+const v = t.versus;
+const u = (p: string) => lp(lang, p);
+
+const site = Astro.site!;
+const path = u('/artura-vs-dailyart/');
+const starry = getArtwork('gogh-the-starry-night')!;
+const church = starry.lesson.flatMap((b) => b.spots ?? []).find((s) => /church/i.test(s.title))!;
+const title = v.title;
+const description = v.description;
+const vars = { artworks: artworks.length, movements: movements.length, date: longDate(lang, CHECKED), aboutUrl: u('/about/'), compareUrl: u('/best-art-history-apps/') };
+const f = (s: string) => fill(s, vars);
+// Who wins each row of the table, in the order of "rows" in versus.json: a = Artura, d = DailyArt, eq = no winner.
+const WIN = ['eq', 'wd', 'wd', 'wa', 'wa', 'wa', 'eq', 'eq'];
+const faq = v.faq.map((x) => ({ q: x.q, a: f(x.a) }));
+const crumbs = [{ name: t.crumbs.home, path: u('/') }, { name: t.nav.compare, path: u('/best-art-history-apps/') }, { name: v.crumb, path }];
+const graph = [
+  breadcrumbs(site, crumbs),
+  {
+    '@type': 'Article', '@id': abs(site, path) + '#article', headline: v.headline, description,
+    datePublished: SITE.published, dateModified: SITE.updated, author: { '@id': abs(site, '/#organization') }, publisher: { '@id': abs(site, '/#organization') },
+    mainEntityOfPage: abs(site, path), inLanguage: lang === 'en' ? 'en-US' : getLocale(lang).tag, isAccessibleForFree: true, image: abs(site, '/img/starry-night.webp'), speakable: SPEAKABLE,
+    about: [{ '@id': abs(site, '/#app') }, { '@type': 'MobileApplication', name: 'DailyArt' }],
+  },
+  faqPage(site, path, faq),
+];
+---
+<Base title={title} description={description} type="article" graph={graph} published={SITE.published} modified={SITE.updated} lang={lang} translated="/artura-vs-dailyart/">
+  <header class="wrap page-head">
+    <Breadcrumbs items={crumbs} lang={lang} />
+    <div class="stack" style="max-width:900px">
+      <p class="kicker">{v.kicker} · {fill(t.updated, { date: longDate(lang, SITE.updated) })}</p>
+      <h1 class="h1">{v.h1}</h1>
+      <p class="article-summary">{v.summary}</p>
+      <div class="byline"><span set:html={f(v.byline)} /><span>{v.readTime}</span></div>
+    </div>
+  </header>
+
+  <section class="wrap" aria-labelledby="t-verdict" style="padding-bottom:96px">
+    <h2 id="t-verdict" class="h2" style="margin-bottom:32px">{v.verdictTitle}</h2>
+    <div class="verdict">
+      <div>
+        <h3 class="h3">{v.chooseDaily}</h3>
+        <ol>{v.forDaily.map((x, i) => <li><span class="num">{String(i + 1).padStart(2, '0')}</span><span>{x}</span></li>)}</ol>
+      </div>
+      <div class="us">
+        <h3 class="h3">{v.chooseArtura}</h3>
+        <ol>{v.forArtura.map((x, i) => <li><span class="num">{String(i + 1).padStart(2, '0')}</span><span>{x}</span></li>)}</ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec on-wall" aria-labelledby="t-duel">
+    <div class="wrap">
+      <div class="g g-5-7 end-y" style="margin-bottom:40px">
+        <h2 id="t-duel" class="h2">{v.duelTitle}</h2>
+        <p class="sub">{v.duelText}</p>
+      </div>
+      <div class="card-table table-scroll" style="padding:0 24px">
+        <table class="ct" style="min-width:720px">
+          <caption class="vh">{v.duelCaption}</caption>
+          <thead><tr><th scope="col" style="width:18%;padding-top:24px">{v.colCriterion}</th><th scope="col" class="us" style="padding-top:24px">Artura</th><th scope="col" style="padding-top:24px">DailyArt</th><th scope="col" style="width:16%;padding-top:24px">{v.colAdvantage}</th></tr></thead>
+          <tbody>
+            {v.rows.map((r, i) => <tr><th scope="row">{r.k}</th><td class="us">{f(r.us)}</td><td>{r.them}</td><td class={WIN[i]}>{r.win}</td></tr>)}
+          </tbody>
+        </table>
+      </div>
+      <p class="source">{f(v.source)}</p>
+    </div>
+  </section>
+
+  <section class="sec wrap" aria-labelledby="t-story">
+    <div class="g g-7-5">
+      <div class="prose">
+        <h2 id="t-story" style="margin-top:0">{v.storyTitle}</h2>
+        <p>{v.story1}</p>
+        <p>{v.story2}</p>
+        <p>{v.story3}</p>
+        <h2>{v.memoryTitle}</h2>
+        <p>{v.memory}</p>
+        <h2>{v.bothTitle}</h2>
+        <p set:html={f(v.both)} />
+      </div>
+      <aside aria-label={v.asideLabel} class="stack">
+        <figure style="width:100%">
+          <div class="frame" style="position:relative">
+            <img src="/img/starry-night.webp" alt={v.imageAlt} width="1200" height="950" loading="lazy" decoding="async" />
+            <span class="crop lg" aria-hidden="true" style={`position:absolute;right:-18px;bottom:-30px;width:150px;height:150px;${cropStyle(starry, church, '/img/starry-night-hd.webp', 1.4)}`}></span>
+          </div>
+          <figcaption class="cartel" style="margin-top:44px">
+            <div style="font-weight:600">Vincent van Gogh</div>
+            <div set:html={v.cartelTitle} />
+            <div class="muted small">{v.cartelMedium}</div>
+            <p class="small" style="margin-top:10px">{v.detail}</p>
+          </figcaption>
+        </figure>
+        <div class="box box-fact"><div class="box-label">{t.home.lesson.didYouKnow}</div>{v.fact}</div>
+        <a class="u" href="/artworks/gogh-the-starry-night/" style="font-weight:600">{v.readFull}</a>
+      </aside>
+    </div>
+  </section>
+
+  <Faq qa={faq} title={v.faqTitle} lang={lang}>
+    <p class="kicker" style="margin-top:24px">{t.compare.readNext}</p>
+    <ul class="stack-sm" style="font-weight:600">
+      <li><a class="u" href={u('/best-art-history-apps/')}>{t.home.choose.linkBest}</a></li>
+      <li><a class="u" href="/artworks/gogh-the-starry-night/" set:html={t.compare.nextStarry} /></li>
+    </ul>
+  </Faq>
+
+  <Cta title={v.ctaTitle} lang={lang} />
+</Base>

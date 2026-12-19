@@ -1,0 +1,162 @@
+{
+  "home": {
+    "title": "Artura: ucz się historii sztuki, jedno dzieło dziennie",
+    "description": "Artura to darmowa aplikacja na iPhone’a i Androida: jedno arcydzieło dziennie w pięciominutowej lekcji ze zbliżeniami, quizem, fiszkami i grami.",
+    "h1": "Ucz się historii sztuki, jedno arcydzieło dziennie.",
+    "lead": "Artura to darmowa aplikacja na iPhone’a i Androida, która zamienia jedno arcydzieło dziennie w pięciominutową lekcję. Czytasz jego historię, kamera przybliża szczegóły, a quiz, fiszki i gry pomagają to zapamiętać.",
+    "facts": [
+      "Bez reklam",
+      "5 minut dziennie",
+      "Dzieła: {artworks}, kierunki: {movements}"
+    ],
+    "heroAlt": "„Gwiaździsta noc” Vincenta van Gogha: wirujące nocne niebo nad wioską i ciemny cyprys na pierwszym planie",
+    "heroCaption": "<strong>Vincent van Gogh</strong>, <i>Gwiaździsta noc</i>, czerwiec 1889. Olej na płótnie, 73,7 × 92,1 cm. Museum of Modern Art, Nowy Jork.",
+    "readLesson": "Przeczytaj lekcję",
+    "spots": [
+      {
+        "label": "Księżyc",
+        "title": "Księżyc czy słońce?",
+        "text": "Pomarańczowy sierp w żółtej tarczy światła, otoczonej bladozieloną obwódką."
+      },
+      {
+        "label": "Gwiazda poranna",
+        "title": "Gwiazda poranna",
+        "text": "Tuż na prawo od cyprysa, nisko nad horyzontem."
+      },
+      {
+        "label": "Kościół",
+        "title": "Kościół",
+        "text": "Jego własne okna pozostają ciemne."
+      }
+    ],
+    "wall": {
+      "title": "Od Leonarda do Klimta.",
+      "text": "{artworks} arcydzieł: od starożytnego Egiptu po pierwsze obrazy abstrakcyjne, od Florencji po Edo. Każdego dnia Artura wybiera jedno z nich i opowiada, co skrywa.",
+      "link": "Zobacz wszystkie dzieła ({artworks})"
+    },
+    "lesson": {
+      "phoneLabel": "Lekcja Artury o „Gwiaździstej nocy” tak, jak wygląda na telefonie",
+      "artworkTitle": "Gwiaździsta noc",
+      "artworkMeta": "Vincent van Gogh · 1889 · Museum of Modern Art, Nowy Jork",
+      "intro": "Namalował ją w czerwcu, miesiąc po tym, jak sam zgłosił się do szpitala psychiatrycznego Saint-Paul-de-Mausole w Saint-Rémy, na południu Francji.",
+      "didYouKnow": "Czy wiesz, że…",
+      "fact": "Van Gogh nie miał pozwolenia na malowanie w swojej sypialni.",
+      "continue": "Dalej",
+      "keyLabel": "Najważniejsze",
+      "key": "To nie jest widok z okna.",
+      "title": "Pięć minut, trzy kroki.",
+      "text": "Lekcja w Arturze przypomina oglądanie obrazu z przyjacielem, który świetnie go zna.",
+      "steps": [
+        {
+          "name": "Czytasz",
+          "text": "Historia dzieła w krótkich fragmentach. Prostym językiem, bez żargonu: gdy liczy się technika, widzisz ją na samym obrazie."
+        },
+        {
+          "name": "Patrzysz",
+          "text": "Kamera przesuwa się do szczegółu, o którym mówi tekst: gwiazdy, odbicia, symbolu ukrytego w rogu."
+        },
+        {
+          "name": "Zapamiętujesz",
+          "text": "Na koniec quiz, potem fiszki, które w kolejnych dniach przypominają dzieło, oraz gry, które ćwiczą oko."
+        }
+      ]
+    },
+    "keep": {
+      "title": "Żeby zostało w głowie.",
+      "text": "Dobra opowieść po tygodniu blaknie. Artura sprawia, że do niej wracasz, w kilka zabawnych minut dziennie.",
+      "quizTitle": "Quiz po każdej lekcji",
+      "quizText": "Od czterech do sześciu pytań o to, co właśnie czytasz i oglądasz, każde z wyjaśnieniem.",
+      "quizLabel": "Pytanie z quizu do lekcji o „Gwiaździstej nocy”, z podświetloną poprawną odpowiedzią",
+      "quizQuestion": "Kiedy naprawdę namalowano nocne niebo?",
+      "quizOptions": [
+        "W nocy, na dworze, przy świetle lampy",
+        "W nocy, z okna sypialni",
+        "W dzień, w pracowni na parterze"
+      ],
+      "quizExplanation": "Nie wolno mu było malować w sypialni, więc pracował za dnia, z pamięci i na podstawie szkiców.",
+      "reviewTitle": "Powtórki, po trochu każdego dnia",
+      "reviewText": "Powtórki przywołują fiszki z przeczytanych lekcji, dzięki czemu nazwiska, daty i pomysły zostają w głowie. Chcesz więcej? Poćwicz swobodnie na dowolnym kierunku lub artyście.",
+      "reviewCount": "Fiszek w dzisiejszej powtórce: {n}",
+      "reviewCard": "Kto namalował <i>Pocałunek</i>?",
+      "reviewFlip": "Dotknij, aby odwrócić fiszkę",
+      "gamesTitle": "Cztery gry na dwie minuty",
+      "gamesText": "Szybkie rundy z całego katalogu, które ćwiczą oko między lekcjami.",
+      "gameAlt": "Ekran gry: {name}",
+      "games": [
+        {
+          "name": "Tajemnicze zbliżenie",
+          "text": "Rozpoznaj dzieło po maleńkim szczególe."
+        },
+        {
+          "name": "Oś czasu",
+          "text": "Ułóż obrazy we właściwej kolejności."
+        },
+        {
+          "name": "Prawda czy fałsz",
+          "text": "Sprawdź historie, które wydawały Ci się dobrze znane."
+        },
+        {
+          "name": "Paleta",
+          "text": "Wypatrz kolory kryjące się za arcydziełem."
+        }
+      ],
+      "widgetTitle": "Dzieło dnia na ekranie początkowym",
+      "widgetText": "Widżet na ekran początkowy i ekran blokady: spotykasz dzieło bez otwierania aplikacji.",
+      "widgetLabel": "Dzieło dnia",
+      "widgetArtwork": "Słoneczniki",
+      "widgetTeaser": "Namalowane, żeby ozdobić pokój gościnny. Gość został dziewięć tygodni i nigdy nie zapomniał tych ścian."
+    },
+    "index": {
+      "title": "{movements} kierunków w sztuce, od starożytności po awangardę.",
+      "text": "Każdy kierunek ma własną stronę: daty, artystów, najważniejsze dzieła i lekcje do przeczytania w aplikacji.",
+      "featured": "Wybrane dzieła"
+    },
+    "choose": {
+      "title": "Jaką aplikację o sztuce wybrać?",
+      "text": "Porównaliśmy osiem aplikacji do nauki historii sztuki. Jedna z nich jest nasza: mówimy to wprost i polecamy inne, gdy w czymś są lepsze.",
+      "linkBest": "8 najlepszych aplikacji do nauki historii sztuki",
+      "linkGoal": "Którą aplikację wybrać do jakiego celu",
+      "caption": "Cztery aplikacje o sztuce porównane pod kątem dzieła dnia, lekcji z przewodnikiem i powtórek",
+      "source": "Sprawdzone na stronach sklepów i witrynach aplikacji: {date}."
+    },
+    "faq": [
+      {
+        "q": "Czym jest Artura?",
+        "a": "Artura to aplikacja na iPhone’a i Androida do nauki historii sztuki w około pięć minut dziennie. Każdego dnia dostajesz jedno arcydzieło, a jego historię zamieniamy w krótką lekcję z przewodnikiem, po której czekają quiz, fiszki i gry pomagające to zapamiętać."
+      },
+      {
+        "q": "Czy Artura jest darmowa?",
+        "a": "Tak. Artura jest darmowa do pobrania i daje jedną pełną lekcję dziennie, bez reklam. Opcjonalna subskrypcja Artura Pro odblokowuje wszystkie lekcje, quiz na końcu lekcji i wszystkie gry bez dziennego limitu. Nowi subskrybenci mogą zacząć od darmowego okresu próbnego."
+      },
+      {
+        "q": "Czy muszę coś wiedzieć o sztuce?",
+        "a": "Nie. Lekcje są napisane dla ciekawych początkujących, prostym językiem. Gdy ważne jest pojęcie techniczne, takie jak impasto czy chiaroscuro, lekcja pokazuje je na samym obrazie."
+      },
+      {
+        "q": "Ile czasu zajmuje to każdego dnia?",
+        "a": "Około pięciu minut. Lekcję czyta się po jednym krótkim fragmencie w kilka minut, a jedna gra trwa minutę lub dwie."
+      },
+      {
+        "q": "Na jakich telefonach działa Artura?",
+        "a": "Na iPhone’ach z systemem {ios}, z widżetem „Dzieło dnia” na ekran początkowy i ekran blokady, oraz na telefonach z Androidem {android}."
+      },
+      {
+        "q": "Ile dzieł jest w Arturze?",
+        "a": "{artworks} dzieł z {movements} kierunków, od starożytnego Egiptu po abstrakcyjne i dadaistyczne awangardy początku XX wieku. Każde ma własną lekcję, a każda reprodukcja pochodzi z domeny publicznej lub jest dostępna na otwartej licencji."
+      },
+      {
+        "q": "W jakich językach jest dostępna Artura?",
+        "a": "Sama aplikacja jest dostępna w {uiLanguages} językach. Lekcje powstają po angielsku, a {translatedLessons} z nich przetłumaczono też na {otherLanguages} innych języków."
+      },
+      {
+        "q": "Czym Artura różni się od DailyArt?",
+        "a": "Obie pokazują jedno dzieło dziennie. DailyArt dodaje do niego krótki tekst i ma bardzo duży katalog. Artura zamienia dzieło w lekcję z przewodnikiem, która przybliża szczegóły, a potem dokłada quiz, codzienne fiszki i cztery gry, żeby łatwiej było zapamiętać. <a class=\"u\" href=\"{versusUrl}\">Przeczytaj pełne porównanie</a>."
+      },
+      {
+        "q": "Gdzie zapisywane są moje postępy?",
+        "a": "Twoje postępy zapisują się na Twoim urządzeniu. Artura nie pokazuje też reklam."
+      }
+    ],
+    "faqMore": "Masz inne pytanie?"
+  }
+}

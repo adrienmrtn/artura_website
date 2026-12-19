@@ -1,0 +1,79 @@
+{
+  "site": {
+    "description": "Artura ir iPhone un Android lietotne, kas māca mākslas vēsturi: katru dienu viens šedevrs, īsas nodarbības, tuvplāni, viktorīnas, atkārtošanas kartītes un spēles.",
+    "ogImageAlt": "Vinsenta van Goga Zvaigžņotā nakts lietotnē Artura",
+    "features": [
+      "Katru dienu viens mākslas darbs ar īsu nodarbību",
+      "Tuvplāni ar gleznas detaļām",
+      "Viktorīna katras nodarbības beigās",
+      "Ikdienas atkārtošanas kartītes",
+      "Spēles: Mīklainais tuvplāns, Laika josla, Patiesība vai meli, Palete",
+      "Dienas mākslas darba logrīks sākuma ekrānam un bloķētajam ekrānam",
+      "Bez reklāmām"
+    ]
+  },
+  "platform": {
+    "ios": "iOS 17 vai jaunāka versija",
+    "android": "Android 8 vai jaunāka versija"
+  },
+  "nav": {
+    "skip": "Pāriet uz saturu",
+    "main": "Galvenā izvēlne",
+    "brand": "Artura, sākums",
+    "howItWorks": "Kā tas darbojas",
+    "artworks": "Mākslas darbi",
+    "movements": "Virzieni",
+    "compare": "Lietotņu salīdzinājums",
+    "about": "Par mums",
+    "start": "Sākt tūlīt",
+    "download": "Lejupielādēt"
+  },
+  "crumbs": {
+    "label": "Navigācijas ceļš",
+    "home": "Sākums"
+  },
+  "footer": {
+    "tagline": "Katru dienu viens šedevrs, tā stāsts piecās minūtēs un veids, kā to atcerēties.",
+    "app": "Lietotne",
+    "getApp": "Iegūt lietotni",
+    "faq": "Biežāk uzdotie jautājumi",
+    "aboutArtura": "Par Artura",
+    "contact": "Kontakti",
+    "comparisons": "Salīdzinājumi",
+    "bestApps": "Labākās mākslas vēstures lietotnes",
+    "versus": "Artura pret DailyArt",
+    "whichApp": "Kuru lietotni izvēlēties",
+    "artworks": "Mākslas darbi",
+    "starryNight": "Zvaigžņotā nakts",
+    "monaLisa": "Mona Liza",
+    "theKiss": "Skūpsts",
+    "allArtworks": "Visi mākslas darbi",
+    "allMovements": "Visi virzieni",
+    "cartelTeam": "Artura komanda",
+    "cartelTitle": "<i>Artura mājaslapa</i>, 2026",
+    "cartelMedium": "HTML, CSS un publiskā īpašumā esoši šedevri ekrānā",
+    "cartelSize": "Izmērs mainīgs",
+    "cartelGift": "Autoru dāvana tavai zinātkārei",
+    "legalImages": "Mākslas darbu attēli: publiskais īpašums vai Creative Commons, katras lapas apakšā norādīts autors",
+    "legalTrademarks": "Citu lietotņu nosaukumi ir to īpašnieku preču zīmes, un tie nav saistīti ar Artura.",
+    "languages": "Valodas"
+  },
+  "cta": {
+    "title": "Tavs pirmais šedevrs jau gaida.",
+    "text": "Viena pilna nodarbība dienā ir bez maksas un bez reklāmām.",
+    "qrAlt": "QR kods, kas tālrunī atver Artura lietotņu veikalā",
+    "qrText": "<b>Esi pie datora?</b> Noskenē šo kodu ar tālruņa kameru un iegūsti lietotni.",
+    "mascotAlt": "Mona, Artura talismans, kuru iedvesmojusi Mona Liza"
+  },
+  "faqTitle": "Biežāk uzdotie jautājumi",
+  "updated": "Atjaunots {date}",
+  "works": "Darbi: {n}",
+  "year": {
+    "bc": "{n}. g. p.m.ē.",
+    "ad": "{n}. g. m.ē."
+  },
+  "englishOnly": {
+    "artworks": "Katra mākslas darba lapa pagaidām ir tikai angļu valodā.",
+    "movements": "Katra virziena lapa pagaidām ir tikai angļu valodā."
+  }
+}

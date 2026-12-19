@@ -1,0 +1,162 @@
+{
+  "home": {
+    "title": "Artura: opi taidehistoriaa yksi mestariteos päivässä",
+    "description": "Ilmainen iPhone- ja Android-sovellus, jossa päivän mestariteos on viiden minuutin oppitunti: lähikuvat, tietovisa, kertauskortit ja pelit.",
+    "h1": "Opi taidehistoriaa yksi mestariteos kerrallaan.",
+    "lead": "Artura on ilmainen iPhone- ja Android-sovellus, joka tekee päivän mestariteoksesta viiden minuutin oppitunnin. Luet teoksen tarinan, kamera zoomaa sen yksityiskohtiin, ja tietovisa, kertauskortit ja pelit auttavat sinua muistamaan sen.",
+    "facts": [
+      "Ei mainoksia",
+      "5 minuuttia päivässä",
+      "{artworks} teosta, {movements} taidesuuntausta"
+    ],
+    "heroAlt": "Vincent van Goghin Tähtikirkas yö: pyörteilevä yötaivas kylän yllä ja tumma sypressi etualalla",
+    "heroCaption": "<strong>Vincent van Gogh</strong>, <i>Tähtikirkas yö</i>, kesäkuu 1889. Öljy kankaalle, 73,7 × 92,1 cm. Museum of Modern Art, New York.",
+    "readLesson": "Lue oppitunti",
+    "spots": [
+      {
+        "label": "Kuu",
+        "title": "Kuu vai aurinko?",
+        "text": "Oranssi kuunsirppi on keltaisen valokehän sisällä, ja kehää ympäröi vaaleanvihreä rengas."
+      },
+      {
+        "label": "Aamutähti",
+        "title": "Aamutähti",
+        "text": "Aivan sypressin oikealla puolella, matalalla taivaalla."
+      },
+      {
+        "label": "Kirkko",
+        "title": "Kirkko",
+        "text": "Sen omat ikkunat ovat pimeinä."
+      }
+    ],
+    "wall": {
+      "title": "Leonardosta Klimtiin.",
+      "text": "{artworks} mestariteosta muinaisesta Egyptistä ensimmäisiin abstrakteihin maalauksiin, Firenzestä Edoon. Joka päivä Artura valitsee niistä yhden ja kertoo, mitä se kätkee.",
+      "link": "Selaa kaikkia {artworks} teosta"
+    },
+    "lesson": {
+      "phoneLabel": "Arturan oppitunti Tähtikirkkaasta yöstä puhelimen näytöllä",
+      "artworkTitle": "Tähtikirkas yö",
+      "artworkMeta": "Vincent van Gogh · 1889 · Museum of Modern Art, New York",
+      "intro": "Hän maalasi sen kesäkuussa, kuukausi sen jälkeen, kun oli itse hakeutunut Saint-Paul-de-Mausolen mielisairaalaan Saint-Rémyn lähellä Etelä-Ranskassa.",
+      "didYouKnow": "Tiesitkö?",
+      "fact": "Van Goghin ei sallittu maalata makuuhuoneessaan.",
+      "continue": "Jatka",
+      "keyLabel": "Tärkein oivallus",
+      "key": "Tämä ei ole näkymä ikkunasta.",
+      "title": "Viisi minuuttia, kolme vaihetta.",
+      "text": "Arturan oppitunti on kuin katselisi maalausta ystävän kanssa, joka tuntee sen hyvin.",
+      "steps": [
+        {
+          "name": "Lue",
+          "text": "Teoksen tarina, yksi lyhyt pätkä kerrallaan. Selkeitä sanoja ilman ammattislangia: kun tekniikalla on merkitystä, näet sen itse maalauksesta."
+        },
+        {
+          "name": "Katso",
+          "text": "Kamera siirtyy siihen yksityiskohtaan, josta teksti kertoo: tähteen, heijastukseen, nurkkaan kätkettyyn symboliin."
+        },
+        {
+          "name": "Muista",
+          "text": "Lopuksi tietovisa, sitten kertauskortit, jotka tuovat teoksen mieleen seuraavina päivinä, ja pelit, jotka treenaavat silmääsi."
+        }
+      ]
+    },
+    "keep": {
+      "title": "Jotta se jää mieleen.",
+      "text": "Hyväkin tarina unohtuu viikossa. Artura vie sinut sen pariin uudelleen, leikkisästi muutaman minuutin päivässä.",
+      "quizTitle": "Tietovisa jokaisen oppitunnin jälkeen",
+      "quizText": "Neljästä kuuteen kysymystä juuri lukemastasi ja näkemästäsi, jokaiseen selitys.",
+      "quizLabel": "Kysymys Tähtikirkas yö -oppitunnin tietovisasta, oikea vastaus korostettuna",
+      "quizQuestion": "Milloin yötaivas oikeasti maalattiin?",
+      "quizOptions": [
+        "Yöllä ulkona lampun valossa",
+        "Yöllä makuuhuoneen ikkunan ääressä",
+        "Päivänvalossa, pohjakerroksen ateljeessa"
+      ],
+      "quizExplanation": "Hän ei saanut maalata makuuhuoneessaan, joten hän työskenteli päivällä muistinsa ja luonnostensa avulla.",
+      "reviewTitle": "Kertaus, vähän joka päivä",
+      "reviewText": "Kertaus tuo takaisin lukemiesi oppituntien kortit, jotta nimet, vuosiluvut ja ajatukset pysyvät mielessä. Haluatko enemmän? Harjoittele vapaasti minkä tahansa taidesuuntauksen tai taiteilijan parissa.",
+      "reviewCount": "{n} korttia tämän päivän kertauksessa",
+      "reviewCard": "Kuka maalasi <i>Suudelman</i>?",
+      "reviewFlip": "Käännä kortti napauttamalla",
+      "gamesTitle": "Neljä kahden minuutin peliä",
+      "gamesText": "Nopeita kierroksia koko luettelon teoksista, jotta silmäsi pysyy vireänä oppituntien välillä.",
+      "gameAlt": "{name}-pelin näyttö",
+      "games": [
+        {
+          "name": "Mysteeriluuppi",
+          "text": "Arvaa teos pienestä yksityiskohdasta."
+        },
+        {
+          "name": "Aikajana",
+          "text": "Aseta maalaukset oikeaan järjestykseen."
+        },
+        {
+          "name": "Totta vai tarua",
+          "text": "Koettele tarinoita, jotka luulit tuntevasi."
+        },
+        {
+          "name": "Paletti",
+          "text": "Bongaa mestariteoksen taakse kätkeytyvät värit."
+        }
+      ],
+      "widgetTitle": "Päivän teos Koti-valikossasi",
+      "widgetText": "Widget Koti-valikkoon ja Lukitusnäyttöön, jotta kohtaat teoksen avaamatta sovellusta.",
+      "widgetLabel": "Päivän teos",
+      "widgetArtwork": "Auringonkukat",
+      "widgetTeaser": "Maalattu vierashuoneen koristeeksi. Vieras viipyi yhdeksän viikkoa eikä koskaan unohtanut seiniä."
+    },
+    "index": {
+      "title": "{movements} taidesuuntausta antiikista avantgardeen.",
+      "text": "Jokaisella suuntauksella on oma sivunsa: ajanjakso, taiteilijat, keskeiset teokset ja sovelluksessa luettavat oppitunnit.",
+      "featured": "Esillä olevat teokset"
+    },
+    "choose": {
+      "title": "Minkä taidesovelluksen valitsisit?",
+      "text": "Vertailimme kahdeksaa taidehistorian opiskeluun tarkoitettua sovellusta. Yksi niistä on meidän omamme: sanomme sen suoraan ja suosittelemme muita, kun ne tekevät jotain paremmin.",
+      "linkBest": "8 parasta sovellusta taidehistorian oppimiseen",
+      "linkGoal": "Mikä sovellus sopii mihinkin tavoitteeseen",
+      "caption": "Neljän taidesovelluksen vertailu: päivän teos, opastetut oppitunnit ja kertaus",
+      "source": "Tarkistettu jokaisen sovelluksen kauppasivulta ja verkkosivuilta {date}."
+    },
+    "faq": [
+      {
+        "q": "Mikä Artura on?",
+        "a": "Artura on iPhone- ja Android-sovellus, jolla opit taidehistoriaa noin viidessä minuutissa päivässä. Se antaa joka päivä yhden mestariteoksen ja muuttaa sen tarinan lyhyeksi opastetuksi oppitunniksi, jonka jälkeen tulevat tietovisa, kertauskortit ja pelit, jotka auttavat sinua muistamaan."
+      },
+      {
+        "q": "Onko Artura ilmainen?",
+        "a": "Kyllä. Artura on ilmainen ladata, ja se tarjoaa joka päivä yhden kokonaisen oppitunnin ilman mainoksia. Valinnainen Artura Pro -tilaus avaa kaikki oppitunnit, oppituntien päätteeksi tulevan tietovisan ja kaikki pelit ilman päivärajaa. Uudet tilaajat voivat aloittaa ilmaisella kokeilujaksolla."
+      },
+      {
+        "q": "Tarvitseeko taiteesta tietää jotain etukäteen?",
+        "a": "Ei. Oppitunnit on kirjoitettu uteliaille aloittelijoille selkeällä kielellä. Kun jokin erikoissana, kuten impasto tai chiaroscuro, on tärkeä, oppitunti näyttää sen itse maalauksesta."
+      },
+      {
+        "q": "Kuinka paljon aikaa tähän menee päivässä?",
+        "a": "Noin viisi minuuttia. Oppitunnin lukee läpi parissa minuutissa, yksi lyhyt pätkä kerrallaan, ja yksi peli kestää minuutin tai kaksi."
+      },
+      {
+        "q": "Millä puhelimilla Artura toimii?",
+        "a": "iPhonella, jossa on {ios}, mukaan lukien ”Päivän teos” -widget Koti-valikkoon ja Lukitusnäyttöön, sekä Android-puhelimilla, joissa on {android}."
+      },
+      {
+        "q": "Kuinka monta teosta Arturassa on?",
+        "a": "{artworks} teosta {movements} taidesuuntauksesta, muinaisesta Egyptistä 1900-luvun alun abstraktin taiteen ja dadan avantgardeen. Jokaisella on oma oppituntinsa, ja jokainen kuva on yleisessä omaisuudessa tai avoimella lisenssillä."
+      },
+      {
+        "q": "Millä kielillä Artura on saatavilla?",
+        "a": "Itse sovellus on saatavilla {uiLanguages} kielellä. Oppitunnit on kirjoitettu englanniksi, ja {translatedLessons} niistä on käännetty myös {otherLanguages} muulle kielelle."
+      },
+      {
+        "q": "Miten Artura eroaa DailyArtista?",
+        "a": "Molemmat näyttävät yhden teoksen päivässä. DailyArt liittää siihen lyhyen tekstin ja tarjoaa erittäin laajan valikoiman. Artura tekee teoksesta opastetun oppitunnin, joka zoomaa yksityiskohtiin, ja lisää sen perään tietovisan, päivittäiset kertauskortit ja neljä peliä, jotka auttavat muistamaan. <a class=\"u\" href=\"{versusUrl}\">Lue koko vertailu</a>."
+      },
+      {
+        "q": "Missä edistymiseni on tallessa?",
+        "a": "Edistymisesi tallentuu laitteellesi. Arturassa ei myöskään ole mainoksia."
+      }
+    ],
+    "faqMore": "Onko sinulla muuta kysyttävää?"
+  }
+}

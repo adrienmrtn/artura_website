@@ -1,0 +1,79 @@
+{
+  "site": {
+    "description": "A Artura é uma aplicação para iPhone e Android que ensina História da Arte, uma obra-prima por dia, com lições guiadas e curtas, pormenores ampliados, quizzes, cartões de revisão e jogos.",
+    "ogImageAlt": "A Noite Estrelada, de Vincent van Gogh, com a aplicação Artura",
+    "features": [
+      "Uma obra por dia, com uma lição guiada e curta",
+      "Pormenores ampliados dentro de cada pintura",
+      "Quiz no fim de cada lição",
+      "Cartões de revisão diários",
+      "Jogos: Zoom Misterioso, Linha do Tempo, Verdadeiro ou Falso, Paleta",
+      "Widget da obra do dia para o Ecrã Principal e o Ecrã Bloqueado",
+      "Sem anúncios"
+    ]
+  },
+  "platform": {
+    "ios": "iOS 17 ou posterior",
+    "android": "Android 8 ou posterior"
+  },
+  "nav": {
+    "skip": "Saltar para o conteúdo",
+    "main": "Principal",
+    "brand": "Artura, página inicial",
+    "howItWorks": "Como funciona",
+    "artworks": "Obras",
+    "movements": "Movimentos",
+    "compare": "Comparar aplicações",
+    "about": "Sobre",
+    "start": "Começar agora",
+    "download": "Descarregar agora"
+  },
+  "crumbs": {
+    "label": "Caminho de navegação",
+    "home": "Início"
+  },
+  "footer": {
+    "tagline": "Uma obra-prima por dia, a história por detrás dela em cinco minutos e uma forma de a não esquecer.",
+    "app": "A aplicação",
+    "getApp": "Obter a aplicação",
+    "faq": "Perguntas frequentes",
+    "aboutArtura": "Sobre a Artura",
+    "contact": "Contacto",
+    "comparisons": "Comparações",
+    "bestApps": "Melhores aplicações de História da Arte",
+    "versus": "Artura vs DailyArt",
+    "whichApp": "Que aplicação escolher",
+    "artworks": "Obras",
+    "starryNight": "A Noite Estrelada",
+    "monaLisa": "Mona Lisa",
+    "theKiss": "O Beijo",
+    "allArtworks": "Todas as obras",
+    "allMovements": "Todos os movimentos",
+    "cartelTeam": "A equipa da Artura",
+    "cartelTitle": "<i>O Site da Artura</i>, 2026",
+    "cartelMedium": "HTML, CSS e obras-primas de domínio público, em ecrã",
+    "cartelSize": "Dimensões variáveis",
+    "cartelGift": "Oferta dos autores à tua curiosidade",
+    "legalImages": "Imagens das obras: domínio público ou Creative Commons, com crédito em cada página",
+    "legalTrademarks": "Os nomes das outras aplicações são marcas dos respetivos proprietários e não têm qualquer afiliação com a Artura.",
+    "languages": "Idiomas"
+  },
+  "cta": {
+    "title": "A tua primeira obra-prima está à espera.",
+    "text": "Uma lição completa por dia é gratuita, sem anúncios.",
+    "qrAlt": "Código QR que abre a Artura na loja de aplicações do teu telemóvel",
+    "qrText": "<b>Estás num computador?</b> Lê este código com a câmara do telemóvel para obteres a aplicação.",
+    "mascotAlt": "Mona, a mascote da Artura, inspirada na Mona Lisa"
+  },
+  "faqTitle": "Perguntas frequentes",
+  "updated": "Atualizado a {date}",
+  "works": "{n} obras",
+  "year": {
+    "bc": "{n} a.C.",
+    "ad": "{n} d.C."
+  },
+  "englishOnly": {
+    "artworks": "Por enquanto, a página de cada obra só está disponível em inglês.",
+    "movements": "Por enquanto, a página de cada movimento só está disponível em inglês."
+  }
+}

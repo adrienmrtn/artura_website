@@ -1,0 +1,162 @@
+{
+  "home": {
+    "title": "Artura: dejiny umenia, jedno dielo denne",
+    "description": "Artura je bezplatná aplikácia pre iPhone a Android, ktorá z jedného diela denne urobí päťminútovú lekciu s detailmi z blízka, kvízom, opakovacími kartami a hrami.",
+    "h1": "Nauč sa dejiny umenia, jedno dielo denne.",
+    "lead": "Artura je bezplatná aplikácia pre iPhone a Android, ktorá z jedného majstrovského diela denne urobí päťminútovú lekciu. Prečítaš si jeho príbeh, kamera priblíži detaily a kvíz, opakovacie karty a hry ti pomôžu zapamätať si ho.",
+    "facts": [
+      "Bez reklám",
+      "5 minút denne",
+      "{artworks} diel, {movements} umeleckých smerov"
+    ],
+    "heroAlt": "Hviezdnatá noc od Vincenta van Gogha: vírivá nočná obloha nad dedinou s tmavým cyprusom v popredí",
+    "heroCaption": "<strong>Vincent van Gogh</strong>, <i>Hviezdnatá noc</i>, jún 1889. Olej na plátne, 73,7 × 92,1 cm. Museum of Modern Art, New York.",
+    "readLesson": "Prečítaj si lekciu",
+    "spots": [
+      {
+        "label": "Mesiac",
+        "title": "Mesiac alebo slnko?",
+        "text": "Oranžový kosák leží vo vnútri žltého svetelného disku, ktorý obkolesuje bledozelený kruh."
+      },
+      {
+        "label": "Ranná hviezda",
+        "title": "Ranná hviezda",
+        "text": "Hneď vpravo od cyprusu, nízko na oblohe."
+      },
+      {
+        "label": "Kostol",
+        "title": "Kostol",
+        "text": "Jeho vlastné okná zostávajú tmavé."
+      }
+    ],
+    "wall": {
+      "title": "Od Leonarda po Klimta.",
+      "text": "{artworks} majstrovských diel, od starovekého Egypta po prvé abstraktné obrazy, od Florencie po Edo. Artura každý deň vyberie jedno a prezradí ti, čo skrýva.",
+      "link": "Prezri si všetkých {artworks} diel"
+    },
+    "lesson": {
+      "phoneLabel": "Lekcia v Artura o Hviezdnatej noci tak, ako sa zobrazuje v telefóne",
+      "artworkTitle": "Hviezdnatá noc",
+      "artworkMeta": "Vincent van Gogh · 1889 · Museum of Modern Art, New York",
+      "intro": "Namaľoval ju v júni, mesiac po tom, čo sa dobrovoľne nechal prijať do ústavu Saint-Paul-de-Mausole neďaleko Saint-Rémy na juhu Francúzska.",
+      "didYouKnow": "Vedel si, že…?",
+      "fact": "Van Gogh nesmel maľovať vo svojej spálni.",
+      "continue": "Pokračovať",
+      "keyLabel": "Hlavná myšlienka",
+      "key": "Nie je to pohľad cez okno.",
+      "title": "Päť minút, tri kroky.",
+      "text": "Lekcia v Artura je ako pozerať sa na obraz s kamarátom, ktorý ho dobre pozná.",
+      "steps": [
+        {
+          "name": "Čítaj",
+          "text": "Príbeh diela, vždy jeden krátky blok. Jednoduché slová, žiadny žargón: keď záleží na technike, uvidíš ju priamo na obraze."
+        },
+        {
+          "name": "Pozeraj",
+          "text": "Kamera sa presunie na detail, o ktorom text práve hovorí: hviezdu, odraz, symbol ukrytý v rohu."
+        },
+        {
+          "name": "Zapamätaj si",
+          "text": "Na konci kvíz, potom opakovacie karty, ktoré ti dielo pripomenú v nasledujúcich dňoch, a hry na tréning oka."
+        }
+      ]
+    },
+    "keep": {
+      "title": "Aby to zostalo v hlave.",
+      "text": "Dobrý príbeh za týždeň vyblednie. Artura ťa k nemu vráti, pár hravých minút denne.",
+      "quizTitle": "Kvíz po každej lekcii",
+      "quizText": "Štyri až šesť otázok k tomu, čo si práve prečítal a videl, každá s vysvetlením.",
+      "quizLabel": "Otázka z kvízu k lekcii o Hviezdnatej noci so zvýraznenou správnou odpoveďou",
+      "quizQuestion": "Kedy sa vlastne maľovala nočná obloha?",
+      "quizOptions": [
+        "V noci, vonku, pri svetle lampy",
+        "V noci, z okna jeho spálne",
+        "Cez deň, v ateliéri na prízemí"
+      ],
+      "quizExplanation": "Vo svojej spálni maľovať nesmel, a tak pracoval cez deň, podľa pamäti a skíc.",
+      "reviewTitle": "Opakovanie, trochu každý deň",
+      "reviewText": "Opakovanie ti vracia karty z lekcií, ktoré si prečítal, aby ti mená, dátumy a myšlienky zostali v pamäti. Chceš viac? Cvič ľubovoľne podľa smeru alebo umelca.",
+      "reviewCount": "{n} kariet v dnešnom opakovaní",
+      "reviewCard": "Kto namaľoval <i>Bozk</i>?",
+      "reviewFlip": "Ťuknutím kartu otočíš",
+      "gamesTitle": "Štyri dvojminútové hry",
+      "gamesText": "Rýchle kolá z celého katalógu, ktoré ti medzi lekciami potrénujú oko.",
+      "gameAlt": "Obrazovka hry {name}",
+      "games": [
+        {
+          "name": "Tajomný zoom",
+          "text": "Uhádni dielo podľa drobného detailu."
+        },
+        {
+          "name": "Časová os",
+          "text": "Zoraď obrazy v správnom poradí."
+        },
+        {
+          "name": "Pravda alebo lož",
+          "text": "Over si príbehy, o ktorých si myslel, že ich poznáš."
+        },
+        {
+          "name": "Paleta",
+          "text": "Rozpoznaj farby, z ktorých je majstrovské dielo zložené."
+        }
+      ],
+      "widgetTitle": "Dielo dňa na tvojej ploche",
+      "widgetText": "Widget pre plochu a uzamknutú obrazovku, takže dielo stretneš aj bez otvorenia aplikácie.",
+      "widgetLabel": "Dielo dňa",
+      "widgetArtwork": "Slnečnice",
+      "widgetTeaser": "Namaľované na ozdobenie hosťovskej izby. Hosť tam zostal deväť týždňov a steny nikdy nezabudol."
+    },
+    "index": {
+      "title": "{movements} umeleckých smerov, od staroveku po avantgardu.",
+      "text": "Každý smer má vlastnú stránku: jeho dátumy, umelcov, kľúčové diela a lekcie, ktoré si prečítaš v aplikácii.",
+      "featured": "Vybrané diela"
+    },
+    "choose": {
+      "title": "Akú aplikáciu o umení si vybrať?",
+      "text": "Porovnali sme osem aplikácií na učenie dejín umenia. Jedna z nich je naša: hovoríme to otvorene a ostatné odporúčame, keď niečo robia lepšie.",
+      "linkBest": "8 najlepších aplikácií na učenie dejín umenia",
+      "linkGoal": "Ktorá aplikácia na aký cieľ",
+      "caption": "Štyri aplikácie o umení porovnané podľa diela dňa, sprievodných lekcií a opakovania",
+      "source": "Overené v zázname každej aplikácie v obchode a na jej webe dňa {date}."
+    },
+    "faq": [
+      {
+        "q": "Čo je Artura?",
+        "a": "Artura je aplikácia pre iPhone a Android na učenie dejín umenia asi za päť minút denne. Každý deň ti ponúkne jedno majstrovské dielo a jeho príbeh premení na krátku sprievodnú lekciu, po ktorej nasleduje kvíz, opakovacie karty a hry, aby sa ti dielo lepšie uložilo v pamäti."
+      },
+      {
+        "q": "Je Artura zadarmo?",
+        "a": "Áno. Artura sa dá stiahnuť zadarmo a každý deň ti dá jednu celú lekciu, bez reklám. Voliteľné predplatné Artura Pro odomkne všetky lekcie, kvíz na konci lekcie a všetky hry bez denného limitu. Noví predplatitelia môžu začať s bezplatnou skúšobnou dobou."
+      },
+      {
+        "q": "Musím sa v umení vyznať?",
+        "a": "Nie. Lekcie sú písané pre zvedavých začiatočníkov, jednoduchými slovami. Keď záleží na odbornom pojme, napríklad impasto alebo chiaroscuro, lekcia ti ho ukáže priamo na obraze."
+      },
+      {
+        "q": "Koľko času to zaberie každý deň?",
+        "a": "Asi päť minút. Lekciu čítaš po krátkych blokoch niekoľko minút a jedna hra trvá jednu až dve minúty."
+      },
+      {
+        "q": "Na akých telefónoch Artura funguje?",
+        "a": "Na iPhone s {ios}, vrátane widgetu „Dielo dňa“ pre plochu a uzamknutú obrazovku, a na telefónoch s {android}."
+      },
+      {
+        "q": "Koľko diel je v Artura?",
+        "a": "{artworks} diel z {movements} umeleckých smerov, od starovekého Egypta po abstraktnú a dadaistickú avantgardu začiatku 20. storočia. Každé má vlastnú lekciu a každý obrázok je vo verejnej doméne alebo pod otvorenou licenciou."
+      },
+      {
+        "q": "V akých jazykoch je Artura dostupná?",
+        "a": "Samotná aplikácia je dostupná v {uiLanguages} jazykoch. Lekcie sú napísané po anglicky a {translatedLessons} z nich je preložených aj do {otherLanguages} ďalších jazykov."
+      },
+      {
+        "q": "Čím sa Artura líši od DailyArt?",
+        "a": "Obe ti ukážu jedno dielo denne. DailyArt k nemu pridá krátky text a veľmi rozsiahly katalóg. Artura z neho urobí sprievodnú lekciu, ktorá približuje detaily, a potom pridá kvíz, denné opakovacie karty a štyri hry, aby sa ti dielo lepšie zapamätalo. <a class=\"u\" href=\"{versusUrl}\">Prečítaj si celé porovnanie</a>."
+      },
+      {
+        "q": "Kde sa ukladá môj postup?",
+        "a": "Tvoj postup sa ukladá v tvojom zariadení. Artura navyše nezobrazuje žiadne reklamy."
+      }
+    ],
+    "faqMore": "Máš ďalšiu otázku?"
+  }
+}

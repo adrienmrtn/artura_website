@@ -1,0 +1,18 @@
+{
+  "artworks": {
+    "title": "{artworks} slávnych diel s výkladom podľa smerov | Artura",
+    "description": "Všetky diela v aplikácii Artura od starovekého Egypta po prvé abstraktné obrazy: {artworks} slávnych diel v {movements} smeroch, každé s príbehom, detailmi a kvízom.",
+    "kicker": "Katalóg Artura",
+    "h1": "{artworks} diel, vysvetlených jedno po druhom",
+    "summary": "Toto sú všetky diela v aplikácii Artura: {artworks} obrazov, sôch a grafík od {artists} umelcov, zoradených do {movements} umeleckých smerov od starovekého Egypta po avantgardu začiatku 20. storočia. Každá stránka rozpráva príbeh diela, ukazuje jeho kľúčové detaily zblízka a končí krátkym kvízom.",
+    "inShort": "Stručne",
+    "labelArtworks": "Diela",
+    "labelMovements": "Umelecké smery",
+    "labelArtists": "Umelci",
+    "labelImages": "Obrázky",
+    "imagesValue": "Verejná doména alebo otvorené licencie",
+    "start": "Kde začať",
+    "all": "Všetky diela podľa umeleckých smerov",
+    "aboutMovement": "O smere: {name}"
+  }
+}

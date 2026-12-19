@@ -1,0 +1,43 @@
+{
+  "about": {
+    "title": "Apie Artura: kas esame ir kaip rašome pamokas",
+    "description": "Kas kuria Artura, kaip rašomos ir tikrinamos pamokos, iš kur kūrinių vaizdai, kaip lyginame programėles ir kaip pranešti apie klaidą.",
+    "kicker": "Apie mus",
+    "h1": "Apie Artura",
+    "summary": "Artura – mobilioji programėlė, kuri moko dailės istorijos po vieną šedevrą per dieną; ją kuria {publisher}. Šiame puslapyje pasakojame, kas mes esame, kaip rašomos pamokos, iš kur gauname vaizdus, kaip lyginame kitas programėles ir kaip galima pranešti apie klaidą.",
+    "tocLabel": "Šiame puslapyje",
+    "toc": {
+      "who": "Kas mes esame",
+      "lessons": "Kaip rašomos pamokos",
+      "images": "Vaizdai ir licencijos",
+      "catalog": "Katalogas",
+      "comparisons": "Palyginimai",
+      "corrections": "Taisymai",
+      "data": "Tavo duomenys"
+    },
+    "whoTitle": "Kas kuria Artura?",
+    "who1": "Artura leidžia {publisher}. Programėlė prieinama iPhone ({ios}) ir Android ({android}). Jos sąsaja išversta į {uiLanguages} kalbų. Su komanda gali susisiekti adresu <a href=\"mailto:{email}\">{email}</a>.",
+    "who2": "Artura sukūrėme tiems, kurie myli meną, bet jo nestudijavo: tiems, kurie sustoja prieš paveikslą, jaučia, kad už jo slypi istorija, bet neturi, kas ją papasakotų. Tikslas paprastas: kasdien vienas kūrinys, paaiškintas pakankamai aiškiai, kad jį atpažintum ir po metų prisimintum, kodėl jis svarbus.",
+    "lessonsTitle": "Kaip rašomos pamokos?",
+    "lessonsIntro": "Kiekviena pamoka remiasi tomis pačiomis redakcinėmis taisyklėmis:",
+    "rules": [
+      "<strong>Rašoma pradedantiesiems.</strong> Paprasta amerikietiška anglų kalba, trumpi sakiniai, jokio žargono. Kai svarbus koks nors terminas, pamoka parodo jį pačiame kūrinyje.",
+      "<strong>Pirmiausia žiūrime.</strong> Kiekvienas priartinimas susietas su aplink esančiu tekstu: ankstesnė pastraipa iškelia klausimą, priartinimas į jį atsako, kita pastraipa remiasi tuo, ką ką tik pamatei. Detalių vietos nustatomos žiūrint į patį vaizdą.",
+      "<strong>Daugiau nei aprašymas.</strong> Pamokoje susipina kūrinio atsiradimo istorija, dailininko gyvenimas to meto akimirką, technika ir medžiagos, žmonių reakcijos ir tai, kas kūriniui nutiko vėliau.",
+      "<strong>Tik tai, dėl ko esame tikri.</strong> Jokių išgalvotų citatų, datų ar anekdotų. Teiginys, dėl kurio nesame tikri, arba išmetamas, arba pažymimas pakartotiniam patikrinimui.",
+      "<strong>Sąžiningos viktorinos.</strong> Į kiekvieną viktorinos klausimą galima atsakyti remiantis pačia pamoka."
+    ],
+    "lessonsSource": "Kiekvieno kūrinio pavadinimas, autorius, data ir kolekcija paimti iš katalogo įrašo, kuris susietas su Wikidata.",
+    "imagesTitle": "Iš kur kūrinių vaizdai?",
+    "images": "Visi vaizdai paimti iš Wikimedia Commons. Iš {artworks} kūrinių {pd} yra visuomenės nuosavybė, {cc0} išleisti pagal CC0, o {cc} yra nuotraukos, platinamos pagal Creative Commons licencijas, kurios reikalauja nurodyti autorių. Kiekvieno kūrinio puslapyje nurodyta licencija ir pateikta nuoroda į šaltinio failą, o kur licencija to reikalauja – ir autoriaus nuoroda.",
+    "catalogTitle": "Kaip buvo parinktas katalogas?",
+    "catalog1": "Kataloge yra {artworks} kūrinių, sukurtų {artists} dailininkų, suskirstytų į {movements} meno krypčių nuo senovės pasaulio iki 1920-ųjų. Jame yra paveikslų, skulptūrų ir graviūrų iš Europos, Amerikos, Afrikos ir Azijos. Kūrinių, kuriems vis dar taikomos autorių teisės, nėra, todėl nerasi Picasso, Braque'o ar Dalí.",
+    "catalog2": "Kai puslapyje išvardyti „plačiausiai dokumentuoti“ krypties kūriniai, juos reitinguojame pagal tai, kiek Vikipedijos kalbinių versijų turi straipsnį apie juos, kaip užfiksuota Wikidata. Tai rodo, kiek plačiai kūrinys žinomas, o ne kokia jo kokybė.",
+    "comparisonsTitle": "Kaip lyginame kitas programėles?",
+    "comparisons": "Į mūsų <a href=\"{compareUrl}\">dailės istorijos programėlių palyginimą</a> įtraukta ir Artura – mūsų pačių programėlė. Tai sakome kiekvieno palyginimo pradžioje. Kitos programėlės aprašomos pagal jų App Store ir Google Play puslapius bei leidėjų svetaines, nurodant paskutinio patikrinimo datą. Niekas nemokėjo už įtraukimą, partnerių nuorodų nėra, o kitą programėlę rekomenduojame visada, kai ji geriau tinka tikslui. Kainų nenurodome, nes jos skiriasi pagal šalį ir dažnai keičiasi.",
+    "correctionsTitle": "Kaip taisome klaidas?",
+    "corrections": "Jei pastebėjai faktinę klaidą pamokoje, datą, autorystės nuorodą ar palyginime, parašyk adresu <a href=\"mailto:{email}?subject=Correction\">{email}</a>. Patikrinsime, pataisysime puslapį ir atnaujinsime jo viršuje rodomą datą.",
+    "dataTitle": "Kas nutinka tavo duomenims?",
+    "data": "Artura programėlė nerodo reklamų, o tavo pažanga saugoma tavo įrenginyje. Ši svetainė nenaudoja slapukų ir analitikos sekimo priemonių."
+  }
+}

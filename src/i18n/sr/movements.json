@@ -1,0 +1,157 @@
+{
+  "movements": {
+    "title": "Umetnički pravci: {movements} perioda istorije umetnosti | Artura",
+    "description": "Jednostavan vodič kroz {movements} umetničkih pravaca, od antike i renesanse do impresionizma, kubizma i apstrakcije, uz objašnjenja ključnih dela.",
+    "kicker": "Istorija umetnosti u {movements} sala",
+    "h1": "Umetnički pravci, od antičkog sveta do avangarde",
+    "summary": "Umetnički pravac je stil ili pristup koji deli grupa umetnika u određeno vreme i na određenom mestu. Katalog aplikacije Artura podeljen je na {movements} pravaca, otprilike hronološkim redom, od egipatske skulpture oko 2600. p. n. e. do apstraktnih i dadaističkih eksperimenata 1920-ih. Svaka stranica ispod objašnjava jedan pravac jednostavnim rečima i navodi njegova ključna dela.",
+    "allLabel": "Svi pravci",
+    "list": {
+      "antiquity": {
+        "name": "Antički svet",
+        "period": "2600. p. n. e.–300. n. e.",
+        "intro": "Antički svet obuhvata umetnost nastalu u Egiptu, Mesopotamiji, Grčkoj i Rimu, od oko 2600. p. n. e. do 300. n. e."
+      },
+      "gothic": {
+        "name": "Gotika i protorenesansa",
+        "period": "1280–1430.",
+        "intro": "Gotičko i protorenesansno slikarstvo je umetnost Italije i severne Evrope otprilike od 1280. do 1430, kad su slikari počeli da svetim likovima daju težinu, prostor i osećanje."
+      },
+      "early_netherlandish": {
+        "name": "Rano holandsko slikarstvo",
+        "period": "1420–1500.",
+        "intro": "Rano holandsko slikarstvo je umetnost Flandrije i Niskih zemalja otprilike od 1420. do 1500, poznata po tehnici uljane boje i mikroskopskim detaljima."
+      },
+      "renaissance": {
+        "name": "Italijanska renesansa",
+        "period": "1420–1570.",
+        "intro": "Italijanska renesansa je razdoblje otprilike od 1420. do 1570, kad su umetnici u Firenci, Rimu i Veneciji iznova izgradili slikarstvo i vajarstvo na proučavanju prirode, anatomije, perspektive i starog Rima."
+      },
+      "northern_renaissance": {
+        "name": "Severna renesansa",
+        "period": "1490–1570.",
+        "intro": "Severna renesansa je umetnost Nemačke, Holandije i susednih zemalja otprilike od 1490. do 1570, kad su se italijanske ideje susrele sa severnjačkim ukusom za precizan detalj."
+      },
+      "mannerism": {
+        "name": "Manirizam",
+        "period": "1520–1610.",
+        "intro": "Manirizam je stil koji je u Italiji došao posle visoke renesanse, otprilike od 1520. do 1610, kad su umetnici namerno izdužavali tela, uvijali poze i birali neobične boje."
+      },
+      "baroque": {
+        "name": "Barok",
+        "period": "1600–1700.",
+        "intro": "Barok je dramatičan stil Evrope 17. veka, zasnovan na jakoj svetlosti i senci, pokretu i osećanjima koja treba da dirnu posmatrača."
+      },
+      "siecledor": {
+        "name": "Zlatno doba holandskog slikarstva",
+        "period": "1600–1700.",
+        "intro": "Zlatno doba holandskog slikarstva je 17. vek u Holandskoj Republici, kad je bogata trgovačka nacija na otvorenom tržištu kupovala slike svakodnevnog života, portrete, pejzaže i mrtve prirode."
+      },
+      "rococo": {
+        "name": "Rokoko i 18. vek",
+        "period": "1715–1790.",
+        "intro": "Rokoko i slikarstvo 18. veka obuhvataju laganu, razigranu umetnost otprilike od 1715. do 1790, od otmenih žurki kod Vatoa do portreta i pejzaža gradova doba prosvetiteljstva."
+      },
+      "neoclassicism": {
+        "name": "Neoklasicizam",
+        "period": "1760–1860.",
+        "intro": "Neoklasicizam je pravac otprilike od 1760. do 1860. koji se vratio staroj Grčkoj i Rimu zbog jasnih linija, mirnog reda i moralnih tema."
+      },
+      "romanticism": {
+        "name": "Romantizam",
+        "period": "1780–1860.",
+        "intro": "Romantizam je pravac otprilike od 1780. do 1860. koji je osećanja, maštu i moć prirode stavio iznad razuma i pravila."
+      },
+      "ukiyoe": {
+        "name": "Ukijo-e",
+        "period": "1680–1860.",
+        "intro": "Ukijo-e, „slike plutajućeg sveta“, japanska je umetnost drvoreza i slika nastalih uglavnom u Edu (Tokiju) od kraja 1600-ih do sredine 1800-ih."
+      },
+      "east_asian": {
+        "name": "Kinesko i japansko slikarstvo",
+        "period": "750–1720.",
+        "intro": "Kinesko i japansko slikarstvo u aplikaciji Artura obuhvata period otprilike od 750. do 1720, od konja dinastije Tang do monumentalnih pejzaža dinastije Sung i zlatnih japanskih paravana."
+      },
+      "realism": {
+        "name": "Realizam",
+        "period": "1845–1890.",
+        "intro": "Realizam je pravac otprilike od 1845. do 1890. koji je odlučio da slika obične ljude i savremeni život onakve kakvi zaista jesu, bez idealizovanja."
+      },
+      "american": {
+        "name": "Američko slikarstvo",
+        "period": "1780–1930.",
+        "intro": "Američko slikarstvo u aplikaciji Artura obuhvata period otprilike od 1780. do 1930, od prvih slikara nove nacije do pejzaža, portreta i gradskih prizora zemlje koja se brzo menjala."
+      },
+      "preraphaelite": {
+        "name": "Prerafaeliti i viktorijanska umetnost",
+        "period": "1848–1900.",
+        "intro": "Prerafaeliti su grupa mladih engleskih slikara osnovana 1848. koja je odbacila akademska pravila i ugledala se na umetnost nastalu pre Rafaela, zbog jarkih boja i oštrih detalja."
+      },
+      "academic": {
+        "name": "Akademska umetnost",
+        "period": "1830–1900.",
+        "intro": "Akademska umetnost je uglađen stil koji su u 19. veku učile zvanične umetničke škole i koji se izlagao na pariskom Salonu, cenjen zbog savršenog crteža, glatke površine i uzvišenih tema."
+      },
+      "impressionnisme": {
+        "name": "Impresionizam",
+        "period": "1867–1910.",
+        "intro": "Impresionizam je pravac rođen u Francuskoj 1860-ih i 1870-ih čiji su slikari radili brzo, često napolju, da vidljivim potezima četkice uhvate svetlost, vreme i savremeni život."
+      },
+      "neo_impressionism": {
+        "name": "Neoimpresionizam",
+        "period": "1884–1910.",
+        "intro": "Neoimpresionizam je pravac koji je sredinom 1880-ih pokrenuo Žorž Sera, zamenivši brze impresionističke poteze sitnim tačkama čiste boje postavljenim prema teorijama optike."
+      },
+      "postimp": {
+        "name": "Postimpresionizam",
+        "period": "1885–1910.",
+        "intro": "Postimpresionizam je naziv za slikare 1880-ih i 1890-ih koji su pošli od impresionizma, a zatim otišli vrlo ličnim putevima: ka strukturi, osećanju ili simbolu."
+      },
+      "symbolism": {
+        "name": "Simbolizam",
+        "period": "1860–1915.",
+        "intro": "Simbolizam je pravac otprilike od 1860. do 1915. koji se okrenuo od vidljivog sveta da slika snove, mitove, želju, strepnju i smrt."
+      },
+      "secession": {
+        "name": "Art nuvo i bečka secesija",
+        "period": "1890–1918.",
+        "intro": "Art nuvo i bečka secesija su dekorativni pravci otprilike od 1890. do 1918. koji su raskinuli s istorijskim stilovima i u slikarstvu, plakatima i dizajnu koristili krive linije, ornamente i prirodu."
+      },
+      "fauvism": {
+        "name": "Fovizam",
+        "period": "1904–1917.",
+        "intro": "Fovizam je kratkotrajan francuski pravac, na vrhuncu od 1905. do 1908, čiji su slikari čistu, neprirodnu boju, pravo iz tube, koristili da izraze osećanje, a ne da opišu stvarnost."
+      },
+      "expressionism": {
+        "name": "Ekspresionizam",
+        "period": "1903–1925.",
+        "intro": "Ekspresionizam je pravac, najjači u Nemačkoj i Austriji otprilike od 1903. do 1925, koji je izobličavao oblik i boju da prikaže unutrašnja osećanja i strepnju modernog života."
+      },
+      "cubism": {
+        "name": "Kubizam",
+        "period": "1909–1925.",
+        "intro": "Kubizam je pravac započet u Parizu oko 1907–1909. koji je predmete razbijao na ravni i prikazivao ih istovremeno iz više uglova."
+      },
+      "futurism": {
+        "name": "Futurizam",
+        "period": "1909–1920.",
+        "intro": "Futurizam je italijanski avangardni pokret pokrenut 1909. koji je slavio brzinu, mašine, gradove i nasilje i pokušavao da naslika sam pokret."
+      },
+      "abstraction": {
+        "name": "Apstrakcija i avangarda",
+        "period": "1907–1930.",
+        "intro": "Apstrakcija i rana avangarda obuhvataju godine otprilike od 1907. do 1930, kad su umetnici prvi put počeli da stvaraju slike koje ne predstavljaju ništa prepoznatljivo."
+      },
+      "dada_surrealism": {
+        "name": "Dada i rani nadrealizam",
+        "period": "1912–1930.",
+        "intro": "Dada i rani nadrealizam su pravci otprilike od 1912. do 1930. koji su se posle Prvog svetskog rata rugali razumu i samoj umetnosti, a zatim se okrenuli snovima i podsvesti."
+      },
+      "world": {
+        "name": "Afrika, Azija i Amerika",
+        "period": "1200. p. n. e.–1600.",
+        "intro": "Afrika, Azija i Amerika okuplja remek-dela nastala izvan evropske tradicije, od olmečke džinovske glave i Terakota armije do čolskog bronzanog kipa, slonovačene maske iz Benina i moaija sa Rapa Nuija."
+      }
+    }
+  }
+}

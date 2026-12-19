@@ -1,0 +1,79 @@
+{
+  "site": {
+    "description": "Az Artura iPhone-ra és Androidra készült app, amely napi egy remekművön keresztül tanít művészettörténetet: rövid, vezetett leckékkel, nagyított részletekkel, kvízekkel, ismétlőkártyákkal és játékokkal.",
+    "ogImageAlt": "Vincent van Gogh: A csillagos éj, az Artura appal",
+    "features": [
+      "Naponta egy műalkotás rövid, vezetett leckével",
+      "Nagyított részletek minden festményen belül",
+      "Kvíz minden lecke végén",
+      "Napi ismétlőkártyák",
+      "Játékok: Titokzatos nagyítás, Idővonal, Igaz vagy hamis, Paletta",
+      "A nap műalkotása widget a Főképernyőre és a Zárolási képernyőre",
+      "Reklámmentes"
+    ]
+  },
+  "platform": {
+    "ios": "iOS 17 vagy újabb",
+    "android": "Android 8 vagy újabb"
+  },
+  "nav": {
+    "skip": "Ugrás a tartalomhoz",
+    "main": "Főmenü",
+    "brand": "Artura, kezdőlap",
+    "howItWorks": "Hogyan működik?",
+    "artworks": "Műalkotások",
+    "movements": "Irányzatok",
+    "compare": "Appok összehasonlítása",
+    "about": "Rólunk",
+    "start": "Kezdd el most",
+    "download": "Letöltés most"
+  },
+  "crumbs": {
+    "label": "Navigációs útvonal",
+    "home": "Kezdőlap"
+  },
+  "footer": {
+    "tagline": "Naponta egy remekmű, a története öt percben, és egy mód arra, hogy meg is jegyezd.",
+    "app": "Az app",
+    "getApp": "Töltsd le az appot",
+    "faq": "GYIK",
+    "aboutArtura": "Az Arturáról",
+    "contact": "Kapcsolat",
+    "comparisons": "Összehasonlítások",
+    "bestApps": "A legjobb művészettörténeti appok",
+    "versus": "Artura vagy DailyArt",
+    "whichApp": "Melyik appot válaszd?",
+    "artworks": "Műalkotások",
+    "starryNight": "A csillagos éj",
+    "monaLisa": "Mona Lisa",
+    "theKiss": "A csók",
+    "allArtworks": "Az összes műalkotás",
+    "allMovements": "Az összes irányzat",
+    "cartelTeam": "Az Artura csapata",
+    "cartelTitle": "<i>Az Artura weboldal</i>, 2026",
+    "cartelMedium": "HTML, CSS és közkincs remekművek a képernyőn",
+    "cartelSize": "Mérete változó",
+    "cartelGift": "A szerzők ajándéka a kíváncsiságodnak",
+    "legalImages": "A műalkotások képei közkincsek vagy Creative Commons licenc alatt állnak, minden oldalon feltüntetjük a forrásukat",
+    "legalTrademarks": "A többi app neve a tulajdonosaik védjegye, az Arturához nincs közük.",
+    "languages": "Nyelvek"
+  },
+  "cta": {
+    "title": "Az első remekműved már vár.",
+    "text": "Naponta egy teljes lecke ingyenes, reklámok nélkül.",
+    "qrAlt": "QR-kód, amely megnyitja az Arturát a telefonod app-áruházában",
+    "qrText": "<b>Számítógépről nézed?</b> Olvasd be ezt a kódot a telefonod kamerájával, és töltsd le az appot.",
+    "mascotAlt": "Mona, az Artura kabalafigurája, a Mona Lisa ihletésére"
+  },
+  "faqTitle": "Gyakran ismételt kérdések",
+  "updated": "Frissítve: {date}",
+  "works": "{n} mű",
+  "year": {
+    "bc": "Kr. e. {n}",
+    "ad": "Kr. u. {n}"
+  },
+  "englishOnly": {
+    "artworks": "Az egyes műalkotások oldalai egyelőre csak angolul érhetők el.",
+    "movements": "Az egyes irányzatok oldalai egyelőre csak angolul érhetők el."
+  }
+}

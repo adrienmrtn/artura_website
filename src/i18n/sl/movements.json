@@ -1,0 +1,157 @@
+{
+  "movements": {
+    "title": "Umetnostne smeri, razložene: {movements} obdobij | Artura",
+    "description": "Preprost vodnik po {movements} umetnostnih smereh, od antike in renesanse do impresionizma, kubizma in abstrakcije, s pojasnjenimi ključnimi deli.",
+    "kicker": "Zgodovina umetnosti v {movements} dvoranah",
+    "h1": "Umetnostne smeri, od antike do avantgarde",
+    "summary": "Umetnostna smer je slog ali pristop, ki ga v določenem času in prostoru deli skupina umetnikov. Katalog aplikacije Artura jih obsega {movements}, razvrščenih približno kronološko, od egipčanskega kiparstva okoli 2600 pr. n. št. do abstraktnih in dadaističnih eksperimentov dvajsetih let 20. stoletja. Vsaka stran spodaj smer razloži s preprostimi besedami in našteje njena ključna dela.",
+    "allLabel": "Vse umetnostne smeri",
+    "list": {
+      "antiquity": {
+        "name": "Antika",
+        "period": "2600 pr. n. št.–300 n. št.",
+        "intro": "Antika zajema umetnost, nastalo v Egiptu, Mezopotamiji, Grčiji in Rimu, od približno 2600 pr. n. št. do 300 n. št."
+      },
+      "gothic": {
+        "name": "Gotika in protorenesansa",
+        "period": "1280–1430",
+        "intro": "Gotsko in protorenesančno slikarstvo je umetnost Italije in severne Evrope med približno 1280 in 1430, ko so slikarji svetim figuram začeli dajati težo, prostor in občutenje."
+      },
+      "early_netherlandish": {
+        "name": "Zgodnje nizozemsko slikarstvo",
+        "period": "1420–1500",
+        "intro": "Zgodnje nizozemsko slikarstvo je umetnost Flandrije in Nizozemskih dežel med približno 1420 in 1500, znana po tehniki oljnega slikarstva in mikroskopsko natančnih detajlih."
+      },
+      "renaissance": {
+        "name": "Italijanska renesansa",
+        "period": "1420–1570",
+        "intro": "Italijanska renesansa je obdobje med približno 1420 in 1570, ko so umetniki v Firencah, Rimu in Benetkah slikarstvo in kiparstvo znova zgradili na preučevanju narave, anatomije, perspektive in antičnega Rima."
+      },
+      "northern_renaissance": {
+        "name": "Severna renesansa",
+        "period": "1490–1570",
+        "intro": "Severna renesansa je umetnost Nemčije, Nizozemske in sosednjih dežel med približno 1490 in 1570, ko so se italijanske zamisli srečale s severnjaškim okusom za natančen detajl."
+      },
+      "mannerism": {
+        "name": "Manierizem",
+        "period": "1520–1610",
+        "intro": "Manierizem je slog, ki je v Italiji sledil visoki renesansi, približno od 1520 do 1610, ko so umetniki namenoma podaljševali telesa, zvijali drže in izbirali nenavadne barve."
+      },
+      "baroque": {
+        "name": "Barok",
+        "period": "1600–1700",
+        "intro": "Barok je dramatični slog Evrope 17. stoletja, ki temelji na močni igri svetlobe in sence, gibanju in čustvih, namenjenih temu, da gledalca pretresejo."
+      },
+      "siecledor": {
+        "name": "Nizozemski zlati vek",
+        "period": "1600–1700",
+        "intro": "Nizozemski zlati vek je 17. stoletje v Nizozemski republiki, ko je bogata trgovska država na odprtem trgu kupovala slike vsakdanjega življenja, portrete, krajine in tihožitja."
+      },
+      "rococo": {
+        "name": "Rokoko in 18. stoletje",
+        "period": "1715–1790",
+        "intro": "Rokoko in slikarstvo 18. stoletja obsegata lahkotno, igrivo umetnost med približno 1715 in 1790, od Watteaujevih elegantnih zabav do portretov in mestnih vedut razsvetljenstva."
+      },
+      "neoclassicism": {
+        "name": "Neoklasicizem",
+        "period": "1760–1860",
+        "intro": "Neoklasicizem je smer med približno 1760 in 1860, ki se je za jasne linije, miren red in moralne teme znova obrnila k antični Grčiji in Rimu."
+      },
+      "romanticism": {
+        "name": "Romantika",
+        "period": "1780–1860",
+        "intro": "Romantika je smer med približno 1780 in 1860, ki je čustva, domišljijo in moč narave postavila nad razum in pravila."
+      },
+      "ukiyoe": {
+        "name": "Ukiyo-e",
+        "period": "1680–1860",
+        "intro": "Ukiyo-e, »slike plavajočega sveta«, je japonska umetnost lesorezov in slik, ki je nastajala predvsem v Edu (Tokiu) od poznega 17. do sredine 19. stoletja."
+      },
+      "east_asian": {
+        "name": "Kitajsko in japonsko slikarstvo",
+        "period": "750–1720",
+        "intro": "Kitajsko in japonsko slikarstvo v aplikaciji Artura obsega obdobje med približno 750 in 1720, od konj dinastije Tang do monumentalnih pokrajin dinastije Song in zlatih japonskih paravanov."
+      },
+      "realism": {
+        "name": "Realizem",
+        "period": "1845–1890",
+        "intro": "Realizem je smer med približno 1845 in 1890, ki je za slikanje izbrala navadne ljudi in sodobno življenje, takšna, kakršna sta v resnici bila, brez olepševanja."
+      },
+      "american": {
+        "name": "Ameriško slikarstvo",
+        "period": "1780–1930",
+        "intro": "Ameriško slikarstvo v aplikaciji Artura obsega obdobje med približno 1780 in 1930, od prvih slikarjev mlade države do krajin, portretov in mestnih prizorov hitro spreminjajoče se dežele."
+      },
+      "preraphaelite": {
+        "name": "Prerafaeliti in viktorijanska doba",
+        "period": "1848–1900",
+        "intro": "Prerafaeliti so bili skupina mladih angleških slikarjev, ustanovljena leta 1848, ki je zavrnila akademska pravila in se zaradi svetlih barv in ostrih detajlov ozrla k umetnosti iz časa pred Rafaelom."
+      },
+      "academic": {
+        "name": "Akademska umetnost",
+        "period": "1830–1900",
+        "intro": "Akademska umetnost je uglajeni slog, ki so ga v 19. stoletju poučevale uradne umetniške šole in razstavljal pariški Salon, cenjen zaradi popolne risbe, gladke obdelave in plemenitih tem."
+      },
+      "impressionnisme": {
+        "name": "Impresionizem",
+        "period": "1867–1910",
+        "intro": "Impresionizem je smer, ki se je v Franciji rodila v šestdesetih in sedemdesetih letih 19. stoletja; njeni slikarji so delali hitro, pogosto na prostem, da bi z vidnimi potezami čopiča ujeli svetlobo, vreme in sodobno življenje."
+      },
+      "neo_impressionism": {
+        "name": "Neoimpresionizem",
+        "period": "1884–1910",
+        "intro": "Neoimpresionizem je smer, ki jo je sredi osemdesetih let 19. stoletja sprožil Georges Seurat; hitre impresionistične poteze je zamenjal z majhnimi pikami čiste barve, nanesenimi po teorijah optike."
+      },
+      "postimp": {
+        "name": "Postimpresionizem",
+        "period": "1885–1910",
+        "intro": "Postimpresionizem je ime za slikarje osemdesetih in devetdesetih let 19. stoletja, ki so izhajali iz impresionizma, a krenili v zelo osebne smeri, k strukturi, čustvu ali simbolu."
+      },
+      "symbolism": {
+        "name": "Simbolizem",
+        "period": "1860–1915",
+        "intro": "Simbolizem je smer med približno 1860 in 1915, ki se je odvrnila od vidnega sveta in slikala sanje, mite, poželenje, tesnobo in smrt."
+      },
+      "secession": {
+        "name": "Secesija in dunajska secesija",
+        "period": "1890–1918",
+        "intro": "Secesija in dunajska secesija sta dekorativni smeri med približno 1890 in 1918, ki sta prekinili z zgodovinskimi slogi in v slikarstvu, plakatih in oblikovanju uporabljali zavite linije, ornament in naravo."
+      },
+      "fauvism": {
+        "name": "Fovizem",
+        "period": "1904–1917",
+        "intro": "Fovizem je kratkotrajna francoska smer, ki je vrhunec dosegla med 1905 in 1908; njeni slikarji so čisto, nenaravno barvo, kar iz tube, uporabljali za izražanje občutij, ne za opis resničnosti."
+      },
+      "expressionism": {
+        "name": "Ekspresionizem",
+        "period": "1903–1925",
+        "intro": "Ekspresionizem je smer, najmočnejša v Nemčiji in Avstriji med približno 1903 in 1925, ki je izkrivljala obliko in barvo, da bi pokazala notranja čustva in tesnobo sodobnega življenja."
+      },
+      "cubism": {
+        "name": "Kubizem",
+        "period": "1909–1925",
+        "intro": "Kubizem je smer, ki se je v Parizu začela okoli 1907–1909 in je predmete razbila na ploskve ter jih prikazala z več zornih kotov hkrati."
+      },
+      "futurism": {
+        "name": "Futurizem",
+        "period": "1909–1920",
+        "intro": "Futurizem je italijanska avantgardna smer, razglašena leta 1909, ki je slavila hitrost, stroje, mesta in nasilje ter poskušala naslikati gibanje samo."
+      },
+      "abstraction": {
+        "name": "Abstrakcija in avantgarda",
+        "period": "1907–1930",
+        "intro": "Abstrakcija in zgodnja avantgarda obsegata leta med približno 1907 in 1930, ko so umetniki prvič ustvarili slike, ki ne predstavljajo ničesar prepoznavnega."
+      },
+      "dada_surrealism": {
+        "name": "Dada in zgodnji nadrealizem",
+        "period": "1912–1930",
+        "intro": "Dada in zgodnji nadrealizem sta smeri med približno 1912 in 1930, ki sta se po prvi svetovni vojni norčevali iz razuma in same umetnosti, nato pa se obrnili k sanjam in podzavesti."
+      },
+      "world": {
+        "name": "Afrika, Azija in Amerika",
+        "period": "1200 pr. n. št.–1600",
+        "intro": "Afrika, Azija in Amerika zbirajo mojstrovine, nastale zunaj evropske tradicije, od olmeške orjaške glave in terakotne vojske do bronaste skulpture iz dinastije Chola, slonokoščene maske iz Benina in moaja z Rapa Nuija."
+      }
+    }
+  }
+}

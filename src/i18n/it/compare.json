@@ -1,0 +1,266 @@
+{
+  "compare": {
+    "title": "Le 8 migliori app per imparare la storia dell’arte | Artura",
+    "description": "8 app per imparare la storia dell’arte a confronto: Artura, DailyArt, Google Arts & Culture, Artly, Smartify, Paintly, Artips e Smarthistory. Quale fa per te?",
+    "kicker": "Confronto",
+    "h1": "Le 8 migliori app per imparare la storia dell’arte nel 2026",
+    "summary": "La migliore app per imparare la storia dell’arte dipende da ciò che cerchi. Per imparare passo dopo passo e ricordare, scegli Artura. Per un’opera e un breve testo al giorno, DailyArt. Per esplorare gratis i musei, Google Arts &amp; Culture. Per un corso approfondito, Smarthistory. Ecco come si confrontano tutte e otto.",
+    "byline": "A cura del <a class=\"u\" href=\"{aboutUrl}\">team di Artura</a>",
+    "readTime": "9 min di lettura",
+    "checked": "Dati verificati il {date}",
+    "inShort": "In breve",
+    "brief": [
+      "Imparare passo dopo passo e ricordare",
+      "Un’opera e un breve testo ogni giorno",
+      "Esplorare gratis i musei del mondo",
+      "Mettersi alla prova con un quiz",
+      "Durante la visita a un museo",
+      "Storie d’arte via e-mail",
+      "Un corso approfondito e gratuito"
+    ],
+    "disclosure": "<strong>Trasparenza:</strong> Artura è la nostra app e fa parte di questa classifica. Le altre app sono descritte in base alle schede ufficiali degli store e ai loro siti, e le consigliamo quando fanno qualcosa meglio. <a class=\"u\" href=\"#methodology\">Come abbiamo fatto il confronto</a>",
+    "listTitle": "Le 8 app di questo confronto",
+    "tableTitle": "Come si confrontano le 8 app?",
+    "tableText": "«Sì» quando l’editore mette in primo piano la funzione, «In parte» quando esiste in un’altra forma, «No» quando non è lo scopo dell’app.",
+    "tableCaption": "Confronto di 8 app di storia dell’arte",
+    "listName": "App per imparare la storia dell’arte",
+    "cols": {
+      "app": "App",
+      "daily": "Un’opera al giorno",
+      "lessons": "Lezioni guidate",
+      "games": "Quiz o giochi",
+      "review": "Ripasso",
+      "museums": "Visite ai musei",
+      "free": "Versione gratuita"
+    },
+    "tableSource": "Verificato sulle schede di App Store e Google Play e sui siti degli editori il {date}. Le funzioni cambiano: segnalaci se qualcosa non è aggiornato.",
+    "detailTitle": "Le 8 app nel dettaglio",
+    "detailText": "Dalla più completa per imparare alla più specializzata. Per ciascuna: a che cosa serve, che cosa fa bene, che cosa manca e che cosa si ha gratis.",
+    "pros": "Pro",
+    "cons": "Contro",
+    "platforms": "Piattaforme",
+    "apps": {
+      "artura": {
+        "best": "La migliore per imparare e ricordare (la nostra app)",
+        "desc": "Ogni giorno un’opera diventa una lezione di cinque minuti. La leggi un breve blocco alla volta mentre la fotocamera ingrandisce i dettagli di cui parla il testo, poi un quiz verifica che cosa hai capito. Le schede di ripasso quotidiane ti riportano le opere davanti e quattro giochi allenano l’occhio.",
+        "pros": "Un metodo completo: leggere, guardare, ricordare. Linguaggio semplice per chi comincia, nessuna pubblicità e i progressi restano sul tuo dispositivo.",
+        "cons": "Una lezione gratuita al giorno; il resto richiede Artura Pro. Un catalogo curato di 560 opere, non un’enciclopedia.",
+        "free": "Sì: una lezione completa al giorno, senza pubblicità",
+        "platforms": "iPhone, Android",
+        "row": {
+          "daily": "Sì",
+          "lessons": "Sì, con dettagli ingranditi",
+          "games": "Sì, quiz e 4 giochi",
+          "review": "Sì, ogni giorno",
+          "museums": "No",
+          "free": "Una lezione al giorno, senza pubblicità"
+        }
+      },
+      "dailyart": {
+        "best": "La migliore per un rito artistico mattutino",
+        "desc": "Un’opera al giorno con una breve storia, più un database di oltre 4.000 capolavori e 1.200 biografie di artisti da sfogliare.",
+        "pros": "Un catalogo vastissimo. Testi scritti da storici dell’arte.",
+        "cons": "Pubblicità nella versione gratuita. Leggi, ma nulla ti aiuta a ricordare.",
+        "free": "Sì, con pubblicità",
+        "platforms": "iPhone, Android",
+        "row": {
+          "daily": "Sì",
+          "lessons": "No, brevi testi",
+          "games": "No",
+          "review": "No",
+          "museums": "No",
+          "free": "Sì, con pubblicità"
+        }
+      },
+      "google-arts-culture": {
+        "best": "La migliore per esplorare gratis",
+        "desc": "Collezioni di più di 2.000 istituzioni in 80 paesi, visite virtuali, storie illustrate e strumenti divertenti come Art Selfie.",
+        "pros": "Gratuita e immensa. Strumenti divertenti per addentrarsi nelle collezioni dei musei.",
+        "cons": "Nessun percorso di apprendimento e nessun ripasso. Se parti da zero è facile perdersi.",
+        "free": "Completamente gratuita",
+        "platforms": "iPhone, Android, web",
+        "row": {
+          "daily": "No",
+          "lessons": "In parte, storie",
+          "games": "Sì",
+          "review": "No",
+          "museums": "Sì, visite virtuali",
+          "free": "Completamente gratuita"
+        }
+      },
+      "artly": {
+        "best": "La migliore per mettersi alla prova",
+        "desc": "Un quiz a livelli: indovina l’artista dietro le opere famose, poi studia i principali movimenti dal Rinascimento al Modernismo.",
+        "pros": "Un formato di gioco diretto e motivante.",
+        "cons": "Poco contesto storico, secondo diverse recensioni degli utenti.",
+        "free": "Sì, abbonamento per avere di più",
+        "platforms": "iPhone",
+        "row": {
+          "daily": "No",
+          "lessons": "In parte, movimenti",
+          "games": "Sì",
+          "review": "No",
+          "museums": "No",
+          "free": "Sì, abbonamento per avere di più"
+        }
+      },
+      "smartify": {
+        "best": "La migliore durante la visita a un museo",
+        "desc": "Inquadra un’opera per riconoscerla e ascolta le audioguide di centinaia di musei e siti storici.",
+        "pros": "Molto utile sul posto. Gratuita per i visitatori.",
+        "cons": "Pensata per le visite, non per imparare ogni giorno. Alcune guide sono a pagamento.",
+        "free": "Sì, alcune guide a pagamento",
+        "platforms": "iPhone, Android",
+        "row": {
+          "daily": "No",
+          "lessons": "In parte, audioguide",
+          "games": "No",
+          "review": "No",
+          "museums": "Sì, sul posto",
+          "free": "Sì, alcune guide a pagamento"
+        }
+      },
+      "paintly": {
+        "best": "La migliore per due minuti al giorno",
+        "desc": "Un dipinto al giorno da scoprire in circa due minuti, con consigli personalizzati e un sistema di serie quotidiane.",
+        "pros": "Brevissima e facile da seguire con costanza.",
+        "cons": "Pubblicità nella versione gratuita. Pochi strumenti per aiutarti a ricordare.",
+        "free": "Sì, con pubblicità",
+        "platforms": "iPhone",
+        "row": {
+          "daily": "Sì",
+          "lessons": "No",
+          "games": "No",
+          "review": "No",
+          "museums": "No",
+          "free": "Sì, con pubblicità"
+        }
+      },
+      "artips": {
+        "best": "La migliore per le storie d’arte via e-mail",
+        "desc": "Una newsletter gratuita, nata in Francia, che racconta la storia di un’opera attraverso un breve aneddoto, più volte a settimana. Ogni storia è verificata da specialisti prima dell’invio.",
+        "pros": "Gratuita, scritta bene, niente da installare.",
+        "cons": "Solo e-mail: nessun esercizio e nessun monitoraggio dei progressi.",
+        "free": "Completamente gratuita",
+        "platforms": "E-mail",
+        "row": {
+          "daily": "In parte, via e-mail",
+          "lessons": "No",
+          "games": "No",
+          "review": "No",
+          "museums": "No",
+          "free": "Completamente gratuita"
+        }
+      },
+      "smarthistory": {
+        "best": "La migliore per uno studio approfondito",
+        "desc": "Migliaia di video e saggi di storici dell’arte, gratuiti e senza pubblicità, disponibili anche tramite Khan Academy.",
+        "pros": "L’opzione più approfondita, e gratuita.",
+        "cons": "Un formato da corso, più lungo di una pausa di cinque minuti, senza un’abitudine quotidiana integrata.",
+        "free": "Completamente gratuita, senza pubblicità",
+        "platforms": "Web, Khan Academy",
+        "row": {
+          "daily": "No",
+          "lessons": "Sì, video e saggi",
+          "games": "No",
+          "review": "No",
+          "museums": "No",
+          "free": "Completamente gratuita, senza pubblicità"
+        }
+      }
+    },
+    "whoTitle": "Quale app di storia dell’arte scegliere?",
+    "whoText": "Parti da ciò che vuoi fare, non da un elenco di funzioni.",
+    "whoSituation": "La tua situazione",
+    "whoPick": "La nostra scelta",
+    "profiles": [
+      {
+        "need": "Parti da zero e vuoi ricordare ciò che leggi.",
+        "pick": "Artura",
+        "why": "Una breve lezione, un quiz, poi il ripasso quotidiano: è l’unica app di questo elenco che copre l’intero percorso."
+      },
+      {
+        "need": "Vuoi solo una bella immagine e una storia ogni mattina.",
+        "pick": "DailyArt o Paintly",
+        "why": "Un’abitudine quotidiana senza fatica. DailyArt per la vastità del catalogo, Paintly per la brevità."
+      },
+      {
+        "need": "Vuoi esplorare i musei del mondo senza pagare.",
+        "pick": "Google Arts & Culture",
+        "why": "Migliaia di istituzioni, visite virtuali e giochi, tutto gratis."
+      },
+      {
+        "need": "Questo fine settimana visiti un museo.",
+        "pick": "Smartify",
+        "why": "Inquadra le opere che hai davanti e ascolta la loro audioguida."
+      },
+      {
+        "need": "Ti stai preparando a un esame di storia dell’arte.",
+        "pick": "Smarthistory, poi Artura",
+        "why": "Lezioni approfondite su Smarthistory, e Artura per ripassare un po’ ogni giorno le opere chiave."
+      },
+      {
+        "need": "Preferisci leggere la posta piuttosto che installare un’altra app.",
+        "pick": "Artips",
+        "why": "Un aneddoto raccontato bene via e-mail, senza installare nulla."
+      }
+    ],
+    "methodTitle": "Come le abbiamo confrontate",
+    "methodText": "Abbiamo guardato ogni app con gli occhi di un principiante curioso che ha cinque minuti al giorno, usando cinque criteri.",
+    "criteria": [
+      {
+        "name": "Formato",
+        "desc": "Leggere, giocare, ascoltare o visitare."
+      },
+      {
+        "name": "Impegno quotidiano",
+        "desc": "Quanto tempo ti chiede ogni giorno."
+      },
+      {
+        "name": "Memoria",
+        "desc": "Quiz, ripasso e tutto ciò che aiuta a ricordare."
+      },
+      {
+        "name": "Versione gratuita",
+        "desc": "Che cosa ottieni senza pagare e se c’è pubblicità."
+      },
+      {
+        "name": "Piattaforme",
+        "desc": "Telefono, web o e-mail."
+      }
+    ],
+    "method1": "Le funzioni arrivano dalle schede di App Store e Google Play di ogni app e dal sito del suo editore, verificati il {date}. Non indichiamo i prezzi: cambiano da paese a paese e spesso, quindi controlla lo store prima di abbonarti. Nessun editore ha pagato per comparire qui e nessun link è di affiliazione.",
+    "method2": "Artura è la nostra app. Per un confronto equo, ne elenchiamo i limiti con la stessa franchezza delle altre e consigliamo un’altra app ogni volta che si adatta meglio a un obiettivo. Hai notato un errore o una novità? Scrivi a <a href=\"mailto:{email}\">{email}</a> e aggiorneremo la pagina e la sua data. Scopri di più su <a href=\"{aboutUrl}\">come lavoriamo</a>.",
+    "faqTitle": "Domande sulle app di storia dell’arte",
+    "faq": [
+      {
+        "q": "Qual è la migliore app per imparare la storia dell’arte?",
+        "a": "Dipende dal tuo obiettivo. Per imparare passo dopo passo e ricordare ciò che leggi, Artura, che unisce lezioni guidate di cinque minuti, un quiz, schede di ripasso quotidiane e giochi. Per scoprire semplicemente un’opera al giorno, DailyArt. Per esplorare gratis le collezioni dei musei, Google Arts &amp; Culture. Per corsi approfonditi, Smarthistory."
+      },
+      {
+        "q": "Esiste un’app gratuita per imparare la storia dell’arte?",
+        "a": "Sì. Google Arts &amp; Culture e Smarthistory sono completamente gratuite e Artips è una newsletter gratuita. Artura, DailyArt e Paintly hanno una versione gratuita: Artura ti dà una lezione completa al giorno senza pubblicità, mentre le versioni gratuite di DailyArt e Paintly mostrano pubblicità."
+      },
+      {
+        "q": "Qual è la migliore app di storia dell’arte per principianti?",
+        "a": "Artura è scritta per chi parte da zero: frasi brevi, niente gergo e ogni parola tecnica mostrata sul dipinto stesso. Anche DailyArt e Paintly sono facili da cominciare, ma non ti insegnano a guardare un’opera né ti aiutano a ricordarla."
+      },
+      {
+        "q": "Qual è la migliore alternativa a DailyArt?",
+        "a": "Se ti piace il rito di DailyArt, un’opera al giorno, ma vuoi imparare di più e ricordarlo, Artura è l’alternativa più vicina. Paintly è una versione più breve della stessa idea e Google Arts &amp; Culture è un modo gratuito per esplorare molto più lontano. <a class=\"u\" href=\"{versusUrl}\">Vedi Artura o DailyArt</a>."
+      },
+      {
+        "q": "Si può imparare la storia dell’arte in cinque minuti al giorno?",
+        "a": "Sì, se torni su ciò che hai letto. Una breve lezione al giorno, seguita da un ripasso regolare, basta per riconoscere in poche settimane le opere principali, i loro artisti e i loro movimenti. Leggere senza ripassare è piacevole, ma quasi tutto svanisce nel giro di pochi giorni."
+      },
+      {
+        "q": "Quale app aiuta a ricordare i dipinti?",
+        "a": "Tra le otto app confrontate qui, Artura è l’unica che unisce un quiz di fine lezione, schede di ripasso quotidiane tratte dalle lezioni che hai letto e giochi. Artly è utile per mettersi alla prova con un quiz."
+      }
+    ],
+    "readNext": "Continua a leggere",
+    "nextStarry": "<i>La notte stellata</i>, spiegata",
+    "nextMovements": "I movimenti artistici, spiegati",
+    "ctaTitle": "Prova il metodo su un capolavoro."
+  }
+}

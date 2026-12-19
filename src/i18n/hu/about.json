@@ -1,0 +1,43 @@
+{
+  "about": {
+    "title": "Az Arturáról: kik vagyunk, hogyan írjuk a leckéket",
+    "description": "Ki készíti az Arturát, hogyan íródnak és ellenőrzik a leckéket, honnan származnak a képek, hogyan hasonlítjuk össze az appokat, és hová írhatsz, ha hibát találsz.",
+    "kicker": "Rólunk",
+    "h1": "Az Arturáról",
+    "summary": "Az Artura mobilapp, amely naponta egy remekművön keresztül tanít művészettörténetet; a készítője: {publisher}. Ebből az oldalból megtudhatod, kik vagyunk, hogyan írjuk a leckéket, honnan származnak a képek, hogyan hasonlítjuk össze a többi appot, és hogyan jelezhetsz hibát.",
+    "tocLabel": "Ezen az oldalon",
+    "toc": {
+      "who": "Kik vagyunk",
+      "lessons": "Hogyan íródnak a leckék",
+      "images": "Képek és licencek",
+      "catalog": "A katalógus",
+      "comparisons": "Összehasonlítások",
+      "corrections": "Javítások",
+      "data": "Az adataid"
+    },
+    "whoTitle": "Ki készíti az Arturát?",
+    "who1": "Az Arturát a {publisher} adja ki. Az app iPhone-on ({ios}) és Androidon ({android}) érhető el, a felülete {uiLanguages} nyelvre van lefordítva. A csapatot itt érheted el: <a href=\"mailto:{email}\">{email}</a>.",
+    "who2": "Azoknak készítettük az Arturát, akik szeretik a művészetet, de sosem tanulták: akik megállnak egy festmény előtt, érzik, hogy van mögötte egy történet, de nincs, aki elmesélje. A célunk egyszerű: naponta egy mű, annyira érthetően elmagyarázva, hogy egy év múlva is felismerd, és tudd, miért fontos.",
+    "lessonsTitle": "Hogyan íródnak a leckék?",
+    "lessonsIntro": "Minden lecke ugyanazokat a szerkesztési szabályokat követi:",
+    "rules": [
+      "<strong>Kezdőknek írva.</strong> Egyszerű angol nyelven, rövid mondatokkal, szakzsargon nélkül. Ha egy szakkifejezés fontos, a lecke magán a művön mutatja meg.",
+      "<strong>Először a nézés.</strong> Minden ráközelítés kapcsolódik a körülötte lévő szöveghez: az előző bekezdés kérdést vet fel, a ráközelítés megválaszolja, a következő bekezdés arra épít, amit az imént láttál. A részletek helyét a kép alapos megnézése alapján jelöljük ki.",
+      "<strong>Több egyszerű leírásnál.</strong> Egy lecke egyszerre mesél a mű keletkezéséről, a művész életéről az adott időszakban, a technikáról és az anyagokról, a közönség fogadtatásáról és a mű későbbi sorsáról.",
+      "<strong>Csak az, amiről biztosan tudjuk, hogy igaz.</strong> Nincsenek kitalált idézetek, dátumok vagy anekdoták. Amiben nem vagyunk biztosak, azt vagy kihagyjuk, vagy megjelöljük egy második ellenőrzésre.",
+      "<strong>Tisztességes kvízek.</strong> Minden kvízkérdésre meg lehet találni a választ magából a leckéből."
+    ],
+    "lessonsSource": "Minden mű címe, művésze, keletkezési ideje és gyűjteménye a katalógusbeli adatlapjából származik, amely a Wikidatára hivatkozik.",
+    "imagesTitle": "Honnan származnak a műalkotások képei?",
+    "images": "Minden kép a Wikimedia Commonsról származik. A katalógus {artworks} művéből {pd} közkincs, {cc0} CC0 licenc alatt áll, {cc} pedig olyan fénykép, amelyet Creative Commons licenc alatt osztottak meg, és amely megnevezést kér. Minden műalkotás oldala megadja a licencét, és a forrásfájlra mutató hivatkozást, a szerző nevével együtt, ahol a licenc ezt megköveteli.",
+    "catalogTitle": "Hogyan állítottuk össze a katalógust?",
+    "catalog1": "A katalógus {artists} művész {artworks} művét tartalmazza, {movements} irányzatba rendezve, az ókortól az 1920-as évekig. Festmények, szobrok és nyomatok vannak benne Európából, Amerikából, Afrikából és Ázsiából. A még szerzői jogvédelem alatt álló művek nem szerepelnek benne, ezért hiányzik például Picasso, Braque vagy Dalí.",
+    "catalog2": "Ha egy oldal egy irányzat „legismertebb” műveit sorolja fel, azokat aszerint rangsoroljuk, hogy a Wikipedia hány nyelvi kiadásában van róluk cikk, a Wikidata adatai szerint. Ez azt méri, mennyire ismert egy mű, nem azt, mennyire jó.",
+    "comparisonsTitle": "Hogyan hasonlítjuk össze a többi appot?",
+    "comparisons": "A <a href=\"{compareUrl}\">művészettörténeti appok összehasonlításában</a> az Artura is szerepel, amely a mi appunk. Ezt minden összehasonlítás elején leírjuk. A többi appot az App Store és a Google Play oldalaik, valamint a kiadóik weboldalai alapján mutatjuk be, az utolsó ellenőrzés dátumával. Senki nem fizetett a megjelenésért, nincsenek partnerlinkek, és mindig másik appot ajánlunk, ha az jobban illik egy célhoz. Árakat nem közlünk, mert országonként eltérnek, és gyakran változnak.",
+    "correctionsTitle": "Hogyan kezeljük a javításokat?",
+    "corrections": "Ha egy leckében, egy évszámban, egy forrásmegjelölésben vagy egy összehasonlításban tárgyi hibát találsz, írj a <a href=\"mailto:{email}?subject=Correction\">{email}</a> címre. Utánanézünk, kijavítjuk az oldalt, és frissítjük az oldal tetején látható dátumot.",
+    "dataTitle": "Mi történik az adataiddal?",
+    "data": "Az Artura appban nincsenek reklámok, az előrehaladásod pedig az eszközödön tárolódik. Ez a weboldal nem használ sütiket és analitikai követőket."
+  }
+}

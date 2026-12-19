@@ -1,0 +1,157 @@
+{
+  "movements": {
+    "title": "Taidesuuntaukset selitettynä: {movements} aikakautta | Artura",
+    "description": "Selkeä opas {movements} taidesuuntaukseen antiikista ja renessanssista impressionismiin, kubismiin ja abstraktiin taiteeseen, tärkeimmät teokset selitettyinä.",
+    "kicker": "Taidehistoria {movements} huoneessa",
+    "h1": "Taidesuuntaukset antiikista avantgardeen",
+    "summary": "Taidesuuntaus on tyyli tai tapa tehdä taidetta, jota taiteilijoiden joukko jakaa tiettynä aikana ja paikassa. Arturan teosluettelo on jaettu {movements} suuntaukseen suunnilleen aikajärjestyksessä, Egyptin veistoksista noin vuodelta 2600 eaa. 1920-luvun abstraktiin taiteeseen ja dadaan. Jokainen alla oleva sivu selittää suuntauksen selkeästi ja luettelee sen keskeiset teokset.",
+    "allLabel": "Kaikki taidesuuntaukset",
+    "list": {
+      "antiquity": {
+        "name": "Antiikin maailma",
+        "period": "2600 eaa.–300 jaa.",
+        "intro": "Antiikin maailma kattaa Egyptissä, Mesopotamiassa, Kreikassa ja Roomassa syntyneen taiteen noin vuodesta 2600 eaa. vuoteen 300 jaa."
+      },
+      "gothic": {
+        "name": "Goottilainen taide ja varhaisrenessanssi",
+        "period": "1280–1430",
+        "intro": "Goottilainen ja varhaisrenessanssin maalaustaide on Italian ja Pohjois-Euroopan taidetta noin vuosilta 1280–1430, jolloin maalarit alkoivat antaa pyhille hahmoille painoa, tilaa ja tunteita."
+      },
+      "early_netherlandish": {
+        "name": "Varhaiset alankomaalaiset",
+        "period": "1420–1500",
+        "intro": "Varhaisten alankomaalaisten maalaustaide on Flanderin ja Alankomaiden taidetta noin vuosilta 1420–1500, joka tunnetaan öljymaalaustekniikastaan ja mikroskooppisen tarkoista yksityiskohdistaan."
+      },
+      "renaissance": {
+        "name": "Italian renessanssi",
+        "period": "1420–1570",
+        "intro": "Italian renessanssi on ajanjakso noin vuosina 1420–1570, jolloin Firenzen, Rooman ja Venetsian taiteilijat rakensivat maalaustaiteen ja kuvanveiston uudelleen luonnon, anatomian, perspektiivin ja antiikin Rooman tutkimisen varaan."
+      },
+      "northern_renaissance": {
+        "name": "Pohjoinen renessanssi",
+        "period": "1490–1570",
+        "intro": "Pohjoinen renessanssi on Saksan, Alankomaiden ja niiden naapurialueiden taidetta noin vuosilta 1490–1570, jolloin italialaiset ajatukset kohtasivat pohjoisen rakkauden tarkkaan yksityiskohtaan."
+      },
+      "mannerism": {
+        "name": "Manierismi",
+        "period": "1520–1610",
+        "intro": "Manierismi on Italiassa korkearenessanssin jälkeen noin vuosina 1520–1610 vallinnut tyyli, jossa taiteilijat venyttivät vartaloita, väänsivät asentoja ja valitsivat outoja värejä tarkoituksella."
+      },
+      "baroque": {
+        "name": "Barokki",
+        "period": "1600–1700",
+        "intro": "Barokki on 1600-luvun Euroopan dramaattinen tyyli, jonka tunnusmerkkejä ovat voimakas valo ja varjo, liike sekä katsojaa liikuttamaan pyrkivä tunne."
+      },
+      "siecledor": {
+        "name": "Alankomaiden kultakausi",
+        "period": "1600–1700",
+        "intro": "Alankomaiden kultakausi on 1600-luku Hollannin tasavallassa, jolloin rikas kauppakansa osti avoimilta markkinoilta arkielämän kuvia, muotokuvia, maisemia ja asetelmia."
+      },
+      "rococo": {
+        "name": "Rokokoo ja 1700-luku",
+        "period": "1715–1790",
+        "intro": "Rokokoo ja 1700-luvun maalaustaide kattaa kevyen, leikkisän taiteen noin vuosilta 1715–1790, Watteaun hienostuneista juhlista valistusajan muotokuviin ja kaupunkinäkymiin."
+      },
+      "neoclassicism": {
+        "name": "Uusklassismi",
+        "period": "1760–1860",
+        "intro": "Uusklassismi on noin vuosina 1760–1860 vaikuttanut suuntaus, joka palasi antiikin Kreikkaan ja Roomaan hakemaan selkeitä linjoja, rauhallista järjestystä ja moraalisia aiheita."
+      },
+      "romanticism": {
+        "name": "Romantiikka",
+        "period": "1780–1860",
+        "intro": "Romantiikka on noin vuosina 1780–1860 vaikuttanut suuntaus, joka nosti tunteen, mielikuvituksen ja luonnon voiman järjen ja sääntöjen edelle."
+      },
+      "ukiyoe": {
+        "name": "Ukiyo-e",
+        "period": "1680–1860",
+        "intro": "Ukiyo-e eli ”kelluvan maailman kuvat” on japanilaista puupiirrosten ja maalausten taidetta, jota tehtiin pääasiassa Edossa (nykyisessä Tokiossa) 1600-luvun lopulta 1800-luvun puoliväliin."
+      },
+      "east_asian": {
+        "name": "Kiinalainen ja japanilainen maalaustaide",
+        "period": "750–1720",
+        "intro": "Arturan kiinalainen ja japanilainen maalaustaide ulottuu noin vuodesta 750 vuoteen 1720, Tang-dynastian hevosista Song-kauden monumentaalisiin maisemiin ja kullanhohtoisiin japanilaisiin taittoseinäkkeisiin."
+      },
+      "realism": {
+        "name": "Realismi",
+        "period": "1845–1890",
+        "intro": "Realismi on noin vuosina 1845–1890 vaikuttanut suuntaus, joka päätti maalata tavalliset ihmiset ja nykyajan elämän sellaisina kuin ne todella olivat, ihannoimatta."
+      },
+      "american": {
+        "name": "Amerikkalainen maalaustaide",
+        "period": "1780–1930",
+        "intro": "Arturan amerikkalainen maalaustaide kattaa noin vuodet 1780–1930, uuden valtion ensimmäisistä maalareista nopeasti muuttuvan maan maisemiin, muotokuviin ja kaupunkikuviin."
+      },
+      "preraphaelite": {
+        "name": "Prerafaeliitit ja viktoriaaninen aika",
+        "period": "1848–1900",
+        "intro": "Prerafaeliitit olivat vuonna 1848 perustettu nuorten englantilaisten maalarien ryhmä, joka hylkäsi akateemiset säännöt ja katsoi taaksepäin ennen Rafaelia syntyneeseen taiteeseen löytääkseen kirkkaat värit ja terävän yksityiskohtaisuuden."
+      },
+      "academic": {
+        "name": "Akateeminen taide",
+        "period": "1830–1900",
+        "intro": "Akateeminen taide on virallisissa taidekouluissa opetettu ja 1800-luvulla Pariisin salongissa esillä ollut hiottu tyyli, jota arvostettiin täydellisestä piirustuksesta, sileästä pinnasta ja jaloista aiheista."
+      },
+      "impressionnisme": {
+        "name": "Impressionismi",
+        "period": "1867–1910",
+        "intro": "Impressionismi on 1860- ja 1870-luvuilla Ranskassa syntynyt suuntaus, jonka maalarit työskentelivät nopeasti, usein ulkona, ja vangitsivat valon, sään ja nykyajan elämän näkyvin siveltimenvedoin."
+      },
+      "neo_impressionism": {
+        "name": "Uusimpressionismi",
+        "period": "1884–1910",
+        "intro": "Uusimpressionismi on Georges Seuratin 1880-luvun puolivälissä käynnistämä suuntaus, joka korvasi impressionistien nopeat siveltimenvedot optiikan teorioiden mukaan sijoitetuilla puhtaan värin pienillä pisteillä."
+      },
+      "postimp": {
+        "name": "Postimpressionismi",
+        "period": "1885–1910",
+        "intro": "Postimpressionismi on nimitys 1880- ja 1890-luvun maalareille, jotka lähtivät liikkeelle impressionismista mutta etenivät hyvin henkilökohtaisiin suuntiin: kohti rakennetta, tunnetta tai symbolia."
+      },
+      "symbolism": {
+        "name": "Symbolismi",
+        "period": "1860–1915",
+        "intro": "Symbolismi on noin vuosina 1860–1915 vaikuttanut suuntaus, joka kääntyi pois näkyvästä maailmasta maalatakseen unia, myyttejä, himoa, ahdistusta ja kuolemaa."
+      },
+      "secession": {
+        "name": "Jugend ja Wienin secessio",
+        "period": "1890–1918",
+        "intro": "Jugend ja Wienin secessio ovat noin vuosina 1890–1918 vaikuttaneita koristetaiteen suuntauksia, jotka katkaisivat välinsä historiallisiin tyyleihin ja käyttivät kaartuvia linjoja, koristeita ja luontoa maalauksessa, julisteissa ja muotoilussa."
+      },
+      "fauvism": {
+        "name": "Fauvismi",
+        "period": "1904–1917",
+        "intro": "Fauvismi on lyhytikäinen ranskalainen suuntaus, joka kukoisti vuosina 1905–1908. Sen maalarit käyttivät puhtaita, luonnottomia värejä suoraan putkesta ilmaistakseen tunnetta todellisuuden kuvaamisen sijaan."
+      },
+      "expressionism": {
+        "name": "Ekspressionismi",
+        "period": "1903–1925",
+        "intro": "Ekspressionismi on suuntaus, joka oli vahvimmillaan Saksassa ja Itävallassa noin vuosina 1903–1925. Se vääristi muotoa ja väriä näyttääkseen sisäisen tunteen ja nykyelämän ahdistuksen."
+      },
+      "cubism": {
+        "name": "Kubismi",
+        "period": "1909–1925",
+        "intro": "Kubismi on Pariisissa noin vuosina 1907–1909 alkanut suuntaus, joka pilkkoi esineet tasoiksi ja näytti ne useasta suunnasta yhtä aikaa."
+      },
+      "futurism": {
+        "name": "Futurismi",
+        "period": "1909–1920",
+        "intro": "Futurismi on vuonna 1909 käynnistetty italialainen avantgardesuuntaus, joka ylisti nopeutta, koneita, kaupunkeja ja väkivaltaa ja yritti maalata itse liikkeen."
+      },
+      "abstraction": {
+        "name": "Abstraktio ja avantgarde",
+        "period": "1907–1930",
+        "intro": "Abstraktio ja varhainen avantgarde kattavat noin vuodet 1907–1930, jolloin taiteilijat tekivät ensimmäistä kertaa maalauksia, jotka eivät esitä mitään tunnistettavaa."
+      },
+      "dada_surrealism": {
+        "name": "Dada ja varhainen surrealismi",
+        "period": "1912–1930",
+        "intro": "Dada ja varhainen surrealismi ovat noin vuosina 1912–1930 vaikuttaneita suuntauksia, jotka ensimmäisen maailmansodan jälkeen pilkkasivat järkeä ja itse taidetta ja kääntyivät sitten unien ja tiedostamattoman puoleen."
+      },
+      "world": {
+        "name": "Afrikka, Aasia ja Amerikat",
+        "period": "1200 eaa.–1600",
+        "intro": "Afrikka, Aasia ja Amerikat kokoaa eurooppalaisen perinteen ulkopuolella syntyneitä mestariteoksia: olmeekkien jättiläispäästä ja terrakottasotilaista Chola-pronssiin, Beninin norsunluunaamioon ja Rapa Nuin moaihin."
+      }
+    }
+  }
+}

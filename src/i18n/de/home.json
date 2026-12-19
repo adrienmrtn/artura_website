@@ -1,0 +1,162 @@
+{
+  "home": {
+    "title": "Artura: Kunstgeschichte lernen, jeden Tag ein Meisterwerk",
+    "description": "Kostenlose Kunstgeschichte-App für iPhone und Android: täglich ein Meisterwerk als Fünf-Minuten-Lektion, mit Detailzooms, Quiz, Wiederholungskarten und Spielen.",
+    "h1": "Kunstgeschichte lernen, jeden Tag ein Meisterwerk.",
+    "lead": "Artura ist eine kostenlose App für iPhone und Android, die jeden Tag ein Meisterwerk in eine Lektion von fünf Minuten verwandelt. Du liest seine Geschichte, die Kamera zoomt auf die Details, und danach helfen dir ein Quiz, Wiederholungskarten und Spiele, dir alles zu merken.",
+    "facts": [
+      "Keine Werbung",
+      "5 Minuten pro Tag",
+      "{artworks} Kunstwerke, {movements} Epochen"
+    ],
+    "heroAlt": "Die Sternennacht von Vincent van Gogh: ein wirbelnder Nachthimmel über einem Dorf, im Vordergrund eine dunkle Zypresse",
+    "heroCaption": "<strong>Vincent van Gogh</strong>, <i>Die Sternennacht</i>, Juni 1889. Öl auf Leinwand, 73,7 × 92,1 cm. Museum of Modern Art, New York.",
+    "readLesson": "Lektion lesen",
+    "spots": [
+      {
+        "label": "Der Mond",
+        "title": "Mond oder Sonne?",
+        "text": "Eine orangefarbene Mondsichel liegt in einer gelben Lichtscheibe, die ihrerseits von blassem Grün umgeben ist."
+      },
+      {
+        "label": "Der Morgenstern",
+        "title": "Der Morgenstern",
+        "text": "Gleich rechts neben der Zypresse, tief am Himmel."
+      },
+      {
+        "label": "Die Kirche",
+        "title": "Die Kirche",
+        "text": "Ihre eigenen Fenster bleiben dunkel."
+      }
+    ],
+    "wall": {
+      "title": "Von Leonardo bis Klimt.",
+      "text": "{artworks} Meisterwerke, vom alten Ägypten bis zu den ersten abstrakten Bildern, von Florenz bis Edo. Jeden Tag wählt Artura eines aus und verrät dir, was es verbirgt.",
+      "link": "Alle {artworks} Kunstwerke ansehen"
+    },
+    "lesson": {
+      "phoneLabel": "Eine Artura-Lektion zur Sternennacht, so wie sie auf dem Handy aussieht",
+      "artworkTitle": "Die Sternennacht",
+      "artworkMeta": "Vincent van Gogh · 1889 · Museum of Modern Art, New York",
+      "intro": "Er malte es im Juni, einen Monat nachdem er sich selbst in die Heilanstalt Saint-Paul-de-Mausole bei Saint-Rémy in Südfrankreich hatte einweisen lassen.",
+      "didYouKnow": "Schon gewusst?",
+      "fact": "Van Gogh durfte in seinem Schlafzimmer nicht malen.",
+      "continue": "Weiter",
+      "keyLabel": "Das Wichtigste",
+      "key": "Das ist kein Blick durchs Fenster.",
+      "title": "Fünf Minuten, drei Schritte.",
+      "text": "Eine Artura-Lektion fühlt sich an, als würdest du ein Gemälde mit einem Freund anschauen, der es richtig gut kennt.",
+      "steps": [
+        {
+          "name": "Lesen",
+          "text": "Die Geschichte des Werks, in kurzen Häppchen. Einfache Worte, kein Fachjargon: Wenn eine Technik wichtig ist, siehst du sie direkt auf dem Gemälde."
+        },
+        {
+          "name": "Hinschauen",
+          "text": "Die Kamera fährt zu dem Detail, von dem der Text gerade spricht: ein Stern, eine Spiegelung, ein Symbol versteckt in einer Ecke."
+        },
+        {
+          "name": "Behalten",
+          "text": "Am Ende ein Quiz, danach Wiederholungskarten, die dir das Werk in den folgenden Tagen wieder vor Augen führen, und Spiele, die deinen Blick schulen."
+        }
+      ]
+    },
+    "keep": {
+      "title": "Damit es hängen bleibt.",
+      "text": "Eine gute Geschichte ist nach einer Woche verblasst. Artura holt dich jeden Tag ein paar spielerische Minuten lang zu ihr zurück.",
+      "quizTitle": "Ein Quiz nach jeder Lektion",
+      "quizText": "Vier bis sechs Fragen zu dem, was du gerade gelesen und gesehen hast, jeweils mit Erklärung.",
+      "quizLabel": "Quizfrage aus der Lektion zur Sternennacht, die richtige Antwort ist hervorgehoben",
+      "quizQuestion": "Wann wurde der Nachthimmel tatsächlich gemalt?",
+      "quizOptions": [
+        "Nachts, im Freien, bei Lampenlicht",
+        "Nachts, vom Schlafzimmerfenster aus",
+        "Bei Tageslicht, in einem Atelier im Erdgeschoss"
+      ],
+      "quizExplanation": "Im Schlafzimmer durfte er nicht malen, also arbeitete er tagsüber aus der Erinnerung und nach Skizzen.",
+      "reviewTitle": "Wiederholen, jeden Tag ein bisschen",
+      "reviewText": "Die Wiederholung bringt dir Karten aus den Lektionen zurück, die du gelesen hast, damit Namen, Jahreszahlen und Ideen hängen bleiben. Du willst mehr? Übe frei zu jeder Epoche und jedem Künstler.",
+      "reviewCount": "{n} Karten in der heutigen Wiederholung",
+      "reviewCard": "Wer hat <i>Der Kuss</i> gemalt?",
+      "reviewFlip": "Tippen, um die Karte umzudrehen",
+      "gamesTitle": "Vier Spiele für je zwei Minuten",
+      "gamesText": "Kurze Runden aus dem gesamten Katalog, die zwischen den Lektionen deinen Blick trainieren.",
+      "gameAlt": "Spielbildschirm: {name}",
+      "games": [
+        {
+          "name": "Detailrätsel",
+          "text": "Errate das Kunstwerk anhand eines winzigen Ausschnitts."
+        },
+        {
+          "name": "Zeitstrahl",
+          "text": "Bring die Gemälde in die richtige Reihenfolge."
+        },
+        {
+          "name": "Wahr oder falsch",
+          "text": "Prüfe die Geschichten, die du zu kennen glaubtest."
+        },
+        {
+          "name": "Palette",
+          "text": "Erkenne die Farben hinter dem Meisterwerk."
+        }
+      ],
+      "widgetTitle": "Das Kunstwerk des Tages auf deinem Home-Bildschirm",
+      "widgetText": "Ein Widget für den Home-Bildschirm und den Sperrbildschirm, damit du dem Kunstwerk begegnest, ohne die App zu öffnen.",
+      "widgetLabel": "Kunstwerk des Tages",
+      "widgetArtwork": "Sonnenblumen",
+      "widgetTeaser": "Gemalt, um ein Gästezimmer zu schmücken. Der Gast blieb neun Wochen und vergaß die Wände nie."
+    },
+    "index": {
+      "title": "{movements} Epochen, von der Antike bis zur Avantgarde.",
+      "text": "Jede Epoche hat ihre eigene Seite: mit Zeitraum, Künstlern, Schlüsselwerken und den Lektionen, die du in der App lesen kannst.",
+      "featured": "Ausgewählte Kunstwerke"
+    },
+    "choose": {
+      "title": "Welche Kunst-App passt zu dir?",
+      "text": "Wir haben acht Apps zum Kunstgeschichte-Lernen verglichen. Eine davon ist unsere: Das sagen wir offen, und wir empfehlen die anderen, wo sie etwas besser können.",
+      "linkBest": "Die 8 besten Apps, um Kunstgeschichte zu lernen",
+      "linkGoal": "Welche App für welches Ziel?",
+      "caption": "Vier Kunst-Apps im Vergleich: Kunstwerk des Tages, geführte Lektionen und Wiederholung",
+      "source": "Geprüft anhand des Store-Eintrags und der Website jeder App am {date}."
+    },
+    "faq": [
+      {
+        "q": "Was ist Artura?",
+        "a": "Artura ist eine App für iPhone und Android, mit der du in etwa fünf Minuten pro Tag Kunstgeschichte lernst. Jeden Tag bekommst du ein Meisterwerk und seine Geschichte als kurze geführte Lektion, dazu ein Quiz, Wiederholungskarten und Spiele, damit du dir alles merkst."
+      },
+      {
+        "q": "Ist Artura kostenlos?",
+        "a": "Ja. Artura kannst du kostenlos laden, und du bekommst jeden Tag eine komplette Lektion ohne Werbung. Mit dem optionalen Abo Artura Pro schaltest du alle Lektionen, das Quiz am Ende jeder Lektion und alle Spiele ohne Tageslimit frei. Neue Abonnenten können mit einer kostenlosen Testphase starten."
+      },
+      {
+        "q": "Muss ich mich mit Kunst auskennen?",
+        "a": "Nein. Die Lektionen sind für neugierige Einsteiger geschrieben, in einfachen Worten. Wenn ein Fachbegriff wie Impasto oder Chiaroscuro wichtig ist, zeigt dir die Lektion ihn direkt auf dem Gemälde."
+      },
+      {
+        "q": "Wie viel Zeit brauche ich pro Tag?",
+        "a": "Etwa fünf Minuten. Eine Lektion liest du in kurzen Häppchen in wenigen Minuten, und ein Spiel dauert eine bis zwei Minuten."
+      },
+      {
+        "q": "Auf welchen Handys läuft Artura?",
+        "a": "Auf dem iPhone mit {ios}, inklusive Widget „Kunstwerk des Tages“ für den Home-Bildschirm und den Sperrbildschirm, sowie auf Android-Handys mit {android}."
+      },
+      {
+        "q": "Wie viele Kunstwerke gibt es in Artura?",
+        "a": "{artworks} Kunstwerke aus {movements} Epochen, vom alten Ägypten bis zu den abstrakten und dadaistischen Avantgarden des frühen 20. Jahrhunderts. Jedes hat seine eigene Lektion, und jedes Bild ist gemeinfrei oder unter einer offenen Lizenz verfügbar."
+      },
+      {
+        "q": "In welchen Sprachen gibt es Artura?",
+        "a": "Die App selbst gibt es in {uiLanguages} Sprachen. Die Lektionen sind auf Englisch geschrieben, und {translatedLessons} davon sind zusätzlich in {otherLanguages} weitere Sprachen übersetzt."
+      },
+      {
+        "q": "Was unterscheidet Artura von DailyArt?",
+        "a": "Beide zeigen dir jeden Tag ein Kunstwerk. DailyArt ergänzt es um einen kurzen Text und bietet einen sehr großen Katalog. Artura macht daraus eine geführte Lektion, die auf die Details zoomt, und liefert dazu ein Quiz, tägliche Wiederholungskarten und vier Spiele, damit du dir alles merkst. <a class=\"u\" href=\"{versusUrl}\">Zum ausführlichen Vergleich</a>."
+      },
+      {
+        "q": "Wo wird mein Fortschritt gespeichert?",
+        "a": "Dein Fortschritt wird auf deinem Gerät gespeichert. Außerdem zeigt Artura keine Werbung."
+      }
+    ],
+    "faqMore": "Noch eine Frage?"
+  }
+}

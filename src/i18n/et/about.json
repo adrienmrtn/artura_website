@@ -1,0 +1,43 @@
+{
+  "about": {
+    "title": "Artura kohta: kes me oleme ja kuidas tunde kirjutame",
+    "description": "Kes Arturat teeb, kuidas tunnid kirjutatakse ja üle kontrollitakse, kust pildid pärinevad, kuidas rakendusi võrdleme ja kuidas veast teada anda.",
+    "kicker": "Meist",
+    "h1": "Artura kohta",
+    "summary": "Artura on mobiilirakendus, mis õpetab kunstiajalugu üks meistriteos päevas. Selle autor on {publisher}. Sellel lehel räägime, kes me oleme, kuidas tunnid kirjutatakse, kust pildid pärinevad, kuidas teisi rakendusi võrdleme ja kuidas meile veast teada anda.",
+    "tocLabel": "Sellel lehel",
+    "toc": {
+      "who": "Kes me oleme",
+      "lessons": "Kuidas tunnid sünnivad",
+      "images": "Pildid ja litsentsid",
+      "catalog": "Kataloog",
+      "comparisons": "Võrdlused",
+      "corrections": "Parandused",
+      "data": "Sinu andmed"
+    },
+    "whoTitle": "Kes Arturat teeb?",
+    "who1": "Arturat annab välja {publisher}. Rakendus on saadaval iPhone’ile ({ios}) ja Androidile ({android}). Selle kasutajaliides on tõlgitud {uiLanguages} keelde. Tiimiga saad ühendust aadressil <a href=\"mailto:{email}\">{email}</a>.",
+    "who2": "Tegime Artura inimestele, kellele kunst meeldib, aga kes pole seda kunagi õppinud: need, kes jäävad maali ette seisma, tunnevad, et selle taga on lugu, aga pole kedagi, kes seda räägiks. Meie eesmärk on lihtne: üks teos päevas, nii selgelt seletatud, et tunned selle aasta pärast ära ja mäletad, miks see oluline on.",
+    "lessonsTitle": "Kuidas tunnid kirjutatakse?",
+    "lessonsIntro": "Kõik tunnid järgivad samu toimetamisreegleid:",
+    "rules": [
+      "<strong>Kirjutatud algajatele.</strong> Lihtne ja selge inglise keel, lühikesed laused, ilma liigse erialakeeleta. Kui mõni termin on oluline, näitab tund seda teose enda peal.",
+      "<strong>Vaatamine on esikohal.</strong> Iga suum on seotud ümbritseva tekstiga: eelmine lõik tõstatab küsimuse, suum vastab sellele ja järgmine lõik ehitab sellele, mida just nägid. Detailide asukohad paneme paika pilti ennast vaadates.",
+      "<strong>Rohkem kui kirjeldus.</strong> Tund ühendab teose valmimise loo, kunstniku elu sellel hetkel, tehnika ja materjalid, kaasaegsete reaktsiooni ja selle, mis teosega hiljem juhtus.",
+      "<strong>Ainult see, milles oleme kindlad.</strong> Ei mingeid väljamõeldud tsitaate, daatumeid ega anekdoote. Väide, milles pole kindlad, jäetakse välja või märgitakse teiseks kontrolliks.",
+      "<strong>Ausad viktoriinid.</strong> Igale viktoriiniküsimusele saab vastata tunni põhjal."
+    ],
+    "lessonsSource": "Iga teose pealkiri, autor, valmimisaeg ja kogu pärinevad kataloogikirjest, mis viitab Wikidatale.",
+    "imagesTitle": "Kust kunstiteoste pildid pärinevad?",
+    "images": "Kõik pildid on pärit Wikimedia Commonsist. {artworks} teosest {pd} on avalikus omandis, {cc0} on avaldatud CC0 litsentsiga ja {cc} on fotod, mida jagatakse Creative Commonsi litsentsidega, mis nõuavad autorile viitamist. Iga kunstiteose lehel on näha litsents ja link algfailile ning vajadusel ka autori viide.",
+    "catalogTitle": "Kuidas kataloog valiti?",
+    "catalog1": "Kataloogis on {artworks} teost, mille autoreid on {artists}, ja need on jaotatud {movements} kunstisuunda Vana-Egiptusest 1920. aastateni. Seal on maale, skulptuure ja trükigraafikat Euroopast, Ameerikast, Aafrikast ja Aasiast. Autoriõigusega kaitstud teoseid kataloogis ei ole, mistõttu puuduvad näiteks Picasso, Braque ja Dalí.",
+    "catalog2": "Kui lehel on kunstisuuna „kõige tuntumad“ teosed, järjestame need selle järgi, mitmes Vikipeedia keeleversioonis neist artikkel on, nagu Wikidatas kirjas. See näitab, kui laialt teos tuntud on, mitte selle kvaliteeti.",
+    "comparisonsTitle": "Kuidas me teisi rakendusi võrdleme?",
+    "comparisons": "Meie <a href=\"{compareUrl}\">kunstiajaloo rakenduste võrdluses</a> on ka Artura, mis on meie enda rakendus. Ütleme seda iga võrdluse alguses. Teisi rakendusi kirjeldame nende App Store’i ja Google Play lehtede ning väljaandjate veebilehtede põhjal, märkides viimase kontrolli kuupäeva. Keegi pole maksnud, et siin olla, partnerlinke ei ole ja soovitame teist rakendust alati, kui see sobib eesmärgiga paremini. Hindu me ei too, sest need erinevad riigiti ja muutuvad tihti.",
+    "correctionsTitle": "Kuidas parandusi käsitleme?",
+    "corrections": "Kui märkad tunnis, daatumis, viites või võrdluses faktiviga, kirjuta aadressil <a href=\"mailto:{email}?subject=Correction\">{email}</a>. Kontrollime selle üle, parandame lehe ja uuendame lehe ülaosas näidatud kuupäeva.",
+    "dataTitle": "Mis saab sinu andmetest?",
+    "data": "Artura rakenduses ei ole reklaame ja sinu edusammud salvestatakse sinu seadmesse. See veebileht ei kasuta küpsiseid ega jälgimisvahendeid."
+  }
+}

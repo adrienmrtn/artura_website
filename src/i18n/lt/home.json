@@ -1,0 +1,162 @@
+{
+  "home": {
+    "title": "Artura: dailės istorija po šedevrą per dieną",
+    "description": "Nemokama iPhone ir Android programėlė: kasdienis šedevras tampa penkių minučių pamoka su priartintomis detalėmis, viktorina, kartojimo kortelėmis ir žaidimais.",
+    "h1": "Mokykis dailės istorijos po vieną šedevrą per dieną.",
+    "lead": "Artura – nemokama iPhone ir Android programėlė, kuri kasdienį šedevrą paverčia penkių minučių pamoka. Perskaitai jo istoriją, kamera priartina detales, o viktorina, kartojimo kortelės ir žaidimai padeda viską įsiminti.",
+    "facts": [
+      "Be reklamų",
+      "5 minutės per dieną",
+      "Kūrinių: {artworks}, meno krypčių: {movements}"
+    ],
+    "heroAlt": "Vincento van Gogho „Žvaigždėta naktis“: sūkuriuojantis nakties dangus virš kaimo, priekyje tamsus kiparisas",
+    "heroCaption": "<strong>Vincentas van Goghas</strong>, <i>Žvaigždėta naktis</i>, 1889 m. birželis. Aliejus ant drobės, 73,7 × 92,1 cm. Modernaus meno muziejus, Niujorkas.",
+    "readLesson": "Skaityti pamoką",
+    "spots": [
+      {
+        "label": "Mėnulis",
+        "title": "Mėnulis ar saulė?",
+        "text": "Oranžinis pjautuvas įrėmintas geltono šviesos disko, o aplink jį – blyškiai žalias žiedas."
+      },
+      {
+        "label": "Aušrinė",
+        "title": "Aušrinė",
+        "text": "Šalia kipariso dešinėje, žemai danguje."
+      },
+      {
+        "label": "Bažnyčia",
+        "title": "Bažnyčia",
+        "text": "Jos languose šviesos nėra."
+      }
+    ],
+    "wall": {
+      "title": "Nuo Leonardo iki Klimto.",
+      "text": "Šedevrų: {artworks} – nuo senovės Egipto iki pirmųjų abstrakčių paveikslų, nuo Florencijos iki Edo. Kasdien Artura išsirenka vieną ir papasakoja, ką jis slepia.",
+      "link": "Peržiūrėti visus kūrinius ({artworks})"
+    },
+    "lesson": {
+      "phoneLabel": "Artura pamoka apie „Žvaigždėtą naktį“ telefono ekrane",
+      "artworkTitle": "Žvaigždėta naktis",
+      "artworkMeta": "Vincentas van Goghas · 1889 · Modernaus meno muziejus, Niujorkas",
+      "intro": "Jis nutapė ją birželį, praėjus mėnesiui po to, kai savo noru atsigulė į Saint-Paul-de-Mausole psichiatrijos ligoninę netoli Saint-Rémy, pietų Prancūzijoje.",
+      "didYouKnow": "Ar žinojai?",
+      "fact": "Van Goghui nebuvo leista tapyti savo miegamajame.",
+      "continue": "Tęsti",
+      "keyLabel": "Svarbiausia mintis",
+      "key": "Tai ne vaizdas pro langą.",
+      "title": "Penkios minutės, trys žingsniai.",
+      "text": "Artura pamoka primena paveikslo žiūrėjimą kartu su draugu, kuris jį puikiai pažįsta.",
+      "steps": [
+        {
+          "name": "Skaityk",
+          "text": "Kūrinio istorija, po vieną trumpą pastraipą. Paprasti žodžiai, jokio žargono: kai svarbi technika, ją pamatai pačiame paveiksle."
+        },
+        {
+          "name": "Žiūrėk",
+          "text": "Kamera nukeliauja prie detalės, apie kurią kalba tekstas: žvaigždės, atspindžio, kampe paslėpto simbolio."
+        },
+        {
+          "name": "Įsimink",
+          "text": "Pabaigoje – viktorina, paskui kartojimo kortelės, kurios kitomis dienomis sugrąžina kūrinį į atmintį, ir žaidimai akiai lavinti."
+        }
+      ]
+    },
+    "keep": {
+      "title": "Kad liktų atmintyje.",
+      "text": "Gera istorija išblėsta per savaitę. Artura kasdien keliomis žaismingomis minutėmis grąžina tave prie jos.",
+      "quizTitle": "Viktorina po kiekvienos pamokos",
+      "quizText": "Nuo keturių iki šešių klausimų apie tai, ką ką tik perskaitei ir pamatei, kiekvienam – paaiškinimas.",
+      "quizLabel": "Klausimas iš „Žvaigždėtos nakties“ pamokos viktorinos, teisingas atsakymas paryškintas",
+      "quizQuestion": "Kada iš tiesų buvo nutapytas nakties dangus?",
+      "quizOptions": [
+        "Naktį, lauke, prie lempos šviesos",
+        "Naktį, pro miegamojo langą",
+        "Dieną, pirmo aukšto dirbtuvėje"
+      ],
+      "quizExplanation": "Miegamajame tapyti jam buvo draudžiama, todėl dirbo dieną, iš atminties ir pagal eskizus.",
+      "reviewTitle": "Kartok po truputį kasdien",
+      "reviewText": "Kartojimas sugrąžina kortelių iš perskaitytų pamokų, kad vardai, datos ir mintys neišsitrintų. Nori daugiau? Laisvai treniruokis pagal bet kurią meno kryptį ar dailininką.",
+      "reviewCount": "Šiandienos kartojime kortelių: {n}",
+      "reviewCard": "Kas nutapė <i>Bučinį</i>?",
+      "reviewFlip": "Palieski, kad apverstum kortelę",
+      "gamesTitle": "Keturi dviejų minučių žaidimai",
+      "gamesText": "Greiti raundai iš viso katalogo: lavink akį tarp pamokų.",
+      "gameAlt": "Žaidimo „{name}“ ekranas",
+      "games": [
+        {
+          "name": "Slaptas fragmentas",
+          "text": "Atspėk kūrinį iš mažytės detalės."
+        },
+        {
+          "name": "Laiko juosta",
+          "text": "Sudėliok paveikslus teisinga tvarka."
+        },
+        {
+          "name": "Tiesa ar melas",
+          "text": "Patikrink istorijas, kurias manei žinąs."
+        },
+        {
+          "name": "Paletė",
+          "text": "Atpažink spalvas, iš kurių sudėtas šedevras."
+        }
+      ],
+      "widgetTitle": "Dienos kūrinys tavo Pagrindiniame ekrane",
+      "widgetText": "Valdiklis Pagrindiniam ir Užrakinimo ekranui: susipažink su kūriniu net neatidaręs programėlės.",
+      "widgetLabel": "Dienos kūrinys",
+      "widgetArtwork": "Saulėgrąžos",
+      "widgetTeaser": "Nutapytos svečių kambariui papuošti. Svečias išbuvo devynias savaites ir sienų niekada nepamiršo."
+    },
+    "index": {
+      "title": "Meno krypčių: {movements} – nuo senovės pasaulio iki avangardo.",
+      "text": "Kiekviena kryptis turi savo puslapį: datos, dailininkai, svarbiausi kūriniai ir pamokos, kurias gali perskaityti programėlėje.",
+      "featured": "Išskirtiniai kūriniai"
+    },
+    "choose": {
+      "title": "Kokią dailės programėlę rinktis?",
+      "text": "Palyginome aštuonias programėles, skirtas mokytis dailės istorijos. Viena iš jų – mūsų: tai sakome atvirai ir rekomenduojame kitas, kai jos daro ką nors geriau.",
+      "linkBest": "8 geriausios dailės istorijos programėlės",
+      "linkGoal": "Kuri programėlė kokiam tikslui",
+      "caption": "Keturios dailės programėlės palygintos pagal dienos kūrinį, pamokas su gidu ir kartojimą",
+      "source": "Patikrinta kiekvienos programėlės parduotuvės puslapyje ir svetainėje {date}."
+    },
+    "faq": [
+      {
+        "q": "Kas yra Artura?",
+        "a": "Artura – iPhone ir Android programėlė, skirta mokytis dailės istorijos maždaug penkias minutes per dieną. Kasdien ji pasiūlo vieną šedevrą ir paverčia jo istoriją trumpa pamoka su gidu, o paskui – viktorina, kartojimo kortelėmis ir žaidimais, kad viskas įsimintų."
+      },
+      {
+        "q": "Ar Artura nemokama?",
+        "a": "Taip. Artura galima atsisiųsti nemokamai, o kasdien gauni vieną pilną pamoką be reklamų. Pasirinktinė Artura Pro prenumerata atrakina visas pamokas, pamokos pabaigos viktoriną ir visus žaidimus be dienos limito. Nauji prenumeratoriai gali pradėti nuo nemokamo bandomojo laikotarpio."
+      },
+      {
+        "q": "Ar reikia ką nors išmanyti apie meną?",
+        "a": "Ne. Pamokos parašytos smalsiems pradedantiesiems, paprastais žodžiais. Kai svarbus koks nors terminas, pavyzdžiui, impasto ar šviesotamsa, pamoka parodo jį pačiame paveiksle."
+      },
+      {
+        "q": "Kiek laiko tai užima per dieną?",
+        "a": "Apie penkias minutes. Pamoką per kelias minutes perskaitai po vieną trumpą pastraipą, o žaidimas trunka vieną ar dvi minutes."
+      },
+      {
+        "q": "Kokiuose telefonuose veikia Artura?",
+        "a": "iPhone su {ios}, įskaitant valdiklį „Dienos kūrinys“ Pagrindiniam ir Užrakinimo ekranui, taip pat Android telefonuose su {android}."
+      },
+      {
+        "q": "Kiek kūrinių yra Artura programėlėje?",
+        "a": "Kūrinių: {artworks}, priklausančių {movements} meno krypčių, nuo senovės Egipto iki XX a. pradžios abstrakčiojo meno ir dadaizmo avangardų. Kiekvienas turi savo pamoką, o kiekvienas vaizdas yra visuomenės nuosavybė arba licencijuotas atviromis licencijomis."
+      },
+      {
+        "q": "Kokiomis kalbomis galima naudotis Artura?",
+        "a": "Pati programėlė prieinama {uiLanguages} kalbomis. Pamokos parašytos anglų kalba, o {translatedLessons} iš jų išverstos dar į {otherLanguages} kitų kalbų."
+      },
+      {
+        "q": "Kuo Artura skiriasi nuo DailyArt?",
+        "a": "Abi programėlės kasdien rodo po vieną kūrinį. DailyArt prie jo prideda trumpą tekstą ir turi labai didelį katalogą. Artura paverčia jį pamoka su gidu, kuri priartina detales, o paskui prideda viktoriną, kasdienes kartojimo korteles ir keturis žaidimus, kad viskas įsimintų. <a class=\"u\" href=\"{versusUrl}\">Skaityti visą palyginimą</a>."
+      },
+      {
+        "q": "Kur saugoma mano pažanga?",
+        "a": "Tavo pažanga saugoma tavo įrenginyje. Be to, Artura nerodo reklamų."
+      }
+    ],
+    "faqMore": "Turi kitą klausimą?"
+  }
+}

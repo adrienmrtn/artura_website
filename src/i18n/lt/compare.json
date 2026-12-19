@@ -1,0 +1,266 @@
+{
+  "compare": {
+    "title": "8 geriausios dailės istorijos programėlės 2026 m. | Artura",
+    "description": "Palyginome 8 dailės istorijos programėles: Artura, DailyArt, Google Arts & Culture, Artly, Smartify, Paintly, Artips ir Smarthistory. Kuri tinka tavo tikslui?",
+    "kicker": "Palyginimas",
+    "h1": "8 geriausios dailės istorijos programėlės 2026 m.",
+    "summary": "Geriausia dailės istorijos programėlė priklauso nuo to, ko nori. Jei nori mokytis žingsnis po žingsnio ir įsiminti – rinkis Artura. Dienos kūriniui ir trumpam tekstui – DailyArt. Muziejams nemokamai tyrinėti – Google Arts &amp; Culture. Išsamiam kursui – Smarthistory. Štai kaip palyginamos visos aštuonios.",
+    "byline": "Rašo <a class=\"u\" href=\"{aboutUrl}\">Artura komanda</a>",
+    "readTime": "9 min. skaitymo",
+    "checked": "Faktai patikrinti {date}",
+    "inShort": "Trumpai",
+    "brief": [
+      "Mokytis žingsnis po žingsnio ir įsiminti",
+      "Kasdien vienas kūrinys ir trumpas tekstas",
+      "Nemokamai tyrinėti pasaulio muziejus",
+      "Išbandyti save viktorina",
+      "Apsilankymo muziejuje metu",
+      "Meno istorijos el. paštu",
+      "Išsamus kursas nemokamai"
+    ],
+    "disclosure": "<strong>Atvirai:</strong> Artura – mūsų programėlė, ir ji įtraukta į šį reitingą. Kitos programėlės aprašytos pagal oficialius parduotuvių puslapius ir svetaines, o kai jos daro ką nors geriau, mes jas rekomenduojame. <a class=\"u\" href=\"#methodology\">Kaip lyginome</a>",
+    "listTitle": "8 šio palyginimo programėlės",
+    "tableTitle": "Kaip palyginamos 8 programėlės?",
+    "tableText": "„Taip“ – kai leidėjas šią funkciją pabrėžia, „Iš dalies“ – kai ji yra kitokia forma, „Ne“ – kai programėlė skirta ne tam.",
+    "tableCaption": "8 dailės istorijos programėlių palyginimas",
+    "listName": "Dailės istorijos programėlės",
+    "cols": {
+      "app": "Programėlė",
+      "daily": "Kasdien vienas kūrinys",
+      "lessons": "Pamokos su gidu",
+      "games": "Viktorina ar žaidimai",
+      "review": "Kartojimas",
+      "museums": "Apsilankymai muziejuose",
+      "free": "Nemokama versija"
+    },
+    "tableSource": "Patikrinta App Store ir Google Play puslapiuose bei leidėjų svetainėse {date}. Funkcijos keičiasi: pranešk, jei kas nors pasenę.",
+    "detailTitle": "8 programėlės išsamiau",
+    "detailText": "Nuo labiausiai mokymuisi pritaikytos iki labiausiai specializuotos. Apie kiekvieną: kam ji skirta, ką daro gerai, ko trūksta ir ką gauni nemokamai.",
+    "pros": "Privalumai",
+    "cons": "Trūkumai",
+    "platforms": "Platformos",
+    "apps": {
+      "artura": {
+        "best": "Geriausia mokytis ir įsiminti (mūsų programėlė)",
+        "desc": "Kasdien vienas kūrinys tampa penkių minučių pamoka. Skaitai po vieną trumpą pastraipą, o kamera artėja prie detalių, apie kurias kalba tekstas, paskui viktorina patikrina, ką supratai. Kasdienės kartojimo kortelės sugrąžina kūrinius į atmintį, o keturi žaidimai lavina akį.",
+        "pros": "Visas metodas: skaityk, žiūrėk, įsimink. Paprasta kalba pradedantiesiems, jokių reklamų, o pažanga lieka tavo įrenginyje.",
+        "cons": "Viena nemokama pamoka per dieną, likusioms reikia Artura Pro. Kruopščiai atrinktas 560 kūrinių katalogas, o ne enciklopedija.",
+        "free": "Taip: viena pilna pamoka per dieną, be reklamų",
+        "platforms": "iPhone, Android",
+        "row": {
+          "daily": "Taip",
+          "lessons": "Taip, su priartintomis detalėmis",
+          "games": "Taip, viktorina ir 4 žaidimai",
+          "review": "Taip, kasdien",
+          "museums": "Ne",
+          "free": "Viena pamoka per dieną, be reklamų"
+        }
+      },
+      "dailyart": {
+        "best": "Geriausia rytiniam meno ritualui",
+        "desc": "Kasdien vienas kūrinys su trumpa jo istorija, taip pat daugiau nei 4 000 šedevrų ir 1 200 dailininkų biografijų duomenų bazė naršyti.",
+        "pros": "Labai didelis katalogas. Tekstus rašo dailėtyrininkai.",
+        "cons": "Nemokamoje versijoje yra reklamų. Skaitai, bet niekas nepadeda įsiminti.",
+        "free": "Taip, su reklamomis",
+        "platforms": "iPhone, Android",
+        "row": {
+          "daily": "Taip",
+          "lessons": "Ne, trumpi tekstai",
+          "games": "Ne",
+          "review": "Ne",
+          "museums": "Ne",
+          "free": "Taip, su reklamomis"
+        }
+      },
+      "google-arts-culture": {
+        "best": "Geriausia tyrinėti nemokamai",
+        "desc": "Daugiau nei 2 000 institucijų iš 80 šalių kolekcijos, virtualios ekskursijos, iliustruotos istorijos ir žaismingos priemonės, tokios kaip Art Selfie.",
+        "pros": "Nemokama ir milžiniška. Smagios priemonės muziejų kolekcijoms nagrinėti.",
+        "cons": "Nėra mokymosi kelio ir kartojimo. Pradedančiajam lengva pasiklysti.",
+        "free": "Visiškai nemokama",
+        "platforms": "iPhone, Android, internetas",
+        "row": {
+          "daily": "Ne",
+          "lessons": "Iš dalies, istorijos",
+          "games": "Taip",
+          "review": "Ne",
+          "museums": "Taip, virtualios ekskursijos",
+          "free": "Visiškai nemokama"
+        }
+      },
+      "artly": {
+        "best": "Geriausia išbandyti save",
+        "desc": "Viktorina su lygiais: atspėk garsių kūrinių autorių, paskui išmok pagrindines kryptis nuo Renesanso iki modernizmo.",
+        "pros": "Tiesioginis, motyvuojantis žaidimo formatas.",
+        "cons": "Pasak kelių naudotojų atsiliepimų, istorinio konteksto mažai.",
+        "free": "Taip, daugiau – su prenumerata",
+        "platforms": "iPhone",
+        "row": {
+          "daily": "Ne",
+          "lessons": "Iš dalies, meno kryptys",
+          "games": "Taip",
+          "review": "Ne",
+          "museums": "Ne",
+          "free": "Taip, daugiau – su prenumerata"
+        }
+      },
+      "smartify": {
+        "best": "Geriausia apsilankymo muziejuje metu",
+        "desc": "Nuskenuok kūrinį, kad jį atpažintum, ir klausyk audiogidų iš šimtų muziejų ir paveldo vietų.",
+        "pros": "Labai naudinga vietoje. Lankytojams nemokama.",
+        "cons": "Sukurta apsilankymams, o ne kasdieniam mokymuisi. Kai kurie gidai mokami.",
+        "free": "Taip, kai kurie gidai mokami",
+        "platforms": "iPhone, Android",
+        "row": {
+          "daily": "Ne",
+          "lessons": "Iš dalies, audiogidai",
+          "games": "Ne",
+          "review": "Ne",
+          "museums": "Taip, vietoje",
+          "free": "Taip, kai kurie gidai mokami"
+        }
+      },
+      "paintly": {
+        "best": "Geriausia dviem minutėms per dieną",
+        "desc": "Kasdien vienas paveikslas, kurį atrandi maždaug per dvi minutes, su rekomendacijomis ir nuosekliųjų dienų skaičiavimu.",
+        "pros": "Labai trumpa ir lengva išlaikyti įprotį.",
+        "cons": "Nemokamoje versijoje yra reklamų. Mažai priemonių įsiminti.",
+        "free": "Taip, su reklamomis",
+        "platforms": "iPhone",
+        "row": {
+          "daily": "Taip",
+          "lessons": "Ne",
+          "games": "Ne",
+          "review": "Ne",
+          "museums": "Ne",
+          "free": "Taip, su reklamomis"
+        }
+      },
+      "artips": {
+        "best": "Geriausia meno istorijoms el. paštu",
+        "desc": "Nemokamas el. pašto naujienlaiškis, atsiradęs Prancūzijoje, kuris kelis kartus per savaitę trumpu anekdotu papasakoja vieno kūrinio istoriją. Kiekviena istorija prieš išsiunčiant patikrinama specialistų.",
+        "pros": "Nemokamas, gerai parašytas, nieko nereikia diegti.",
+        "cons": "Tik el. paštas: jokių pratimų ir pažangos sekimo.",
+        "free": "Visiškai nemokama",
+        "platforms": "El. paštas",
+        "row": {
+          "daily": "Iš dalies, el. paštu",
+          "lessons": "Ne",
+          "games": "Ne",
+          "review": "Ne",
+          "museums": "Ne",
+          "free": "Visiškai nemokama"
+        }
+      },
+      "smarthistory": {
+        "best": "Geriausia nuosekliam studijavimui",
+        "desc": "Tūkstančiai dailėtyrininkų vaizdo įrašų ir esė, nemokamai ir be reklamų, taip pat prieinami per Khan Academy.",
+        "pros": "Išsamiausias pasirinkimas, ir dar nemokamas.",
+        "cons": "Kurso formatas, ilgesnis nei penkių minučių pertrauka, o kasdienio įpročio nesiūlo.",
+        "free": "Visiškai nemokama, be reklamų",
+        "platforms": "Internetas, Khan Academy",
+        "row": {
+          "daily": "Ne",
+          "lessons": "Taip, vaizdo įrašai ir esė",
+          "games": "Ne",
+          "review": "Ne",
+          "museums": "Ne",
+          "free": "Visiškai nemokama, be reklamų"
+        }
+      }
+    },
+    "whoTitle": "Kurią dailės istorijos programėlę rinktis?",
+    "whoText": "Pradėk nuo to, ką nori daryti, o ne nuo funkcijų sąrašo.",
+    "whoSituation": "Tavo situacija",
+    "whoPick": "Mūsų pasirinkimas",
+    "profiles": [
+      {
+        "need": "Pradedi nuo nulio ir nori įsiminti tai, ką skaitai.",
+        "pick": "Artura",
+        "why": "Trumpa pamoka, viktorina, paskui kasdienis kartojimas: tai vienintelė šio sąrašo programėlė, apimanti visą kelią."
+      },
+      {
+        "need": "Tiesiog nori kiekvieną rytą gražaus vaizdo ir istorijos.",
+        "pick": "DailyArt arba Paintly",
+        "why": "Kasdienis įprotis be pastangų. DailyArt dėl katalogo dydžio, Paintly dėl trumpumo."
+      },
+      {
+        "need": "Nori nemokamai tyrinėti pasaulio muziejus.",
+        "pick": "Google Arts & Culture",
+        "why": "Tūkstančiai institucijų, virtualios ekskursijos ir žaidimai – viskas nemokamai."
+      },
+      {
+        "need": "Šį savaitgalį eisi į muziejų.",
+        "pick": "Smartify",
+        "why": "Nuskenuok prieš tave esančius kūrinius ir klausyk jų audiogido."
+      },
+      {
+        "need": "Ruošiesi dailės istorijos egzaminui.",
+        "pick": "Smarthistory, paskui Artura",
+        "why": "Išsamios pamokos Smarthistory, o Artura – svarbiausiems kūriniams po truputį kartoti kasdien."
+      },
+      {
+        "need": "Verčiau skaitytum savo pašto dėžutę, nei diegtum dar vieną programėlę.",
+        "pick": "Artips",
+        "why": "Gerai papasakotas anekdotas el. paštu, nieko nereikia diegti."
+      }
+    ],
+    "methodTitle": "Kaip lyginome",
+    "methodText": "Į kiekvieną programėlę žiūrėjome smalsaus pradedančiojo, turinčio penkias minutes per dieną, akimis, pagal penkis kriterijus.",
+    "criteria": [
+      {
+        "name": "Formatas",
+        "desc": "Skaitymas, žaidimas, klausymas ar lankymasis."
+      },
+      {
+        "name": "Kasdienės pastangos",
+        "desc": "Kiek laiko ji reikalauja kiekvieną dieną."
+      },
+      {
+        "name": "Įsiminimas",
+        "desc": "Viktorinos, kartojimas ir viskas, kas padeda atsiminti."
+      },
+      {
+        "name": "Nemokama versija",
+        "desc": "Ką gauni nemokėdamas ir ar yra reklamų."
+      },
+      {
+        "name": "Platformos",
+        "desc": "Telefonas, internetas ar el. paštas."
+      }
+    ],
+    "method1": "Funkcijas imame iš kiekvienos programėlės App Store ir Google Play puslapių bei jos leidėjo svetainės, patikrinta {date}. Kainų nenurodome: jos skiriasi pagal šalį ir dažnai keičiasi, todėl prieš prenumeruodamas pasitikrink parduotuvėje. Joks leidėjas nemokėjo už įtraukimą čia, o nuorodos nėra partnerių nuorodos.",
+    "method2": "Artura – mūsų pačių programėlė. Kad palyginimas būtų sąžiningas, jos ribas nurodome taip pat atvirai kaip ir kitų, o kitą programėlę rekomenduojame visada, kai ji geriau tinka tikslui. Pastebėjai klaidą ar naują funkciją? Parašyk adresu <a href=\"mailto:{email}\">{email}</a>, ir atnaujinsime puslapį bei jo datą. Daugiau apie tai, <a href=\"{aboutUrl}\">kaip dirbame</a>.",
+    "faqTitle": "Klausimai apie dailės istorijos programėles",
+    "faq": [
+      {
+        "q": "Kokia geriausia programėlė dailės istorijai mokytis?",
+        "a": "Tai priklauso nuo tavo tikslo. Mokytis žingsnis po žingsnio ir įsiminti tai, ką skaitai, geriausiai tinka Artura: ji sujungia penkių minučių pamokas su gidu, viktoriną, kasdienes kartojimo korteles ir žaidimus. Tiesiog kasdien atrasti po kūrinį – DailyArt. Muziejų kolekcijas nemokamai tyrinėti – Google Arts &amp; Culture. Išsamiems kursams – Smarthistory."
+      },
+      {
+        "q": "Ar yra nemokama programėlė dailės istorijai mokytis?",
+        "a": "Taip. Google Arts &amp; Culture ir Smarthistory yra visiškai nemokamos, o Artips – nemokamas naujienlaiškis. Artura, DailyArt ir Paintly turi nemokamas versijas: Artura kasdien duoda vieną pilną pamoką be reklamų, o DailyArt ir Paintly nemokamose versijose rodomos reklamos."
+      },
+      {
+        "q": "Kuri dailės istorijos programėlė geriausia pradedantiesiems?",
+        "a": "Artura parašyta visiškiems pradedantiesiems: trumpi sakiniai, jokio žargono, o kiekvienas terminas parodomas pačiame paveiksle. DailyArt ir Paintly irgi lengva pradėti, bet jos neišmoko žiūrėti į kūrinį ir nepadeda jo įsiminti."
+      },
+      {
+        "q": "Kokia geriausia DailyArt alternatyva?",
+        "a": "Jei patinka DailyArt ritualas – kasdien po vieną kūrinį, bet nori daugiau išmokti ir įsiminti, artimiausia alternatyva yra Artura. Paintly – trumpesnė tos pačios idėjos versija, o Google Arts &amp; Culture – nemokamas būdas tyrinėti kur kas toliau. <a class=\"u\" href=\"{versusUrl}\">Žr. Artura ir DailyArt palyginimą</a>."
+      },
+      {
+        "q": "Ar galima išmokti dailės istorijos po penkias minutes per dieną?",
+        "a": "Taip, jei grįžti prie to, ką perskaitei. Viena trumpa pamoka per dieną ir reguliarus kartojimas per kelias savaites padeda atpažinti pagrindinius kūrinius, jų autorius ir meno kryptis. Skaityti be kartojimo malonu, bet didžioji dalis išblėsta per kelias dienas."
+      },
+      {
+        "q": "Kuri programėlė padeda įsiminti paveikslus?",
+        "a": "Iš aštuonių čia palygintų programėlių tik Artura sujungia pamokos pabaigos viktoriną, kasdienes kartojimo korteles iš perskaitytų pamokų ir žaidimus. Artly naudinga išbandyti save viktorina."
+      }
+    ],
+    "readNext": "Skaityk toliau",
+    "nextStarry": "<i>Žvaigždėta naktis</i> paaiškinta",
+    "nextMovements": "Meno kryptys paaiškintos",
+    "ctaTitle": "Išbandyk metodą su vienu šedevru."
+  }
+}

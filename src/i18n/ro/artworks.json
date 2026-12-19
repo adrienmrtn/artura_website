@@ -1,0 +1,18 @@
+{
+  "artworks": {
+    "title": "{artworks} de opere celebre explicate, pe curente | Artura",
+    "description": "Toate operele din Artura, din Egiptul antic până la primele picturi abstracte: {artworks} de lucrări în {movements} curente, cu povestea, detaliile și un quiz.",
+    "kicker": "Catalogul Artura",
+    "h1": "{artworks} de opere de artă, explicate pe rând",
+    "summary": "Aici găsești toate operele din aplicația Artura: {artworks} de picturi, sculpturi și gravuri create de {artists} de artiști, grupate în {movements} curente, din Egiptul antic până la avangarda începutului de secol XX. Fiecare pagină spune povestea operei, îi arată de aproape detaliile importante și se încheie cu un scurt quiz.",
+    "inShort": "Pe scurt",
+    "labelArtworks": "Opere",
+    "labelMovements": "Curente",
+    "labelArtists": "Artiști",
+    "labelImages": "Imagini",
+    "imagesValue": "Domeniu public sau licențe deschise",
+    "start": "De unde să începi",
+    "all": "Toate operele, pe curente",
+    "aboutMovement": "Despre {name}"
+  }
+}

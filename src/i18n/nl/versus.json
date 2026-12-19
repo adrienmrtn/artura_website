@@ -1,0 +1,117 @@
+{
+  "versus": {
+    "title": "Artura vs DailyArt: welke kunstapp kies je?",
+    "description": "Artura of DailyArt? Beide tonen elke dag één kunstwerk. DailyArt vertelt het verhaal in een minuut; Artura maakt er een les van en helpt je het te onthouden.",
+    "headline": "Artura vs DailyArt: welke kunstapp kies je?",
+    "crumb": "Artura vs DailyArt",
+    "kicker": "Rechtstreeks vergeleken",
+    "h1": "Artura of DailyArt: welke kies je om meer over kunst te leren?",
+    "summary": "Beide tonen je elke dag één kunstwerk. DailyArt vertelt het verhaal in ongeveer een minuut en heeft een veel grotere catalogus. Artura maakt er een les van vijf minuten van die inzoomt op de details, en helpt je het te onthouden met een quiz, herhaalkaartjes en spelletjes. Kies DailyArt om te bladeren, Artura om te leren.",
+    "byline": "Door het <a class=\"u\" href=\"{aboutUrl}\">Artura-team</a>, de makers van Artura",
+    "readTime": "6 min leestijd",
+    "verdictTitle": "Het oordeel in 30 seconden",
+    "chooseDaily": "Kies DailyArt als…",
+    "chooseArtura": "Kies Artura als…",
+    "forDaily": [
+      "je elke dag een mooi kunstwerk en een korte tekst wilt, in een minuut",
+      "een enorme catalogus belangrijk voor je is: meer dan 4.000 werken",
+      "advertenties je niet storen, of je van plan bent Premium te nemen"
+    ],
+    "forArtura": [
+      "je wilt leren hoe je naar een schilderij kijkt, detail voor detail",
+      "je wilt onthouden wat je leest, met een quiz, herhaalkaartjes en spelletjes",
+      "je een app zonder advertenties wilt, geschreven voor beginners"
+    ],
+    "duelTitle": "Hoe verhouden Artura en DailyArt zich tot elkaar, punt voor punt?",
+    "duelText": "Acht criteria, van de tijd die het per dag kost tot de gratis versie. De laatste kolom zegt wie het beter doet, ook als dat niet wij zijn.",
+    "duelCaption": "Artura en DailyArt vergeleken op acht criteria",
+    "colCriterion": "Criterium",
+    "colAdvantage": "Voordeel",
+    "rows": [
+      {
+        "k": "Het idee",
+        "us": "Elke dag één kunstwerk, omgezet in een les met uitleg",
+        "them": "Elke dag één kunstwerk, met een korte tekst",
+        "win": "Hangt van jou af"
+      },
+      {
+        "k": "Tijd per dag",
+        "us": "Ongeveer 5 minuten, les en spelletje inbegrepen",
+        "them": "Een tot twee minuten lezen",
+        "win": "DailyArt"
+      },
+      {
+        "k": "Catalogus",
+        "us": "{artworks} werken diepgaand uitgelegd, {movements} stromingen",
+        "them": "Meer dan 4.000 werken en 1.200 biografieën van kunstenaars",
+        "win": "DailyArt"
+      },
+      {
+        "k": "Leren kijken",
+        "us": "De camera zoomt in op de details die ertoe doen",
+        "them": "De volledige afbeelding, om zelf te verkennen",
+        "win": "Artura"
+      },
+      {
+        "k": "Onthouden",
+        "us": "Quiz aan het eind van de les, dagelijkse herhaalkaartjes en 4 spelletjes",
+        "them": "Geen hulpmiddelen om te onthouden naar voren gebracht",
+        "win": "Artura"
+      },
+      {
+        "k": "Advertenties",
+        "us": "Geen",
+        "them": "In de gratis versie",
+        "win": "Artura"
+      },
+      {
+        "k": "Gratis versie",
+        "us": "Eén volledige les per dag",
+        "them": "Het kunstwerk van de dag, met advertenties",
+        "win": "Hangt van jou af"
+      },
+      {
+        "k": "Platformen",
+        "us": "iPhone (met widget), Android",
+        "them": "iPhone, Android",
+        "win": "Gelijkspel"
+      }
+    ],
+    "source": "Bronnen: de pagina’s van beide apps in de App Store en de websites van hun uitgevers, gecontroleerd op {date}.",
+    "storyTitle": "Hetzelfde ritueel, twee aanpakken",
+    "story1": "Beide apps gaan uit van hetzelfde goede idee: elke dag één kunstwerk, zodat kunst een klein plekje in je dagelijks leven krijgt. Het verschil zit in wat er daarna gebeurt.",
+    "story2": "DailyArt laat je het werk zien en vertelt het verhaal in een paar alinea’s. Dat gaat snel en is prettig, en de catalogus is enorm: meer dan 4.000 meesterwerken en 1.200 biografieën van kunstenaars.",
+    "story3": "Artura maakt van het werk van de dag een les. Je loopt er in korte stukjes doorheen, de camera gaat naar het detail dat de tekst beschrijft (een ster, een weerspiegeling, een verborgen symbool), en een quiz aan het eind toetst wat je hebt begrepen.",
+    "memoryTitle": "Waarom helpt Artura je meer te onthouden?",
+    "memory": "Een mooi verhaal lezen is niet genoeg om het een week later nog te weten. Elke dag brengt de herhaling van Artura kaartjes terug uit de lessen die je al hebt gelezen, telkens een klein beetje, zodat namen, jaartallen en ideeën blijven hangen. De vier spelletjes, Raadzoom, Tijdlijn, Waar of niet waar en Palet, trainen je oog op de werken uit de catalogus.",
+    "bothTitle": "Waarom niet allebei gebruiken?",
+    "both": "Ze vullen elkaar goed aan: DailyArt om breed rond te kijken, Artura om dieper te gaan en te onthouden. Hou je er maar één over en wil je vooral leren, kies dan de app die je terugbrengt bij wat je hebt gelezen. Voor het volledige plaatje: bekijk onze <a href=\"{compareUrl}\">vergelijking van de 8 beste apps voor kunstgeschiedenis</a>.",
+    "asideLabel": "Voorbeeld van een detail uit een Artura-les",
+    "imageAlt": "De sterrennacht van Vincent van Gogh",
+    "cartelTitle": "<i>De sterrennacht</i>, 1889",
+    "cartelMedium": "Olieverf op doek, 73,7 × 92,1 cm · Museum of Modern Art, New York",
+    "detail": "De kerk: haar eigen ramen blijven donker. De contouren zijn getekend met stevige donkere lijnen, een gewoonte die Van Gogh overnam van de Japanse prenten die hij verzamelde.",
+    "fact": "De spitse toren lijkt meer op de kerken van Nederland, waar Vincent opgroeide, dan op de gedrongener klokkentoren van Saint-Rémy. Een torenspits vol heimwee uit het noorden is een Provençaalse nacht binnengeslopen.",
+    "readFull": "Lees de volledige les over De sterrennacht",
+    "faqTitle": "Vragen over Artura en DailyArt",
+    "faq": [
+      {
+        "q": "Is Artura een alternatief voor DailyArt?",
+        "a": "Ja. Beide geven je elke dag één kunstwerk. Artura voegt daar een les met uitleg aan toe die inzoomt op de details, een quiz aan het eind van de les, dagelijkse herhaalkaartjes en vier spelletjes om te onthouden."
+      },
+      {
+        "q": "Zijn Artura en DailyArt gratis?",
+        "a": "Beide hebben een gratis versie. Die van Artura geeft je elke dag één volledige les, zonder advertenties. Die van DailyArt geeft je het kunstwerk van de dag, met advertenties. Beide bieden een betaald abonnement voor meer; prijzen verschillen per land en staan in de winkels."
+      },
+      {
+        "q": "Welke heeft meer kunstwerken?",
+        "a": "DailyArt, met meer dan 4.000 werken. Artura legt er minder uit, {artworks}, maar elk diepgaand, met een eigen les en quiz."
+      },
+      {
+        "q": "Kan ik allebei gebruiken?",
+        "a": "Ja, ze werken goed samen: DailyArt om breed rond te kijken, Artura om dieper te gaan en te onthouden."
+      }
+    ],
+    "ctaTitle": "Probeer het op <i>De sterrennacht</i>."
+  }
+}

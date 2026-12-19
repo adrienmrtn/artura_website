@@ -1,0 +1,43 @@
+{
+  "about": {
+    "title": "Om Artura: Hvem vi er og hvordan vi skriver leksjonene",
+    "description": "Hvem som lager Artura, hvordan leksjonene skrives og kvalitetssikres, hvor bildene kommer fra, hvordan vi sammenligner apper, og hvordan du melder fra om feil.",
+    "kicker": "Om oss",
+    "h1": "Om Artura",
+    "summary": "Artura er en mobilapp som lærer deg kunsthistorie med ett mesterverk om dagen, laget av {publisher}. Denne siden forklarer hvem vi er, hvordan leksjonene skrives, hvor bildene kommer fra, hvordan vi sammenligner andre apper, og hvordan du kan si fra om en feil.",
+    "tocLabel": "På denne siden",
+    "toc": {
+      "who": "Hvem vi er",
+      "lessons": "Slik skrives leksjonene",
+      "images": "Bilder og lisenser",
+      "catalog": "Katalogen",
+      "comparisons": "Sammenligninger",
+      "corrections": "Rettelser",
+      "data": "Dine data"
+    },
+    "whoTitle": "Hvem lager Artura?",
+    "who1": "Artura er utgitt av {publisher}. Appen finnes for iPhone ({ios}) og Android ({android}). Grensesnittet er oversatt til {uiLanguages} språk. Du kan kontakte teamet på <a href=\"mailto:{email}\">{email}</a>.",
+    "who2": "Vi lagde Artura for dem som liker kunst, men aldri har studert den: den som stopper foran et maleri, aner at det ligger en historie bak, og ikke har noen som kan fortelle den. Målet er enkelt: ett verk om dagen, forklart så tydelig at du kjenner det igjen og husker hvorfor det betyr noe, et år senere.",
+    "lessonsTitle": "Hvordan skrives leksjonene?",
+    "lessonsIntro": "Alle leksjoner følger de samme redaksjonelle reglene:",
+    "rules": [
+      "<strong>Skrevet for nybegynnere.</strong> Leksjonene er skrevet på enkel, klar engelsk, med korte setninger og uten fagspråk. Når et fagord er viktig, viser leksjonen det på selve verket.",
+      "<strong>Å se kommer først.</strong> Hver zoom henger sammen med teksten rundt: avsnittet før reiser et spørsmål, zoomen svarer på det, og avsnittet etter bygger videre på det du nettopp så. Plasseringen av detaljene bestemmes ved å se på selve bildet.",
+      "<strong>Mer enn en beskrivelse.</strong> En leksjon blander hvordan verket ble til, kunstnerens liv på den tiden, teknikk og materialer, hvordan folk tok imot det og hva som skjedde med verket senere.",
+      "<strong>Bare det vi er trygge på er sant.</strong> Ingen oppdiktede sitater, årstall eller anekdoter. En påstand vi ikke er sikre på, utelates eller merkes for en ny kontroll.",
+      "<strong>Rettferdige quizer.</strong> Alle quizspørsmål kan besvares ut fra selve leksjonen."
+    ],
+    "lessonsSource": "Tittel, kunstner, år og samling for hvert verk kommer fra katalogoppføringen, som er koblet til Wikidata.",
+    "imagesTitle": "Hvor kommer bildene av kunstverkene fra?",
+    "images": "Alle bilder kommer fra Wikimedia Commons. Av de {artworks} verkene er {pd} i det fri, {cc0} er utgitt under CC0, og {cc} er fotografier delt under Creative Commons-lisenser som krever kreditering. Hver kunstverkside oppgir lisensen og lenker til kildefilen, med fotografens kreditering der lisensen krever det.",
+    "catalogTitle": "Hvordan ble katalogen valgt ut?",
+    "catalog1": "Katalogen har {artworks} verk av {artists} kunstnere, fordelt på {movements} kunstretninger fra antikken til 1920-årene. Den omfatter malerier, skulpturer og grafikk fra Europa, Amerika, Afrika og Asia. Verk som fortsatt har opphavsrett, er ikke med, og derfor mangler Picasso, Braque og Dalí.",
+    "catalog2": "Når en side lister opp de «best dokumenterte» verkene i en kunstretning, rangerer vi dem etter hvor mange språkversjoner av Wikipedia som har en artikkel om dem, slik det er registrert i Wikidata. Det sier hvor kjent et verk er, ikke hvor bra det er.",
+    "comparisonsTitle": "Hvordan sammenligner vi andre apper?",
+    "comparisons": "I <a href=\"{compareUrl}\">sammenligningen av kunsthistorieapper</a> er Artura med, og det er vår egen app. Det sier vi øverst i hver sammenligning. De andre appene beskrives ut fra oppføringene i App Store og Google Play og utgivernes nettsteder, med datoen for siste kontroll. Ingen har betalt for å være med, vi har ingen affiliate-lenker, og vi anbefaler en annen app når den passer bedre til et mål. Vi oppgir ikke priser, fordi de varierer fra land til land og endres ofte.",
+    "correctionsTitle": "Hvordan håndterer vi rettelser?",
+    "corrections": "Oppdager du en faktafeil i en leksjon, et årstall, en kreditering eller en sammenligning, kan du skrive til <a href=\"mailto:{email}?subject=Correction\">{email}</a>. Vi sjekker det, retter siden og oppdaterer datoen som står øverst.",
+    "dataTitle": "Hva skjer med dataene dine?",
+    "data": "Artura-appen viser ingen reklame, og fremgangen din lagres på enheten din. Dette nettstedet bruker ingen informasjonskapsler og ingen analyseverktøy som sporer deg."
+  }
+}

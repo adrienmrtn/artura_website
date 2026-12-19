@@ -3,6 +3,7 @@ import '../styles/global.css';
 import { SITE, NAV, IMAGE_HOST, APP } from '../config';
 import { baseGraph } from '../lib/schema';
 import Footer from '../components/Footer.astro';
+import { LOCALES, getLocale, getDict, lp } from '../i18n';
 
 interface Props {
   title: string;
@@ -17,31 +18,41 @@ interface Props {
   remoteImages?: boolean;
   published?: string;
   modified?: string;
+  /** Language of the page. Only the translated pages pass it. */
+  lang?: string;
+  /** English path of a page that exists in every language (for example /about/): adds the hreflang links. */
+  translated?: string;
 }
 const {
-  title, description, image = '/og-default.jpg', imageAlt = 'The Starry Night by Vincent van Gogh, with the Artura app',
-  imageWidth, imageHeight, type = 'website', graph = [], preloadImage, remoteImages = false,
-  published, modified,
+  title, description, image = '/og-default.jpg', imageWidth, imageHeight, type = 'website', graph = [], preloadImage, remoteImages = false,
+  published, modified, lang = 'en', translated,
 } = Astro.props;
+const locale = getLocale(lang);
+const t = getDict(lang);
+const { imageAlt = t.site.ogImageAlt } = Astro.props;
 const site = Astro.site!;
 const canonical = new URL(Astro.url.pathname, site).toString();
 const ogImage = new URL(image, site).toString();
 const isDefaultImage = image === '/og-default.jpg';
 const ogW = isDefaultImage ? 1200 : imageWidth;
 const ogH = isDefaultImage ? 630 : imageHeight;
-const base = baseGraph(site);
+const base = baseGraph(site, lang);
 const jsonld = { '@context': 'https://schema.org', '@graph': [base.organization, base.website, base.app, ...graph] };
 const path = Astro.url.pathname;
-const current = (href: string) => (href !== '/' && !href.includes('#') && path.startsWith(href) ? 'page' : undefined);
+const nav = NAV.map((n) => ({ href: lp(lang, n.href), label: t.nav[n.key] }));
+const current = (href: string) => (!href.includes('#') && path.startsWith(href) ? 'page' : undefined);
+const alternates = translated ? LOCALES.map((l) => ({ tag: l.tag, href: new URL(lp(l.code, translated), site).toString() })) : [];
 ---
 <!doctype html>
-<html lang="en">
+<html lang={locale.tag} dir={locale.dir}>
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>{title}</title>
   <meta name="description" content={description} />
   <link rel="canonical" href={canonical} />
+  {alternates.map((a) => <link rel="alternate" hreflang={a.tag} href={a.href} />)}
+  {translated && <link rel="alternate" hreflang="x-default" href={new URL(translated, site).toString()} />}
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
   <meta name="theme-color" content="#ffffff" />
   <meta name="facebook-domain-verification" content="capj8nlhh3cmy90k0d69dgx425m7md" />
@@ -54,7 +65,7 @@ const current = (href: string) => (href !== '/' && !href.includes('#') && path.s
   {preloadImage && <link rel="preload" as="image" href={preloadImage} fetchpriority="high" />}
 
   <meta property="og:site_name" content={SITE.name} />
-  <meta property="og:locale" content={SITE.locale} />
+  <meta property="og:locale" content={locale.og} />
   <meta property="og:type" content={type} />
   <meta property="og:title" content={title} />
   <meta property="og:description" content={description} />
@@ -73,19 +84,19 @@ const current = (href: string) => (href !== '/' && !href.includes('#') && path.s
   <script type="application/ld+json" set:html={JSON.stringify(jsonld)} />
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
-  <nav class="site-nav" aria-label="Main">
+  <a class="skip" href="#main">{t.nav.skip}</a>
+  <nav class="site-nav" aria-label={t.nav.main}>
     <div class="wrap">
-      <a class="brand" href="/" aria-label="Artura, home"><img src="/img/icon-192.png" alt="" width="34" height="34" />Artura</a>
+      <a class="brand" href={lp(lang, '/')} aria-label={t.nav.brand}><img src="/img/icon-192.png" alt="" width="34" height="34" />Artura</a>
       <div class="nl">
-        {NAV.map((n) => <a href={n.href} aria-current={current(n.href)}>{n.label}</a>)}
+        {nav.map((n) => <a href={n.href} aria-current={current(n.href)}>{n.label}</a>)}
       </div>
-      <a class="bp sm" href="/start/">Start now</a>
+      <a class="bp sm" href="/start/">{t.nav.start}</a>
     </div>
   </nav>
   <main id="main">
     <slot />
   </main>
-  <Footer />
+  <Footer lang={lang} translated={translated} />
 </body>
 </html>

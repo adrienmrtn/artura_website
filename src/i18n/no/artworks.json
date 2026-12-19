@@ -1,0 +1,18 @@
+{
+  "artworks": {
+    "title": "{artworks} kjente kunstverk forklart, etter epoke | Artura",
+    "description": "Alle kunstverkene i Artura, fra det gamle Egypt til de første abstrakte maleriene: {artworks} kjente verk i {movements} kunstretninger, med historie, detaljer og quiz.",
+    "kicker": "Artura-katalogen",
+    "h1": "{artworks} kunstverk, forklart ett for ett",
+    "summary": "Her er alle verkene i Artura-appen: {artworks} malerier, skulpturer og grafiske blader av {artists} kunstnere, fordelt på {movements} kunstretninger fra det gamle Egypt til avantgarden tidlig på 1900-tallet. Hver side forteller historien bak verket, viser de viktigste detaljene på nært hold og avsluttes med en kort quiz.",
+    "inShort": "Kort fortalt",
+    "labelArtworks": "Kunstverk",
+    "labelMovements": "Kunstretninger",
+    "labelArtists": "Kunstnere",
+    "labelImages": "Bilder",
+    "imagesValue": "I det fri eller åpne lisenser",
+    "start": "Hvor skal du begynne?",
+    "all": "Alle kunstverk etter kunstretning",
+    "aboutMovement": "Om {name}"
+  }
+}

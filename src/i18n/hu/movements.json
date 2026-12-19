@@ -1,0 +1,157 @@
+{
+  "movements": {
+    "title": "Művészeti irányzatok magyarázata: {movements} korszak | Artura",
+    "description": "Közérthető útmutató {movements} művészeti irányzathoz az ókortól és a reneszánsztól az impresszionizmuson és a kubizmuson át az absztrakcióig, a kulcsművek bemutatásával.",
+    "kicker": "Művészettörténet {movements} teremben",
+    "h1": "Művészeti irányzatok az ókortól az avantgárdig",
+    "summary": "A művészeti irányzat egy művészcsoport közös stílusa vagy szemlélete egy adott időben és helyen. Az Artura katalógusa {movements} irányzatra oszlik, nagyjából időrendben, a Kr. e. 2600 körüli egyiptomi szobrászattól az 1920-as évek absztrakt és dadaista kísérleteiig. Az alábbi oldalak mindegyike egyszerű szavakkal elmagyarázza az irányzatot, és felsorolja a kulcsműveit.",
+    "allLabel": "Az összes irányzat",
+    "list": {
+      "antiquity": {
+        "name": "Ókor",
+        "period": "Kr. e. 2600 – Kr. u. 300",
+        "intro": "Az Ókor rész az egyiptomi, mezopotámiai, görög és római művészetet öleli fel, nagyjából Kr. e. 2600-tól Kr. u. 300-ig."
+      },
+      "gothic": {
+        "name": "Gótika és protoreneszánsz",
+        "period": "1280–1430",
+        "intro": "A gótikus és protoreneszánsz festészet Itália és Észak-Európa művészete nagyjából 1280 és 1430 között, amikor a festők súlyt, teret és érzelmet kezdtek adni a szent alakoknak."
+      },
+      "early_netherlandish": {
+        "name": "Korai németalföldi festészet",
+        "period": "1420–1500",
+        "intro": "A korai németalföldi festészet Flandria és az Alföldek művészete nagyjából 1420 és 1500 között, olajfestési technikájáról és mikroszkopikus részletgazdagságáról híres."
+      },
+      "renaissance": {
+        "name": "Itáliai reneszánsz",
+        "period": "1420–1570",
+        "intro": "Az itáliai reneszánsz az 1420 és 1570 körüli időszak, amikor Firenze, Róma és Velence művészei a természet, az anatómia, a perspektíva és az ókori Róma tanulmányozására építették újra a festészetet és a szobrászatot."
+      },
+      "northern_renaissance": {
+        "name": "Északi reneszánsz",
+        "period": "1490–1570",
+        "intro": "Az északi reneszánsz Németország, a Németalföld és szomszédaik művészete nagyjából 1490 és 1570 között, amikor az itáliai eszmék találkoztak az északiak pontos részletek iránti szeretetével."
+      },
+      "mannerism": {
+        "name": "Manierizmus",
+        "period": "1520–1610",
+        "intro": "A manierizmus az itáliai magas reneszánsz utáni stílus, nagyjából 1520-tól 1610-ig, amikor a művészek szándékosan megnyújtották a testeket, megcsavarták a tartásokat, és különös színeket választottak."
+      },
+      "baroque": {
+        "name": "Barokk",
+        "period": "1600–1700",
+        "intro": "A barokk a 17. századi Európa drámai stílusa, amely erős fény-árnyék hatásra, mozgásra és a nézőt megindító érzelmekre épül."
+      },
+      "siecledor": {
+        "name": "Holland aranykor",
+        "period": "1600–1700",
+        "intro": "A holland aranykor a Holland Köztársaság 17. százada, amikor a gazdag kereskedőnemzet nyílt piacon vásárolt hétköznapi életképeket, portrékat, tájképeket és csendéleteket."
+      },
+      "rococo": {
+        "name": "Rokokó és a 18. század",
+        "period": "1715–1790",
+        "intro": "A rokokó és a 18. századi festészet az 1715 és 1790 körüli könnyed, játékos művészet, Watteau elegáns mulatságaitól a felvilágosodás portréiig és városképeiig."
+      },
+      "neoclassicism": {
+        "name": "Klasszicizmus",
+        "period": "1760–1860",
+        "intro": "A klasszicizmus az 1760 és 1860 körüli irányzat, amely a letisztult vonalakért, a nyugodt rendért és az erkölcsi tárgyakért az ókori Görögország és Róma felé fordult vissza."
+      },
+      "romanticism": {
+        "name": "Romantika",
+        "period": "1780–1860",
+        "intro": "A romantika az 1780 és 1860 körüli irányzat, amely az érzelmet, a képzeletet és a természet erejét az értelem és a szabályok fölé helyezte."
+      },
+      "ukiyoe": {
+        "name": "Ukiyo-e",
+        "period": "1680–1860",
+        "intro": "Az ukiyo-e, azaz „a lebegő világ képei”, a japán fametszetek és festmények művészete, amelyek főként Edóban (Tokióban) készültek a 17. század végétől a 19. század közepéig."
+      },
+      "east_asian": {
+        "name": "Kínai és japán festészet",
+        "period": "750–1720",
+        "intro": "Az Arturában a kínai és japán festészet nagyjából 750-től 1720-ig tart, a Tang-dinasztia lovaitól a monumentális Song-tájképeken át az aranyozott japán paravánokig."
+      },
+      "realism": {
+        "name": "Realizmus",
+        "period": "1845–1890",
+        "intro": "A realizmus az 1845 és 1890 körüli irányzat, amely hétköznapi embereket és a modern életet úgy festette meg, amilyenek valójában voltak, szépítés nélkül."
+      },
+      "american": {
+        "name": "Amerikai festészet",
+        "period": "1780–1930",
+        "intro": "Az Arturában az amerikai festészet nagyjából 1780-tól 1930-ig tart, az új nemzet első festőitől egy gyorsan változó ország tájképeiig, portréiig és városi jeleneteiig."
+      },
+      "preraphaelite": {
+        "name": "Preraffaelitizmus és viktoriánus festészet",
+        "period": "1848–1900",
+        "intro": "A preraffaelitek 1848-ban alakult fiatal angol festők csoportja volt, akik elutasították az akadémiai szabályokat, és a ragyogó színekért és éles részletekért a Raffaello előtti művészethez fordultak vissza."
+      },
+      "academic": {
+        "name": "Akadémizmus",
+        "period": "1830–1900",
+        "intro": "Az akadémizmus a 19. században a hivatalos művészeti iskolákban tanított és a párizsi Salonban kiállított, csiszolt stílus, amelyet a tökéletes rajz, a sima kidolgozás és a nemes témák tettek értékessé."
+      },
+      "impressionnisme": {
+        "name": "Impresszionizmus",
+        "period": "1867–1910",
+        "intro": "Az impresszionizmus az 1860-as és 1870-es években Franciaországban született irányzat, amelynek festői gyorsan, gyakran a szabadban dolgoztak, hogy látható ecsetvonásokkal ragadják meg a fényt, az időjárást és a modern életet."
+      },
+      "neo_impressionism": {
+        "name": "Neoimpresszionizmus",
+        "period": "1884–1910",
+        "intro": "A neoimpresszionizmus az 1880-as évek közepén Georges Seurat által elindított irányzat, amely az impresszionisták gyors ecsetvonásait a színtan elméletei szerint elhelyezett, apró, tiszta színpontokra cserélte."
+      },
+      "postimp": {
+        "name": "Posztimpresszionizmus",
+        "period": "1885–1910",
+        "intro": "A posztimpresszionizmus az 1880-as és 1890-es évek festőinek gyűjtőneve, akik az impresszionizmusból indultak ki, majd nagyon személyes irányokba haladtak: a szerkezet, az érzelem vagy a jelkép felé."
+      },
+      "symbolism": {
+        "name": "Szimbolizmus",
+        "period": "1860–1915",
+        "intro": "A szimbolizmus az 1860 és 1915 körüli irányzat, amely elfordult a látható világtól, hogy álmokat, mítoszokat, vágyat, szorongást és halált fessen."
+      },
+      "secession": {
+        "name": "Szecesszió és a bécsi Secession",
+        "period": "1890–1918",
+        "intro": "A szecesszió és a bécsi Secession az 1890 és 1918 körüli díszítő irányzatok, amelyek szakítottak a történelmi stílusokkal, és a festészetben, a plakátokon és a tervezésben hajlított vonalakat, díszítményeket és természeti motívumokat használtak."
+      },
+      "fauvism": {
+        "name": "Fauvizmus",
+        "period": "1904–1917",
+        "intro": "A fauvizmus a rövid életű francia irányzat, amelynek csúcspontja 1905 és 1908 közé esett, és amelynek festői tiszta, természetellenes színeket használtak közvetlenül a tubusból, hogy érzelmet fejezzenek ki a valóság leírása helyett."
+      },
+      "expressionism": {
+        "name": "Expresszionizmus",
+        "period": "1903–1925",
+        "intro": "Az expresszionizmus a leginkább Németországban és Ausztriában, nagyjából 1903 és 1925 között virágzó irányzat, amely eltorzította a formát és a színt, hogy a belső érzelmet és a modern élet szorongását megmutassa."
+      },
+      "cubism": {
+        "name": "Kubizmus",
+        "period": "1909–1925",
+        "intro": "A kubizmus az 1907 és 1909 körül Párizsban induló irányzat, amely a tárgyakat síkokra bontotta, és egyszerre több szögből mutatta meg."
+      },
+      "futurism": {
+        "name": "Futurizmus",
+        "period": "1909–1920",
+        "intro": "A futurizmus az 1909-ben induló olasz avantgárd irányzat, amely a sebességet, a gépeket, a városokat és az erőszakot ünnepelte, és magát a mozgást próbálta megfesteni."
+      },
+      "abstraction": {
+        "name": "Absztrakció és avantgárd",
+        "period": "1907–1930",
+        "intro": "Az absztrakció és a korai avantgárd az 1907 és 1930 körüli évek, amikor a művészek először festettek olyan képeket, amelyek semmi felismerhetőt nem ábrázolnak."
+      },
+      "dada_surrealism": {
+        "name": "Dada és korai szürrealizmus",
+        "period": "1912–1930",
+        "intro": "A dada és a korai szürrealizmus az 1912 és 1930 körüli irányzatok, amelyek az első világháború után kigúnyolták az észt és magát a művészetet, majd az álmok és a tudattalan felé fordultak."
+      },
+      "world": {
+        "name": "Afrika, Ázsia és Amerika",
+        "period": "Kr. e. 1200 – 1600",
+        "intro": "Afrika, Ázsia és Amerika az európai hagyományon kívül született remekműveket gyűjti össze, egy olmék kolosszális fejtől és a terrakotta hadseregtől egy Csola-bronzig, egy beninbeli elefántcsont maszkig és egy rapa nui-i moaiig."
+      }
+    }
+  }
+}

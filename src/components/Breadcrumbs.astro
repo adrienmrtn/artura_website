@@ -1,8 +1,9 @@
 ---
-interface Props { items: { name: string; path?: string }[] }
-const { items } = Astro.props;
+import { getDict } from '../i18n';
+interface Props { items: { name: string; path?: string }[]; lang?: string }
+const { items, lang = 'en' } = Astro.props;
 ---
-<ol class="bc" aria-label="Breadcrumb">
+<ol class="bc" aria-label={getDict(lang).crumbs.label}>
   {items.map((it, i) => (
     <li aria-current={i === items.length - 1 ? 'page' : undefined}>
       {it.path && i < items.length - 1 ? <a href={it.path}>{it.name}</a> : it.name}

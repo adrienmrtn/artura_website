@@ -1,0 +1,157 @@
+{
+  "movements": {
+    "title": "Sanat Akımları Anlatıldı: {movements} Dönemle Sanat Tarihi | Artura",
+    "description": "{movements} sanat akımına sade bir rehber: antik dünya ve Rönesans’tan İzlenimciliğe, Kübizme ve soyutlamaya; önemli eserleri anlatılarak.",
+    "kicker": "{movements} salonda sanat tarihi",
+    "h1": "Antik dünyadan avangarda sanat akımları",
+    "summary": "Sanat akımı, bir grup sanatçının belli bir yerde ve zamanda paylaştığı üslup ya da yaklaşımdır. Artura kataloğu bu akımlardan {movements} tanesine ayrılmıştır; kabaca zaman sırasıyla, MÖ 2600 civarındaki Mısır heykelinden 1920’lerin soyut ve Dada denemelerine kadar. Aşağıdaki her sayfa akımı sade bir dille anlatır ve önemli eserlerini sıralar.",
+    "allLabel": "Tüm akımlar",
+    "list": {
+      "antiquity": {
+        "name": "Antik Dünya",
+        "period": "MÖ 2600-MS 300",
+        "intro": "Antik Dünya bölümü, Mısır, Mezopotamya, Yunanistan ve Roma’da yaklaşık MÖ 2600’den MS 300’e kadar yapılan sanatı kapsar."
+      },
+      "gothic": {
+        "name": "Gotik ve Proto-Rönesans",
+        "period": "1280-1430",
+        "intro": "Gotik ve Proto-Rönesans resmi, yaklaşık 1280 ile 1430 arasında İtalya ve Kuzey Avrupa’nın sanatıdır; ressamların kutsal figürlere ağırlık, mekân ve duygu kazandırmaya başladığı dönemdir."
+      },
+      "early_netherlandish": {
+        "name": "Erken Flaman Resmi",
+        "period": "1420-1500",
+        "intro": "Erken Flaman resmi, yaklaşık 1420 ile 1500 arasında Flandre ve Alçak Ülkeler’in sanatıdır; yağlıboya tekniği ve mikroskobik ayrıntılarıyla ünlüdür."
+      },
+      "renaissance": {
+        "name": "İtalyan Rönesansı",
+        "period": "1420-1570",
+        "intro": "İtalyan Rönesansı, yaklaşık 1420 ile 1570 arasında Floransa, Roma ve Venedik’teki sanatçıların resmi ve heykeli doğanın, anatominin, perspektifin ve antik Roma’nın incelenmesi üzerine yeniden kurduğu dönemdir."
+      },
+      "northern_renaissance": {
+        "name": "Kuzey Rönesansı",
+        "period": "1490-1570",
+        "intro": "Kuzey Rönesansı, yaklaşık 1490 ile 1570 arasında Almanya, Hollanda ve komşularının sanatıdır; İtalyan fikirlerinin kuzeyin titiz ayrıntı zevkiyle buluştuğu dönemdir."
+      },
+      "mannerism": {
+        "name": "Maniyerizm",
+        "period": "1520-1610",
+        "intro": "Maniyerizm, İtalya’da Yüksek Rönesans’ı izleyen, yaklaşık 1520 ile 1610 arasındaki üsluptur; sanatçılar bedenleri uzatır, pozları bükür ve tuhaf renkleri bilerek seçerdi."
+      },
+      "baroque": {
+        "name": "Barok",
+        "period": "1600-1700",
+        "intro": "Barok sanat, 17. yüzyıl Avrupası’nın dramatik üslubudur; güçlü ışık-gölge karşıtlığına, harekete ve izleyiciyi etkilemeyi amaçlayan duyguya dayanır."
+      },
+      "siecledor": {
+        "name": "Hollanda Altın Çağı",
+        "period": "1600-1700",
+        "intro": "Hollanda Altın Çağı, Hollanda Cumhuriyeti’nde 17. yüzyıldır; zengin bir ticaret ulusu gündelik yaşam sahnelerini, portreleri, manzaraları ve natürmortları açık bir pazardan satın alıyordu."
+      },
+      "rococo": {
+        "name": "Rokoko ve 18. Yüzyıl",
+        "period": "1715-1790",
+        "intro": "Rokoko ve 18. yüzyıl resmi, yaklaşık 1715 ile 1790 arasının hafif ve oyunbaz sanatını kapsar; Watteau’nun zarif şenliklerinden Aydınlanma çağının portrelerine ve kent manzaralarına uzanır."
+      },
+      "neoclassicism": {
+        "name": "Neoklasisizm",
+        "period": "1760-1860",
+        "intro": "Neoklasisizm, yaklaşık 1760 ile 1860 arasında net çizgiler, sakin bir düzen ve ahlaki konular için yeniden antik Yunan ve Roma’ya dönen akımdır."
+      },
+      "romanticism": {
+        "name": "Romantizm",
+        "period": "1780-1860",
+        "intro": "Romantizm, yaklaşık 1780 ile 1860 arasında duyguyu, hayal gücünü ve doğanın gücünü akıl ve kuralların önüne koyan akımdır."
+      },
+      "ukiyoe": {
+        "name": "Ukiyo-e",
+        "period": "1680-1860",
+        "intro": "“Akıp giden dünyanın resimleri” anlamına gelen Ukiyo-e, 17. yüzyıl sonlarından 19. yüzyıl ortasına kadar başlıca Edo’da (Tokyo) yapılan Japon ahşap baskı ve resim sanatıdır."
+      },
+      "east_asian": {
+        "name": "Çin ve Japon Resmi",
+        "period": "750-1720",
+        "intro": "Artura’daki Çin ve Japon resmi yaklaşık 750 ile 1720 arasını kapsar; Tang hanedanı atlarından görkemli Song manzaralarına ve altın yaldızlı Japon paravanlarına uzanır."
+      },
+      "realism": {
+        "name": "Gerçekçilik",
+        "period": "1845-1890",
+        "intro": "Gerçekçilik, yaklaşık 1845 ile 1890 arasında sıradan insanları ve modern yaşamı idealize etmeden, gerçekte olduğu gibi resmetmeyi seçen akımdır."
+      },
+      "american": {
+        "name": "Amerikan Resmi",
+        "period": "1780-1930",
+        "intro": "Artura’daki Amerikan resmi yaklaşık 1780 ile 1930 arasını kapsar; yeni ulusun ilk ressamlarından hızla değişen bir ülkenin manzaralarına, portrelerine ve kent sahnelerine uzanır."
+      },
+      "preraphaelite": {
+        "name": "Pre-Raphaelitler ve Viktorya Dönemi",
+        "period": "1848-1900",
+        "intro": "Pre-Raphaelitler, 1848’de kurulan genç bir İngiliz ressam grubuydu; akademik kuralları reddedip canlı renkler ve keskin ayrıntılar için Raffaello öncesi sanata baktılar."
+      },
+      "academic": {
+        "name": "Akademik Sanat",
+        "period": "1830-1900",
+        "intro": "Akademik sanat, 19. yüzyılda resmî sanat okullarında öğretilen ve Paris Salonu’nda sergilenen cilalı üsluptur; kusursuz çizim, pürüzsüz yüzey ve soylu konularla değer görürdü."
+      },
+      "impressionnisme": {
+        "name": "İzlenimcilik",
+        "period": "1867-1910",
+        "intro": "İzlenimcilik, 1860’lar ve 1870’lerde Fransa’da doğan akımdır; ressamları ışığı, havayı ve modern yaşamı görünür fırça darbeleriyle yakalamak için hızlı ve çoğu zaman açık havada çalışırdı."
+      },
+      "neo_impressionism": {
+        "name": "Neo-İzlenimcilik",
+        "period": "1884-1910",
+        "intro": "Neo-İzlenimcilik, Georges Seurat’nın 1880’lerin ortasında başlattığı akımdır; İzlenimcilerin hızlı fırça darbelerinin yerine, optik kuramlarına göre yerleştirilen saf renkli küçük noktaları getirdi."
+      },
+      "postimp": {
+        "name": "Post-İzlenimcilik",
+        "period": "1885-1910",
+        "intro": "Post-İzlenimcilik, 1880’ler ve 1890’lardaki, İzlenimcilikten yola çıkıp yapıya, duyguya ya da simgeye doğru çok kişisel yönlere giden ressamlara verilen addır."
+      },
+      "symbolism": {
+        "name": "Sembolizm",
+        "period": "1860-1915",
+        "intro": "Sembolizm, yaklaşık 1860 ile 1915 arasında görünen dünyadan yüz çevirip düşleri, mitleri, arzuyu, kaygıyı ve ölümü resmeden akımdır."
+      },
+      "secession": {
+        "name": "Art Nouveau ve Viyana Sezesyonu",
+        "period": "1890-1918",
+        "intro": "Art Nouveau ve Viyana Sezesyonu, yaklaşık 1890 ile 1918 arasında tarihsel üslupları bırakıp resimde, afişlerde ve tasarımda kıvrımlı çizgileri, süslemeyi ve doğayı kullanan dekoratif akımlardır."
+      },
+      "fauvism": {
+        "name": "Fovizm",
+        "period": "1904-1917",
+        "intro": "Fovizm, 1905 ile 1908 arasında doruğa çıkan kısa ömürlü Fransız akımıdır; ressamları gerçekliği betimlemek yerine duyguyu anlatmak için doğrudan tüpten çıkan saf, doğa dışı renkler kullanırdı."
+      },
+      "expressionism": {
+        "name": "Dışavurumculuk",
+        "period": "1903-1925",
+        "intro": "Dışavurumculuk, en çok Almanya ve Avusturya’da yaklaşık 1903 ile 1925 arasında güçlenen akımdır; iç duyguyu ve modern yaşamın kaygısını göstermek için biçimi ve rengi çarpıtırdı."
+      },
+      "cubism": {
+        "name": "Kübizm",
+        "period": "1909-1925",
+        "intro": "Kübizm, 1907 ile 1909 arasında Paris’te başlayan akımdır; nesneleri yüzeylere böler ve aynı anda birkaç açıdan gösterirdi."
+      },
+      "futurism": {
+        "name": "Fütürizm",
+        "period": "1909-1920",
+        "intro": "Fütürizm, 1909’da başlatılan İtalyan avangard akımıdır; hızı, makineleri, kentleri ve şiddeti över, hareketin kendisini resmetmeye çalışırdı."
+      },
+      "abstraction": {
+        "name": "Soyutlama ve Avangart",
+        "period": "1907-1930",
+        "intro": "Soyutlama ve erken avangart, yaklaşık 1907 ile 1930 arasını kapsar; sanatçıların ilk kez tanınabilir hiçbir şeyi temsil etmeyen resimler yaptığı yıllardır."
+      },
+      "dada_surrealism": {
+        "name": "Dada ve Erken Sürrealizm",
+        "period": "1912-1930",
+        "intro": "Dada ve erken Sürrealizm, yaklaşık 1912 ile 1930 arasında Birinci Dünya Savaşı’ndan sonra aklı ve sanatın kendisini alaya alan, ardından düşlere ve bilinçdışına yönelen akımlardır."
+      },
+      "world": {
+        "name": "Afrika, Asya ve Amerika",
+        "period": "MÖ 1200-1600",
+        "intro": "Afrika, Asya ve Amerika bölümü, Avrupa geleneğinin dışında yapılmış başyapıtları bir araya getirir: bir Olmek dev başından ve Terracotta Ordusu’ndan bir Chola bronzuna, Benin’den bir fildişi maskeye ve Rapa Nui’den bir moai’ye."
+      }
+    }
+  }
+}

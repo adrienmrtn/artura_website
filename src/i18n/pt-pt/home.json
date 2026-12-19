@@ -1,0 +1,162 @@
+{
+  "home": {
+    "title": "Artura: aprende História da Arte, uma obra por dia",
+    "description": "A Artura é uma aplicação gratuita para iPhone e Android que transforma uma obra-prima por dia numa lição de cinco minutos, com pormenores, quiz, revisão e jogos.",
+    "h1": "Aprende História da Arte, uma obra-prima por dia.",
+    "lead": "A Artura é uma aplicação gratuita para iPhone e Android que transforma uma obra-prima por dia numa lição de cinco minutos. Lês a sua história, a câmara aproxima-se dos pormenores e, depois, um quiz, cartões de revisão e jogos ajudam-te a fixá-la.",
+    "facts": [
+      "Sem anúncios",
+      "5 minutos por dia",
+      "{artworks} obras, {movements} movimentos"
+    ],
+    "heroAlt": "A Noite Estrelada, de Vincent van Gogh: um céu noturno em turbilhão sobre uma aldeia, com um cipreste escuro em primeiro plano",
+    "heroCaption": "<strong>Vincent van Gogh</strong>, <i>A Noite Estrelada</i>, junho de 1889. Óleo sobre tela, 73,7 × 92,1 cm. Museu de Arte Moderna, Nova Iorque.",
+    "readLesson": "Ler a lição",
+    "spots": [
+      {
+        "label": "A lua",
+        "title": "Lua ou sol?",
+        "text": "Um crescente cor de laranja dentro de um disco de luz amarelo, que por sua vez é rodeado por um halo verde-pálido."
+      },
+      {
+        "label": "A estrela da manhã",
+        "title": "A estrela da manhã",
+        "text": "Logo à direita do cipreste, baixa no céu."
+      },
+      {
+        "label": "A igreja",
+        "title": "A igreja",
+        "text": "As suas janelas continuam às escuras."
+      }
+    ],
+    "wall": {
+      "title": "De Leonardo a Klimt.",
+      "text": "{artworks} obras-primas, do Antigo Egito às primeiras pinturas abstratas, de Florença a Edo. Todos os dias, a Artura escolhe uma e conta-te o que ela esconde.",
+      "link": "Ver as {artworks} obras"
+    },
+    "lesson": {
+      "phoneLabel": "Uma lição da Artura sobre A Noite Estrelada, tal como aparece no telemóvel",
+      "artworkTitle": "A Noite Estrelada",
+      "artworkMeta": "Vincent van Gogh · 1889 · Museu de Arte Moderna, Nova Iorque",
+      "intro": "Pintou-a em junho, um mês depois de se internar no asilo de Saint-Paul-de-Mausole, perto de Saint-Rémy, no sul de França.",
+      "didYouKnow": "Sabias que…?",
+      "fact": "Van Gogh não podia pintar no quarto onde dormia.",
+      "continue": "Continuar",
+      "keyLabel": "A ideia a reter",
+      "key": "Isto não é uma vista através de uma janela.",
+      "title": "Cinco minutos, três passos.",
+      "text": "Uma lição da Artura é como olhar para um quadro ao lado de um amigo que o conhece bem.",
+      "steps": [
+        {
+          "name": "Ler",
+          "text": "A história da obra, em pequenos blocos curtos. Palavras simples, sem jargão: quando uma técnica é importante, vês isso no próprio quadro."
+        },
+        {
+          "name": "Observar",
+          "text": "A câmara desloca-se até ao pormenor de que o texto fala: uma estrela, um reflexo, um símbolo escondido num canto."
+        },
+        {
+          "name": "Memorizar",
+          "text": "No fim, um quiz; nos dias seguintes, cartões de revisão que te trazem a obra de volta e jogos para treinares o olhar."
+        }
+      ]
+    },
+    "keep": {
+      "title": "Para não esquecer.",
+      "text": "Uma boa história desvanece-se numa semana. A Artura faz-te voltar a ela, com uns minutos divertidos por dia.",
+      "quizTitle": "Um quiz depois de cada lição",
+      "quizText": "De quatro a seis perguntas sobre o que acabaste de ler e ver, cada uma com a sua explicação.",
+      "quizLabel": "Pergunta do quiz da lição sobre A Noite Estrelada, com a resposta certa destacada",
+      "quizQuestion": "Quando foi realmente pintado o céu noturno?",
+      "quizOptions": [
+        "De noite, ao ar livre, à luz de um candeeiro",
+        "De noite, da janela do quarto",
+        "De dia, num atelier no rés do chão"
+      ],
+      "quizExplanation": "Não lhe era permitido pintar no quarto, por isso trabalhava de dia, de memória e a partir de esboços.",
+      "reviewTitle": "Revisão, um pouco todos os dias",
+      "reviewText": "A revisão traz de volta cartões das lições que já leste, para que nomes, datas e ideias fiquem contigo. Queres mais? Pratica à vontade sobre qualquer movimento ou artista.",
+      "reviewCount": "{n} cartões na revisão de hoje",
+      "reviewCard": "Quem pintou <i>O Beijo</i>?",
+      "reviewFlip": "Toca para virar o cartão",
+      "gamesTitle": "Quatro jogos de dois minutos",
+      "gamesText": "Rondas rápidas, tiradas de todo o catálogo, para treinares o olhar entre lições.",
+      "gameAlt": "Ecrã do jogo {name}",
+      "games": [
+        {
+          "name": "Zoom Misterioso",
+          "text": "Adivinha a obra a partir de um minúsculo pormenor."
+        },
+        {
+          "name": "Linha do Tempo",
+          "text": "Ordena as pinturas pela sequência certa."
+        },
+        {
+          "name": "Verdadeiro ou Falso",
+          "text": "Põe à prova as histórias que julgavas conhecer."
+        },
+        {
+          "name": "Paleta",
+          "text": "Descobre as cores por detrás da obra-prima."
+        }
+      ],
+      "widgetTitle": "A obra do dia no teu Ecrã Principal",
+      "widgetText": "Um widget para o Ecrã Principal e o Ecrã Bloqueado, para te cruzares com a obra sem abrires a aplicação.",
+      "widgetLabel": "Obra do dia",
+      "widgetArtwork": "Girassóis",
+      "widgetTeaser": "Pintados para decorar um quarto de hóspedes. O hóspede ficou nove semanas e nunca esqueceu aquelas paredes."
+    },
+    "index": {
+      "title": "{movements} movimentos, do mundo antigo às vanguardas.",
+      "text": "Cada movimento tem a sua página: as datas, os artistas, as obras principais e as lições para ler na aplicação.",
+      "featured": "Obras em destaque"
+    },
+    "choose": {
+      "title": "Que aplicação de arte escolher?",
+      "text": "Comparámos oito aplicações para aprender História da Arte. Uma delas é a nossa: dizemo-lo abertamente e recomendamos as outras quando fazem algo melhor.",
+      "linkBest": "As 8 melhores aplicações para aprender História da Arte",
+      "linkGoal": "Que aplicação para cada objetivo",
+      "caption": "Quatro aplicações de arte comparadas em obra diária, lições guiadas e revisão",
+      "source": "Verificado na página de cada aplicação nas lojas e no respetivo site, a {date}."
+    },
+    "faq": [
+      {
+        "q": "O que é a Artura?",
+        "a": "A Artura é uma aplicação para iPhone e Android para aprender História da Arte em cerca de cinco minutos por dia. Todos os dias oferece-te uma obra-prima e transforma a sua história numa lição guiada e curta, seguida de um quiz, cartões de revisão e jogos que te ajudam a fixá-la."
+      },
+      {
+        "q": "A Artura é gratuita?",
+        "a": "Sim. A Artura é gratuita para descarregar e dá-te uma lição completa por dia, sem anúncios. Uma subscrição opcional do Artura Pro desbloqueia todas as lições, o quiz do fim de cada lição e todos os jogos, sem limite diário. Os novos subscritores podem começar com um período de teste gratuito."
+      },
+      {
+        "q": "Preciso de saber alguma coisa sobre arte?",
+        "a": "Não. As lições são escritas para principiantes curiosos, com palavras simples. Quando um termo técnico é importante, como «empaste» ou «claro-escuro», a lição mostra-to no próprio quadro."
+      },
+      {
+        "q": "Quanto tempo leva por dia?",
+        "a": "Cerca de cinco minutos. Uma lição lê-se em poucos minutos, em pequenos blocos curtos, e um jogo dura um ou dois minutos."
+      },
+      {
+        "q": "Em que telemóveis funciona a Artura?",
+        "a": "No iPhone com {ios}, incluindo um widget «Obra do dia» para o Ecrã Principal e o Ecrã Bloqueado, e em telemóveis Android com {android}."
+      },
+      {
+        "q": "Quantas obras tem a Artura?",
+        "a": "{artworks} obras de {movements} movimentos, do Antigo Egito às vanguardas abstratas e dadaístas do início do século XX. Cada uma tem a sua lição e todas as imagens são de domínio público ou estão sob licença aberta."
+      },
+      {
+        "q": "Em que idiomas está disponível a Artura?",
+        "a": "A própria aplicação está disponível em {uiLanguages} idiomas. As lições são escritas em inglês e {translatedLessons} delas estão também traduzidas para outros {otherLanguages} idiomas."
+      },
+      {
+        "q": "Em que difere a Artura da DailyArt?",
+        "a": "Ambas mostram-te uma obra por dia. A DailyArt acompanha-a de um texto curto e de um catálogo muito vasto. A Artura transforma-a numa lição guiada que se aproxima dos pormenores e acrescenta um quiz, cartões de revisão diários e quatro jogos para te ajudar a fixar. <a class=\"u\" href=\"{versusUrl}\">Lê a comparação completa</a>."
+      },
+      {
+        "q": "Onde fica guardado o meu progresso?",
+        "a": "O teu progresso fica guardado no teu dispositivo. A Artura também não mostra anúncios."
+      }
+    ],
+    "faqMore": "Outra pergunta?"
+  }
+}

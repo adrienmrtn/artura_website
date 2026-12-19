@@ -1,0 +1,43 @@
+{
+  "about": {
+    "title": "Despre Artura: cine suntem și cum scriem lecțiile",
+    "description": "Cine face Artura, cum sunt scrise și verificate lecțiile, de unde vin imaginile operelor, cum comparăm aplicațiile și cum ne poți semnala o greșeală.",
+    "kicker": "Despre noi",
+    "h1": "Despre Artura",
+    "summary": "Artura este o aplicație mobilă care te învață istoria artei, o capodoperă pe zi, creată de {publisher}. Pe această pagină afli cine suntem, cum sunt scrise lecțiile, de unde vin imaginile, cum comparăm alte aplicații și cum ne poți anunța o greșeală.",
+    "tocLabel": "Pe această pagină",
+    "toc": {
+      "who": "Cine suntem",
+      "lessons": "Cum sunt scrise lecțiile",
+      "images": "Imagini și licențe",
+      "catalog": "Catalogul",
+      "comparisons": "Comparații",
+      "corrections": "Corecturi",
+      "data": "Datele tale"
+    },
+    "whoTitle": "Cine face Artura?",
+    "who1": "Artura este publicată de {publisher}. Aplicația există pentru iPhone ({ios}) și Android ({android}), iar interfața ei este tradusă în {uiLanguages} de limbi. Poți scrie echipei la <a href=\"mailto:{email}\">{email}</a>.",
+    "who2": "Am făcut Artura pentru cei cărora le place arta, dar n-au studiat-o niciodată: cei care se opresc în fața unui tablou, simt că în spatele lui e o poveste și n-au pe nimeni să le-o spună. Ținta noastră e simplă: o operă pe zi, explicată atât de clar încât s-o recunoști și, peste un an, să-ți amintești de ce contează.",
+    "lessonsTitle": "Cum sunt scrise lecțiile?",
+    "lessonsIntro": "Fiecare lecție urmează aceleași reguli editoriale:",
+    "rules": [
+      "<strong>Scrise pentru începători.</strong> Engleză americană simplă, propoziții scurte, fără jargon. Când un termen tehnic contează, lecția ți-l arată chiar pe operă.",
+      "<strong>Mai întâi privești.</strong> Fiecare zoom e legat de textul din jurul lui: paragraful dinainte ridică o întrebare, zoomul îi răspunde, iar paragraful de după pornește de la ce tocmai ai văzut. Poziția fiecărui detaliu e stabilită privind imaginea însăși.",
+      "<strong>Mai mult decât o descriere.</strong> O lecție îmbină felul în care a fost creată opera, viața artistului în acel moment, tehnica și materialele, reacțiile contemporanilor și soarta operei de-a lungul timpului.",
+      "<strong>Doar ce știm sigur că e adevărat.</strong> Fără citate, date sau anecdote inventate. O afirmație de care nu suntem siguri fie e lăsată deoparte, fie e marcată pentru o a doua verificare.",
+      "<strong>Quizuri corecte.</strong> La fiecare întrebare din quiz se poate răspunde pe baza lecției."
+    ],
+    "lessonsSource": "Titlul, artistul, data și colecția fiecărei opere provin din fișa ei din catalog, care trimite la Wikidata.",
+    "imagesTitle": "De unde vin imaginile operelor?",
+    "images": "Toate imaginile provin de pe Wikimedia Commons. Din cele {artworks} de opere, {pd} sunt în domeniul public, {cc0} sunt publicate sub CC0, iar {cc} sunt fotografii distribuite sub licențe Creative Commons care cer menționarea autorului. Pagina fiecărei opere indică licența și trimite la fișierul-sursă, cu creditul autorului acolo unde licența îl cere.",
+    "catalogTitle": "Cum a fost ales catalogul?",
+    "catalog1": "Catalogul cuprinde {artworks} de opere create de {artists} de artiști, grupate în {movements} curente, din lumea antică până în anii 1920. Include picturi, sculpturi și gravuri din Europa, Americi, Africa și Asia. Operele încă protejate de drepturi de autor nu sunt incluse, de aceea lipsesc Picasso, Braque sau Dalí.",
+    "catalog2": "Când o pagină enumeră operele „cele mai documentate” ale unui curent, le ordonăm după numărul de ediții lingvistice Wikipedia care au un articol despre ele, așa cum apare în Wikidata. Este o măsură a cât de cunoscută e o operă, nu a calității ei.",
+    "comparisonsTitle": "Cum comparăm alte aplicații?",
+    "comparisons": "<a href=\"{compareUrl}\">Comparația noastră a aplicațiilor de istoria artei</a> o include și pe Artura, care este aplicația noastră. Spunem asta la începutul fiecărei comparații. Celelalte aplicații sunt descrise după paginile lor din App Store și Google Play și după site-urile editorilor, cu data ultimei verificări. Nimeni nu a plătit ca să apară, nu există linkuri de afiliere și recomandăm altă aplicație ori de câte ori se potrivește mai bine unui scop. Nu afișăm prețuri, pentru că diferă de la o țară la alta și se schimbă des.",
+    "correctionsTitle": "Cum tratăm corecturile?",
+    "corrections": "Dacă observi o greșeală de fapt într-o lecție, o dată, un credit sau o comparație, scrie-ne la <a href=\"mailto:{email}?subject=Correction\">{email}</a>. Verificăm, corectăm pagina și actualizăm data afișată la început.",
+    "dataTitle": "Ce se întâmplă cu datele tale?",
+    "data": "Aplicația Artura nu afișează reclame, iar progresul tău este salvat pe dispozitivul tău. Acest site nu folosește cookie-uri și nici instrumente de urmărire a traficului."
+  }
+}

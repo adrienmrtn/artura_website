@@ -1,0 +1,157 @@
+{
+  "movements": {
+    "title": "Kierunki w sztuce: {movements} epok historii sztuki | Artura",
+    "description": "Prosty przewodnik po {movements} kierunkach w sztuce, od starożytności i renesansu po impresjonizm, kubizm i abstrakcję, z omówieniem najważniejszych dzieł.",
+    "kicker": "Historia sztuki w {movements} salach",
+    "h1": "Kierunki w sztuce, od starożytności po awangardę",
+    "summary": "Kierunek w sztuce to styl lub sposób pracy wspólny dla grupy artystów w danym czasie i miejscu. Katalog Artury dzieli się na {movements} takich kierunków, ułożonych mniej więcej chronologicznie: od egipskiej rzeźby z około 2600 roku p.n.e. po abstrakcyjne i dadaistyczne eksperymenty lat 20. XX wieku. Każda ze stron poniżej wyjaśnia kierunek prostymi słowami i wymienia jego najważniejsze dzieła.",
+    "allLabel": "Wszystkie kierunki",
+    "list": {
+      "antiquity": {
+        "name": "Starożytność",
+        "period": "2600 p.n.e.–300 n.e.",
+        "intro": "Starożytność to sztuka Egiptu, Mezopotamii, Grecji i Rzymu, od około 2600 roku p.n.e. do 300 roku n.e."
+      },
+      "gothic": {
+        "name": "Gotyk i protorenesans",
+        "period": "1280–1430",
+        "intro": "Malarstwo gotyckie i protorenesansowe to sztuka Włoch i północnej Europy z lat około 1280–1430, gdy malarze zaczęli nadawać postaciom świętych ciężar, przestrzeń i uczucia."
+      },
+      "early_netherlandish": {
+        "name": "Malarstwo wczesnoniderlandzkie",
+        "period": "1420–1500",
+        "intro": "Malarstwo wczesnoniderlandzkie to sztuka Flandrii i Niderlandów z lat około 1420–1500, słynna z techniki olejnej i mikroskopijnej dbałości o szczegół."
+      },
+      "renaissance": {
+        "name": "Renesans włoski",
+        "period": "1420–1570",
+        "intro": "Renesans włoski to okres od około 1420 do 1570 roku, gdy artyści we Florencji, Rzymie i Wenecji zbudowali malarstwo i rzeźbę na nowo, na obserwacji natury, anatomii, perspektywie i wzorach starożytnego Rzymu."
+      },
+      "northern_renaissance": {
+        "name": "Renesans północny",
+        "period": "1490–1570",
+        "intro": "Renesans północny to sztuka Niemiec, Niderlandów i sąsiednich krajów z lat około 1490–1570, gdy włoskie idee spotkały się z północnym upodobaniem do dokładnego szczegółu."
+      },
+      "mannerism": {
+        "name": "Manieryzm",
+        "period": "1520–1610",
+        "intro": "Manieryzm to styl, który we Włoszech nastąpił po wysokim renesansie, w latach około 1520–1610: artyści wydłużali ciała, skręcali pozy i celowo sięgali po dziwne kolory."
+      },
+      "baroque": {
+        "name": "Barok",
+        "period": "1600–1700",
+        "intro": "Barok to dramatyczny styl siedemnastowiecznej Europy, oparty na mocnym świetle i cieniu, ruchu i emocjach, które mają poruszyć widza."
+      },
+      "siecledor": {
+        "name": "Złoty Wiek holenderski",
+        "period": "1600–1700",
+        "intro": "Złoty Wiek holenderski to XVII wiek w Republice Zjednoczonych Prowincji, gdy zamożny, kupiecki naród kupował na wolnym rynku obrazy przedstawiające codzienne życie, portrety, pejzaże i martwe natury."
+      },
+      "rococo": {
+        "name": "Rokoko i XVIII wiek",
+        "period": "1715–1790",
+        "intro": "Rokoko i malarstwo XVIII wieku to lekka, pełna zabawy sztuka lat około 1715–1790, od eleganckich zabaw na łonie natury u Watteau po portrety i widoki miast epoki oświecenia."
+      },
+      "neoclassicism": {
+        "name": "Klasycyzm",
+        "period": "1760–1860",
+        "intro": "Klasycyzm to kierunek z lat około 1760–1860, który wrócił do starożytnej Grecji i Rzymu po czyste linie, spokojny porządek i tematy moralne."
+      },
+      "romanticism": {
+        "name": "Romantyzm",
+        "period": "1780–1860",
+        "intro": "Romantyzm to kierunek z lat około 1780–1860, który stawiał uczucia, wyobraźnię i potęgę natury ponad rozum i reguły."
+      },
+      "ukiyoe": {
+        "name": "Ukiyo-e",
+        "period": "1680–1860",
+        "intro": "Ukiyo-e, czyli „obrazy płynącego świata”, to japońska sztuka drzeworytów i obrazów tworzonych głównie w Edo (dzisiejszym Tokio) od końca XVII do połowy XIX wieku."
+      },
+      "east_asian": {
+        "name": "Malarstwo chińskie i japońskie",
+        "period": "750–1720",
+        "intro": "Malarstwo chińskie i japońskie w Arturze obejmuje lata około 750–1720: od koni z czasów dynastii Tang, przez monumentalne pejzaże epoki Song, po złocone japońskie parawany."
+      },
+      "realism": {
+        "name": "Realizm",
+        "period": "1845–1890",
+        "intro": "Realizm to kierunek z lat około 1845–1890, którego twórcy malowali zwykłych ludzi i współczesne życie takimi, jakie były naprawdę, bez upiększeń."
+      },
+      "american": {
+        "name": "Malarstwo amerykańskie",
+        "period": "1780–1930",
+        "intro": "Malarstwo amerykańskie w Arturze obejmuje lata około 1780–1930: od pierwszych malarzy młodego państwa po pejzaże, portrety i sceny miejskie szybko zmieniającego się kraju."
+      },
+      "preraphaelite": {
+        "name": "Prerafaelici i epoka wiktoriańska",
+        "period": "1848–1900",
+        "intro": "Prerafaelici to grupa młodych angielskich malarzy, założona w 1848 roku, która odrzuciła reguły akademickie i sięgnęła do sztuki sprzed Rafaela, szukając jasnych barw i ostrych szczegółów."
+      },
+      "academic": {
+        "name": "Akademizm",
+        "period": "1830–1900",
+        "intro": "Akademizm to wypolerowany styl nauczany w oficjalnych szkołach sztuki i pokazywany w XIX wieku na paryskim Salonie, ceniony za doskonały rysunek, gładkie wykończenie i szlachetne tematy."
+      },
+      "impressionnisme": {
+        "name": "Impresjonizm",
+        "period": "1867–1910",
+        "intro": "Impresjonizm to kierunek, który narodził się we Francji w latach 60. i 70. XIX wieku: jego malarze pracowali szybko, często w plenerze, by widocznymi pociągnięciami pędzla uchwycić światło, pogodę i współczesne życie."
+      },
+      "neo_impressionism": {
+        "name": "Neoimpresjonizm",
+        "period": "1884–1910",
+        "intro": "Neoimpresjonizm to kierunek zapoczątkowany przez Georges’a Seurata w połowie lat 80. XIX wieku, który szybkie impresjonistyczne pociągnięcia zastąpił drobnymi kropkami czystego koloru, układanymi według teorii optyki."
+      },
+      "postimp": {
+        "name": "Postimpresjonizm",
+        "period": "1885–1910",
+        "intro": "Postimpresjonizm to nazwa nadana malarzom lat 80. i 90. XIX wieku, którzy wyszli od impresjonizmu i poszli bardzo osobistymi drogami: ku konstrukcji, emocji lub symbolowi."
+      },
+      "symbolism": {
+        "name": "Symbolizm",
+        "period": "1860–1915",
+        "intro": "Symbolizm to kierunek z lat około 1860–1915, który odwrócił się od świata widzialnego, by malować sny, mity, pożądanie, lęk i śmierć."
+      },
+      "secession": {
+        "name": "Secesja i Secesja Wiedeńska",
+        "period": "1890–1918",
+        "intro": "Secesja i Secesja Wiedeńska to kierunki dekoracyjne z lat około 1890–1918, które zerwały z historycznymi stylami i w malarstwie, plakacie i designie sięgały po płynne linie, ornament i naturę."
+      },
+      "fauvism": {
+        "name": "Fowizm",
+        "period": "1904–1917",
+        "intro": "Fowizm to krótkotrwały francuski kierunek, który przeżywał rozkwit w latach 1905–1908: jego malarze używali czystych, nienaturalnych kolorów prosto z tubki, by wyrażać uczucia, a nie opisywać rzeczywistość."
+      },
+      "expressionism": {
+        "name": "Ekspresjonizm",
+        "period": "1903–1925",
+        "intro": "Ekspresjonizm to kierunek, najsilniejszy w Niemczech i Austrii w latach około 1903–1925, który deformował formę i kolor, by pokazać wewnętrzne emocje i niepokój nowoczesnego życia."
+      },
+      "cubism": {
+        "name": "Kubizm",
+        "period": "1909–1925",
+        "intro": "Kubizm to kierunek zapoczątkowany w Paryżu około 1907–1909 roku, który rozbijał przedmioty na płaszczyzny i pokazywał je jednocześnie z kilku stron."
+      },
+      "futurism": {
+        "name": "Futuryzm",
+        "period": "1909–1920",
+        "intro": "Futuryzm to włoski kierunek awangardowy, zapoczątkowany w 1909 roku, który opiewał szybkość, maszyny, miasta i przemoc oraz próbował malować sam ruch."
+      },
+      "abstraction": {
+        "name": "Abstrakcjonizm i awangarda",
+        "period": "1907–1930",
+        "intro": "Abstrakcjonizm i wczesna awangarda to lata około 1907–1930, gdy artyści po raz pierwszy zaczęli tworzyć obrazy, które nie przedstawiają niczego rozpoznawalnego."
+      },
+      "dada_surrealism": {
+        "name": "Dadaizm i wczesny surrealizm",
+        "period": "1912–1930",
+        "intro": "Dadaizm i wczesny surrealizm to kierunki z lat około 1912–1930, które po I wojnie światowej wyśmiewały rozum i samą sztukę, a potem zwróciły się ku snom i nieświadomości."
+      },
+      "world": {
+        "name": "Afryka, Azja i obie Ameryki",
+        "period": "1200 p.n.e.–1600",
+        "intro": "Afryka, Azja i obie Ameryki to arcydzieła powstałe poza europejską tradycją: od kolosalnej głowy Olmeków i Terakotowej Armii po brąz z czasów Cholów, maskę z kości słoniowej z Beninu i moai z Rapa Nui."
+      }
+    }
+  }
+}

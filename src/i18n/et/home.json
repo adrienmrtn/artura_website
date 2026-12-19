@@ -1,0 +1,162 @@
+{
+  "home": {
+    "title": "Artura: õpi kunstiajalugu, üks meistriteos päevas",
+    "description": "Artura on tasuta iPhone’i ja Androidi rakendus, mis teeb päeva meistriteosest viieminutilise tunni: suumitud detailid, viktoriin, kordamiskaardid ja mängud.",
+    "h1": "Õpi kunstiajalugu, üks meistriteos päevas.",
+    "lead": "Artura on tasuta iPhone’i ja Androidi rakendus, mis muudab päeva meistriteose viieminutiliseks tunniks. Loed selle lugu, kaamera suumib detailidele ning viktoriin, kordamiskaardid ja mängud aitavad selle meelde jätta.",
+    "facts": [
+      "Ilma reklaamideta",
+      "5 minutit päevas",
+      "{artworks} kunstiteost, {movements} kunstisuunda"
+    ],
+    "heroAlt": "Vincent van Goghi „Tähistaevane öö“: keerlev öötaevas küla kohal, esiplaanil tume küpress",
+    "heroCaption": "<strong>Vincent van Gogh</strong>, <i>Tähistaevane öö</i>, juuni 1889. Õli lõuendil, 73,7 × 92,1 cm. New Yorgi Moodsa Kunsti Muuseum.",
+    "readLesson": "Loe tundi",
+    "spots": [
+      {
+        "label": "Kuu",
+        "title": "Kuu või päike?",
+        "text": "Oranž kuusirp asub kollases valgusketases, mida ääristab kahvaturoheline rõngas."
+      },
+      {
+        "label": "Koidutäht",
+        "title": "Koidutäht",
+        "text": "Küpressist veidi paremal, madalal taevas."
+      },
+      {
+        "label": "Kirik",
+        "title": "Kirik",
+        "text": "Selle enda aknad jäävad pimedaks."
+      }
+    ],
+    "wall": {
+      "title": "Leonardost Klimtini.",
+      "text": "{artworks} meistriteost Vana-Egiptusest esimeste abstraktsete maalideni, Firenzest Edoni. Artura valib iga päev ühe ja räägib, mida see endas peidab.",
+      "link": "Vaata kõiki {artworks} kunstiteost"
+    },
+    "lesson": {
+      "phoneLabel": "Artura tund „Tähistaevasest ööst“ nii, nagu see telefonis paistab",
+      "artworkTitle": "Tähistaevane öö",
+      "artworkMeta": "Vincent van Gogh · 1889 · New Yorgi Moodsa Kunsti Muuseum",
+      "intro": "Ta maalis selle juunis, kuu aega pärast seda, kui oli end Lõuna-Prantsusmaal Saint-Rémy lähedal asuvasse Saint-Paul-de-Mausole’i varjupaika sisse kirjutanud.",
+      "didYouKnow": "Kas teadsid?",
+      "fact": "Van Goghil ei lubatud oma magamistoas maalida.",
+      "continue": "Edasi",
+      "keyLabel": "Peamine mõte",
+      "key": "See ei ole vaade aknast.",
+      "title": "Viis minutit, kolm sammu.",
+      "text": "Artura tund on nagu maali vaatamine sõbraga, kes seda hästi tunneb.",
+      "steps": [
+        {
+          "name": "Loe",
+          "text": "Teose lugu, üks lühike lõik korraga. Selged sõnad, ei mingit erialakeelt: kui mõni võte on oluline, näed seda maalil endal."
+        },
+        {
+          "name": "Vaata",
+          "text": "Kaamera liigub detailile, millest tekst räägib: täht, peegeldus, nurka peidetud sümbol."
+        },
+        {
+          "name": "Jäta meelde",
+          "text": "Lõpus viktoriin, siis kordamiskaardid, mis toovad teose järgmistel päevadel meelde, ja mängud, mis lihvivad sinu pilku."
+        }
+      ]
+    },
+    "keep": {
+      "title": "Et jääks meelde.",
+      "text": "Hea lugu hajub nädalaga. Artura toob su selle juurde tagasi, iga päev mõne mänguka minutiga.",
+      "quizTitle": "Viktoriin pärast igat tundi",
+      "quizText": "Neli kuni kuus küsimust selle kohta, mida just lugesid ja nägid, igaühele selgitus.",
+      "quizLabel": "Viktoriiniküsimus „Tähistaevase öö“ tunnist, õige vastus esile tõstetud",
+      "quizQuestion": "Millal öötaevas tegelikult maaliti?",
+      "quizOptions": [
+        "Öösel õues, lambivalgel",
+        "Öösel, magamistoa aknast",
+        "Päeval, esimese korruse ateljees"
+      ],
+      "quizExplanation": "Magamistoas maalida ei lubatud, nii et ta töötas päeval mälu ja visandite järgi.",
+      "reviewTitle": "Kordamine, veidi iga päev",
+      "reviewText": "Kordamine toob tagasi kaardid sinu loetud tundidest, et nimed, daatumid ja mõtted jääksid külge. Tahad rohkem? Harjuta vabalt mis tahes kunstisuuna või kunstniku kohta.",
+      "reviewCount": "{n} kaarti tänases kordamises",
+      "reviewCard": "Kes maalis <i>Suudluse</i>?",
+      "reviewFlip": "Puuduta kaardi ümberpööramiseks",
+      "gamesTitle": "Neli kaheminutilist mängu",
+      "gamesText": "Kiired voorud kogu kataloogi põhjal, et treenida silma tundide vahel.",
+      "gameAlt": "Mängu {name} ekraan",
+      "games": [
+        {
+          "name": "Salasuum",
+          "text": "Arva ära kunstiteos pisikese detaili järgi."
+        },
+        {
+          "name": "Ajajoon",
+          "text": "Pane maalid õigesse järjekorda."
+        },
+        {
+          "name": "Tõsi või vale",
+          "text": "Proovi järele lood, mida arvasid teadvat."
+        },
+        {
+          "name": "Palett",
+          "text": "Leia värvid, mis meistriteose taga peituvad."
+        }
+      ],
+      "widgetTitle": "Päeva kunstiteos sinu avaekraanil",
+      "widgetText": "Vidin avaekraanile ja lukustusekraanile, et kohtuksid kunstiteosega ilma rakendust avamata.",
+      "widgetLabel": "Päeva kunstiteos",
+      "widgetArtwork": "Päevalilled",
+      "widgetTeaser": "Maalitud külalistetoa kaunistuseks. Külaline jäi üheksaks nädalaks ega unustanud neid seinu kunagi."
+    },
+    "index": {
+      "title": "{movements} kunstisuunda, antiikajast avangardini.",
+      "text": "Igal kunstisuunal on oma leht: selle aastaarvud, kunstnikud, tähtsamad teosed ja rakenduses loetavad tunnid.",
+      "featured": "Esiletõstetud kunstiteosed"
+    },
+    "choose": {
+      "title": "Millist kunstirakendust valida?",
+      "text": "Võrdlesime kaheksat kunstiajaloo õppimise rakendust. Üks neist on meie enda: ütleme seda otse ja soovitame teisi, kui nad teevad midagi paremini.",
+      "linkBest": "8 parimat rakendust kunstiajaloo õppimiseks",
+      "linkGoal": "Milline rakendus mis eesmärgiks",
+      "caption": "Neli kunstirakendust võrdluses: päeva teos, juhendatud tunnid ja kordamine",
+      "source": "Kontrollitud iga rakenduse poelehel ja veebilehel {date}."
+    },
+    "faq": [
+      {
+        "q": "Mis on Artura?",
+        "a": "Artura on iPhone’i ja Androidi rakendus, millega õpid kunstiajalugu umbes viie minutiga päevas. Iga päev saad ühe meistriteose ja selle lugu muutub lühikeseks juhendatud tunniks, millele järgnevad viktoriin, kordamiskaardid ja mängud, mis aitavad kõike meelde jätta."
+      },
+      {
+        "q": "Kas Artura on tasuta?",
+        "a": "Jah. Artura allalaadimine on tasuta ja iga päev saad ühe täistunni, ilma reklaamideta. Valikuline Artura Pro tellimus avab kõik tunnid, tunni lõpu viktoriini ja kõik mängud ilma päevapiiranguta. Uued tellijad saavad alustada tasuta prooviperioodiga."
+      },
+      {
+        "q": "Kas pean kunstist midagi teadma?",
+        "a": "Ei. Tunnid on kirjutatud uudishimulikele algajatele, selgete sõnadega. Kui mõni termin on oluline, näiteks impasto või chiaroscuro, näitab tund seda sulle maalil endal."
+      },
+      {
+        "q": "Kui palju aega see päevas võtab?",
+        "a": "Umbes viis minutit. Tunni loed läbi paari minutiga, ühe lühikese lõigu kaupa, ja üks mäng kestab minuti või kaks."
+      },
+      {
+        "q": "Millistel telefonidel Artura töötab?",
+        "a": "iPhone’is, kus on {ios}, sealhulgas päeva kunstiteose vidin avaekraanile ja lukustusekraanile, ning Androidi telefonides, kus on {android}."
+      },
+      {
+        "q": "Mitu kunstiteost Arturas on?",
+        "a": "{artworks} kunstiteost {movements} kunstisuunast, Vana-Egiptusest kuni 20. sajandi alguse abstraktse ja dadaistliku avangardini. Igaühel on oma tund ja iga pilt on avalikus omandis või avatud litsentsiga."
+      },
+      {
+        "q": "Mis keeltes Artura saadaval on?",
+        "a": "Rakendus ise on saadaval {uiLanguages} keeles. Tunnid on kirjutatud inglise keeles ja {translatedLessons} neist on tõlgitud ka {otherLanguages} muusse keelde."
+      },
+      {
+        "q": "Mille poolest Artura DailyArtist erineb?",
+        "a": "Mõlemad näitavad sulle iga päev ühte kunstiteost. DailyArt lisab sellele lühikese teksti ja väga suure kataloogi. Artura teeb sellest juhendatud tunni, mis suumib detailidele, ning lisab viktoriini, igapäevased kordamiskaardid ja neli mängu, mis aitavad meelde jätta. <a class=\"u\" href=\"{versusUrl}\">Loe täielikku võrdlust</a>."
+      },
+      {
+        "q": "Kus mu edusammud salvestatakse?",
+        "a": "Sinu edusammud salvestatakse sinu seadmesse. Lisaks ei näita Artura reklaame."
+      }
+    ],
+    "faqMore": "Mõni muu küsimus?"
+  }
+}
