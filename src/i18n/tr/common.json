@@ -1,0 +1,79 @@
+{
+  "site": {
+    "description": "Artura, sanat tarihini günde bir başyapıtla öğreten bir iPhone ve Android uygulaması: kısa rehberli dersler, yakınlaştırılmış ayrıntılar, sınavlar, tekrar kartları ve oyunlar.",
+    "ogImageAlt": "Vincent van Gogh’un Yıldızlı Gece tablosu ve Artura uygulaması",
+    "features": [
+      "Her gün bir eser ve kısa rehberli bir ders",
+      "Her tablonun içinde yakınlaştırılmış ayrıntılar",
+      "Her dersin sonunda sınav",
+      "Günlük tekrar kartları",
+      "Oyunlar: Gizemli Yakınlaştırma, Zaman Çizelgesi, Doğru mu Yanlış mı, Palet",
+      "Ana Ekran ve Kilit Ekranı için günün eseri widget’ı",
+      "Reklamsız"
+    ]
+  },
+  "platform": {
+    "ios": "iOS 17 veya üstü",
+    "android": "Android 8 veya üstü"
+  },
+  "nav": {
+    "skip": "İçeriğe geç",
+    "main": "Ana menü",
+    "brand": "Artura, ana sayfa",
+    "howItWorks": "Nasıl çalışır?",
+    "artworks": "Eserler",
+    "movements": "Akımlar",
+    "compare": "Uygulamaları karşılaştır",
+    "about": "Hakkında",
+    "start": "Hemen başla",
+    "download": "Hemen indir"
+  },
+  "crumbs": {
+    "label": "Sayfa yolu",
+    "home": "Ana sayfa"
+  },
+  "footer": {
+    "tagline": "Günde bir başyapıt, arkasındaki hikâye beş dakikada ve onu aklında tutmanın bir yolu.",
+    "app": "Uygulama",
+    "getApp": "Uygulamayı indir",
+    "faq": "Sık sorulan sorular",
+    "aboutArtura": "Artura hakkında",
+    "contact": "İletişim",
+    "comparisons": "Karşılaştırmalar",
+    "bestApps": "En iyi sanat tarihi uygulamaları",
+    "versus": "Artura ve DailyArt",
+    "whichApp": "Hangi uygulamayı seçmeli?",
+    "artworks": "Eserler",
+    "starryNight": "Yıldızlı Gece",
+    "monaLisa": "Mona Lisa",
+    "theKiss": "Öpücük",
+    "allArtworks": "Tüm eserler",
+    "allMovements": "Tüm akımlar",
+    "cartelTeam": "Artura ekibi",
+    "cartelTitle": "<i>Artura Web Sitesi</i>, 2026",
+    "cartelMedium": "Ekranda HTML, CSS ve kamu malı başyapıtlar",
+    "cartelSize": "Boyutlar değişken",
+    "cartelGift": "Yapımcılarından merakınıza armağan",
+    "legalImages": "Eser görselleri: kamu malı veya Creative Commons, her sayfada kaynağı belirtilir",
+    "legalTrademarks": "Diğer uygulama adları sahiplerinin ticari markalarıdır; Artura ile bir bağlantıları yoktur.",
+    "languages": "Diller"
+  },
+  "cta": {
+    "title": "İlk başyapıtın seni bekliyor.",
+    "text": "Günde bir tam ders ücretsiz, reklam yok.",
+    "qrAlt": "Artura’yı telefonunun uygulama mağazasında açan QR kodu",
+    "qrText": "<b>Bilgisayardan mı bakıyorsun?</b> Uygulamayı indirmek için bu kodu telefonunun kamerasıyla tara.",
+    "mascotAlt": "Mona Lisa’dan esinlenen Artura maskotu Mona"
+  },
+  "faqTitle": "Sık sorulan sorular",
+  "updated": "Güncelleme: {date}",
+  "works": "{n} eser",
+  "year": {
+    "bc": "MÖ {n}",
+    "ad": "MS {n}"
+  },
+  "englishOnly": {
+    "artworks": "Her eserin sayfası şimdilik yalnızca İngilizce.",
+    "movements": "Her akımın sayfası şimdilik yalnızca İngilizce."
+  }
+}

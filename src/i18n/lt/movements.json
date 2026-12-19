@@ -1,0 +1,157 @@
+{
+  "movements": {
+    "title": "Meno kryptys: {movements} dailės istorijos laikotarpių | Artura",
+    "description": "Paprastas vadovas po {movements} meno krypčių: nuo senovės pasaulio ir Renesanso iki impresionizmo, kubizmo ir abstrakcijos, su paaiškintais svarbiausiais kūriniais.",
+    "kicker": "Dailės istorija {movements} salėse",
+    "h1": "Meno kryptys: nuo senovės pasaulio iki avangardo",
+    "summary": "Meno kryptis – tam tikru laiku ir vietoje dailininkų grupės bendras stilius ar požiūris. Artura katalogas suskirstytas į {movements} tokių krypčių, išdėstytų maždaug chronologiškai: nuo Egipto skulptūros apie 2600 m. pr. Kr. iki 1920-ųjų abstrakčiųjų ir dadaistų eksperimentų. Kiekvienas žemiau esantis puslapis paprastais žodžiais paaiškina kryptį ir išvardija svarbiausius jos kūrinius.",
+    "allLabel": "Visos meno kryptys",
+    "list": {
+      "antiquity": {
+        "name": "Senovės pasaulis",
+        "period": "2600 m. pr. Kr.–300 m. po Kr.",
+        "intro": "Senovės pasaulio skyrius apima Egipte, Mesopotamijoje, Graikijoje ir Romoje sukurtą meną maždaug nuo 2600 m. pr. Kr. iki 300 m. po Kr."
+      },
+      "gothic": {
+        "name": "Gotika ir ankstyvasis Renesansas",
+        "period": "1280–1430",
+        "intro": "Gotikos ir ankstyvojo Renesanso tapyba – Italijos ir Šiaurės Europos menas maždaug 1280–1430 m., kai dailininkai šventiesiems veikėjams pradėjo suteikti svorį, erdvę ir jausmą."
+      },
+      "early_netherlandish": {
+        "name": "Ankstyvoji Nyderlandų tapyba",
+        "period": "1420–1500",
+        "intro": "Ankstyvoji Nyderlandų tapyba – Flandrijos ir Žemųjų šalių menas maždaug 1420–1500 m., garsėjantis aliejinės tapybos technika ir mikroskopiškomis detalėmis."
+      },
+      "renaissance": {
+        "name": "Italijos Renesansas",
+        "period": "1420–1570",
+        "intro": "Italijos Renesansas – maždaug 1420–1570 m. laikotarpis, kai Florencijos, Romos ir Venecijos dailininkai atnaujino tapybą ir skulptūrą, remdamiesi gamtos, anatomijos, perspektyvos ir senovės Romos tyrinėjimu."
+      },
+      "northern_renaissance": {
+        "name": "Šiaurės Renesansas",
+        "period": "1490–1570",
+        "intro": "Šiaurės Renesansas – Vokietijos, Nyderlandų ir jų kaimynių menas maždaug 1490–1570 m., kai italų idėjos susitiko su šiauriečių polinkiu į tikslią detalę."
+      },
+      "mannerism": {
+        "name": "Manierizmas",
+        "period": "1520–1610",
+        "intro": "Manierizmas – stilius, Italijoje pakeitęs aukštąjį Renesansą maždaug 1520–1610 m., kai dailininkai sąmoningai ištempdavo kūnus, vingiuodavo pozas ir rinkdavosi keistas spalvas."
+      },
+      "baroque": {
+        "name": "Barokas",
+        "period": "1600–1700",
+        "intro": "Barokas – dramatiškas XVII a. Europos stilius, grįstas ryškiu šviesos ir šešėlio kontrastu, judesiu ir jausmu, kuriuo siekiama sujaudinti žiūrovą."
+      },
+      "siecledor": {
+        "name": "Nyderlandų aukso amžius",
+        "period": "1600–1700",
+        "intro": "Nyderlandų aukso amžius – XVII a. Nyderlandų Respublikoje, kai turtinga prekybos šalis laisvoje rinkoje pirko kasdienio gyvenimo scenų paveikslus, portretus, peizažus ir natiurmortus."
+      },
+      "rococo": {
+        "name": "Rokoko ir XVIII a.",
+        "period": "1715–1790",
+        "intro": "Rokoko ir XVIII a. tapyba – lengvas, žaismingas maždaug 1715–1790 m. menas, nuo elegantiškų Watteau puotų iki Švietimo amžiaus portretų ir miestų vaizdų."
+      },
+      "neoclassicism": {
+        "name": "Neoklasicizmas",
+        "period": "1760–1860",
+        "intro": "Neoklasicizmas – maždaug 1760–1860 m. kryptis, kuri grįžo prie senovės Graikijos ir Romos, ieškodama aiškių linijų, ramios tvarkos ir moralinių temų."
+      },
+      "romanticism": {
+        "name": "Romantizmas",
+        "period": "1780–1860",
+        "intro": "Romantizmas – maždaug 1780–1860 m. kryptis, kuri jausmą, vaizduotę ir gamtos galią iškėlė virš proto ir taisyklių."
+      },
+      "ukiyoe": {
+        "name": "Ukijo-e",
+        "period": "1680–1860",
+        "intro": "Ukijo-e, „plaukiojančio pasaulio paveikslai“, – japonų medžio raižinių ir tapybos menas, daugiausia kurtas Edo (Tokijuje) nuo XVII a. pabaigos iki XIX a. vidurio."
+      },
+      "east_asian": {
+        "name": "Kinų ir japonų tapyba",
+        "period": "750–1720",
+        "intro": "Kinų ir japonų tapyba Artura apima maždaug 750–1720 m.: nuo Tang dinastijos žirgų ir monumentalių Song peizažų iki auksinių japonų širmų."
+      },
+      "realism": {
+        "name": "Realizmas",
+        "period": "1845–1890",
+        "intro": "Realizmas – maždaug 1845–1890 m. kryptis, kuri pasirinko tapyti paprastus žmones ir šiuolaikinį gyvenimą tokius, kokie jie yra, jų neidealizuodama."
+      },
+      "american": {
+        "name": "Amerikiečių tapyba",
+        "period": "1780–1930",
+        "intro": "Amerikiečių tapyba Artura apima maždaug 1780–1930 m.: nuo pirmųjų naujosios valstybės dailininkų iki greitai besikeičiančios šalies peizažų, portretų ir miesto scenų."
+      },
+      "preraphaelite": {
+        "name": "Prerafaelitai ir viktorianizmas",
+        "period": "1848–1900",
+        "intro": "Prerafaelitai – 1848 m. susibūrusi jaunų anglų dailininkų grupė, atmetusi akademines taisykles ir atsigręžusi į meną iki Rafaelio, kad atrastų ryškias spalvas ir aštrias detales."
+      },
+      "academic": {
+        "name": "Akademizmas",
+        "period": "1830–1900",
+        "intro": "Akademizmas – šlifuotas stilius, kurio mokė oficialios dailės mokyklos ir kuris XIX a. buvo rodomas Paryžiaus salone; jame vertinamas tobulas piešinys, glotnus užbaigimas ir kilnios temos."
+      },
+      "impressionnisme": {
+        "name": "Impresionizmas",
+        "period": "1867–1910",
+        "intro": "Impresionizmas – Prancūzijoje XIX a. septintajame–aštuntajame dešimtmetyje gimusi kryptis, kurios dailininkai dirbo greitai, dažnai lauke, ir matomais teptuko potėpiais gaudė šviesą, orą ir šiuolaikinį gyvenimą."
+      },
+      "neo_impressionism": {
+        "name": "Neoimpresionizmas",
+        "period": "1884–1910",
+        "intro": "Neoimpresionizmas – kryptis, kurią XIX a. devintojo dešimtmečio viduryje pradėjo Georges'as Seurat: greitus impresionistų potėpius jis pakeitė mažais gryno atspalvio taškeliais, išdėstytais pagal optikos teorijas."
+      },
+      "postimp": {
+        "name": "Postimpresionizmas",
+        "period": "1885–1910",
+        "intro": "Postimpresionizmas – pavadinimas dailininkams, XIX a. devintajame–dešimtajame dešimtmetyje išėjusiems iš impresionizmo ir pasukusiems labai asmeniškomis kryptimis – link struktūros, jausmo ar simbolio."
+      },
+      "symbolism": {
+        "name": "Simbolizmas",
+        "period": "1860–1915",
+        "intro": "Simbolizmas – maždaug 1860–1915 m. kryptis, kuri nusisuko nuo matomo pasaulio ir tapė sapnus, mitus, troškimą, nerimą bei mirtį."
+      },
+      "secession": {
+        "name": "Ar nuvo ir Vienos secesija",
+        "period": "1890–1918",
+        "intro": "Ar nuvo ir Vienos secesija – maždaug 1890–1918 m. dekoratyvinės kryptys, kurios nutraukė ryšį su istoriniais stiliais ir tapyboje, plakatuose bei dizaine panaudojo lenktas linijas, ornamentą ir gamtą."
+      },
+      "fauvism": {
+        "name": "Fovizmas",
+        "period": "1904–1917",
+        "intro": "Fovizmas – trumpalaikė prancūzų kryptis, labiausiai klestėjusi 1905–1908 m.; jos dailininkai jausmams išreikšti, o ne tikrovei aprašyti naudojo gryną, nenatūralią spalvą tiesiai iš tūbelės."
+      },
+      "expressionism": {
+        "name": "Ekspresionizmas",
+        "period": "1903–1925",
+        "intro": "Ekspresionizmas – kryptis, stipriausia Vokietijoje ir Austrijoje maždaug 1903–1925 m.; ji iškraipė formą ir spalvą, kad parodytų vidinius jausmus ir šiuolaikinio gyvenimo nerimą."
+      },
+      "cubism": {
+        "name": "Kubizmas",
+        "period": "1909–1925",
+        "intro": "Kubizmas – kryptis, prasidėjusi Paryžiuje maždaug 1907–1909 m.; ji skaidė daiktus į plokštumas ir rodė juos vienu metu iš kelių pusių."
+      },
+      "futurism": {
+        "name": "Futurizmas",
+        "period": "1909–1920",
+        "intro": "Futurizmas – 1909 m. paskelbta italų avangardo kryptis, šlovinusi greitį, mašinas, miestus ir smurtą ir bandžiusi nutapyti patį judesį."
+      },
+      "abstraction": {
+        "name": "Abstrakcija ir avangardas",
+        "period": "1907–1930",
+        "intro": "Abstrakcija ir ankstyvasis avangardas apima maždaug 1907–1930 m., kai dailininkai pirmą kartą sukūrė paveikslus, kuriuose nėra nieko atpažįstamo."
+      },
+      "dada_surrealism": {
+        "name": "Dada ir ankstyvasis siurrealizmas",
+        "period": "1912–1930",
+        "intro": "Dada ir ankstyvasis siurrealizmas – maždaug 1912–1930 m. kryptys, kurios po Pirmojo pasaulinio karo juokėsi iš proto ir paties meno, o paskui atsigręžė į sapnus ir pasąmonę."
+      },
+      "world": {
+        "name": "Afrika, Azija ir Amerika",
+        "period": "1200 m. pr. Kr.–1600",
+        "intro": "Afrika, Azija ir Amerika – už europinės tradicijos ribų sukurti šedevrai: nuo olmekų kolosalios galvos ir Terakotinės armijos iki Čolų bronzos, dramblio kaulo kaukės iš Benino ir moajaus iš Rapa Nui."
+      }
+    }
+  }
+}

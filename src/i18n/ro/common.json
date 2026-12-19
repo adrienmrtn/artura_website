@@ -1,0 +1,79 @@
+{
+  "site": {
+    "description": "Artura este o aplicație pentru iPhone și Android care te învață istoria artei, o capodoperă pe zi, prin lecții scurte ghidate, detalii mărite, quizuri, carduri de recapitulare și jocuri.",
+    "ogImageAlt": "Noapte înstelată de Vincent van Gogh, alături de aplicația Artura",
+    "features": [
+      "O operă pe zi, cu o lecție scurtă ghidată",
+      "Detalii mărite în fiecare tablou",
+      "Quiz la finalul fiecărei lecții",
+      "Carduri de recapitulare zilnice",
+      "Jocuri: Zoom Misterios, Axa timpului, Adevărat sau fals, Paleta",
+      "Widget cu opera zilei pentru ecranul principal și ecranul de blocare",
+      "Fără reclame"
+    ]
+  },
+  "platform": {
+    "ios": "iOS 17 sau mai nou",
+    "android": "Android 8 sau mai nou"
+  },
+  "nav": {
+    "skip": "Treci la conținut",
+    "main": "Meniu principal",
+    "brand": "Artura, pagina principală",
+    "howItWorks": "Cum funcționează",
+    "artworks": "Opere de artă",
+    "movements": "Curente artistice",
+    "compare": "Compară aplicațiile",
+    "about": "Despre noi",
+    "start": "Începe acum",
+    "download": "Descarcă acum"
+  },
+  "crumbs": {
+    "label": "Cale de navigare",
+    "home": "Acasă"
+  },
+  "footer": {
+    "tagline": "O capodoperă pe zi, povestea ei în cinci minute și o metodă ca s-o ții minte.",
+    "app": "Aplicația",
+    "getApp": "Descarcă aplicația",
+    "faq": "Întrebări frecvente",
+    "aboutArtura": "Despre Artura",
+    "contact": "Contact",
+    "comparisons": "Comparații",
+    "bestApps": "Cele mai bune aplicații de istoria artei",
+    "versus": "Artura vs DailyArt",
+    "whichApp": "Ce aplicație să alegi",
+    "artworks": "Opere de artă",
+    "starryNight": "Noapte înstelată",
+    "monaLisa": "Mona Lisa",
+    "theKiss": "Sărutul",
+    "allArtworks": "Toate operele",
+    "allMovements": "Toate curentele",
+    "cartelTeam": "Echipa Artura",
+    "cartelTitle": "<i>Site-ul Artura</i>, 2026",
+    "cartelMedium": "HTML, CSS și capodopere din domeniul public, pe ecran",
+    "cartelSize": "Dimensiuni variabile",
+    "cartelGift": "Dar al autorilor pentru curiozitatea ta",
+    "legalImages": "Imaginile operelor: domeniu public sau Creative Commons, cu sursa indicată pe fiecare pagină",
+    "legalTrademarks": "Numele celorlalte aplicații sunt mărci ale proprietarilor lor și nu sunt afiliate Artura.",
+    "languages": "Limbi"
+  },
+  "cta": {
+    "title": "Prima ta capodoperă te așteaptă.",
+    "text": "O lecție completă pe zi este gratuită, fără reclame.",
+    "qrAlt": "Cod QR care deschide Artura în magazinul de aplicații al telefonului tău",
+    "qrText": "<b>Ești la calculator?</b> Scanează acest cod cu camera telefonului ca să descarci aplicația.",
+    "mascotAlt": "Mona, mascota Artura, inspirată de Mona Lisa"
+  },
+  "faqTitle": "Întrebări frecvente",
+  "updated": "Actualizat la {date}",
+  "works": "{n} opere",
+  "year": {
+    "bc": "{n} î.Hr.",
+    "ad": "{n} d.Hr."
+  },
+  "englishOnly": {
+    "artworks": "Pagina fiecărei opere este deocamdată doar în engleză.",
+    "movements": "Pagina fiecărui curent artistic este deocamdată doar în engleză."
+  }
+}

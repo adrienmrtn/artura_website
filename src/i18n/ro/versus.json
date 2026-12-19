@@ -1,0 +1,117 @@
+{
+  "versus": {
+    "title": "Artura vs DailyArt: ce aplicație de artă să alegi?",
+    "description": "Artura sau DailyArt? Ambele îți arată o operă pe zi. DailyArt îi spune povestea într-un minut; Artura o face lecție, apoi te ajută s-o ții minte. Compară-le.",
+    "headline": "Artura vs DailyArt: ce aplicație de artă să alegi?",
+    "crumb": "Artura vs DailyArt",
+    "kicker": "Față în față",
+    "h1": "Artura sau DailyArt: pe care s-o alegi ca să înveți despre artă?",
+    "summary": "Ambele îți arată o operă pe zi. DailyArt îi spune povestea în aproximativ un minut și are un catalog mult mai mare. Artura o transformă într-o lecție de cinci minute care se apropie de detalii, apoi te ajută s-o ții minte cu un quiz, carduri de recapitulare și jocuri. Alege DailyArt ca să răsfoiești, Artura ca să înveți.",
+    "byline": "De <a class=\"u\" href=\"{aboutUrl}\">echipa Artura</a>, cei care fac Artura",
+    "readTime": "6 min de citit",
+    "verdictTitle": "Verdictul în 30 de secunde",
+    "chooseDaily": "Alege DailyArt dacă…",
+    "chooseArtura": "Alege Artura dacă…",
+    "forDaily": [
+      "vrei în fiecare zi o operă frumoasă și un text scurt, într-un minut",
+      "un catalog uriaș contează pentru tine: peste 4.000 de opere",
+      "reclamele nu te deranjează sau plănuiești să treci pe Premium"
+    ],
+    "forArtura": [
+      "vrei să înveți să privești un tablou, detaliu cu detaliu",
+      "vrei să ții minte ce citești, cu un quiz, carduri de recapitulare și jocuri",
+      "vrei o aplicație fără reclame, scrisă pentru începători"
+    ],
+    "duelTitle": "Cum se compară Artura și DailyArt, punct cu punct?",
+    "duelText": "Opt criterii, de la timpul necesar în fiecare zi până la versiunea gratuită. Ultima coloană spune cine se descurcă mai bine, inclusiv atunci când nu suntem noi.",
+    "duelCaption": "Artura și DailyArt comparate după opt criterii",
+    "colCriterion": "Criteriu",
+    "colAdvantage": "Avantaj",
+    "rows": [
+      {
+        "k": "Ideea",
+        "us": "O operă pe zi, transformată într-o lecție ghidată",
+        "them": "O operă pe zi, cu un text scurt",
+        "win": "Depinde de tine"
+      },
+      {
+        "k": "Timp pe zi",
+        "us": "Aproximativ 5 minute, lecție și joc incluse",
+        "them": "Unul-două minute de citit",
+        "win": "DailyArt"
+      },
+      {
+        "k": "Catalog",
+        "us": "{artworks} de opere explicate în profunzime, {movements} curente",
+        "them": "Peste 4.000 de opere și 1.200 de biografii de artiști",
+        "win": "DailyArt"
+      },
+      {
+        "k": "Învățatul privirii",
+        "us": "Camera se apropie de detaliile care contează",
+        "them": "Imaginea întreagă, de explorat pe cont propriu",
+        "win": "Artura"
+      },
+      {
+        "k": "Ținutul minte",
+        "us": "Quiz la finalul lecției, carduri de recapitulare zilnice și 4 jocuri",
+        "them": "Fără instrumente de memorare puse în față",
+        "win": "Artura"
+      },
+      {
+        "k": "Reclame",
+        "us": "Niciuna",
+        "them": "În versiunea gratuită",
+        "win": "Artura"
+      },
+      {
+        "k": "Versiune gratuită",
+        "us": "O lecție completă pe zi",
+        "them": "Opera zilei, cu reclame",
+        "win": "Depinde de tine"
+      },
+      {
+        "k": "Platforme",
+        "us": "iPhone (cu widget), Android",
+        "them": "iPhone, Android",
+        "win": "Egalitate"
+      }
+    ],
+    "source": "Surse: paginile din App Store ale ambelor aplicații și site-urile editorilor lor, verificate la {date}.",
+    "storyTitle": "Același ritual, două abordări",
+    "story1": "Ambele aplicații pornesc de la aceeași idee bună: o operă pe zi, ca arta să-și facă un mic loc în rutina ta. Diferența apare în ce urmează.",
+    "story2": "DailyArt îți arată opera și îi spune povestea în câteva paragrafe. E rapid și plăcut, iar catalogul e uriaș: peste 4.000 de capodopere și 1.200 de biografii de artiști.",
+    "story3": "Artura transformă opera zilei într-o lecție. O parcurgi bucată cu bucată, camera merge la detaliul pe care îl descrie textul (o stea, o reflexie, un simbol ascuns), iar un quiz de la final verifică ce ai înțeles.",
+    "memoryTitle": "De ce te ajută Artura să ții minte mai mult?",
+    "memory": "Să citești o poveste frumoasă nu ajunge ca să ți-o amintești peste o săptămână. În fiecare zi, recapitularea din Artura îți readuce carduri extrase din lecțiile pe care le-ai citit deja, puțin câte puțin, ca numele, datele și ideile să rămână cu tine. Cele patru jocuri, Zoom Misterios, Axa timpului, Adevărat sau fals și Paleta, îți antrenează privirea pe operele din catalog.",
+    "bothTitle": "De ce să nu le folosești pe amândouă?",
+    "both": "Se completează bine: DailyArt ca să răsfoiești larg, Artura ca să mergi mai adânc și să ții minte. Dacă o păstrezi doar pe una și scopul tău e să înveți, alege-o pe cea care te readuce la ce ai citit. Pentru tabloul complet, vezi <a href=\"{compareUrl}\">comparația celor mai bune 8 aplicații de istoria artei</a>.",
+    "asideLabel": "Exemplu de detaliu dintr-o lecție Artura",
+    "imageAlt": "Noapte înstelată de Vincent van Gogh",
+    "cartelTitle": "<i>Noapte înstelată</i>, 1889",
+    "cartelMedium": "Ulei pe pânză, 73,7 × 92,1 cm · Muzeul de Artă Modernă, New York",
+    "detail": "Biserica: ferestrele ei rămân întunecate. Contururile sunt trasate cu tușe ferme și închise, un obicei pe care Van Gogh l-a luat de la stampele japoneze pe care le colecționa.",
+    "fact": "Turnul ascuțit seamănă mai mult cu bisericile din Țările de Jos, unde a crescut Vincent, decât cu clopotnița mai scundă din Saint-Rémy. O clopotniță nordică, cuprinsă de dor de casă, s-a strecurat într-o noapte din Provence.",
+    "readFull": "Citește lecția completă Noapte înstelată",
+    "faqTitle": "Întrebări despre Artura și DailyArt",
+    "faq": [
+      {
+        "q": "Este Artura o alternativă la DailyArt?",
+        "a": "Da. Ambele îți dau o operă pe zi. Artura adaugă o lecție ghidată care se apropie de detalii, un quiz la finalul lecției, carduri de recapitulare zilnice și patru jocuri care te ajută să ții minte."
+      },
+      {
+        "q": "Sunt Artura și DailyArt gratuite?",
+        "a": "Ambele au o versiune gratuită. A Arturei îți oferă o lecție completă pe zi, fără reclame. A DailyArt îți oferă opera zilei, cu reclame. Fiecare propune un abonament plătit pentru mai mult; prețurile diferă de la o țară la alta și sunt afișate în magazine."
+      },
+      {
+        "q": "Care are mai multe opere?",
+        "a": "DailyArt, cu peste 4.000 de opere. Artura explică mai puține, {artworks}, dar pe fiecare în profunzime, cu lecția și quizul ei."
+      },
+      {
+        "q": "Le pot folosi pe amândouă?",
+        "a": "Da, merg bine împreună: DailyArt ca să răsfoiești larg, Artura ca să mergi mai adânc și să ții minte."
+      }
+    ],
+    "ctaTitle": "Încearc-o pe <i>Noapte înstelată</i>."
+  }
+}

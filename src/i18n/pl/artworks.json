@@ -1,0 +1,18 @@
+{
+  "artworks": {
+    "title": "{artworks} słynnych dzieł sztuki z opisem | Artura",
+    "description": "Wszystkie dzieła z aplikacji Artura, od starożytnego Egiptu po pierwsze obrazy abstrakcyjne: {artworks} słynnych prac z {movements} kierunków, z historią i quizem.",
+    "kicker": "Katalog Artury",
+    "h1": "{artworks} dzieł sztuki, omawianych po jednym",
+    "summary": "To wszystkie dzieła z aplikacji Artura: {artworks} obrazów, rzeźb i grafik {artists} artystów, podzielonych na {movements} kierunków, od starożytnego Egiptu po awangardę początku XX wieku. Każda strona opowiada historię dzieła, pokazuje z bliska jego najważniejsze szczegóły i kończy się krótkim quizem.",
+    "inShort": "W skrócie",
+    "labelArtworks": "Dzieła",
+    "labelMovements": "Kierunki",
+    "labelArtists": "Artyści",
+    "labelImages": "Reprodukcje",
+    "imagesValue": "Domena publiczna lub otwarte licencje",
+    "start": "Od czego zacząć",
+    "all": "Wszystkie dzieła według kierunków",
+    "aboutMovement": "O kierunku: {name}"
+  }
+}

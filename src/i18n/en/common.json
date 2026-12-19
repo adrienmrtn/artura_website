@@ -1,0 +1,79 @@
+{
+  "site": {
+    "description": "Artura is an iPhone and Android app that teaches art history one masterpiece a day, with short guided lessons, zoomed details, quizzes, review cards and games.",
+    "ogImageAlt": "The Starry Night by Vincent van Gogh, with the Artura app",
+    "features": [
+      "One artwork a day with a short guided lesson",
+      "Zoomed details inside each painting",
+      "Quiz at the end of each lesson",
+      "Daily review cards",
+      "Games: Mystery Zoom, Timeline, True or False, Palette",
+      "Artwork of the day widget for the Home Screen and Lock Screen",
+      "No ads"
+    ]
+  },
+  "platform": {
+    "ios": "iOS 17 or later",
+    "android": "Android 8 or later"
+  },
+  "nav": {
+    "skip": "Skip to content",
+    "main": "Main",
+    "brand": "Artura, home",
+    "howItWorks": "How it works",
+    "artworks": "Artworks",
+    "movements": "Movements",
+    "compare": "Compare apps",
+    "about": "About",
+    "start": "Start now",
+    "download": "Download now"
+  },
+  "crumbs": {
+    "label": "Breadcrumb",
+    "home": "Home"
+  },
+  "footer": {
+    "tagline": "One masterpiece a day, the story behind it in five minutes, and a way to remember it.",
+    "app": "The app",
+    "getApp": "Get the app",
+    "faq": "FAQ",
+    "aboutArtura": "About Artura",
+    "contact": "Contact",
+    "comparisons": "Comparisons",
+    "bestApps": "Best art history apps",
+    "versus": "Artura vs DailyArt",
+    "whichApp": "Which app to choose",
+    "artworks": "Artworks",
+    "starryNight": "The Starry Night",
+    "monaLisa": "Mona Lisa",
+    "theKiss": "The Kiss",
+    "allArtworks": "All artworks",
+    "allMovements": "All movements",
+    "cartelTeam": "The Artura team",
+    "cartelTitle": "<i>The Artura Website</i>, 2026",
+    "cartelMedium": "HTML, CSS and public-domain masterpieces on screen",
+    "cartelSize": "Dimensions variable",
+    "cartelGift": "Gift of the authors to your curiosity",
+    "legalImages": "Artwork images: public domain or Creative Commons, credited on each page",
+    "legalTrademarks": "Other app names are trademarks of their owners, not affiliated with Artura.",
+    "languages": "Languages"
+  },
+  "cta": {
+    "title": "Your first masterpiece is waiting.",
+    "text": "One full lesson a day is free, with no ads.",
+    "qrAlt": "QR code that opens Artura in your phone's app store",
+    "qrText": "<b>On a computer?</b> Scan this code with your phone’s camera to get the app.",
+    "mascotAlt": "Mona, the Artura mascot, inspired by the Mona Lisa"
+  },
+  "faqTitle": "Frequently asked questions",
+  "updated": "Updated {date}",
+  "works": "{n} works",
+  "year": {
+    "bc": "{n} BC",
+    "ad": "AD {n}"
+  },
+  "englishOnly": {
+    "artworks": "The page of each artwork is in English for now.",
+    "movements": "The page of each movement is in English for now."
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "home": {
+    "title": "Artura: mākslas vēsture, katru dienu viens šedevrs",
+    "description": "Artura ir bezmaksas iPhone un Android lietotne: katru dienu viens šedevrs piecu minūšu nodarbībā ar tuvplāniem, viktorīnu, atkārtošanas kartītēm un spēlēm.",
+    "h1": "Mācies mākslas vēsturi, katru dienu vienu šedevru.",
+    "lead": "Artura ir bezmaksas iPhone un Android lietotne, kas katru dienu pārvērš vienu šedevru piecu minūšu nodarbībā. Tu izlasi tā stāstu, kamera pietuvinās detaļām, un tad viktorīna, atkārtošanas kartītes un spēles palīdz to paturēt prātā.",
+    "facts": [
+      "Bez reklāmām",
+      "5 minūtes dienā",
+      "{artworks} mākslas darbi, {movements} virzieni"
+    ],
+    "heroAlt": "Vinsenta van Goga Zvaigžņotā nakts: virpuļojošas debesis virs ciemata un tumšs ciprese priekšplānā",
+    "heroCaption": "<strong>Vinsents van Gogs</strong>, <i>Zvaigžņotā nakts</i>, 1889. gada jūnijs. Eļļa uz audekla, 73,7 × 92,1 cm. Modernās mākslas muzejs, Ņujorka.",
+    "readLesson": "Lasīt nodarbību",
+    "spots": [
+      {
+        "label": "Mēness",
+        "title": "Mēness vai saule?",
+        "text": "Oranžs pusmēness dzeltenā gaismas diskā, ko ieskauj bālzaļš loks."
+      },
+      {
+        "label": "Rīta zvaigzne",
+        "title": "Rīta zvaigzne",
+        "text": "Tūlīt pa labi no cipreses, zemu pie apvāršņa."
+      },
+      {
+        "label": "Baznīca",
+        "title": "Baznīca",
+        "text": "Tās logos gaisma nedeg."
+      }
+    ],
+    "wall": {
+      "title": "No Leonardo līdz Klimtam.",
+      "text": "{artworks} šedevri, no senās Ēģiptes līdz pirmajām abstraktajām gleznām, no Florences līdz Edo. Katru dienu Artura izvēlas vienu un atklāj, ko tas slēpj.",
+      "link": "Skatīt visus {artworks} mākslas darbus"
+    },
+    "lesson": {
+      "phoneLabel": "Artura nodarbība par Zvaigžņoto nakti tā, kā tā izskatās tālrunī",
+      "artworkTitle": "Zvaigžņotā nakts",
+      "artworkMeta": "Vinsents van Gogs · 1889 · Modernās mākslas muzejs, Ņujorka",
+      "intro": "Viņš to gleznoja jūnijā, mēnesi pēc tam, kad pats bija iestājies Saint-Paul-de-Mausole psihiatriskajā slimnīcā netālu no Saint-Rémy Francijas dienvidos.",
+      "didYouKnow": "Vai zināji?",
+      "fact": "Van Gogam nebija atļauts gleznot savā istabā.",
+      "continue": "Turpināt",
+      "keyLabel": "Galvenā doma",
+      "key": "Tas nav skats pa logu.",
+      "title": "Piecas minūtes, trīs soļi.",
+      "text": "Artura nodarbība ir kā skatīties gleznu kopā ar draugu, kas to labi pazīst.",
+      "steps": [
+        {
+          "name": "Lasi",
+          "text": "Darba stāsts pa īsiem fragmentiem. Vienkāršiem vārdiem, bez žargona: ja svarīgs kāds paņēmiens, tu to redzi uz pašas gleznas."
+        },
+        {
+          "name": "Skaties",
+          "text": "Kamera pārvietojas uz detaļu, par kuru runā teksts: zvaigzni, atspulgu, simbolu kaut kur stūrī."
+        },
+        {
+          "name": "Atceries",
+          "text": "Beigās viktorīna, tad atkārtošanas kartītes, kas nākamajās dienās atgādina darbu, un spēles, kas trenē skatienu."
+        }
+      ]
+    },
+    "keep": {
+      "title": "Lai paliek prātā.",
+      "text": "Labs stāsts nedēļas laikā izgaist. Artura palīdz pie tā atgriezties, katru dienu dažās rotaļīgās minūtēs.",
+      "quizTitle": "Viktorīna pēc katras nodarbības",
+      "quizText": "Četri līdz seši jautājumi par to, ko tikko izlasīji un redzēji, katram ar paskaidrojumu.",
+      "quizLabel": "Jautājums no Zvaigžņotās nakts nodarbības viktorīnas, pareizā atbilde izcelta",
+      "quizQuestion": "Kad patiesībā gleznotas naksnīgās debesis?",
+      "quizOptions": [
+        "Naktī, ārā, lampas gaismā",
+        "Naktī, pa guļamistabas logu",
+        "Dienā, pirmā stāva darbnīcā"
+      ],
+      "quizExplanation": "Viņam nebija atļauts gleznot savā istabā, tāpēc viņš strādāja dienā, pēc atmiņas un uzmetumiem.",
+      "reviewTitle": "Atkārtošana, nedaudz katru dienu",
+      "reviewText": "Atkārtošana atgādina kartītes no izlasītajām nodarbībām, lai vārdi, gadi un idejas paliktu prātā. Gribi vairāk? Trenējies brīvi pēc jebkura virziena vai mākslinieka.",
+      "reviewCount": "Šodienas atkārtojumā {n} kartītes",
+      "reviewCard": "Kas gleznoja <i>Skūpstu</i>?",
+      "reviewFlip": "Pieskaries, lai apgrieztu kartīti",
+      "gamesTitle": "Četras divu minūšu spēles",
+      "gamesText": "Ātri raundi no visa kataloga, lai starp nodarbībām trenētu skatienu.",
+      "gameAlt": "Spēles „{name}” ekrāns",
+      "games": [
+        {
+          "name": "Mīklainais tuvplāns",
+          "text": "Atpazīsti mākslas darbu pēc sīkas detaļas."
+        },
+        {
+          "name": "Laika josla",
+          "text": "Saliec gleznas pareizā secībā."
+        },
+        {
+          "name": "Patiesība vai meli",
+          "text": "Pārbaudi stāstus, ko uzskatīji par zināmiem."
+        },
+        {
+          "name": "Palete",
+          "text": "Pamani krāsas, kas slēpjas aiz šedevra."
+        }
+      ],
+      "widgetTitle": "Dienas mākslas darbs tavā sākuma ekrānā",
+      "widgetText": "Logrīks sākuma ekrānam un bloķētajam ekrānam, lai darbu ieraudzītu, pat neatverot lietotni.",
+      "widgetLabel": "Dienas mākslas darbs",
+      "widgetArtwork": "Saulespuķes",
+      "widgetTeaser": "Gleznotas, lai izrotātu viesu istabu. Viesis palika deviņas nedēļas un šīs sienas aizmirst nespēja."
+    },
+    "index": {
+      "title": "{movements} virzieni, no senās pasaules līdz avangardam.",
+      "text": "Katram virzienam ir sava lapa: tā laiks, mākslinieki, svarīgākie darbi un nodarbības, ko lasīt lietotnē.",
+      "featured": "Izceltie mākslas darbi"
+    },
+    "choose": {
+      "title": "Kuru mākslas lietotni izvēlēties?",
+      "text": "Mēs salīdzinājām astoņas lietotnes mākslas vēstures apguvei. Viena no tām ir mūsējā, un to godīgi sakām; citas iesakām tad, kad tās kaut ko dara labāk.",
+      "linkBest": "8 labākās lietotnes mākslas vēstures apguvei",
+      "linkGoal": "Kura lietotne kādam mērķim",
+      "caption": "Četru mākslas lietotņu salīdzinājums pēc dienas darba, vadītām nodarbībām un atkārtošanas",
+      "source": "Pārbaudīts katras lietotnes veikala lapā un mājaslapā {date}."
+    },
+    "faq": [
+      {
+        "q": "Kas ir Artura?",
+        "a": "Artura ir iPhone un Android lietotne, kurā mākslas vēsturi var mācīties aptuveni piecās minūtēs dienā. Katru dienu tā piedāvā vienu šedevru un pārvērš tā stāstu īsā vadītā nodarbībā, kam seko viktorīna, atkārtošanas kartītes un spēles, lai tu to atceretos."
+      },
+      {
+        "q": "Vai Artura ir bezmaksas?",
+        "a": "Jā. Artura ir bezmaksas lejupielādei un katru dienu dod vienu pilnu nodarbību bez reklāmām. Izvēles abonements Artura Pro atver visas nodarbības, nodarbības beigu viktorīnu un visas spēles bez dienas limita. Jaunie abonenti var sākt ar bezmaksas izmēģinājuma laiku."
+      },
+      {
+        "q": "Vai man jāzina kaut kas par mākslu?",
+        "a": "Nē. Nodarbības rakstītas zinātkāriem iesācējiem, vienkāršiem vārdiem. Ja svarīgs kāds specifisks termins, piemēram, impasto vai hiaroskuro, nodarbība to parāda uz pašas gleznas."
+      },
+      {
+        "q": "Cik laika tas aizņem dienā?",
+        "a": "Apmēram piecas minūtes. Nodarbību var izlasīt pa īsiem fragmentiem dažās minūtēs, un spēle ilgst vienu vai divas minūtes."
+      },
+      {
+        "q": "Kādos tālruņos Artura darbojas?",
+        "a": "iPhone ar {ios}, tostarp ar logrīku „Dienas mākslas darbs” sākuma ekrānam un bloķētajam ekrānam, kā arī Android tālruņos ar {android}."
+      },
+      {
+        "q": "Cik mākslas darbu ir Artura?",
+        "a": "{artworks} mākslas darbi {movements} virzienos, no senās Ēģiptes līdz 20. gadsimta sākuma abstraktajam un dadaisma avangardam. Katram ir sava nodarbība, un katrs attēls ir publiskā īpašumā vai ar atvērtu licenci."
+      },
+      {
+        "q": "Kādās valodās Artura ir pieejama?",
+        "a": "Pati lietotne ir pieejama {uiLanguages} valodās. Nodarbības ir rakstītas angļu valodā, un {translatedLessons} no tām ir tulkotas arī vēl {otherLanguages} valodās."
+      },
+      {
+        "q": "Kā Artura atšķiras no DailyArt?",
+        "a": "Abas katru dienu rāda vienu mākslas darbu. DailyArt pievieno īsu tekstu un ļoti plašu katalogu. Artura pārvērš darbu vadītā nodarbībā, kas pietuvinās detaļām, un papildina to ar viktorīnu, ikdienas atkārtošanas kartītēm un četrām spēlēm, lai tu to atceretos. <a class=\"u\" href=\"{versusUrl}\">Lasīt pilno salīdzinājumu</a>."
+      },
+      {
+        "q": "Kur tiek glabāts mans progress?",
+        "a": "Tavs progress tiek glabāts tavā ierīcē. Artura arī nerāda reklāmas."
+      }
+    ],
+    "faqMore": "Vēl kāds jautājums?"
+  }
+}

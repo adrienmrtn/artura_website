@@ -1,0 +1,117 @@
+{
+  "versus": {
+    "title": "Artura vagy DailyArt: melyik művészeti appot válaszd?",
+    "description": "Artura vagy DailyArt? Mindkettő napi egy műalkotást mutat. A DailyArt egy perc alatt mesél róla, az Artura leckét csinál belőle, és segít megjegyezni.",
+    "headline": "Artura vagy DailyArt: melyik művészeti appot válaszd?",
+    "crumb": "Artura vagy DailyArt",
+    "kicker": "Egymás ellen",
+    "h1": "Artura vagy DailyArt: melyiket válaszd a művészet megismeréséhez?",
+    "summary": "Mindkettő napi egy műalkotást mutat. A DailyArt nagyjából egy perc alatt elmeséli a történetét, és sokkal nagyobb katalógussal rendelkezik. Az Artura ötperces leckét csinál belőle, amely a részletekre közelít, majd kvízzel, ismétlőkártyákkal és játékokkal segít megjegyezni. A DailyArt böngészéshez való, az Artura tanuláshoz.",
+    "byline": "Az <a class=\"u\" href=\"{aboutUrl}\">Artura csapatától</a>, akik az Arturát készítik",
+    "readTime": "6 perc olvasás",
+    "verdictTitle": "Az ítélet 30 másodpercben",
+    "chooseDaily": "Válaszd a DailyArtot, ha…",
+    "chooseArtura": "Válaszd az Arturát, ha…",
+    "forDaily": [
+      "naponta egy szép műalkotást és egy rövid szöveget szeretnél, egy perc alatt",
+      "számodra fontos a hatalmas katalógus: több mint 4 000 mű",
+      "nem zavarnak a reklámok, vagy tervezed a Premiumra váltást"
+    ],
+    "forArtura": [
+      "meg szeretnél tanulni egy festményt nézni, részletről részletre",
+      "meg szeretnéd jegyezni, amit olvasol, kvízzel, ismétlőkártyákkal és játékokkal",
+      "reklámmentes, kezdőknek írt appot szeretnél"
+    ],
+    "duelTitle": "Hogyan viszonyul egymáshoz az Artura és a DailyArt, pontról pontra?",
+    "duelText": "Nyolc szempont, a napi időigénytől az ingyenes változatig. Az utolsó oszlop megmondja, ki a jobb, akkor is, ha nem mi vagyunk.",
+    "duelCaption": "Az Artura és a DailyArt összehasonlítása nyolc szempont szerint",
+    "colCriterion": "Szempont",
+    "colAdvantage": "Előny",
+    "rows": [
+      {
+        "k": "Az alapötlet",
+        "us": "Napi egy műalkotás, vezetett leckévé alakítva",
+        "them": "Napi egy műalkotás rövid szöveggel",
+        "win": "Rajtad múlik"
+      },
+      {
+        "k": "Napi időigény",
+        "us": "Nagyjából 5 perc, a leckével és a játékkal együtt",
+        "them": "Egy-két perc olvasás",
+        "win": "DailyArt"
+      },
+      {
+        "k": "Katalógus",
+        "us": "{artworks} mélyrehatóan elmagyarázott mű, {movements} irányzat",
+        "them": "Több mint 4 000 mű és 1 200 művészéletrajz",
+        "win": "DailyArt"
+      },
+      {
+        "k": "Nézni tanulni",
+        "us": "A kamera ráközelít a lényeges részletekre",
+        "them": "A teljes kép, amelyet magad fedezhetsz fel",
+        "win": "Artura"
+      },
+      {
+        "k": "Megjegyzés",
+        "us": "Leckék végi kvíz, napi ismétlőkártyák és 4 játék",
+        "them": "Nincs hangsúlyozott memóriaeszköz",
+        "win": "Artura"
+      },
+      {
+        "k": "Reklámok",
+        "us": "Nincsenek",
+        "them": "Az ingyenes változatban",
+        "win": "Artura"
+      },
+      {
+        "k": "Ingyenes változat",
+        "us": "Naponta egy teljes lecke",
+        "them": "A nap műalkotása, reklámokkal",
+        "win": "Rajtad múlik"
+      },
+      {
+        "k": "Platformok",
+        "us": "iPhone (widgettel), Android",
+        "them": "iPhone, Android",
+        "win": "Döntetlen"
+      }
+    ],
+    "source": "Források: mindkét app App Store-oldala és a kiadók weboldalai, ellenőrizve: {date}.",
+    "storyTitle": "Ugyanaz a rituálé, két megközelítés",
+    "story1": "Mindkét app ugyanabból a jó ötletből indul ki: napi egy műalkotás, hogy a művészet kis helyet kapjon a mindennapjaidban. A különbség abban van, ami ezután történik.",
+    "story2": "A DailyArt megmutatja a művet, és pár bekezdésben elmeséli a történetét. Gyors és kellemes, a katalógusa pedig hatalmas: több mint 4 000 remekmű és 1 200 művészéletrajz.",
+    "story3": "Az Artura leckévé alakítja a nap művét. Rövid blokkonként haladsz benne, a kamera arra a részletre ugrik, amelyet a szöveg leír (egy csillag, egy tükröződés, egy rejtett jelkép), a végén pedig egy kvíz ellenőrzi, mit értettél meg.",
+    "memoryTitle": "Miért segít az Artura jobban megjegyezni?",
+    "memory": "Egy jó történet elolvasása nem elég ahhoz, hogy egy hét múlva is emlékezz rá. Az Artura ismétlése minden nap visszahozza a már elolvasott leckék kártyáit, egyszerre kicsit, hogy a nevek, évszámok és gondolatok megmaradjanak. A négy játék, a Titokzatos nagyítás, az Idővonal, az Igaz vagy hamis és a Paletta, a katalógus műveivel edzi a szemed.",
+    "bothTitle": "Miért ne használnád mindkettőt?",
+    "both": "Jól kiegészítik egymást: a DailyArt a széles böngészéshez, az Artura a mélyebb tanuláshoz és a megjegyzéshez. Ha csak az egyiket tartod meg, és a célod a tanulás, válaszd azt, amelyik visszavisz ahhoz, amit olvastál. A teljes képért nézd meg a <a href=\"{compareUrl}\">8 legjobb művészettörténeti app összehasonlítását</a>.",
+    "asideLabel": "Példa egy részletre egy Artura-leckéből",
+    "imageAlt": "Vincent van Gogh: A csillagos éj",
+    "cartelTitle": "<i>A csillagos éj</i>, 1889",
+    "cartelMedium": "Olaj, vászon, 73,7 × 92,1 cm · Modern Művészeti Múzeum (MoMA), New York",
+    "detail": "A templom: az ablakai sötétek maradnak. A körvonalakat határozott, sötét vonásokkal rajzolta meg, ezt a szokást a gyűjtött japán fametszetektől vette át Van Gogh.",
+    "fact": "A hegyes torony inkább hasonlít a németalföldi templomokra, ahol Vincent felnőtt, mint Saint-Rémy zömökebb harangtornyára. Egy honvágyas északi toronysisak csúszott be egy provence-i éjszakába.",
+    "readFull": "Olvasd el A csillagos éj teljes leckéjét",
+    "faqTitle": "Kérdések az Arturáról és a DailyArtról",
+    "faq": [
+      {
+        "q": "Az Artura a DailyArt alternatívája?",
+        "a": "Igen. Mindkettő napi egy műalkotást ad. Az Artura emellett vezetett leckét kínál, amely a részletekre közelít, leckék végi kvízt, napi ismétlőkártyákat és négy játékot, hogy segítsen megjegyezni."
+      },
+      {
+        "q": "Ingyenes az Artura és a DailyArt?",
+        "a": "Mindkettőnek van ingyenes változata. Az Arturában naponta egy teljes leckét kapsz, reklámok nélkül. A DailyArtban a nap műalkotását kapod, reklámokkal. Mindkettő kínál fizetős előfizetést többért; az árak országonként eltérnek, és az áruházakban láthatók."
+      },
+      {
+        "q": "Melyiknek van több műalkotása?",
+        "a": "A DailyArtnak, több mint 4 000 művel. Az Artura kevesebbet, {artworks} művet magyaráz el, de mindegyiket mélyrehatóan, saját leckével és kvízzel."
+      },
+      {
+        "q": "Használhatom mindkettőt?",
+        "a": "Igen, jól működnek együtt: a DailyArt a széles böngészéshez, az Artura a mélyebb tanuláshoz és a megjegyzéshez."
+      }
+    ],
+    "ctaTitle": "Próbáld ki <i>A csillagos éjen</i>."
+  }
+}

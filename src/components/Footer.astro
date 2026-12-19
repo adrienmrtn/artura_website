@@ -1,47 +1,61 @@
 ---
 import { SITE, APP } from '../config';
+import { LOCALES, getDict, lp } from '../i18n';
+interface Props { lang?: string; translated?: string }
+const { lang = 'en', translated } = Astro.props;
+const t = getDict(lang);
+const f = t.footer;
+const u = (path: string) => lp(lang, path);
 ---
 <footer class="site-foot">
   <div class="wrap">
     <div class="foot-cols">
       <div>
-        <a class="brand" href="/"><img src="/img/icon-192.png" alt="" width="34" height="34" loading="lazy" />Artura</a>
-        <p class="muted" style="margin-top:14px;max-width:24em">One masterpiece a day, the story behind it in five minutes, and a way to remember it.</p>
+        <a class="brand" href={u('/')}><img src="/img/icon-192.png" alt="" width="34" height="34" loading="lazy" />Artura</a>
+        <p class="muted" style="margin-top:14px;max-width:24em">{f.tagline}</p>
       </div>
-      <nav aria-label="The app">
-        <div class="h">The app</div>
-        <a href={APP.link}>Get the app</a>
-        <a href="/#how-it-works">How it works</a>
-        <a href="/#faq">FAQ</a>
-        <a href="/about/">About Artura</a>
-        <a href={`mailto:${SITE.email}`}>Contact</a>
+      <nav aria-label={f.app}>
+        <div class="h">{f.app}</div>
+        <a href={APP.link}>{f.getApp}</a>
+        <a href={u('/#how-it-works')}>{t.nav.howItWorks}</a>
+        <a href={u('/#faq')}>{f.faq}</a>
+        <a href={u('/about/')}>{f.aboutArtura}</a>
+        <a href={`mailto:${SITE.email}`}>{f.contact}</a>
       </nav>
-      <nav aria-label="Comparisons">
-        <div class="h">Comparisons</div>
-        <a href="/best-art-history-apps/">Best art history apps</a>
-        <a href="/artura-vs-dailyart/">Artura vs DailyArt</a>
-        <a href="/best-art-history-apps/#who-should-pick-what">Which app to choose</a>
+      <nav aria-label={f.comparisons}>
+        <div class="h">{f.comparisons}</div>
+        <a href={u('/best-art-history-apps/')}>{f.bestApps}</a>
+        <a href={u('/artura-vs-dailyart/')}>{f.versus}</a>
+        <a href={u('/best-art-history-apps/#who-should-pick-what')}>{f.whichApp}</a>
       </nav>
-      <nav aria-label="Artworks">
-        <div class="h">Artworks</div>
-        <a href="/artworks/gogh-the-starry-night/"><i>The Starry Night</i></a>
-        <a href="/artworks/vinci-mona-lisa/"><i>Mona Lisa</i></a>
-        <a href="/artworks/klimt-the-kiss/"><i>The Kiss</i></a>
-        <a href="/artworks/">All artworks</a>
-        <a href="/movements/">All movements</a>
+      <nav aria-label={f.artworks}>
+        <div class="h">{f.artworks}</div>
+        <a href="/artworks/gogh-the-starry-night/"><i>{f.starryNight}</i></a>
+        <a href="/artworks/vinci-mona-lisa/"><i>{f.monaLisa}</i></a>
+        <a href="/artworks/klimt-the-kiss/"><i>{f.theKiss}</i></a>
+        <a href={u('/artworks/')}>{f.allArtworks}</a>
+        <a href={u('/movements/')}>{f.allMovements}</a>
       </nav>
       <div class="foot-cartel">
-        <div style="font-weight:700">The Artura team</div>
-        <div><i>The Artura Website</i>, 2026</div>
-        <div class="muted">HTML, CSS and public-domain masterpieces on screen</div>
-        <div class="muted">Dimensions variable</div>
-        <div class="muted">Gift of the authors to your curiosity</div>
+        <div style="font-weight:700">{f.cartelTeam}</div>
+        <div set:html={f.cartelTitle} />
+        <div class="muted">{f.cartelMedium}</div>
+        <div class="muted">{f.cartelSize}</div>
+        <div class="muted">{f.cartelGift}</div>
       </div>
     </div>
+    <nav class="foot-langs" aria-label={f.languages}>
+      <div class="h">{f.languages}</div>
+      <ul>
+        {LOCALES.map((l) => (
+          <li><a href={lp(l.code, translated ?? '/')} lang={l.tag} hreflang={l.tag} aria-current={l.code === lang ? 'true' : undefined}>{l.name}</a></li>
+        ))}
+      </ul>
+    </nav>
     <div class="foot-legal">
       <span>© 2026 {SITE.publisher}</span>
-      <span>Artwork images: public domain or Creative Commons, credited on each page</span>
-      <span>Other app names are trademarks of their owners, not affiliated with Artura.</span>
+      <span>{f.legalImages}</span>
+      <span>{f.legalTrademarks}</span>
     </div>
   </div>
 </footer>

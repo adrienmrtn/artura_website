@@ -1,0 +1,117 @@
+{
+  "versus": {
+    "title": "Artura vs DailyArt: kumb kunstirakendus valida?",
+    "description": "Artura või DailyArt? Mõlemad näitavad päevas ühte teost. DailyArt jutustab selle loo minutiga, Artura teeb sellest tunni ja aitab meelde jätta. Võrdle neid.",
+    "headline": "Artura vs DailyArt: kumb kunstirakendus valida?",
+    "crumb": "Artura vs DailyArt",
+    "kicker": "Silmast silma",
+    "h1": "Artura või DailyArt: kumb valida kunsti õppimiseks?",
+    "summary": "Mõlemad näitavad sulle päevas ühte kunstiteost. DailyArt jutustab selle loo umbes minutiga ja kataloog on palju suurem. Artura teeb sellest viieminutilise tunni, mis suumib detailidele, ja aitab seejärel viktoriini, kordamiskaartide ja mängudega meelde jätta. Vali DailyArt sirvimiseks, Artura õppimiseks.",
+    "byline": "Autor: <a class=\"u\" href=\"{aboutUrl}\">Artura tiim</a>, kes Arturat teeb",
+    "readTime": "6 min lugemist",
+    "verdictTitle": "Otsus 30 sekundiga",
+    "chooseDaily": "Vali DailyArt, kui…",
+    "chooseArtura": "Vali Artura, kui…",
+    "forDaily": [
+      "tahad igal päeval ilusat kunstiteost ja lühikest teksti, minutiga",
+      "sulle on oluline suur kataloog: üle 4000 teose",
+      "reklaamid ei sega sind või plaanid minna Premiumile"
+    ],
+    "forArtura": [
+      "tahad õppida maali vaatama, detail detaili haaval",
+      "tahad loetu meelde jätta viktoriini, kordamiskaartide ja mängudega",
+      "tahad rakendust ilma reklaamideta, mis on kirjutatud algajatele"
+    ],
+    "duelTitle": "Kuidas Artura ja DailyArt punkt-punktilt võrdlevad?",
+    "duelText": "Kaheksa kriteeriumi, päevasest ajakulust tasuta versioonini. Viimane veerg ütleb, kumb on parem, ka siis, kui see pole meie.",
+    "duelCaption": "Artura ja DailyArt kaheksa kriteeriumi alusel",
+    "colCriterion": "Kriteerium",
+    "colAdvantage": "Eelis",
+    "rows": [
+      {
+        "k": "Idee",
+        "us": "Üks kunstiteos päevas, muudetud juhendatud tunniks",
+        "them": "Üks kunstiteos päevas koos lühikese tekstiga",
+        "win": "Sõltub sinust"
+      },
+      {
+        "k": "Aeg päevas",
+        "us": "Umbes 5 minutit, tund ja mäng kaasa arvatud",
+        "them": "Üks kuni kaks minutit lugemist",
+        "win": "DailyArt"
+      },
+      {
+        "k": "Kataloog",
+        "us": "{artworks} põhjalikult selgitatud teost, {movements} kunstisuunda",
+        "them": "Üle 4000 teose ja 1200 kunstniku elulugu",
+        "win": "DailyArt"
+      },
+      {
+        "k": "Vaatama õppimine",
+        "us": "Kaamera suumib olulistele detailidele",
+        "them": "Terve pilt, mida uurida omal käel",
+        "win": "Artura"
+      },
+      {
+        "k": "Meelde jätmine",
+        "us": "Tunni lõpu viktoriin, igapäevased kordamiskaardid ja 4 mängu",
+        "them": "Meeldejätmise vahendeid ei reklaamita",
+        "win": "Artura"
+      },
+      {
+        "k": "Reklaamid",
+        "us": "Ei ole",
+        "them": "Tasuta versioonis",
+        "win": "Artura"
+      },
+      {
+        "k": "Tasuta versioon",
+        "us": "Üks täistund päevas",
+        "them": "Päeva kunstiteos, reklaamidega",
+        "win": "Sõltub sinust"
+      },
+      {
+        "k": "Platvormid",
+        "us": "iPhone (vidinaga), Android",
+        "them": "iPhone, Android",
+        "win": "Viik"
+      }
+    ],
+    "source": "Allikad: mõlema rakenduse App Store’i lehed ja väljaandjate veebilehed, kontrollitud {date}.",
+    "storyTitle": "Sama rituaal, kaks lähenemist",
+    "story1": "Mõlemad rakendused lähtuvad samast heast ideest: üks kunstiteos päevas, et kunst leiaks väikese koha sinu päevas. Erinevus on selles, mis juhtub edasi.",
+    "story2": "DailyArt näitab sulle teost ja jutustab selle loo mõne lõiguga. See on kiire ja meeldiv ning kataloog on tohutu: üle 4000 meistriteose ja 1200 kunstniku elulugu.",
+    "story3": "Artura teeb päeva teosest tunni. Liigud läbi selle ühe lühikese lõigu kaupa, kaamera läheb detailile, mida tekst kirjeldab (täht, peegeldus, peidetud sümbol), ja lõpus kontrollib viktoriin, mida said aru.",
+    "memoryTitle": "Miks Artura aitab rohkem meelde jätta?",
+    "memory": "Hea loo lugemisest ei piisa, et seda nädala pärast mäletada. Artura kordamine toob iga päev tagasi kaardid sinu juba loetud tundidest, veidi korraga, et nimed, daatumid ja mõtted jääksid külge. Neli mängu, Salasuum, Ajajoon, Tõsi või vale ja Palett, treenivad su silma kataloogi teostel.",
+    "bothTitle": "Miks mitte kasutada mõlemat?",
+    "both": "Nad täiendavad teineteist hästi: DailyArt laialt sirvimiseks, Artura sügavamale minemiseks ja meelde jätmiseks. Kui jätad alles ainult ühe ja sinu eesmärk on õppida, vali see, mis toob sind loetu juurde tagasi. Täieliku pildi saad meie <a href=\"{compareUrl}\">8 parima kunstiajaloo rakenduse võrdlusest</a>.",
+    "asideLabel": "Näide detailist Artura tunnis",
+    "imageAlt": "Vincent van Goghi „Tähistaevane öö“",
+    "cartelTitle": "<i>Tähistaevane öö</i>, 1889",
+    "cartelMedium": "Õli lõuendil, 73,7 × 92,1 cm · New Yorgi Moodsa Kunsti Muuseum",
+    "detail": "Kirik: selle enda aknad jäävad pimedaks. Piirjooned on tõmmatud kindlate tumedate pintslitõmmetega, mille harjumuse võttis Van Gogh üle oma kogutud Jaapani trükkidelt.",
+    "fact": "Terav tornitipp meenutab rohkem Hollandi kirikuid, kus Vincent üles kasvas, kui Saint-Rémy jässakamat kellatorni. Koduigatsev põhjamaine tipp on pugenud Provence’i ööse.",
+    "readFull": "Loe terve „Tähistaevase öö“ tund",
+    "faqTitle": "Küsimused Artura ja DailyArti kohta",
+    "faq": [
+      {
+        "q": "Kas Artura on DailyArti alternatiiv?",
+        "a": "Jah. Mõlemad annavad sulle päevas ühe kunstiteose. Artura lisab juhendatud tunni, mis suumib detailidele, tunni lõpu viktoriini, igapäevased kordamiskaardid ja neli mängu, mis aitavad meelde jätta."
+      },
+      {
+        "q": "Kas Artura ja DailyArt on tasuta?",
+        "a": "Mõlemal on tasuta versioon. Artura oma annab sulle iga päev ühe täistunni, ilma reklaamideta. DailyArti oma annab päeva kunstiteose, reklaamidega. Mõlemal on rohkema jaoks tasuline tellimus; hinnad erinevad riigiti ja on näha poodides."
+      },
+      {
+        "q": "Kummal on rohkem kunstiteoseid?",
+        "a": "DailyArtil, üle 4000 teose. Artura selgitab vähem, {artworks}, kuid igaüht põhjalikult, oma tunni ja viktoriiniga."
+      },
+      {
+        "q": "Kas võin kasutada mõlemat?",
+        "a": "Jah, need sobivad hästi kokku: DailyArt laialt sirvimiseks, Artura sügavamale minemiseks ja meelde jätmiseks."
+      }
+    ],
+    "ctaTitle": "Proovi seda <i>Tähistaevase öö</i> peal."
+  }
+}

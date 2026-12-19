@@ -1,0 +1,18 @@
+{
+  "artworks": {
+    "title": "{artworks} opere d’arte famose spiegate | Artura",
+    "description": "Tutte le opere dell’app Artura, dall’antico Egitto ai primi dipinti astratti: {artworks} capolavori in {movements} movimenti, ognuno con la sua storia, i dettagli e un quiz.",
+    "kicker": "Il catalogo di Artura",
+    "h1": "{artworks} opere d’arte, spiegate una alla volta",
+    "summary": "Qui trovi tutte le opere dell’app Artura: {artworks} dipinti, sculture e stampe di {artists} artisti, raggruppati in {movements} movimenti, dall’antico Egitto alle avanguardie di inizio Novecento. Ogni pagina racconta la storia dell’opera, ne mostra da vicino i dettagli chiave e si chiude con un breve quiz.",
+    "inShort": "In breve",
+    "labelArtworks": "Opere",
+    "labelMovements": "Movimenti",
+    "labelArtists": "Artisti",
+    "labelImages": "Immagini",
+    "imagesValue": "Pubblico dominio o licenze aperte",
+    "start": "Da dove cominciare",
+    "all": "Tutte le opere per movimento",
+    "aboutMovement": "Su {name}"
+  }
+}

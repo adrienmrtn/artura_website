@@ -1,0 +1,18 @@
+{
+  "artworks": {
+    "title": "{artworks} garsūs kūriniai: paaiškinimai pagal kryptį | Artura",
+    "description": "Visi Artura programėlės kūriniai nuo senovės Egipto iki pirmųjų abstrakčių paveikslų: {artworks} garsių darbų, {movements} meno krypčių, su istorija, detalėmis ir viktorina.",
+    "kicker": "Artura katalogas",
+    "h1": "{artworks} kūrinių, paaiškintų po vieną",
+    "summary": "Čia – visi Artura programėlės kūriniai: {artworks} paveikslų, skulptūrų ir graviūrų, sukurtų {artists} dailininkų ir suskirstytų į {movements} meno krypčių nuo senovės Egipto iki XX a. pradžios avangardo. Kiekvienas puslapis pasakoja kūrinio istoriją, parodo svarbiausias detales iš arti ir baigiasi trumpa viktorina.",
+    "inShort": "Trumpai",
+    "labelArtworks": "Kūriniai",
+    "labelMovements": "Meno kryptys",
+    "labelArtists": "Dailininkai",
+    "labelImages": "Vaizdai",
+    "imagesValue": "Visuomenės nuosavybė arba atviros licencijos",
+    "start": "Nuo ko pradėti",
+    "all": "Visi kūriniai pagal kryptį",
+    "aboutMovement": "Apie: {name}"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "artworks": {
+    "title": "유명 작품 {artworks}점 해설, 사조별 | Artura",
+    "description": "고대 이집트부터 최초의 추상화까지, Artura 앱의 모든 작품. 사조 {movements}개, 명화 {artworks}점을 이야기와 디테일, 퀴즈로 만나 보세요.",
+    "kicker": "Artura 작품 목록",
+    "h1": "작품 {artworks}점, 한 점씩 풀어 드려요",
+    "summary": "Artura 앱에 담긴 모든 작품이에요. 화가 {artists}명의 회화, 조각, 판화 {artworks}점이 고대 이집트부터 20세기 초 아방가르드까지 미술 사조 {movements}개로 나뉘어 있어요. 작품마다 이야기를 들려주고, 핵심 디테일을 가까이서 보여 주고, 짧은 퀴즈로 마무리해요.",
+    "inShort": "한눈에 보기",
+    "labelArtworks": "작품",
+    "labelMovements": "미술 사조",
+    "labelArtists": "화가",
+    "labelImages": "이미지",
+    "imagesValue": "퍼블릭 도메인 또는 오픈 라이선스",
+    "start": "어디서 시작할까요?",
+    "all": "사조별 전체 작품",
+    "aboutMovement": "{name} 알아보기"
+  }
+}

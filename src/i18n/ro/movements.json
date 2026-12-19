@@ -1,0 +1,157 @@
+{
+  "movements": {
+    "title": "Curente artistice explicate: {movements} perioade | Artura",
+    "description": "Ghid pe înțelesul tuturor al celor {movements} curente artistice, de la lumea antică și Renaștere la impresionism, cubism și abstracție, cu operele-cheie explicate.",
+    "kicker": "Istoria artei în {movements} săli",
+    "h1": "Curente artistice, din lumea antică până la avangardă",
+    "summary": "Un curent artistic este un stil sau o manieră de lucru împărtășită de un grup de artiști la un anumit moment și într-un anumit loc. Catalogul Artura este împărțit în {movements} astfel de curente, în ordine cronologică aproximativă, de la sculptura egipteană din jurul anului 2600 î.Hr. până la experimentele abstracte și dadaiste din anii 1920. Fiecare pagină de mai jos explică curentul pe înțelesul tuturor și enumeră operele lui principale.",
+    "allLabel": "Toate curentele",
+    "list": {
+      "antiquity": {
+        "name": "Lumea antică",
+        "period": "2600 î.Hr.–300 d.Hr.",
+        "intro": "Secțiunea Lumea antică cuprinde arta creată în Egipt, Mesopotamia, Grecia și Roma, din jurul anului 2600 î.Hr. până în anul 300 d.Hr."
+      },
+      "gothic": {
+        "name": "Gotic și protorenaștere",
+        "period": "1280–1430",
+        "intro": "Pictura gotică și protorenascentistă este arta Italiei și a Europei de Nord între aproximativ 1280 și 1430, perioada în care pictorii au început să dea personajelor sacre greutate, spațiu și sentiment."
+      },
+      "early_netherlandish": {
+        "name": "Primitivii flamanzi",
+        "period": "1420–1500",
+        "intro": "Pictura primitivilor flamanzi este arta Flandrei și a Țărilor de Jos între aproximativ 1420 și 1500, celebră pentru tehnica uleiului și pentru detaliile ei microscopice."
+      },
+      "renaissance": {
+        "name": "Renașterea italiană",
+        "period": "1420–1570",
+        "intro": "Renașterea italiană este perioada dintre aproximativ 1420 și 1570 în care artiștii din Florența, Roma și Veneția au reconstruit pictura și sculptura pe baza studiului naturii, a anatomiei, a perspectivei și a Romei antice."
+      },
+      "northern_renaissance": {
+        "name": "Renașterea nordică",
+        "period": "1490–1570",
+        "intro": "Renașterea nordică este arta Germaniei, a Țărilor de Jos și a vecinilor lor între aproximativ 1490 și 1570, când ideile italiene s-au întâlnit cu gustul nordic pentru detaliul exact."
+      },
+      "mannerism": {
+        "name": "Manierism",
+        "period": "1520–1610",
+        "intro": "Manierismul este stilul care a urmat Înaltei Renașteri în Italia, între aproximativ 1520 și 1610, când artiștii alungeau trupurile, răsuceau pozele și alegeau intenționat culori ciudate."
+      },
+      "baroque": {
+        "name": "Baroc",
+        "period": "1600–1700",
+        "intro": "Arta barocă este stilul dramatic al Europei secolului al XVII-lea, construit pe lumină și umbră puternice, pe mișcare și pe o emoție menită să-l miște pe privitor."
+      },
+      "siecledor": {
+        "name": "Epoca de aur olandeză",
+        "period": "1600–1700",
+        "intro": "Epoca de aur olandeză este secolul al XVII-lea în Republica Olandeză, când o națiune bogată de negustori cumpăra pe o piață liberă scene din viața de zi cu zi, portrete, peisaje și naturi moarte."
+      },
+      "rococo": {
+        "name": "Rococo și secolul al XVIII-lea",
+        "period": "1715–1790",
+        "intro": "Rococoul și pictura secolului al XVIII-lea cuprind arta ușoară și jucăușă dintre aproximativ 1715 și 1790, de la petrecerile elegante ale lui Watteau până la portretele și peisajele urbane ale Iluminismului."
+      },
+      "neoclassicism": {
+        "name": "Neoclasicism",
+        "period": "1760–1860",
+        "intro": "Neoclasicismul este curentul dintre aproximativ 1760 și 1860 care s-a întors spre Grecia și Roma antice în căutare de linii limpezi, ordine liniștită și subiecte morale."
+      },
+      "romanticism": {
+        "name": "Romantism",
+        "period": "1780–1860",
+        "intro": "Romantismul este curentul dintre aproximativ 1780 și 1860 care a pus emoția, imaginația și forța naturii mai presus de rațiune și de reguli."
+      },
+      "ukiyoe": {
+        "name": "Ukiyo-e",
+        "period": "1680–1860",
+        "intro": "Ukiyo-e, „imagini ale lumii plutitoare”, este arta japoneză a xilogravurilor și a picturilor create mai ales la Edo (Tokyo), de la sfârșitul secolului al XVII-lea până la mijlocul secolului al XIX-lea."
+      },
+      "east_asian": {
+        "name": "Pictura chineză și japoneză",
+        "period": "750–1720",
+        "intro": "Pictura chineză și japoneză din Artura se întinde între aproximativ 750 și 1720, de la caii dinastiei Tang la peisajele monumentale din epoca Song și la paravanele aurite japoneze."
+      },
+      "realism": {
+        "name": "Realism",
+        "period": "1845–1890",
+        "intro": "Realismul este curentul dintre aproximativ 1845 și 1890 care a ales să picteze oamenii obișnuiți și viața modernă așa cum erau ele cu adevărat, fără să le idealizeze."
+      },
+      "american": {
+        "name": "Pictura americană",
+        "period": "1780–1930",
+        "intro": "Pictura americană din Artura cuprinde perioada dintre aproximativ 1780 și 1930, de la primii pictori ai noii națiuni până la peisajele, portretele și scenele urbane ale unei țări în schimbare rapidă."
+      },
+      "preraphaelite": {
+        "name": "Prerafaeliții și epoca victoriană",
+        "period": "1848–1900",
+        "intro": "Prerafaeliții au fost un grup de tineri pictori englezi, înființat în 1848, care au respins regulile academice și s-au uitat înapoi la arta de dinaintea lui Rafael, în căutare de culoare vie și detaliu precis."
+      },
+      "academic": {
+        "name": "Arta academică",
+        "period": "1830–1900",
+        "intro": "Arta academică este stilul lustruit predat în școlile oficiale de artă și expus la Salonul de la Paris în secolul al XIX-lea, apreciat pentru desenul perfect, finisajul neted și subiectele nobile."
+      },
+      "impressionnisme": {
+        "name": "Impresionism",
+        "period": "1867–1910",
+        "intro": "Impresionismul este curentul născut în Franța în anii 1860 și 1870, ai cărui pictori lucrau repede, adesea în aer liber, ca să surprindă lumina, vremea și viața modernă în tușe vizibile."
+      },
+      "neo_impressionism": {
+        "name": "Neoimpresionism",
+        "period": "1884–1910",
+        "intro": "Neoimpresionismul este curentul lansat de Georges Seurat la jumătatea anilor 1880, care a înlocuit tușele rapide ale impresioniștilor cu puncte mici de culoare pură, așezate după teoriile opticii."
+      },
+      "postimp": {
+        "name": "Postimpresionism",
+        "period": "1885–1910",
+        "intro": "Postimpresionism este numele dat pictorilor din anii 1880 și 1890 care au pornit de la impresionism și au apucat pe drumuri foarte personale, spre structură, emoție sau simbol."
+      },
+      "symbolism": {
+        "name": "Simbolism",
+        "period": "1860–1915",
+        "intro": "Simbolismul este curentul dintre aproximativ 1860 și 1915 care s-a îndepărtat de lumea vizibilă ca să picteze visul, mitul, dorința, neliniștea și moartea."
+      },
+      "secession": {
+        "name": "Art Nouveau și Secesiunea vieneză",
+        "period": "1890–1918",
+        "intro": "Art Nouveau și Secesiunea vieneză sunt curentele decorative dintre aproximativ 1890 și 1918 care au rupt-o cu stilurile istorice și au folosit linia curbă, ornamentul și natura în pictură, afișe și design."
+      },
+      "fauvism": {
+        "name": "Fovism",
+        "period": "1904–1917",
+        "intro": "Fovismul este curentul francez de scurtă durată, la apogeu între 1905 și 1908, ai cărui pictori foloseau culoarea pură, nenaturală, direct din tub, ca să exprime sentimentul, nu să descrie realitatea."
+      },
+      "expressionism": {
+        "name": "Expresionism",
+        "period": "1903–1925",
+        "intro": "Expresionismul este curentul, mai puternic în Germania și în Austria între aproximativ 1903 și 1925, care deforma forma și culoarea ca să arate emoția interioară și neliniștea vieții moderne."
+      },
+      "cubism": {
+        "name": "Cubism",
+        "period": "1909–1925",
+        "intro": "Cubismul este curentul început la Paris în jurul anilor 1907–1909, care descompunea obiectele în planuri și le arăta din mai multe unghiuri deodată."
+      },
+      "futurism": {
+        "name": "Futurism",
+        "period": "1909–1920",
+        "intro": "Futurismul este curentul de avangardă italian lansat în 1909, care glorifica viteza, mașinile, orașele și violența și încerca să picteze mișcarea însăși."
+      },
+      "abstraction": {
+        "name": "Abstracționism și avangardă",
+        "period": "1907–1930",
+        "intro": "Abstracționismul și avangarda timpurie cuprind anii dintre aproximativ 1907 și 1930, când artiștii au făcut pentru prima dată picturi care nu reprezintă nimic recognoscibil."
+      },
+      "dada_surrealism": {
+        "name": "Dadaism și începuturile suprarealismului",
+        "period": "1912–1930",
+        "intro": "Dadaismul și începuturile suprarealismului sunt curentele dintre aproximativ 1912 și 1930 care, după Primul Război Mondial, și-au bătut joc de rațiune și de artă însăși, apoi s-au întors spre vis și spre inconștient."
+      },
+      "world": {
+        "name": "Africa, Asia și Americile",
+        "period": "1200 î.Hr.–1600",
+        "intro": "Africa, Asia și Americile reunesc capodopere create în afara tradiției europene, de la un cap colosal olmec și Armata de teracotă până la un bronz Chola, o mască de fildeș din Benin și un moai din Rapa Nui."
+      }
+    }
+  }
+}

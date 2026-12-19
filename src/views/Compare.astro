@@ -1,0 +1,168 @@
+---
+import Base from '../layouts/Base.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import Faq from '../components/Faq.astro';
+import Cta from '../components/Cta.astro';
+import { SITE } from '../config';
+import { APPS, BRIEF_APPS, CHECKED, strong, weak } from '../data/competitors';
+import { breadcrumbs, faqPage, abs, SPEAKABLE } from '../lib/schema';
+import { getDict, getLocale, fill, lp, longDate, plain } from '../i18n';
+
+interface Props { lang?: string }
+const { lang = 'en' } = Astro.props;
+const t = getDict(lang);
+const c = t.compare;
+const u = (p: string) => lp(lang, p);
+
+const site = Astro.site!;
+const path = u('/best-art-history-apps/');
+const title = c.title;
+const description = c.description;
+const date = longDate(lang, CHECKED);
+const vars = { date, email: SITE.email, aboutUrl: u('/about/'), versusUrl: u('/artura-vs-dailyart/') };
+const f = (s: string) => fill(s, vars);
+const cls = (v: string) => (strong(v) ? 'y' : weak(v) ? 'n' : undefined);
+// English decides the color of a cell, the language its text.
+const apps = APPS.map((a) => ({ ...a, en: a.row, ...c.apps[a.id] }));
+const cols = ['daily', 'lessons', 'games', 'review', 'museums'] as const;
+const faq = c.faq.map((x) => ({ q: x.q, a: f(x.a) }));
+const crumbs = [{ name: t.crumbs.home, path: u('/') }, { name: t.nav.compare, path }];
+
+const graph = [
+  breadcrumbs(site, crumbs),
+  {
+    '@type': 'Article', '@id': abs(site, path) + '#article', headline: c.h1, description,
+    datePublished: SITE.published, dateModified: SITE.updated, author: { '@id': abs(site, '/#organization') }, publisher: { '@id': abs(site, '/#organization') },
+    mainEntityOfPage: abs(site, path), inLanguage: lang === 'en' ? 'en-US' : getLocale(lang).tag, isAccessibleForFree: true, image: abs(site, '/og-default.jpg'), speakable: SPEAKABLE,
+    mainEntity: {
+      '@type': 'ItemList', name: c.listName, numberOfItems: APPS.length,
+      itemListElement: APPS.map((a, i) => ({ '@type': 'ListItem', position: i + 1, name: a.name, url: abs(site, `${path}#${a.id}`) })),
+    },
+  },
+  faqPage(site, path, faq.map((x) => ({ q: x.q, a: plain(x.a) }))),
+];
+---
+<Base title={title} description={description} type="article" graph={graph} published={SITE.published} modified={SITE.updated} lang={lang} translated="/best-art-history-apps/">
+  <header class="wrap page-head">
+    <Breadcrumbs items={crumbs} lang={lang} />
+    <div class="art-head">
+      <div class="stack">
+        <p class="kicker">{c.kicker} · {fill(t.updated, { date: longDate(lang, SITE.updated) })}</p>
+        <h1 class="h1">{c.h1}</h1>
+        <p class="article-summary" set:html={c.summary} />
+        <div class="byline"><span set:html={f(c.byline)} /><span>{c.readTime}</span><span set:html={fill(c.checked, { date: `<time datetime="${SITE.updated}">${longDate(lang, SITE.updated)}</time>` })} /></div>
+      </div>
+      <aside class="cartel" aria-labelledby="t-brief">
+        <h2 id="t-brief">{c.inShort}</h2>
+        <dl>{c.brief.map((need, i) => <div><dt>{need}</dt><dd>{BRIEF_APPS[i]}</dd></div>)}</dl>
+      </aside>
+    </div>
+    <p class="disclosure" set:html={c.disclosure} />
+  </header>
+
+  <section class="wrap" aria-labelledby="t-list" style="padding-bottom:72px">
+    <h2 id="t-list" class="kicker" style="margin-bottom:12px">{c.listTitle}</h2>
+    <ol class="ix" style="font-size:34px">{apps.map((a) => <li><a href={`#${a.id}`}>{a.name}</a></li>)}</ol>
+  </section>
+
+  <section class="sec on-wall" aria-labelledby="t-table">
+    <div class="wrap">
+      <div class="g g-5-7 end-y" style="margin-bottom:40px">
+        <h2 id="t-table" class="h2">{c.tableTitle}</h2>
+        <p class="sub">{c.tableText}</p>
+      </div>
+      <div class="card-table table-scroll">
+        <table class="ct" style="min-width:920px">
+          <caption class="vh">{c.tableCaption}</caption>
+          <thead><tr>
+            <th scope="col" style="width:16%">{c.cols.app}</th>{cols.map((k) => <th scope="col">{c.cols[k]}</th>)}<th scope="col">{c.cols.free}</th>
+          </tr></thead>
+          <tbody>
+            {apps.map((a) => (
+              <tr class={a.us ? 'us' : undefined}>
+                <th scope="row"><a class="plain" href={`#${a.id}`}>{a.name}</a></th>
+                {cols.map((k) => <td class={cls(a.en[k])}>{a.row[k]}</td>)}
+                <td>{a.row.free}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p class="source">{f(c.tableSource)}</p>
+    </div>
+  </section>
+
+  <section class="sec wrap" aria-labelledby="t-apps">
+    <div class="g g-5-7 end-y" style="margin-bottom:40px">
+      <h2 id="t-apps" class="h2">{c.detailTitle}</h2>
+      <p class="sub">{c.detailText}</p>
+    </div>
+    <div class="entries">
+      {apps.map((a, i) => (
+        <article id={a.id} class={`entry${a.us ? ' us' : ''}`}>
+          <div class="n">{String(i + 1).padStart(2, '0')}</div>
+          <div>
+            <h3>{a.name}</h3>
+            <p class="best">{a.best}</p>
+            <p>{a.desc}</p>
+          </div>
+          <dl class="pc">
+            <dt class="pro">{c.pros}</dt><dd>{a.pros}</dd>
+            <dt class="con">{c.cons}</dt><dd>{a.cons}</dd>
+          </dl>
+          <dl class="facts">
+            <dt>{c.cols.free}</dt><dd>{a.free}</dd>
+            <dt>{c.platforms}</dt><dd>{a.platforms}</dd>
+          </dl>
+        </article>
+      ))}
+    </div>
+  </section>
+
+  <section id="who-should-pick-what" class="sec on-wall" aria-labelledby="t-who">
+    <div class="wrap g g-4-8">
+      <div class="stack-sm">
+        <h2 id="t-who" class="h2">{c.whoTitle}</h2>
+        <p class="sub">{c.whoText}</p>
+      </div>
+      <div>
+        <div class="who-row head"><span>{c.whoSituation}</span><span>{c.whoPick}</span></div>
+        <ul class="who" style="border-top-width:2px">
+          {c.profiles.map((p) => (
+            <li class="who-row">
+              <div class="need">{p.need}</div>
+              <div><div class="pick">{p.pick}</div><p class="muted" style="margin-top:4px">{p.why}</p></div>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="methodology" class="sec wrap" aria-labelledby="t-method">
+    <div class="g g-4-8">
+      <h2 id="t-method" class="h2">{c.methodTitle}</h2>
+      <div>
+        <p class="sub">{c.methodText}</p>
+        <ol class="crit">
+          {c.criteria.map((x, i) => <li><span class="num">{String(i + 1).padStart(2, '0')}</span><div class="name">{x.name}</div><p>{x.desc}</p></li>)}
+        </ol>
+        <div class="prose">
+          <p>{f(c.method1)}</p>
+          <p set:html={f(c.method2)} />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <Faq qa={faq} title={c.faqTitle} lang={lang}>
+    <p class="kicker" style="margin-top:24px">{c.readNext}</p>
+    <ul class="stack-sm" style="font-weight:600">
+      <li><a class="u" href={u('/artura-vs-dailyart/')}>{t.footer.versus}</a></li>
+      <li><a class="u" href="/artworks/gogh-the-starry-night/" set:html={c.nextStarry} /></li>
+      <li><a class="u" href={u('/movements/')}>{c.nextMovements}</a></li>
+    </ul>
+  </Faq>
+
+  <Cta title={c.ctaTitle} lang={lang} />
+</Base>

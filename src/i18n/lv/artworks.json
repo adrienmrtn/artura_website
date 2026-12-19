@@ -1,0 +1,18 @@
+{
+  "artworks": {
+    "title": "{artworks} slaveni mākslas darbi ar skaidrojumu | Artura",
+    "description": "Visi Artura lietotnes mākslas darbi, no senās Ēģiptes līdz pirmajām abstraktajām gleznām: {artworks} slavenu darbu {movements} virzienos, katram stāsts, detaļas un viktorīna.",
+    "kicker": "Artura katalogs",
+    "h1": "{artworks} mākslas darbi, katrs ar savu stāstu",
+    "summary": "Šeit ir visi Artura lietotnes darbi: {artworks} gleznas, skulptūras un grafikas, ko radījuši {artists} mākslinieki, sadalīti {movements} virzienos no senās Ēģiptes līdz 20. gadsimta sākuma avangardam. Katra lapa pastāsta darba stāstu, parāda tā svarīgākās detaļas tuvplānā un beidzas ar īsu viktorīnu.",
+    "inShort": "Īsumā",
+    "labelArtworks": "Mākslas darbi",
+    "labelMovements": "Virzieni",
+    "labelArtists": "Mākslinieki",
+    "labelImages": "Attēli",
+    "imagesValue": "Publiskais īpašums vai atvērtās licences",
+    "start": "No kā sākt",
+    "all": "Visi mākslas darbi pa virzieniem",
+    "aboutMovement": "Par virzienu: {name}"
+  }
+}

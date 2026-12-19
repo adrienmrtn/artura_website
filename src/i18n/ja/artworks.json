@@ -1,0 +1,18 @@
+{
+  "artworks": {
+    "title": "名画{artworks}点をやさしく解説 | Artura",
+    "description": "古代エジプトから初期の抽象画まで、{movements}の美術様式にわたる名画{artworks}点を、物語とクイズつきで紹介します。",
+    "kicker": "Arturaのカタログ",
+    "h1": "名画{artworks}点を、1点ずつやさしく解説",
+    "summary": "Arturaアプリに収録しているすべての作品です。古代エジプトから20世紀初頭のアヴァンギャルドまで、{artists}人の芸術家による絵画・彫刻・版画{artworks}点を、{movements}の美術様式に分けて紹介します。各ページでは、作品の物語を読み、見どころの細部を間近で眺め、最後に短いクイズで確かめられます。",
+    "inShort": "ひとことで言うと",
+    "labelArtworks": "作品",
+    "labelMovements": "美術様式",
+    "labelArtists": "芸術家",
+    "labelImages": "画像",
+    "imagesValue": "パブリックドメインまたはオープンライセンス",
+    "start": "まずはここから",
+    "all": "美術様式別・すべての名画",
+    "aboutMovement": "{name}について"
+  }
+}

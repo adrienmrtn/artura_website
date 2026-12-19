@@ -1,0 +1,18 @@
+{
+  "artworks": {
+    "title": "{artworks} poznatih umjetničkih djela objašnjeno | Artura",
+    "description": "Sva djela u aplikaciji Artura, od starog Egipta do prvih apstraktnih slika: {artworks} poznatih djela u {movements} umjetničkih pravaca, svako s pričom, detaljima i kvizom.",
+    "kicker": "Katalog Arture",
+    "h1": "{artworks} umjetničkih djela, jedno po jedno",
+    "summary": "Ovdje su sva djela iz aplikacije Artura: {artworks} slika, skulptura i grafika {artists} umjetnika, razvrstanih u {movements} umjetničkih pravaca, od starog Egipta do avangarde s početka 20. stoljeća. Svaka stranica priča priču o djelu, izbliza pokazuje njegove ključne detalje i završava kratkim kvizom.",
+    "inShort": "Ukratko",
+    "labelArtworks": "Djela",
+    "labelMovements": "Pravci",
+    "labelArtists": "Umjetnici",
+    "labelImages": "Slike",
+    "imagesValue": "Javna domena ili otvorene licencije",
+    "start": "S čime započeti",
+    "all": "Sva djela po umjetničkim pravcima",
+    "aboutMovement": "O pravcu: {name}"
+  }
+}

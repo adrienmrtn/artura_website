@@ -1,0 +1,162 @@
+{
+  "home": {
+    "title": "Artura: leer kunstgeschiedenis, elke dag één meesterwerk",
+    "description": "Artura is een gratis iPhone- en Android-app die elke dag één meesterwerk omzet in een les van vijf minuten, met details, quiz, herhaalkaartjes en spelletjes.",
+    "h1": "Leer kunstgeschiedenis, elke dag één meesterwerk.",
+    "lead": "Artura is een gratis iPhone- en Android-app die elke dag één meesterwerk omzet in een les van vijf minuten. Je leest het verhaal erachter, de camera zoomt in op de details, en daarna helpen een quiz, herhaalkaartjes en spelletjes je om het te onthouden.",
+    "facts": [
+      "Geen advertenties",
+      "5 minuten per dag",
+      "{artworks} kunstwerken, {movements} stromingen"
+    ],
+    "heroAlt": "De sterrennacht van Vincent van Gogh: een wervelende nachtelijke hemel boven een dorp, met op de voorgrond een donkere cipres",
+    "heroCaption": "<strong>Vincent van Gogh</strong>, <i>De sterrennacht</i>, juni 1889. Olieverf op doek, 73,7 × 92,1 cm. Museum of Modern Art, New York.",
+    "readLesson": "Lees de les",
+    "spots": [
+      {
+        "label": "De maan",
+        "title": "Maan of zon?",
+        "text": "Een oranje maansikkel zit midden in een gele schijf van licht, omringd door een bleekgroene gloed."
+      },
+      {
+        "label": "De morgenster",
+        "title": "De morgenster",
+        "text": "Vlak rechts van de cipres, laag aan de hemel."
+      },
+      {
+        "label": "De kerk",
+        "title": "De kerk",
+        "text": "Haar eigen ramen blijven donker."
+      }
+    ],
+    "wall": {
+      "title": "Van Leonardo tot Klimt.",
+      "text": "{artworks} meesterwerken, van het oude Egypte tot de eerste abstracte schilderijen, van Florence tot Edo. Elke dag kiest Artura er één en vertelt je wat het verbergt.",
+      "link": "Bekijk alle {artworks} kunstwerken"
+    },
+    "lesson": {
+      "phoneLabel": "Een Artura-les over De sterrennacht, zoals die op een telefoon verschijnt",
+      "artworkTitle": "De sterrennacht",
+      "artworkMeta": "Vincent van Gogh · 1889 · Museum of Modern Art, New York",
+      "intro": "Hij schilderde het in juni, een maand nadat hij zichzelf had laten opnemen in het psychiatrisch ziekenhuis Saint-Paul-de-Mausole, bij Saint-Rémy in het zuiden van Frankrijk.",
+      "didYouKnow": "Wist je dat?",
+      "fact": "Van Gogh mocht niet schilderen in zijn slaapkamer.",
+      "continue": "Verder",
+      "keyLabel": "Om te onthouden",
+      "key": "Dit is geen uitzicht door een raam.",
+      "title": "Vijf minuten, drie stappen.",
+      "text": "Een Artura-les voelt als samen een schilderij bekijken met een vriend die het goed kent.",
+      "steps": [
+        {
+          "name": "Lezen",
+          "text": "Het verhaal van het werk, in korte stukjes. Gewone woorden, geen vakjargon: als een techniek ertoe doet, zie je hem op het schilderij zelf."
+        },
+        {
+          "name": "Kijken",
+          "text": "De camera gaat naar het detail waar de tekst over praat: een ster, een weerspiegeling, een symbool verstopt in een hoek."
+        },
+        {
+          "name": "Onthouden",
+          "text": "Een quiz aan het eind, daarna herhaalkaartjes die het werk de dagen erna terugbrengen, en spelletjes om je oog te trainen."
+        }
+      ]
+    },
+    "keep": {
+      "title": "Gemaakt om te blijven hangen.",
+      "text": "Een mooi verhaal ben je binnen een week kwijt. Artura brengt je er steeds op terug, met een paar speelse minuten per dag.",
+      "quizTitle": "Een quiz na elke les",
+      "quizText": "Vier tot zes vragen over wat je net hebt gelezen en gezien, elk met uitleg.",
+      "quizLabel": "Quizvraag uit de les over De sterrennacht, met het juiste antwoord gemarkeerd",
+      "quizQuestion": "Wanneer is de nachtelijke hemel eigenlijk geschilderd?",
+      "quizOptions": [
+        "’s Nachts, buiten, bij lamplicht",
+        "’s Nachts, vanuit zijn slaapkamerraam",
+        "Overdag, in een atelier op de begane grond"
+      ],
+      "quizExplanation": "Hij mocht niet schilderen in zijn slaapkamer, dus werkte hij overdag, uit het hoofd en met schetsen.",
+      "reviewTitle": "Herhalen, elke dag een beetje",
+      "reviewText": "Bij het herhalen komen kaartjes terug uit de lessen die je hebt gelezen, zodat namen, jaartallen en ideeën blijven hangen. Wil je meer? Oefen vrij op elke stroming of kunstenaar.",
+      "reviewCount": "{n} kaartjes in de herhaling van vandaag",
+      "reviewCard": "Wie schilderde <i>De kus</i>?",
+      "reviewFlip": "Tik om het kaartje om te draaien",
+      "gamesTitle": "Vier spelletjes van twee minuten",
+      "gamesText": "Snelle rondes met werken uit de hele catalogus, om je oog te trainen tussen de lessen door.",
+      "gameAlt": "Spelscherm van {name}",
+      "games": [
+        {
+          "name": "Raadzoom",
+          "text": "Raad het kunstwerk aan de hand van een piepklein detail."
+        },
+        {
+          "name": "Tijdlijn",
+          "text": "Zet schilderijen in de juiste volgorde."
+        },
+        {
+          "name": "Waar of niet waar",
+          "text": "Test de verhalen waarvan je dacht dat je ze kende."
+        },
+        {
+          "name": "Palet",
+          "text": "Ontdek de kleuren achter het meesterwerk."
+        }
+      ],
+      "widgetTitle": "Het kunstwerk van de dag op je beginscherm",
+      "widgetText": "Een widget voor het beginscherm en het toegangsscherm, zodat je het tegenkomt zonder de app te openen.",
+      "widgetLabel": "Kunstwerk van de dag",
+      "widgetArtwork": "Zonnebloemen",
+      "widgetTeaser": "Geschilderd om een logeerkamer op te fleuren. De gast bleef negen weken en vergat die muren nooit meer."
+    },
+    "index": {
+      "title": "{movements} stromingen, van de oudheid tot de avant-garde.",
+      "text": "Elke stroming heeft een eigen pagina: de jaartallen, de kunstenaars, de belangrijkste werken en de lessen die je in de app kunt lezen.",
+      "featured": "Uitgelichte kunstwerken"
+    },
+    "choose": {
+      "title": "Welke kunstapp past het best bij jou?",
+      "text": "We hebben acht apps om kunstgeschiedenis te leren naast elkaar gezet. Eén ervan is van ons: dat zeggen we erbij, en we raden de andere aan als ze iets beter doen.",
+      "linkBest": "De 8 beste apps om kunstgeschiedenis te leren",
+      "linkGoal": "Welke app past bij welk doel?",
+      "caption": "Vier kunstapps vergeleken op kunstwerk van de dag, lessen met uitleg en herhaling",
+      "source": "Gecontroleerd op de winkelpagina en website van elke app op {date}."
+    },
+    "faq": [
+      {
+        "q": "Wat is Artura?",
+        "a": "Artura is een iPhone- en Android-app om kunstgeschiedenis te leren in ongeveer vijf minuten per dag. Elke dag krijg je één meesterwerk en maakt de app van het verhaal erachter een korte les, gevolgd door een quiz, herhaalkaartjes en spelletjes die je helpen het te onthouden."
+      },
+      {
+        "q": "Is Artura gratis?",
+        "a": "Ja. Artura is gratis te downloaden en geeft je elke dag één volledige les, zonder advertenties. Met een optioneel Artura Pro-abonnement ontgrendel je alle lessen, de quiz aan het eind van de les en alle spelletjes, zonder dagelijkse limiet. Nieuwe abonnees kunnen beginnen met een gratis proefperiode."
+      },
+      {
+        "q": "Moet ik iets van kunst weten?",
+        "a": "Nee. De lessen zijn geschreven voor nieuwsgierige beginners, in gewone woorden. Als een vakterm ertoe doet, zoals impasto of clair-obscur, laat de les hem je zien op het schilderij zelf."
+      },
+      {
+        "q": "Hoeveel tijd kost het per dag?",
+        "a": "Ongeveer vijf minuten. Een les lees je in een paar minuten, in korte stukjes, en een spelletje duurt één of twee minuten."
+      },
+      {
+        "q": "Op welke telefoons werkt Artura?",
+        "a": "Op de iPhone met {ios}, inclusief een widget “Kunstwerk van de dag” voor het beginscherm en het toegangsscherm, en op Android-telefoons met {android}."
+      },
+      {
+        "q": "Hoeveel kunstwerken zitten er in Artura?",
+        "a": "{artworks} kunstwerken uit {movements} stromingen, van het oude Egypte tot de abstracte kunst en het dadaïsme van het begin van de 20e eeuw. Elk werk heeft een eigen les, en elke afbeelding is van het publiek domein of valt onder een open licentie."
+      },
+      {
+        "q": "In welke talen is Artura beschikbaar?",
+        "a": "De app zelf is beschikbaar in {uiLanguages} talen. De lessen zijn in het Engels geschreven, en {translatedLessons} ervan zijn ook vertaald in {otherLanguages} andere talen."
+      },
+      {
+        "q": "Wat is het verschil tussen Artura en DailyArt?",
+        "a": "Beide laten je elke dag één kunstwerk zien. DailyArt voegt er een korte tekst aan toe en heeft een enorme catalogus. Artura maakt er een les van met uitleg die inzoomt op de details, en voegt daar een quiz, dagelijkse herhaalkaartjes en vier spelletjes aan toe om het te onthouden. <a class=\"u\" href=\"{versusUrl}\">Lees de volledige vergelijking</a>."
+      },
+      {
+        "q": "Waar wordt mijn voortgang opgeslagen?",
+        "a": "Je voortgang wordt op je eigen apparaat opgeslagen. Artura toont ook geen advertenties."
+      }
+    ],
+    "faqMore": "Nog een vraag?"
+  }
+}

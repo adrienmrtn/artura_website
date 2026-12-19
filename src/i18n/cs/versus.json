@@ -1,0 +1,117 @@
+{
+  "versus": {
+    "title": "Artura vs DailyArt: kterou aplikaci o umění zvolit?",
+    "description": "Artura, nebo DailyArt? Obě ukazují jedno dílo denně. DailyArt vypráví jeho příběh za minutu, Artura z něj udělá lekci a pomůže vám ho zapamatovat. Porovnejte je.",
+    "headline": "Artura vs DailyArt: kterou aplikaci o umění zvolit?",
+    "crumb": "Artura vs DailyArt",
+    "kicker": "Tváří v tvář",
+    "h1": "Artura, nebo DailyArt: kterou zvolit, když se chcete učit o umění?",
+    "summary": "Obě vám každý den ukážou jedno dílo. DailyArt vám jeho příběh poví zhruba za minutu a má mnohem větší katalog. Artura z něj udělá pětiminutovou lekci, která přibližuje detaily, a pak vám pomůže si ho zapamatovat pomocí kvízu, kartiček na opakování a her. DailyArt zvolte k listování, Arturu k učení.",
+    "byline": "Napsal <a class=\"u\" href=\"{aboutUrl}\">tým Artury</a>, který Arturu vytváří",
+    "readTime": "Čtení na 6 minut",
+    "verdictTitle": "Verdikt za 30 sekund",
+    "chooseDaily": "Zvolte DailyArt, pokud…",
+    "chooseArtura": "Zvolte Arturu, pokud…",
+    "forDaily": [
+      "chcete každý den krásné dílo a krátký text, za minutu",
+      "vám záleží na obrovském katalogu: více než 4 000 děl",
+      "vám reklamy nevadí, nebo plánujete přejít na Premium"
+    ],
+    "forArtura": [
+      "se chcete naučit dívat se na obraz, detail po detailu",
+      "si chcete pamatovat, co čtete, díky kvízu, kartičkám na opakování a hrám",
+      "chcete aplikaci bez reklam, psanou pro začátečníky"
+    ],
+    "duelTitle": "Jak si Artura a DailyArt stojí bod po bodu?",
+    "duelText": "Osm kritérií, od času, který zabere každý den, po verzi zdarma. Poslední sloupec říká, kdo je lepší, i když to nejsme my.",
+    "duelCaption": "Artura a DailyArt porovnané podle osmi kritérií",
+    "colCriterion": "Kritérium",
+    "colAdvantage": "Výhoda",
+    "rows": [
+      {
+        "k": "Myšlenka",
+        "us": "Jedno dílo denně, proměněné ve výklad krok za krokem",
+        "them": "Jedno dílo denně s krátkým textem",
+        "win": "Záleží na vás"
+      },
+      {
+        "k": "Čas za den",
+        "us": "Zhruba 5 minut, včetně lekce a hry",
+        "them": "Jedna až dvě minuty čtení",
+        "win": "DailyArt"
+      },
+      {
+        "k": "Katalog",
+        "us": "{artworks} děl vysvětlených do hloubky, {movements} uměleckých směrů",
+        "them": "Více než 4 000 děl a 1 200 životopisů umělců",
+        "win": "DailyArt"
+      },
+      {
+        "k": "Učení se dívat",
+        "us": "Kamera přibližuje detaily, na kterých záleží",
+        "them": "Celý obraz, který prozkoumáte sami",
+        "win": "Artura"
+      },
+      {
+        "k": "Zapamatování",
+        "us": "Kvíz na konci lekce, denní kartičky na opakování a 4 hry",
+        "them": "Žádné nástroje pro paměť, které by aplikace zdůrazňovala",
+        "win": "Artura"
+      },
+      {
+        "k": "Reklamy",
+        "us": "Žádné",
+        "them": "Ve verzi zdarma",
+        "win": "Artura"
+      },
+      {
+        "k": "Verze zdarma",
+        "us": "Jedna celá lekce denně",
+        "them": "Dílo dne, s reklamami",
+        "win": "Záleží na vás"
+      },
+      {
+        "k": "Platformy",
+        "us": "iPhone (s widgetem), Android",
+        "them": "iPhone, Android",
+        "win": "Remíza"
+      }
+    ],
+    "source": "Zdroje: záznamy obou aplikací v App Store a weby jejich vydavatelů, ověřeno dne {date}.",
+    "storyTitle": "Stejný rituál, dva přístupy",
+    "story1": "Obě aplikace vycházejí ze stejného dobrého nápadu: jedno dílo denně, aby si umění našlo malé místo ve vašem dni. Rozdíl je v tom, co následuje.",
+    "story2": "DailyArt vám dílo ukáže a jeho příběh vypráví v několika odstavcích. Je to rychlé a příjemné a katalog je obrovský: více než 4 000 mistrovských děl a 1 200 životopisů umělců.",
+    "story3": "Artura z díla dne udělá lekci. Procházíte jí po krátkých úsecích, kamera přejde na detail, který text popisuje (hvězdu, odlesk, skrytý symbol), a kvíz na konci ověří, co jste pochopili.",
+    "memoryTitle": "Proč vám Artura pomůže si pamatovat víc?",
+    "memory": "Přečíst si dobrý příběh nestačí, abyste si ho za týden pamatovali. Opakování v Artuře vám každý den po troškách vrací kartičky z lekcí, které jste už četli, aby vám jména, data a myšlenky zůstaly v paměti. Čtyři hry, Záhadný detail, Časová osa, Pravda, nebo lež a Paleta, cvičí vaše oko na dílech z katalogu.",
+    "bothTitle": "Proč nepoužívat obě?",
+    "both": "Dobře se doplňují: DailyArt k širokému listování, Artura k hloubce a zapamatování. Pokud si necháte jen jednu a chcete se učit, zvolte tu, která vás přivede zpátky k přečtenému. Celý obraz najdete v našem <a href=\"{compareUrl}\">srovnání 8 nejlepších aplikací na dějiny umění</a>.",
+    "asideLabel": "Příklad detailu z lekce Artury",
+    "imageAlt": "Hvězdná noc Vincenta van Gogha",
+    "cartelTitle": "<i>Hvězdná noc</i>, 1889",
+    "cartelMedium": "Olej na plátně, 73,7 × 92,1 cm · Museum of Modern Art, New York",
+    "detail": "Kostel: Jeho okna zůstávají tmavá. Obrysy jsou nakresleny pevnými tmavými tahy, což si Van Gogh osvojil z japonských tisků, které sbíral.",
+    "fact": "Špičatá věž připomíná spíš kostely v Nizozemsku, kde Vincent vyrostl, než zavalitější zvonici v Saint-Rémy. Do provensálské noci se vkradla severská věž, která se stýská po domově.",
+    "readFull": "Přečíst celou lekci o Hvězdné noci",
+    "faqTitle": "Otázky k Artuře a DailyArt",
+    "faq": [
+      {
+        "q": "Je Artura alternativou k DailyArt?",
+        "a": "Ano. Obě vám každý den dají jedno dílo. Artura k tomu přidává výklad, který přibližuje detaily, kvíz na konci lekce, denní kartičky na opakování a čtyři hry, které vám pomohou si dílo zapamatovat."
+      },
+      {
+        "q": "Jsou Artura a DailyArt zdarma?",
+        "a": "Obě mají verzi zdarma. Ta v Artuře vám dá jednu celou lekci denně, bez reklam. Ta v DailyArt vám dá dílo dne, s reklamami. Obě nabízejí placené předplatné pro víc; ceny se liší podle země a jsou uvedeny v obchodech."
+      },
+      {
+        "q": "Která má víc děl?",
+        "a": "DailyArt, s více než 4 000 díly. Artura jich vysvětluje méně, {artworks}, ale každé do hloubky, s vlastní lekcí a kvízem."
+      },
+      {
+        "q": "Mohu používat obě?",
+        "a": "Ano, dobře se doplňují: DailyArt k širokému listování, Artura k hloubce a zapamatování."
+      }
+    ],
+    "ctaTitle": "Vyzkoušejte ji na <i>Hvězdné noci</i>."
+  }
+}

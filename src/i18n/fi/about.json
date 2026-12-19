@@ -1,0 +1,43 @@
+{
+  "about": {
+    "title": "Tietoa Arturasta: tekijät ja oppituntien tekotapa",
+    "description": "Kuka Arturan tekee, miten oppitunnit kirjoitetaan ja tarkistetaan, mistä teosten kuvat tulevat, miten vertailemme sovelluksia ja miten virheestä voi ilmoittaa.",
+    "kicker": "Tietoa meistä",
+    "h1": "Tietoa Arturasta",
+    "summary": "Artura on mobiilisovellus, joka opettaa taidehistoriaa yksi mestariteos päivässä. Sen julkaisee {publisher}. Tällä sivulla kerromme, keitä olemme, miten oppitunnit kirjoitetaan, mistä kuvat tulevat, miten vertailemme muita sovelluksia ja miten voit ilmoittaa virheestä.",
+    "tocLabel": "Tällä sivulla",
+    "toc": {
+      "who": "Keitä olemme",
+      "lessons": "Miten oppitunnit kirjoitetaan",
+      "images": "Kuvat ja lisenssit",
+      "catalog": "Teosluettelo",
+      "comparisons": "Vertailut",
+      "corrections": "Korjaukset",
+      "data": "Tietosi"
+    },
+    "whoTitle": "Kuka Arturan tekee?",
+    "who1": "Arturan julkaisee {publisher}. Sovellus on saatavilla iPhonelle ({ios}) ja Androidille ({android}). Sen käyttöliittymä on käännetty {uiLanguages} kielelle. Tiimin tavoittaa osoitteesta <a href=\"mailto:{email}\">{email}</a>.",
+    "who2": "Teimme Arturan ihmisille, jotka pitävät taiteesta mutta eivät ole opiskelleet sitä: sellaisille, jotka pysähtyvät maalauksen eteen, aistivat että sen takana on tarina eikä ole ketään, joka sen kertoisi. Tavoitteemme on yksinkertainen: yksi teos päivässä, selitettynä niin selvästi, että tunnistat sen ja muistat vielä vuoden päästä, miksi se on tärkeä.",
+    "lessonsTitle": "Miten oppitunnit kirjoitetaan?",
+    "lessonsIntro": "Jokaisessa oppitunnissa noudatetaan samoja toimituksellisia periaatteita:",
+    "rules": [
+      "<strong>Kirjoitettu aloittelijalle.</strong> Selkeää, yksinkertaista englantia, lyhyitä lauseita, ei ammattislangia. Kun jokin erikoissana on tärkeä, oppitunti näyttää sen itse teoksesta.",
+      "<strong>Katsominen tulee ensin.</strong> Jokainen zoomaus liittyy ympäröivään tekstiin: edellinen kappale herättää kysymyksen, zoomaus vastaa siihen ja seuraava kappale rakentuu juuri näkemäsi päälle. Yksityiskohtien paikat on valittu katsomalla itse kuvaa.",
+      "<strong>Enemmän kuin kuvaus.</strong> Oppitunti yhdistää teoksen syntytarinan, taiteilijan elämäntilanteen siihen aikaan, tekniikan ja materiaalit, yleisön reaktiot ja sen, mitä teokselle tapahtui myöhemmin.",
+      "<strong>Vain se, minkä tiedämme todeksi.</strong> Ei keksittyjä sitaatteja, vuosilukuja eikä anekdootteja. Väite, josta emme ole varmoja, jätetään pois tai merkitään tarkistettavaksi uudelleen.",
+      "<strong>Reilut tietovisat.</strong> Jokaiseen tietovisan kysymykseen voi vastata oppitunnin perusteella."
+    ],
+    "lessonsSource": "Jokaisen teoksen nimi, taiteilija, ajoitus ja kokoelma tulevat sen luettelotiedoista, jotka linkittyvät Wikidataan.",
+    "imagesTitle": "Mistä teosten kuvat tulevat?",
+    "images": "Kaikki kuvat tulevat Wikimedia Commonsista. {artworks} teoksesta {pd} on yleisessä omaisuudessa, {cc0} on julkaistu CC0-lisenssillä ja {cc} on valokuvia, joita jaetaan Creative Commons -lisensseillä, jotka edellyttävät tekijän mainitsemista. Jokaisen teoksen sivulla mainitaan lisenssi ja linkki lähdetiedostoon sekä tekijän nimi, kun lisenssi sitä vaatii.",
+    "catalogTitle": "Miten teosluettelo valittiin?",
+    "catalog1": "Luettelossa on {artworks} teosta {artists} taiteilijalta, jaettuna {movements} taidesuuntaukseen antiikista 1920-luvulle. Mukana on maalauksia, veistoksia ja grafiikkaa Euroopasta, Amerikoista, Afrikasta ja Aasiasta. Tekijänoikeussuojan alaisia teoksia ei ole mukana, minkä vuoksi esimerkiksi Picasso, Braque ja Dalí puuttuvat.",
+    "catalog2": "Kun sivulla luetellaan suuntauksen ”parhaiten dokumentoituja” teoksia, ne on järjestetty sen mukaan, kuinka monella Wikipedian kieliversiolla on niistä artikkeli, kuten Wikidata sen kirjaa. Se kertoo, kuinka laajasti teos tunnetaan, ei sen laadusta.",
+    "comparisonsTitle": "Miten vertailemme muita sovelluksia?",
+    "comparisons": "<a href=\"{compareUrl}\">Taidehistoriasovellusten vertailuun</a> kuuluu myös Artura, joka on meidän oma sovelluksemme. Kerromme tämän jokaisen vertailun alussa. Muut sovellukset kuvataan App Storen ja Google Playn sivujen sekä julkaisijoiden verkkosivujen perusteella, ja mukana on viimeisen tarkistuksen päivämäärä. Kukaan ei ole maksanut näkyvyydestä, linkit eivät ole kumppanilinkkejä, ja suosittelemme toista sovellusta aina, kun se sopii tavoitteeseen paremmin. Emme ilmoita hintoja, koska ne vaihtelevat maittain ja muuttuvat usein.",
+    "correctionsTitle": "Miten korjaukset hoidetaan?",
+    "corrections": "Jos huomaat oppitunnissa asiavirheen, väärän vuosiluvun, lähdemerkinnän tai vertailussa virheen, kirjoita osoitteeseen <a href=\"mailto:{email}?subject=Correction\">{email}</a>. Tarkistamme asian, korjaamme sivun ja päivitämme sivun yläreunassa näkyvän päivämäärän.",
+    "dataTitle": "Mitä tiedoillesi tapahtuu?",
+    "data": "Artura-sovelluksessa ei ole mainoksia, ja edistymisesi tallentuu laitteellesi. Tämä verkkosivusto ei käytä evästeitä eikä analytiikkaseurantaa."
+  }
+}

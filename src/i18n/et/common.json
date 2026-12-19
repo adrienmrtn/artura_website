@@ -1,0 +1,79 @@
+{
+  "site": {
+    "description": "Artura on iPhone’i ja Androidi rakendus, mis õpetab kunstiajalugu üks meistriteos päevas: lühikesed juhendatud tunnid, suumitud detailid, viktoriinid, kordamiskaardid ja mängud.",
+    "ogImageAlt": "Vincent van Goghi „Tähistaevane öö“ koos Artura rakendusega",
+    "features": [
+      "Üks kunstiteos päevas ja lühike juhendatud tund",
+      "Suumitud detailid igas maalis",
+      "Viktoriin iga tunni lõpus",
+      "Igapäevased kordamiskaardid",
+      "Mängud: Salasuum, Ajajoon, Tõsi või vale, Palett",
+      "Päeva kunstiteose vidin avaekraanile ja lukustusekraanile",
+      "Ilma reklaamideta"
+    ]
+  },
+  "platform": {
+    "ios": "iOS 17 või uuem",
+    "android": "Android 8 või uuem"
+  },
+  "nav": {
+    "skip": "Mine sisu juurde",
+    "main": "Peamenüü",
+    "brand": "Artura, avaleht",
+    "howItWorks": "Kuidas see töötab",
+    "artworks": "Kunstiteosed",
+    "movements": "Kunstisuunad",
+    "compare": "Rakenduste võrdlus",
+    "about": "Meist",
+    "start": "Alusta kohe",
+    "download": "Laadi alla"
+  },
+  "crumbs": {
+    "label": "Navigeerimisrada",
+    "home": "Avaleht"
+  },
+  "footer": {
+    "tagline": "Üks meistriteos päevas, selle lugu viie minutiga ja viis, kuidas see meelde jätta.",
+    "app": "Rakendus",
+    "getApp": "Hangi rakendus",
+    "faq": "KKK",
+    "aboutArtura": "Artura kohta",
+    "contact": "Kontakt",
+    "comparisons": "Võrdlused",
+    "bestApps": "Parimad kunstiajaloo rakendused",
+    "versus": "Artura vs DailyArt",
+    "whichApp": "Millist rakendust valida",
+    "artworks": "Kunstiteosed",
+    "starryNight": "Tähistaevane öö",
+    "monaLisa": "Mona Lisa",
+    "theKiss": "Suudlus",
+    "allArtworks": "Kõik kunstiteosed",
+    "allMovements": "Kõik kunstisuunad",
+    "cartelTeam": "Artura tiim",
+    "cartelTitle": "<i>Artura veebileht</i>, 2026",
+    "cartelMedium": "HTML, CSS ja avaliku omandi meistriteosed ekraanil",
+    "cartelSize": "Mõõtmed muutuvad",
+    "cartelGift": "Autorite kingitus sinu uudishimule",
+    "legalImages": "Kunstiteoste pildid: avalik omand või Creative Commons, allikas märgitud igal lehel",
+    "legalTrademarks": "Teiste rakenduste nimed on nende omanike kaubamärgid ega ole Arturaga seotud.",
+    "languages": "Keeled"
+  },
+  "cta": {
+    "title": "Su esimene meistriteos ootab.",
+    "text": "Üks täistund päevas on tasuta ja ilma reklaamideta.",
+    "qrAlt": "QR-kood, mis avab Artura sinu telefoni rakenduste poes",
+    "qrText": "<b>Arvutis?</b> Skaneeri see kood telefoni kaameraga ja hangi rakendus.",
+    "mascotAlt": "Mona, Artura maskott, mille eeskujuks on Mona Lisa"
+  },
+  "faqTitle": "Korduma kippuvad küsimused",
+  "updated": "Uuendatud {date}",
+  "works": "{n} teost",
+  "year": {
+    "bc": "{n} eKr",
+    "ad": "{n} pKr"
+  },
+  "englishOnly": {
+    "artworks": "Iga kunstiteose leht on esialgu ainult inglise keeles.",
+    "movements": "Iga kunstisuuna leht on esialgu ainult inglise keeles."
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "site": {
+    "description": "Artura er en app for iPhone og Android som lærer deg kunsthistorie med ett mesterverk om dagen: korte veiledede leksjoner, inn-zoomede detaljer, quiz, repetisjonskort og spill.",
+    "ogImageAlt": "Stjernenatten av Vincent van Gogh, sammen med Artura-appen",
+    "features": [
+      "Ett kunstverk om dagen med en kort, veiledet leksjon",
+      "Inn-zoomede detaljer i hvert maleri",
+      "Quiz på slutten av hver leksjon",
+      "Daglige repetisjonskort",
+      "Spill: Mysteriezoom, Tidslinje, Sant eller usant, Palett",
+      "Dagens kunstverk som widget på Hjem-skjermen og Låst skjerm",
+      "Ingen reklame"
+    ]
+  },
+  "platform": {
+    "ios": "iOS 17 eller nyere",
+    "android": "Android 8 eller nyere"
+  },
+  "nav": {
+    "skip": "Hopp til innholdet",
+    "main": "Hovedmeny",
+    "brand": "Artura, forside",
+    "howItWorks": "Slik fungerer det",
+    "artworks": "Kunstverk",
+    "movements": "Kunstretninger",
+    "compare": "Sammenlign apper",
+    "about": "Om oss",
+    "start": "Kom i gang",
+    "download": "Last ned nå"
+  },
+  "crumbs": {
+    "label": "Brødsmulesti",
+    "home": "Forside"
+  },
+  "footer": {
+    "tagline": "Ett mesterverk om dagen, historien bak det på fem minutter, og en måte å huske det på.",
+    "app": "Appen",
+    "getApp": "Last ned appen",
+    "faq": "Vanlige spørsmål",
+    "aboutArtura": "Om Artura",
+    "contact": "Kontakt",
+    "comparisons": "Sammenligninger",
+    "bestApps": "De beste appene for kunsthistorie",
+    "versus": "Artura mot DailyArt",
+    "whichApp": "Hvilken app bør du velge?",
+    "artworks": "Kunstverk",
+    "starryNight": "Stjernenatten",
+    "monaLisa": "Mona Lisa",
+    "theKiss": "Kysset",
+    "allArtworks": "Alle kunstverk",
+    "allMovements": "Alle kunstretninger",
+    "cartelTeam": "Artura-teamet",
+    "cartelTitle": "<i>Nettstedet til Artura</i>, 2026",
+    "cartelMedium": "HTML, CSS og mesterverk i det fri på skjermen",
+    "cartelSize": "Variable mål",
+    "cartelGift": "Gave fra opphavspersonene til din nysgjerrighet",
+    "legalImages": "Bildene av kunstverkene er i det fri eller under Creative Commons, med kreditering på hver side",
+    "legalTrademarks": "Andre appnavn er varemerker som tilhører sine eiere, og har ingen tilknytning til Artura.",
+    "languages": "Språk"
+  },
+  "cta": {
+    "title": "Det første mesterverket venter på deg.",
+    "text": "Én hel leksjon om dagen er gratis, og uten reklame.",
+    "qrAlt": "QR-kode som åpner Artura i appbutikken på telefonen din",
+    "qrText": "<b>Sitter du ved en datamaskin?</b> Skann koden med kameraet på telefonen for å laste ned appen.",
+    "mascotAlt": "Mona, maskoten til Artura, inspirert av Mona Lisa"
+  },
+  "faqTitle": "Vanlige spørsmål",
+  "updated": "Oppdatert {date}",
+  "works": "{n} verk",
+  "year": {
+    "bc": "{n} f.Kr.",
+    "ad": "{n} e.Kr."
+  },
+  "englishOnly": {
+    "artworks": "Siden til hvert kunstverk er foreløpig bare på engelsk.",
+    "movements": "Siden til hver kunstretning er foreløpig bare på engelsk."
+  }
+}

@@ -1,0 +1,266 @@
+{
+  "compare": {
+    "title": "8 najboljih aplikacija za istoriju umetnosti (2026) | Artura",
+    "description": "Uporedili smo 8 aplikacija za istoriju umetnosti: Artura, DailyArt, Google Arts & Culture, Artly, Smartify, Paintly, Artips, Smarthistory. Koja ti odgovara?",
+    "kicker": "Poređenje",
+    "h1": "8 najboljih aplikacija za učenje istorije umetnosti u 2026.",
+    "summary": "Najbolja aplikacija za učenje istorije umetnosti zavisi od toga šta želiš. Da učiš korak po korak i pamtiš, izaberi Arturu. Za jedno delo i kratak tekst dnevno, DailyArt. Za besplatno istraživanje muzeja, Google Arts &amp; Culture. Za dubinski kurs, Smarthistory. Evo kako se svih osam razlikuju.",
+    "byline": "Piše <a class=\"u\" href=\"{aboutUrl}\">tim aplikacije Artura</a>",
+    "readTime": "9 min čitanja",
+    "checked": "Činjenice provereno: {date}",
+    "inShort": "Ukratko",
+    "brief": [
+      "Učenje korak po korak i pamćenje",
+      "Jedno delo i kratak tekst svakog dana",
+      "Besplatno istraživanje muzeja sveta",
+      "Provera znanja kvizom",
+      "Tokom posete muzeju",
+      "Priče o umetnosti na e-adresu",
+      "Dubinski kurs besplatno"
+    ],
+    "disclosure": "<strong>Otvoreno kažemo:</strong> Artura je naša aplikacija i deo je ove rang-liste. Druge aplikacije opisujemo na osnovu njihovih zvaničnih stranica u prodavnicama i veb-sajtova, a preporučujemo ih kad nešto rade bolje. <a class=\"u\" href=\"#methodology\">Kako smo poredili</a>",
+    "listTitle": "8 aplikacija u ovom poređenju",
+    "tableTitle": "Kako se porede svih 8 aplikacija?",
+    "tableText": "„Da“ kad izdavač ističe tu mogućnost, „Delimično“ kad postoji u drugom obliku, „Ne“ kad aplikacija nije za to namenjena.",
+    "tableCaption": "Poređenje 8 aplikacija za istoriju umetnosti",
+    "listName": "Aplikacije za učenje istorije umetnosti",
+    "cols": {
+      "app": "Aplikacija",
+      "daily": "Jedno delo dnevno",
+      "lessons": "Vođene lekcije",
+      "games": "Kviz ili igre",
+      "review": "Ponavljanje",
+      "museums": "Posete muzejima",
+      "free": "Besplatna verzija"
+    },
+    "tableSource": "Provereno na stranicama App Store i Google Play i na veb-sajtovima izdavača, {date}. Mogućnosti se menjaju: javi nam ako nešto nije ažurno.",
+    "detailTitle": "Svih 8 aplikacija detaljno",
+    "detailText": "Od one najpotpunije za učenje do najspecijalizovanije. Za svaku: čemu služi, u čemu je dobra, šta joj nedostaje i šta dobijaš besplatno.",
+    "pros": "Prednosti",
+    "cons": "Mane",
+    "platforms": "Platforme",
+    "apps": {
+      "artura": {
+        "best": "Najbolja za učenje i pamćenje (naša aplikacija)",
+        "desc": "Svakog dana jedno delo postaje petominutna lekcija. Čitaš je blok po blok, dok kamera zumira detalje o kojima tekst govori, a zatim kviz proverava šta si razumeo. Dnevne kartice za ponavljanje vraćaju dela u sećanje, a četiri igre treniraju oko.",
+        "pros": "Potpun metod: čitaj, gledaj, pamti. Jednostavan jezik za početnike, bez reklama, a napredak ostaje na tvom uređaju.",
+        "cons": "Jedna besplatna lekcija dnevno; ostalo traži Artura Pro. Pažljivo biran katalog od 560 dela, a ne enciklopedija.",
+        "free": "Da: jedna cela lekcija dnevno, bez reklama",
+        "platforms": "iPhone, Android",
+        "row": {
+          "daily": "Da",
+          "lessons": "Da, sa zumiranim detaljima",
+          "games": "Da, kviz i 4 igre",
+          "review": "Da, svakog dana",
+          "museums": "Ne",
+          "free": "Jedna lekcija dnevno, bez reklama"
+        }
+      },
+      "dailyart": {
+        "best": "Najbolja za jutarnji ritual uz umetnost",
+        "desc": "Jedno delo dnevno uz kratku priču o njemu, plus baza od više od 4.000 remek-dela i 1.200 biografija umetnika za razgledanje.",
+        "pros": "Vrlo veliki katalog. Tekstove pišu istoričari umetnosti.",
+        "cons": "Reklame u besplatnoj verziji. Čitaš, ali ništa ne pomaže da zapamtiš.",
+        "free": "Da, s reklamama",
+        "platforms": "iPhone, Android",
+        "row": {
+          "daily": "Da",
+          "lessons": "Ne, kratki tekstovi",
+          "games": "Ne",
+          "review": "Ne",
+          "museums": "Ne",
+          "free": "Da, s reklamama"
+        }
+      },
+      "google-arts-culture": {
+        "best": "Najbolja za besplatno istraživanje",
+        "desc": "Zbirke više od 2.000 ustanova iz 80 zemalja, virtuelne šetnje, ilustrovane priče i razigrani alati kao što je Art Selfie.",
+        "pros": "Besplatna i ogromna. Zabavni alati za zaron u muzejske zbirke.",
+        "cons": "Nema puta učenja ni ponavljanja. Lako se izgubiš kad tek počinješ.",
+        "free": "Potpuno besplatna",
+        "platforms": "iPhone, Android, veb",
+        "row": {
+          "daily": "Ne",
+          "lessons": "Delimično, priče",
+          "games": "Da",
+          "review": "Ne",
+          "museums": "Da, virtuelne šetnje",
+          "free": "Potpuno besplatna"
+        }
+      },
+      "artly": {
+        "best": "Najbolja za proveru znanja",
+        "desc": "Kviz po nivoima: pogodi autora čuvenih dela, a zatim proučavaj glavne pravce od renesanse do modernizma.",
+        "pros": "Direktan format igre koji motiviše.",
+        "cons": "Malo istorijskog konteksta, prema nekoliko korisničkih recenzija.",
+        "free": "Da, za više je potrebna pretplata",
+        "platforms": "iPhone",
+        "row": {
+          "daily": "Ne",
+          "lessons": "Delimično, pravci",
+          "games": "Da",
+          "review": "Ne",
+          "museums": "Ne",
+          "free": "Da, za više je potrebna pretplata"
+        }
+      },
+      "smartify": {
+        "best": "Najbolja tokom posete muzeju",
+        "desc": "Skeniraj delo da ga prepoznaš i slušaj audio vodiče iz stotina muzeja i znamenitosti.",
+        "pros": "Vrlo korisna na licu mesta. Besplatna za posetioce.",
+        "cons": "Napravljena za posete, a ne za svakodnevno učenje. Neki vodiči se plaćaju.",
+        "free": "Da, neki vodiči se plaćaju",
+        "platforms": "iPhone, Android",
+        "row": {
+          "daily": "Ne",
+          "lessons": "Delimično, audio vodiči",
+          "games": "Ne",
+          "review": "Ne",
+          "museums": "Da, na licu mesta",
+          "free": "Da, neki vodiči se plaćaju"
+        }
+      },
+      "paintly": {
+        "best": "Najbolja za dva minuta dnevno",
+        "desc": "Jedna slika dnevno koju upoznaš za otprilike dva minuta, uz preporuke i sistem nizova uzastopnih dana.",
+        "pros": "Vrlo kratka i laka za održavanje navike.",
+        "cons": "Reklame u besplatnoj verziji. Malo alata koji pomažu da zapamtiš.",
+        "free": "Da, s reklamama",
+        "platforms": "iPhone",
+        "row": {
+          "daily": "Da",
+          "lessons": "Ne",
+          "games": "Ne",
+          "review": "Ne",
+          "museums": "Ne",
+          "free": "Da, s reklamama"
+        }
+      },
+      "artips": {
+        "best": "Najbolja za priče o umetnosti na e-adresu",
+        "desc": "Besplatan bilten e-poštom, pokrenut u Francuskoj, koji nekoliko puta nedeljno kroz kratku anegdotu priča priču o jednom delu. Svaku priču pre slanja proveravaju stručnjaci.",
+        "pros": "Besplatan, lepo napisan, ništa ne moraš da instaliraš.",
+        "cons": "Samo e-pošta: bez vežbi i bez praćenja napretka.",
+        "free": "Potpuno besplatan",
+        "platforms": "E-pošta",
+        "row": {
+          "daily": "Delimično, e-poštom",
+          "lessons": "Ne",
+          "games": "Ne",
+          "review": "Ne",
+          "museums": "Ne",
+          "free": "Potpuno besplatan"
+        }
+      },
+      "smarthistory": {
+        "best": "Najbolja za dubinsko proučavanje",
+        "desc": "Hiljade video-snimaka i eseja istoričara umetnosti, besplatno i bez reklama, dostupnih i preko Khan Academy.",
+        "pros": "Najdublja opcija, i besplatna.",
+        "cons": "Format kursa, duži od pauze od pet minuta, bez ugrađene dnevne navike.",
+        "free": "Potpuno besplatna, bez reklama",
+        "platforms": "Veb, Khan Academy",
+        "row": {
+          "daily": "Ne",
+          "lessons": "Da, video-snimci i eseji",
+          "games": "Ne",
+          "review": "Ne",
+          "museums": "Ne",
+          "free": "Potpuno besplatna, bez reklama"
+        }
+      }
+    },
+    "whoTitle": "Koju aplikaciju za istoriju umetnosti izabrati?",
+    "whoText": "Kreni od onoga što želiš da radiš, a ne od spiska funkcija.",
+    "whoSituation": "Tvoja situacija",
+    "whoPick": "Naš izbor",
+    "profiles": [
+      {
+        "need": "Počinješ od nule i želiš da zapamtiš ono što pročitaš.",
+        "pick": "Artura",
+        "why": "Kratka lekcija, kviz, pa dnevno ponavljanje: jedina aplikacija na ovom spisku koja pokriva ceo put."
+      },
+      {
+        "need": "Samo želiš lepu sliku i priču svakog jutra.",
+        "pick": "DailyArt ili Paintly",
+        "why": "Dnevna navika bez napora. DailyArt zbog veličine kataloga, Paintly zbog kratkoće."
+      },
+      {
+        "need": "Želiš da istražuješ muzeje sveta, a da ne plaćaš.",
+        "pick": "Google Arts & Culture",
+        "why": "Hiljade ustanova, virtuelne šetnje i igre, sve besplatno."
+      },
+      {
+        "need": "Ovog vikenda ideš u muzej.",
+        "pick": "Smartify",
+        "why": "Skeniraj dela ispred sebe i slušaj njihov audio vodič."
+      },
+      {
+        "need": "Spremaš ispit iz istorije umetnosti.",
+        "pick": "Smarthistory, pa Artura",
+        "why": "Dubinske lekcije na Smarthistory, a Artura da svakog dana pomalo ponavljaš ključna dela."
+      },
+      {
+        "need": "Radije čitaš e-poštu nego što instaliraš još jednu aplikaciju.",
+        "pick": "Artips",
+        "why": "Dobro ispričana anegdota e-poštom, bez ičega za instaliranje."
+      }
+    ],
+    "methodTitle": "Kako smo ih poredili",
+    "methodText": "Svaku aplikaciju smo posmatrali očima radoznalog početnika koji ima pet minuta dnevno, prema pet kriterijuma.",
+    "criteria": [
+      {
+        "name": "Format",
+        "desc": "Čitanje, igranje, slušanje ili obilazak."
+      },
+      {
+        "name": "Dnevni napor",
+        "desc": "Koliko vremena traži od tebe svakog dana."
+      },
+      {
+        "name": "Pamćenje",
+        "desc": "Kvizovi, ponavljanje i sve što pomaže da zapamtiš."
+      },
+      {
+        "name": "Besplatna verzija",
+        "desc": "Šta dobijaš bez plaćanja i ima li reklama."
+      },
+      {
+        "name": "Platforme",
+        "desc": "Telefon, veb ili e-pošta."
+      }
+    ],
+    "method1": "Mogućnosti potiču sa stranica svake aplikacije u App Store i Google Play i sa veb-sajta njenog izdavača, provereno {date}. Ne navodimo cene: razlikuju se od države do države i često se menjaju, pa pogledaj prodavnicu pre nego što se pretplatiš. Nijedan izdavač nije platio da se ovde pojavi, a nijedan od linkova nije partnerski.",
+    "method2": "Artura je naša aplikacija. Da poređenje bude pošteno, njena ograničenja navodimo jednako otvoreno kao tuđa, a kad druga aplikacija bolje odgovara nekom cilju, preporučujemo nju. Uočio si grešku ili novu funkciju? Piši nam na <a href=\"mailto:{email}\">{email}</a> i ažuriraćemo stranicu i njen datum. Više o tome <a href=\"{aboutUrl}\">kako radimo</a>.",
+    "faqTitle": "Pitanja o aplikacijama za istoriju umetnosti",
+    "faq": [
+      {
+        "q": "Koja je najbolja aplikacija za učenje istorije umetnosti?",
+        "a": "Zavisi od cilja. Za učenje korak po korak i pamćenje pročitanog, Artura, koja spaja petominutne vođene lekcije, kviz, dnevne kartice za ponavljanje i igre. Za samo jedno delo dnevno, DailyArt. Za besplatno istraživanje muzejskih zbirki, Google Arts &amp; Culture. Za dubinske kurseve, Smarthistory."
+      },
+      {
+        "q": "Postoji li besplatna aplikacija za učenje istorije umetnosti?",
+        "a": "Da. Google Arts &amp; Culture i Smarthistory su potpuno besplatni, a Artips je besplatan bilten. Artura, DailyArt i Paintly imaju besplatne verzije: Artura ti daje jednu celu lekciju dnevno bez reklama, dok besplatne verzije aplikacija DailyArt i Paintly prikazuju reklame."
+      },
+      {
+        "q": "Koja je aplikacija za istoriju umetnosti najbolja za početnike?",
+        "a": "Artura je pisana za potpune početnike: kratke rečenice, bez žargona, a svaka stručna reč pokazana je na samoj slici. DailyArt i Paintly takođe se lako počinju, ali te ne uče kako da gledaš delo niti ti pomažu da ga zapamtiš."
+      },
+      {
+        "q": "Koja je najbolja alternativa aplikaciji DailyArt?",
+        "a": "Ako ti se sviđa DailyArt-ov ritual jednog dela dnevno, ali želiš da naučiš više i da zapamtiš, Artura je najbliža alternativa. Paintly je kraća verzija iste ideje, a Google Arts &amp; Culture je besplatan način da istražuješ mnogo dalje. <a class=\"u\" href=\"{versusUrl}\">Pogledaj Arturu i DailyArt</a>."
+      },
+      {
+        "q": "Može li se istorija umetnosti učiti pet minuta dnevno?",
+        "a": "Može, ako se vraćaš na pročitano. Jedna kratka lekcija dnevno, uz redovno ponavljanje, dovoljna je da za nekoliko nedelja prepoznaš glavna dela, njihove autore i pravce. Čitanje bez ponavljanja prijatno je, ali se većina zaboravi za nekoliko dana."
+      },
+      {
+        "q": "Koja aplikacija pomaže da zapamtiš slike?",
+        "a": "Među osam upoređenih aplikacija, Artura je jedina koja spaja kviz na kraju lekcije, dnevne kartice za ponavljanje iz pročitanih lekcija i igre. Artly je koristan za proveru znanja kvizom."
+      }
+    ],
+    "readNext": "Pročitaj sledeće",
+    "nextStarry": "<i>Zvezdana noć</i>, objašnjena",
+    "nextMovements": "Umetnički pravci, objašnjeni",
+    "ctaTitle": "Isprobaj metod na jednom remek-delu."
+  }
+}

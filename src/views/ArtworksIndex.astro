@@ -1,0 +1,85 @@
+---
+import Base from '../layouts/Base.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import Cta from '../components/Cta.astro';
+import ArtCard from '../components/ArtCard.astro';
+import { SITE, FEATURED } from '../config';
+import { movements, artworks, inMovement, getArtwork, artistsOf } from '../lib/catalog';
+import { breadcrumbs, abs } from '../lib/schema';
+import { getDict, getLocale, fill, lp, longDate, yearIn } from '../i18n';
+
+interface Props { lang?: string }
+const { lang = 'en' } = Astro.props;
+const t = getDict(lang);
+const p = t.artworks;
+const u = (x: string) => lp(lang, x);
+const vars = { artworks: artworks.length, movements: movements.length, artists: artistsOf(artworks).length };
+const mv = (m: (typeof movements)[number]) => (lang === 'en' ? m : { ...m, ...t.movements.list[m.id as keyof typeof t.movements.list] });
+
+const site = Astro.site!;
+const path = u('/artworks/');
+const featured = FEATURED.slice(0, 8).map((s) => getArtwork(s)!);
+const title = fill(p.title, vars);
+const description = fill(p.description, vars);
+const crumbs = [{ name: t.crumbs.home, path: u('/') }, { name: t.nav.artworks, path }];
+const graph = [
+  breadcrumbs(site, crumbs),
+  {
+    '@type': 'CollectionPage', '@id': abs(site, path + '#page'), url: abs(site, path), name: title, description,
+    isPartOf: { '@id': abs(site, '/#website') }, inLanguage: lang === 'en' ? 'en-US' : getLocale(lang).tag, dateModified: SITE.updated,
+    mainEntity: { '@type': 'ItemList', numberOfItems: artworks.length, itemListElement: featured.map((a, i) => ({ '@type': 'ListItem', position: i + 1, url: abs(site, `/artworks/${a.slug}/`), name: a.title })) },
+  },
+];
+---
+<Base title={title} description={description} graph={graph} remoteImages lang={lang} translated="/artworks/">
+  <header class="wrap page-head">
+    <Breadcrumbs items={crumbs} lang={lang} />
+    <div class="g g-7-5 end-y">
+      <div class="stack">
+        <p class="kicker">{p.kicker} · {fill(t.updated, { date: longDate(lang, SITE.updated) })}</p>
+        <h1 class="h1">{fill(p.h1, vars)}</h1>
+        <p class="article-summary">{fill(p.summary, vars)}</p>
+        {lang !== 'en' && <p class="muted small">{t.englishOnly.artworks}</p>}
+      </div>
+      <aside class="cartel" aria-labelledby="t-brief">
+        <h2 id="t-brief">{p.inShort}</h2>
+        <dl>
+          <div><dt>{p.labelArtworks}</dt><dd>{artworks.length}</dd></div>
+          <div><dt>{p.labelMovements}</dt><dd>{movements.length}</dd></div>
+          <div><dt>{p.labelArtists}</dt><dd>{artistsOf(artworks).length}</dd></div>
+          <div><dt>{p.labelImages}</dt><dd>{p.imagesValue}</dd></div>
+        </dl>
+      </aside>
+    </div>
+  </header>
+
+  <section class="sec-sm on-wall" aria-labelledby="t-start">
+    <div class="wrap">
+      <h2 id="t-start" class="h2" style="margin-bottom:36px">{p.start}</h2>
+      <div class="gallery">{featured.map((a, i) => <ArtCard a={a} eager={i < 4} lang={lang} />)}</div>
+    </div>
+  </section>
+
+  <section class="sec wrap" aria-labelledby="t-all">
+    <h2 id="t-all" class="h2">{p.all}</h2>
+    <ul class="ix" style="margin-top:28px;font-size:22px">
+      {movements.map((m) => <li><a href={`#${m.slug}`}>{mv(m).name}</a></li>)}
+    </ul>
+    {movements.map((m) => {
+      const list = inMovement(m.id);
+      return (
+        <section id={m.slug} aria-labelledby={`t-${m.slug}`} style="margin-top:72px">
+          <div class="head-row" style="margin-bottom:20px">
+            <h3 id={`t-${m.slug}`} class="h3" style="font-size:32px;font-weight:900;letter-spacing:-0.025em">{mv(m).name} <span class="muted" style="font-weight:600;font-size:18px;letter-spacing:0">{mv(m).period} · {fill(t.works, { n: list.length })}</span></h3>
+            <a class="u" href={`/movements/${m.slug}/`} style="font-weight:600">{fill(p.aboutMovement, { name: mv(m).name })}</a>
+          </div>
+          <ul class="worklist text">
+            {list.map((a) => <li><a href={`/artworks/${a.slug}/`}><span class="t"><i>{a.title}</i><span>{a.artist}, {yearIn(lang, a.year)}</span></span></a></li>)}
+          </ul>
+        </section>
+      );
+    })}
+  </section>
+
+  <Cta lang={lang} />
+</Base>

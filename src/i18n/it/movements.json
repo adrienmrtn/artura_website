@@ -1,0 +1,157 @@
+{
+  "movements": {
+    "title": "Movimenti artistici spiegati: {movements} periodi | Artura",
+    "description": "Una guida semplice a {movements} movimenti artistici, dal mondo antico e dal Rinascimento all’Impressionismo, al Cubismo e all’astrazione, con le opere chiave spiegate.",
+    "kicker": "La storia dell’arte in {movements} sale",
+    "h1": "I movimenti artistici, dal mondo antico alle avanguardie",
+    "summary": "Un movimento artistico è uno stile o un modo di fare arte condiviso da un gruppo di artisti in un dato tempo e luogo. Il catalogo di Artura ne comprende {movements}, in ordine cronologico approssimativo, dalla scultura egizia del 2600 a.C. circa agli esperimenti astratti e dadaisti degli anni Venti. Ogni pagina qui sotto spiega il movimento con parole semplici e ne elenca le opere chiave.",
+    "allLabel": "Tutti i movimenti",
+    "list": {
+      "antiquity": {
+        "name": "Il mondo antico",
+        "period": "2600 a.C.-300 d.C.",
+        "intro": "La sezione sul mondo antico raccoglie l’arte di Egitto, Mesopotamia, Grecia e Roma, dal 2600 a.C. circa al 300 d.C."
+      },
+      "gothic": {
+        "name": "Gotico e proto-Rinascimento",
+        "period": "1280-1430",
+        "intro": "La pittura gotica e proto-rinascimentale è l’arte dell’Italia e dell’Europa del Nord tra il 1280 e il 1430 circa, quando i pittori cominciarono a dare alle figure sacre peso, spazio e sentimento."
+      },
+      "early_netherlandish": {
+        "name": "Pittura fiamminga delle origini",
+        "period": "1420-1500",
+        "intro": "La pittura fiamminga delle origini è l’arte delle Fiandre e dei Paesi Bassi tra il 1420 e il 1500 circa, famosa per la tecnica a olio e per i dettagli microscopici."
+      },
+      "renaissance": {
+        "name": "Rinascimento italiano",
+        "period": "1420-1570",
+        "intro": "Il Rinascimento italiano è il periodo, dal 1420 al 1570 circa, in cui gli artisti di Firenze, Roma e Venezia ricostruirono pittura e scultura sullo studio della natura, dell’anatomia, della prospettiva e dell’antica Roma."
+      },
+      "northern_renaissance": {
+        "name": "Rinascimento nordico",
+        "period": "1490-1570",
+        "intro": "Il Rinascimento nordico è l’arte di Germania, Paesi Bassi e territori vicini tra il 1490 e il 1570 circa, quando le idee italiane incontrarono il gusto del Nord per il dettaglio preciso."
+      },
+      "mannerism": {
+        "name": "Manierismo",
+        "period": "1520-1610",
+        "intro": "Il Manierismo è lo stile che seguì il Rinascimento maturo in Italia, dal 1520 al 1610 circa, quando gli artisti allungavano i corpi, torcevano le pose e sceglievano colori strani di proposito."
+      },
+      "baroque": {
+        "name": "Barocco",
+        "period": "1600-1700",
+        "intro": "L’arte barocca è lo stile drammatico dell’Europa del Seicento, fatto di forti contrasti di luce e ombra, movimento ed emozioni pensate per coinvolgere chi guarda."
+      },
+      "siecledor": {
+        "name": "Secolo d’oro olandese",
+        "period": "1600-1700",
+        "intro": "Il Secolo d’oro olandese è il Seicento della Repubblica delle Province Unite, quando una ricca nazione di mercanti comprava sul libero mercato scene di vita quotidiana, ritratti, paesaggi e nature morte."
+      },
+      "rococo": {
+        "name": "Rococò e Settecento",
+        "period": "1715-1790",
+        "intro": "Il Rococò e la pittura del Settecento comprendono l’arte leggera e giocosa del periodo tra il 1715 e il 1790 circa, dalle eleganti feste galanti di Watteau ai ritratti e alle vedute cittadine dell’Illuminismo."
+      },
+      "neoclassicism": {
+        "name": "Neoclassicismo",
+        "period": "1760-1860",
+        "intro": "Il Neoclassicismo è il movimento, dal 1760 al 1860 circa, che tornò alla Grecia e alla Roma antiche in cerca di linee nitide, ordine sereno e soggetti morali."
+      },
+      "romanticism": {
+        "name": "Romanticismo",
+        "period": "1780-1860",
+        "intro": "Il Romanticismo è il movimento, dal 1780 al 1860 circa, che mise le emozioni, l’immaginazione e la forza della natura al di sopra della ragione e delle regole."
+      },
+      "ukiyoe": {
+        "name": "Ukiyo-e",
+        "period": "1680-1860",
+        "intro": "L’ukiyo-e, «immagini del mondo fluttuante», è l’arte giapponese delle xilografie e dei dipinti realizzati soprattutto a Edo (Tokyo) dalla fine del Seicento alla metà dell’Ottocento."
+      },
+      "east_asian": {
+        "name": "Pittura cinese e giapponese",
+        "period": "750-1720",
+        "intro": "La pittura cinese e giapponese presente in Artura va dal 750 al 1720 circa, dai cavalli della dinastia Tang ai monumentali paesaggi Song fino ai paraventi dorati giapponesi."
+      },
+      "realism": {
+        "name": "Realismo",
+        "period": "1845-1890",
+        "intro": "Il Realismo è il movimento, dal 1845 al 1890 circa, che scelse di dipingere la gente comune e la vita moderna così com’erano, senza idealizzarle."
+      },
+      "american": {
+        "name": "Pittura americana",
+        "period": "1780-1930",
+        "intro": "La pittura americana presente in Artura copre il periodo dal 1780 al 1930 circa, dai primi pittori della nuova nazione ai paesaggi, ai ritratti e alle scene di città di un paese in rapida trasformazione."
+      },
+      "preraphaelite": {
+        "name": "Preraffaelliti ed età vittoriana",
+        "period": "1848-1900",
+        "intro": "I Preraffaelliti furono un gruppo di giovani pittori inglesi, fondato nel 1848, che rifiutarono le regole accademiche e guardarono all’arte precedente a Raffaello, in cerca di colori vivi e dettagli nitidi."
+      },
+      "academic": {
+        "name": "Arte accademica",
+        "period": "1830-1900",
+        "intro": "L’arte accademica è lo stile raffinato insegnato dalle scuole d’arte ufficiali ed esposto al Salon di Parigi nell’Ottocento, apprezzato per il disegno perfetto, la finitura liscia e i soggetti nobili."
+      },
+      "impressionnisme": {
+        "name": "Impressionismo",
+        "period": "1867-1910",
+        "intro": "L’Impressionismo è il movimento nato in Francia negli anni Sessanta e Settanta dell’Ottocento, i cui pittori lavoravano in fretta, spesso all’aperto, per catturare luce, clima e vita moderna con pennellate ben visibili."
+      },
+      "neo_impressionism": {
+        "name": "Neoimpressionismo",
+        "period": "1884-1910",
+        "intro": "Il Neoimpressionismo è il movimento lanciato da Georges Seurat a metà degli anni Ottanta dell’Ottocento, che sostituì le rapide pennellate impressioniste con piccoli punti di colore puro, disposti secondo le teorie dell’ottica."
+      },
+      "postimp": {
+        "name": "Postimpressionismo",
+        "period": "1885-1910",
+        "intro": "Con Postimpressionismo si indicano i pittori degli anni Ottanta e Novanta dell’Ottocento che partirono dall’Impressionismo per andare in direzioni molto personali: verso la struttura, l’emozione o il simbolo."
+      },
+      "symbolism": {
+        "name": "Simbolismo",
+        "period": "1860-1915",
+        "intro": "Il Simbolismo è il movimento, dal 1860 al 1915 circa, che voltò le spalle al mondo visibile per dipingere sogni, miti, desiderio, angoscia e morte."
+      },
+      "secession": {
+        "name": "Art Nouveau e Secessione viennese",
+        "period": "1890-1918",
+        "intro": "L’Art Nouveau e la Secessione viennese sono i movimenti decorativi, dal 1890 al 1918 circa, che ruppero con gli stili storici e usarono linee sinuose, ornamento e natura in pittura, manifesti e design."
+      },
+      "fauvism": {
+        "name": "Fauvismo",
+        "period": "1904-1917",
+        "intro": "Il Fauvismo è il breve movimento francese, al culmine tra il 1905 e il 1908, i cui pittori usavano colori puri e innaturali, direttamente dal tubetto, per esprimere un sentimento anziché descrivere la realtà."
+      },
+      "expressionism": {
+        "name": "Espressionismo",
+        "period": "1903-1925",
+        "intro": "L’Espressionismo è il movimento, più forte in Germania e Austria tra il 1903 e il 1925 circa, che deformò forme e colori per mostrare le emozioni interiori e l’inquietudine della vita moderna."
+      },
+      "cubism": {
+        "name": "Cubismo",
+        "period": "1909-1925",
+        "intro": "Il Cubismo è il movimento iniziato a Parigi intorno al 1907-1909, che scompose gli oggetti in piani e li mostrò da più punti di vista contemporaneamente."
+      },
+      "futurism": {
+        "name": "Futurismo",
+        "period": "1909-1920",
+        "intro": "Il Futurismo è il movimento d’avanguardia italiano lanciato nel 1909, che celebrava la velocità, le macchine, le città e la violenza e cercava di dipingere il movimento stesso."
+      },
+      "abstraction": {
+        "name": "Astrattismo e avanguardie",
+        "period": "1907-1930",
+        "intro": "L’Astrattismo e le prime avanguardie coprono gli anni dal 1907 al 1930 circa, quando gli artisti realizzarono per la prima volta dipinti che non rappresentano nulla di riconoscibile."
+      },
+      "dada_surrealism": {
+        "name": "Dadaismo e primo Surrealismo",
+        "period": "1912-1930",
+        "intro": "Il Dadaismo e il primo Surrealismo sono i movimenti, dal 1912 al 1930 circa, che dopo la Prima guerra mondiale presero in giro la ragione e l’arte stessa, per poi rivolgersi ai sogni e all’inconscio."
+      },
+      "world": {
+        "name": "Africa, Asia e Americhe",
+        "period": "1200 a.C.-1600",
+        "intro": "Africa, Asia e Americhe riunisce capolavori nati fuori dalla tradizione europea, da una testa colossale olmeca e dall’Esercito di terracotta a un bronzo Chola, una maschera d’avorio del Benin e un moai di Rapa Nui."
+      }
+    }
+  }
+}

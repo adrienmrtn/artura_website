@@ -1,0 +1,79 @@
+{
+  "site": {
+    "description": "Artura on iPhone- ja Android-sovellus, joka opettaa taidehistoriaa yksi mestariteos päivässä: lyhyet opastetut oppitunnit, lähikuvat yksityiskohdista, tietovisat, kertauskortit ja pelit.",
+    "ogImageAlt": "Vincent van Goghin Tähtikirkas yö ja Artura-sovellus",
+    "features": [
+      "Yksi teos päivässä ja lyhyt opastettu oppitunti",
+      "Yksityiskohtien lähikuvat jokaisessa maalauksessa",
+      "Tietovisa jokaisen oppitunnin päätteeksi",
+      "Päivittäiset kertauskortit",
+      "Pelit: Mysteeriluuppi, Aikajana, Totta vai tarua, Paletti",
+      "Päivän teos -widget Koti-valikkoon ja Lukitusnäyttöön",
+      "Ei mainoksia"
+    ]
+  },
+  "platform": {
+    "ios": "iOS 17 tai uudempi",
+    "android": "Android 8 tai uudempi"
+  },
+  "nav": {
+    "skip": "Siirry sisältöön",
+    "main": "Päävalikko",
+    "brand": "Artura, etusivu",
+    "howItWorks": "Näin se toimii",
+    "artworks": "Teokset",
+    "movements": "Taidesuuntaukset",
+    "compare": "Sovellusvertailu",
+    "about": "Tietoa meistä",
+    "start": "Aloita nyt",
+    "download": "Lataa nyt"
+  },
+  "crumbs": {
+    "label": "Polku",
+    "home": "Etusivu"
+  },
+  "footer": {
+    "tagline": "Yksi mestariteos päivässä, sen tarina viidessä minuutissa ja keino muistaa se.",
+    "app": "Sovellus",
+    "getApp": "Lataa sovellus",
+    "faq": "UKK",
+    "aboutArtura": "Tietoa Arturasta",
+    "contact": "Yhteystiedot",
+    "comparisons": "Vertailut",
+    "bestApps": "Parhaat taidehistoriasovellukset",
+    "versus": "Artura vs DailyArt",
+    "whichApp": "Minkä sovelluksen valitsisit",
+    "artworks": "Teokset",
+    "starryNight": "Tähtikirkas yö",
+    "monaLisa": "Mona Lisa",
+    "theKiss": "Suudelma",
+    "allArtworks": "Kaikki teokset",
+    "allMovements": "Kaikki taidesuuntaukset",
+    "cartelTeam": "Arturan tekijät",
+    "cartelTitle": "<i>Arturan verkkosivusto</i>, 2026",
+    "cartelMedium": "HTML, CSS ja yleisessä omaisuudessa olevia mestariteoksia näytöllä",
+    "cartelSize": "Mitat vaihtelevat",
+    "cartelGift": "Tekijöiden lahja uteliaisuudellesi",
+    "legalImages": "Teosten kuvat: yleisessä omaisuudessa tai Creative Commons -lisenssillä, lähde mainittu jokaisella sivulla",
+    "legalTrademarks": "Muiden sovellusten nimet ovat omistajiensa tavaramerkkejä, eikä niillä ole yhteyttä Arturaan.",
+    "languages": "Kielet"
+  },
+  "cta": {
+    "title": "Ensimmäinen mestariteoksesi odottaa.",
+    "text": "Yksi kokonainen oppitunti päivässä on ilmainen, ilman mainoksia.",
+    "qrAlt": "QR-koodi, joka avaa Arturan puhelimesi sovelluskaupassa",
+    "qrText": "<b>Tietokoneella?</b> Skannaa tämä koodi puhelimen kameralla ja lataa sovellus.",
+    "mascotAlt": "Mona, Arturan maskotti, jonka esikuva on Mona Lisa"
+  },
+  "faqTitle": "Usein kysytyt kysymykset",
+  "updated": "Päivitetty {date}",
+  "works": "{n} teosta",
+  "year": {
+    "bc": "{n} eaa.",
+    "ad": "{n} jaa."
+  },
+  "englishOnly": {
+    "artworks": "Yksittäisten teosten sivut ovat toistaiseksi vain englanniksi.",
+    "movements": "Yksittäisten taidesuuntausten sivut ovat toistaiseksi vain englanniksi."
+  }
+}

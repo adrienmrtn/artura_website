@@ -1,0 +1,79 @@
+{
+  "site": {
+    "description": "Artura je aplikacija za iPhone in Android, ki te uči zgodovine umetnosti z eno mojstrovino na dan: kratke vodene lekcije, povečani detajli, kvizi, kartice za ponavljanje in igre.",
+    "ogImageAlt": "Zvezdna noč Vincenta van Gogha z aplikacijo Artura",
+    "features": [
+      "Eno umetniško delo na dan s kratko vodeno lekcijo",
+      "Povečani detajli znotraj vsake slike",
+      "Kviz na koncu vsake lekcije",
+      "Dnevne kartice za ponavljanje",
+      "Igre: Skrivnostni detajl, Časovnica, Res ali ne, Paleta",
+      "Pripomoček z umetniškim delom dneva za začetni zaslon in zaklenjeni zaslon",
+      "Brez oglasov"
+    ]
+  },
+  "platform": {
+    "ios": "iOS 17 ali novejši",
+    "android": "Android 8 ali novejši"
+  },
+  "nav": {
+    "skip": "Preskoči na vsebino",
+    "main": "Glavni meni",
+    "brand": "Artura, domov",
+    "howItWorks": "Kako deluje",
+    "artworks": "Umetniška dela",
+    "movements": "Umetnostne smeri",
+    "compare": "Primerjava aplikacij",
+    "about": "O nas",
+    "start": "Začni zdaj",
+    "download": "Prenesi zdaj"
+  },
+  "crumbs": {
+    "label": "Drobtinice",
+    "home": "Domov"
+  },
+  "footer": {
+    "tagline": "Ena mojstrovina na dan, zgodba o njej v petih minutah in način, da si jo zapomniš.",
+    "app": "Aplikacija",
+    "getApp": "Prenesi aplikacijo",
+    "faq": "Pogosta vprašanja",
+    "aboutArtura": "O aplikaciji Artura",
+    "contact": "Stik",
+    "comparisons": "Primerjave",
+    "bestApps": "Najboljše aplikacije za zgodovino umetnosti",
+    "versus": "Artura ali DailyArt",
+    "whichApp": "Katero aplikacijo izbrati",
+    "artworks": "Umetniška dela",
+    "starryNight": "Zvezdna noč",
+    "monaLisa": "Mona Liza",
+    "theKiss": "Poljub",
+    "allArtworks": "Vsa umetniška dela",
+    "allMovements": "Vse umetnostne smeri",
+    "cartelTeam": "Ekipa Artura",
+    "cartelTitle": "<i>Spletno mesto Artura</i>, 2026",
+    "cartelMedium": "HTML, CSS in mojstrovine javne domene na zaslonu",
+    "cartelSize": "Mere po meri zaslona",
+    "cartelGift": "Dar avtorjev tvoji radovednosti",
+    "legalImages": "Slike umetniških del: javna domena ali Creative Commons, z navedbo avtorja na vsaki strani",
+    "legalTrademarks": "Imena drugih aplikacij so blagovne znamke njihovih lastnikov in niso povezana z aplikacijo Artura.",
+    "languages": "Jeziki"
+  },
+  "cta": {
+    "title": "Tvoja prva mojstrovina te že čaka.",
+    "text": "Ena celotna lekcija na dan je brezplačna in brez oglasov.",
+    "qrAlt": "Koda QR, ki odpre aplikacijo Artura v trgovini z aplikacijami na tvojem telefonu",
+    "qrText": "<b>Na računalniku?</b> Skeniraj to kodo s kamero telefona in prenesi aplikacijo.",
+    "mascotAlt": "Mona, maskota Artura, navdihnjena z Mono Lizo"
+  },
+  "faqTitle": "Pogosta vprašanja",
+  "updated": "Posodobljeno {date}",
+  "works": "Del: {n}",
+  "year": {
+    "bc": "{n} pr. n. št.",
+    "ad": "{n} n. št."
+  },
+  "englishOnly": {
+    "artworks": "Stran vsakega umetniškega dela je zaenkrat samo v angleščini.",
+    "movements": "Stran vsake umetnostne smeri je zaenkrat samo v angleščini."
+  }
+}

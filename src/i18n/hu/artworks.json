@@ -1,0 +1,18 @@
+{
+  "artworks": {
+    "title": "{artworks} híres műalkotás magyarázata irányzatok szerint | Artura",
+    "description": "Az Artura app összes műalkotása az ókori Egyiptomtól az első absztrakt festményekig: {artworks} híres mű {movements} irányzatban, történettel, részletekkel és kvízzel.",
+    "kicker": "Az Artura katalógusa",
+    "h1": "{artworks} műalkotás, egyenként elmagyarázva",
+    "summary": "Itt található az Artura app összes műve: {artworks} festmény, szobor és nyomat {artists} művésztől, {movements} irányzatba rendezve, az ókori Egyiptomtól a 20. század eleji avantgárdig. Minden oldal elmeséli a mű történetét, közelről megmutatja a legfontosabb részleteit, és rövid kvízzel zárul.",
+    "inShort": "Röviden",
+    "labelArtworks": "Műalkotás",
+    "labelMovements": "Irányzat",
+    "labelArtists": "Művész",
+    "labelImages": "Képek",
+    "imagesValue": "Közkincs vagy nyílt licenc",
+    "start": "Hol kezdd?",
+    "all": "Az összes műalkotás irányzatok szerint",
+    "aboutMovement": "{name}: az irányzatról"
+  }
+}

@@ -1,0 +1,266 @@
+{
+  "compare": {
+    "title": "8 labākās lietotnes mākslas vēstures apguvei 2026 | Artura",
+    "description": "Salīdzinājām 8 mākslas vēstures lietotnes: Artura, DailyArt, Google Arts & Culture, Artly, Smartify, Paintly, Artips un Smarthistory. Kura der tieši tev?",
+    "kicker": "Salīdzinājums",
+    "h1": "8 labākās lietotnes mākslas vēstures apguvei 2026. gadā",
+    "summary": "Labākā mākslas vēstures lietotne ir atkarīga no tā, ko vēlies. Ja gribi mācīties soli pa solim un atcerēties, izvēlies Artura. Ja vēlies katru dienu vienu mākslas darbu ar īsu tekstu, DailyArt. Muzeju izpētei bez maksas, Google Arts &amp; Culture. Padziļinātam kursam, Smarthistory. Te ir visu astoņu salīdzinājums.",
+    "byline": "Autors: <a class=\"u\" href=\"{aboutUrl}\">Artura komanda</a>",
+    "readTime": "9 min lasīšanai",
+    "checked": "Fakti pārbaudīti {date}",
+    "inShort": "Īsumā",
+    "brief": [
+      "Mācīties soli pa solim un atcerēties",
+      "Katru dienu viens mākslas darbs un īss teksts",
+      "Bez maksas izpētīt pasaules muzejus",
+      "Pārbaudīt sevi viktorīnā",
+      "Muzeja apmeklējuma laikā",
+      "Mākslas stāsti e-pastā",
+      "Padziļināts kurss bez maksas"
+    ],
+    "disclosure": "<strong>Atklāti sakot:</strong> Artura ir mūsu lietotne, un tā ir šajā sarakstā. Pārējās lietotnes aprakstām pēc to oficiālajām veikalu lapām un mājaslapām, un iesakām tās, kad tās kaut ko dara labāk. <a class=\"u\" href=\"#methodology\">Kā mēs salīdzinājām</a>",
+    "listTitle": "8 lietotnes šajā salīdzinājumā",
+    "tableTitle": "Kā salīdzinās 8 lietotnes?",
+    "tableText": "„Jā”, ja izdevējs šo iespēju izceļ, „Daļēji”, ja tā ir citā veidā, „Nē”, ja lietotne nav domāta tam.",
+    "tableCaption": "8 mākslas vēstures lietotņu salīdzinājums",
+    "listName": "Lietotnes mākslas vēstures apguvei",
+    "cols": {
+      "app": "Lietotne",
+      "daily": "Viens darbs dienā",
+      "lessons": "Vadītas nodarbības",
+      "games": "Viktorīna vai spēles",
+      "review": "Atkārtošana",
+      "museums": "Muzeju apmeklējumi",
+      "free": "Bezmaksas versija"
+    },
+    "tableSource": "Pārbaudīts App Store un Google Play lapās un izdevēju mājaslapās {date}. Funkcijas mainās: pasaki mums, ja kaut kas ir novecojis.",
+    "detailTitle": "8 lietotnes sīkāk",
+    "detailText": "No pilnīgākās mācībām līdz specializētākajai. Par katru: kam tā domāta, ko dara labi, kā trūkst un ko saņem bez maksas.",
+    "pros": "Plusi",
+    "cons": "Mīnusi",
+    "platforms": "Platformas",
+    "apps": {
+      "artura": {
+        "best": "Vislabākā mācībām un iegaumēšanai (mūsu lietotne)",
+        "desc": "Katru dienu viens mākslas darbs kļūst par piecu minūšu nodarbību. Tu lasi to pa īsiem fragmentiem, kamēr kamera pietuvinās detaļām, par kurām runā teksts, un tad viktorīna pārbauda, ko sapratis. Ikdienas atkārtošanas kartītes atgādina darbus, un četras spēles trenē skatienu.",
+        "pros": "Pilnīga metode: lasi, skaties, atceries. Vienkārša valoda iesācējiem, bez reklāmām, un progress paliek tavā ierīcē.",
+        "cons": "Viena bezmaksas nodarbība dienā, pārējām vajag Artura Pro. Atlasīts 560 darbu katalogs, nevis enciklopēdija.",
+        "free": "Jā: viena pilna nodarbība dienā, bez reklāmām",
+        "platforms": "iPhone, Android",
+        "row": {
+          "daily": "Jā",
+          "lessons": "Jā, ar tuvplāniem",
+          "games": "Jā, viktorīna un 4 spēles",
+          "review": "Jā, katru dienu",
+          "museums": "Nē",
+          "free": "Viena nodarbība dienā, bez reklāmām"
+        }
+      },
+      "dailyart": {
+        "best": "Vislabākā rīta mākslas rituālam",
+        "desc": "Katru dienu viens mākslas darbs ar īsu stāstu par to, kā arī datubāze ar vairāk nekā 4 000 šedevru un 1 200 mākslinieku biogrāfijām, ko pārlūkot.",
+        "pros": "Ļoti plašs katalogs. Teksti, ko rakstījuši mākslas vēsturnieki.",
+        "cons": "Reklāmas bezmaksas versijā. Tu lasi, bet nekas nepalīdz atcerēties.",
+        "free": "Jā, ar reklāmām",
+        "platforms": "iPhone, Android",
+        "row": {
+          "daily": "Jā",
+          "lessons": "Nē, īsi teksti",
+          "games": "Nē",
+          "review": "Nē",
+          "museums": "Nē",
+          "free": "Jā, ar reklāmām"
+        }
+      },
+      "google-arts-culture": {
+        "best": "Vislabākā izpētei bez maksas",
+        "desc": "Kolekcijas no vairāk nekā 2 000 iestāžu 80 valstīs, virtuālas ekskursijas, ilustrēti stāsti un rotaļīgi rīki, piemēram, Art Selfie.",
+        "pros": "Bezmaksas un milzīga. Jautri rīki, lai iedziļinātos muzeju kolekcijās.",
+        "cons": "Nav mācību ceļa un atkārtošanas. Sākumā viegli apmaldīties.",
+        "free": "Pilnīgi bez maksas",
+        "platforms": "iPhone, Android, tīmeklis",
+        "row": {
+          "daily": "Nē",
+          "lessons": "Daļēji, stāsti",
+          "games": "Jā",
+          "review": "Nē",
+          "museums": "Jā, virtuālas ekskursijas",
+          "free": "Pilnīgi bez maksas"
+        }
+      },
+      "artly": {
+        "best": "Vislabākā sevis pārbaudei",
+        "desc": "Viktorīna ar līmeņiem: uzmini slavenu darbu autoru, tad apgūsti galvenos virzienus no renesanses līdz modernismam.",
+        "pros": "Tiešs, motivējošs spēles formāts.",
+        "cons": "Pēc vairāku lietotāju atsauksmēm, maz vēsturiskā konteksta.",
+        "free": "Jā, vairāk ar abonementu",
+        "platforms": "iPhone",
+        "row": {
+          "daily": "Nē",
+          "lessons": "Daļēji, virzieni",
+          "games": "Jā",
+          "review": "Nē",
+          "museums": "Nē",
+          "free": "Jā, vairāk ar abonementu"
+        }
+      },
+      "smartify": {
+        "best": "Vislabākā muzeja apmeklējuma laikā",
+        "desc": "Noskenē mākslas darbu, lai to atpazītu, un klausies audiogidus no simtiem muzeju un mantojuma vietu.",
+        "pros": "Ļoti noderīga uz vietas. Apmeklētājiem bez maksas.",
+        "cons": "Veidota apmeklējumiem, nevis ikdienas mācībām. Daži gidi ir maksas.",
+        "free": "Jā, daži gidi par maksu",
+        "platforms": "iPhone, Android",
+        "row": {
+          "daily": "Nē",
+          "lessons": "Daļēji, audiogidi",
+          "games": "Nē",
+          "review": "Nē",
+          "museums": "Jā, uz vietas",
+          "free": "Jā, daži gidi par maksu"
+        }
+      },
+      "paintly": {
+        "best": "Vislabākā divām minūtēm dienā",
+        "desc": "Katru dienu viena glezna, ko iepazīt aptuveni divās minūtēs, ar ieteikumiem un dienu virknes sistēmu.",
+        "pros": "Ļoti īsa un viegli turama ikdienā.",
+        "cons": "Reklāmas bezmaksas versijā. Maz rīku, kas palīdz atcerēties.",
+        "free": "Jā, ar reklāmām",
+        "platforms": "iPhone",
+        "row": {
+          "daily": "Jā",
+          "lessons": "Nē",
+          "games": "Nē",
+          "review": "Nē",
+          "museums": "Nē",
+          "free": "Jā, ar reklāmām"
+        }
+      },
+      "artips": {
+        "best": "Vislabākā mākslas stāstiem e-pastā",
+        "desc": "Bezmaksas e-pasta jaunumu vēstule, kas aizsākta Francijā un vairākas reizes nedēļā ar īsu anekdoti pastāsta vienu mākslas darbu. Katru stāstu pirms nosūtīšanas pārbauda speciālisti.",
+        "pros": "Bez maksas, labi uzrakstīta, nekas nav jāinstalē.",
+        "cons": "Tikai e-pasts: nav uzdevumu un progresa uzskaites.",
+        "free": "Pilnīgi bez maksas",
+        "platforms": "E-pasts",
+        "row": {
+          "daily": "Daļēji, e-pastā",
+          "lessons": "Nē",
+          "games": "Nē",
+          "review": "Nē",
+          "museums": "Nē",
+          "free": "Pilnīgi bez maksas"
+        }
+      },
+      "smarthistory": {
+        "best": "Vislabākā padziļinātai apguvei",
+        "desc": "Tūkstošiem mākslas vēsturnieku video un eseju, bez maksas un bez reklāmām, pieejami arī caur Khan Academy.",
+        "pros": "Visdziļākā iespēja, un bez maksas.",
+        "cons": "Kursa formāts, garāks par piecu minūšu pārtraukumu, un ikdienas ieradums nav iebūvēts.",
+        "free": "Pilnīgi bez maksas, bez reklāmām",
+        "platforms": "Tīmeklis, Khan Academy",
+        "row": {
+          "daily": "Nē",
+          "lessons": "Jā, video un esejas",
+          "games": "Nē",
+          "review": "Nē",
+          "museums": "Nē",
+          "free": "Pilnīgi bez maksas, bez reklāmām"
+        }
+      }
+    },
+    "whoTitle": "Kuru mākslas vēstures lietotni izvēlēties?",
+    "whoText": "Sāc no tā, ko vēlies darīt, nevis no funkciju saraksta.",
+    "whoSituation": "Tava situācija",
+    "whoPick": "Mūsu izvēle",
+    "profiles": [
+      {
+        "need": "Tu sāc no nulles un vēlies atcerēties izlasīto.",
+        "pick": "Artura",
+        "why": "Īsa nodarbība, viktorīna, tad ikdienas atkārtošana: tā ir vienīgā lietotne šajā sarakstā, kas aptver visu ceļu."
+      },
+      {
+        "need": "Tu vienkārši vēlies katru rītu skaistu attēlu un stāstu.",
+        "pick": "DailyArt vai Paintly",
+        "why": "Ikdienas ieradums bez piepūles. DailyArt plašā kataloga dēļ, Paintly par īsumu."
+      },
+      {
+        "need": "Tu vēlies bez maksas izpētīt pasaules muzejus.",
+        "pick": "Google Arts & Culture",
+        "why": "Tūkstošiem iestāžu, virtuālas ekskursijas un spēles, viss bez maksas."
+      },
+      {
+        "need": "Šonedēļ dodies uz muzeju.",
+        "pick": "Smartify",
+        "why": "Noskenē darbus sev priekšā un klausies to audiogidu."
+      },
+      {
+        "need": "Gatavojies mākslas vēstures eksāmenam.",
+        "pick": "Smarthistory, tad Artura",
+        "why": "Padziļinātas nodarbības Smarthistory, bet Artura, lai katru dienu nedaudz atkārtotu svarīgākos darbus."
+      },
+      {
+        "need": "Labāk lasi savu pastkasti, nevis instalē vēl vienu lietotni.",
+        "pick": "Artips",
+        "why": "Labi izstāstīta anekdote e-pastā, nekas nav jāinstalē."
+      }
+    ],
+    "methodTitle": "Kā mēs salīdzinājām",
+    "methodText": "Uz katru lietotni skatījāmies zinātkāra iesācēja acīm, kam ir piecas minūtes dienā, un izmantojām piecus kritērijus.",
+    "criteria": [
+      {
+        "name": "Formāts",
+        "desc": "Lasīšana, spēlēšana, klausīšanās vai apmeklēšana."
+      },
+      {
+        "name": "Ikdienas piepūle",
+        "desc": "Cik laika tā prasa katru dienu."
+      },
+      {
+        "name": "Atmiņa",
+        "desc": "Viktorīnas, atkārtošana un viss, kas palīdz atcerēties."
+      },
+      {
+        "name": "Bezmaksas versija",
+        "desc": "Ko saņem bez maksas un vai ir reklāmas."
+      },
+      {
+        "name": "Platformas",
+        "desc": "Tālrunis, tīmeklis vai e-pasts."
+      }
+    ],
+    "method1": "Funkcijas ņemtas no katras lietotnes App Store un Google Play lapām un izdevēja mājaslapas, pārbaudītas {date}. Cenas nenorādām: tās atšķiras pa valstīm un bieži mainās, tāpēc pirms abonēšanas pārbaudi veikalā. Neviens izdevējs nav maksājis par iekļaušanu, un neviena no saitēm nav partneru saite.",
+    "method2": "Artura ir mūsu pašu lietotne. Lai salīdzinājums būtu godīgs, tās ierobežojumus minam tikpat atklāti kā pārējo, un iesakām citu lietotni, kad tā mērķim der labāk. Pamanīji kļūdu vai jaunu funkciju? Raksti uz <a href=\"mailto:{email}\">{email}</a>, un mēs atjaunosim lapu un tās datumu. Vairāk par <a href=\"{aboutUrl}\">to, kā mēs strādājam</a>.",
+    "faqTitle": "Jautājumi par mākslas vēstures lietotnēm",
+    "faq": [
+      {
+        "q": "Kāda ir labākā lietotne mākslas vēstures apguvei?",
+        "a": "Tas atkarīgs no tava mērķa. Lai mācītos soli pa solim un atcerētos izlasīto, Artura, kas apvieno piecu minūšu vadītas nodarbības, viktorīnu, ikdienas atkārtošanas kartītes un spēles. Lai vienkārši atklātu vienu mākslas darbu dienā, DailyArt. Lai bez maksas izpētītu muzeju kolekcijas, Google Arts &amp; Culture. Padziļinātiem kursiem, Smarthistory."
+      },
+      {
+        "q": "Vai ir bezmaksas lietotne mākslas vēstures apguvei?",
+        "a": "Jā. Google Arts &amp; Culture un Smarthistory ir pilnīgi bez maksas, bet Artips ir bezmaksas jaunumu vēstule. Artura, DailyArt un Paintly ir bezmaksas versijas: Artura katru dienu dod vienu pilnu nodarbību bez reklāmām, bet DailyArt un Paintly bezmaksas versijās ir reklāmas."
+      },
+      {
+        "q": "Kura mākslas vēstures lietotne ir vislabākā iesācējiem?",
+        "a": "Artura ir rakstīta pilnīgiem iesācējiem: īsi teikumi, bez žargona, un katrs specifiskais vārds parādīts uz pašas gleznas. Arī DailyArt un Paintly ir viegli sākt, taču tās nemāca skatīties uz darbu un nepalīdz to atcerēties."
+      },
+      {
+        "q": "Kāda ir labākā alternatīva DailyArt?",
+        "a": "Ja patīk DailyArt ritms ar vienu darbu dienā, bet gribi uzzināt vairāk un to atcerēties, Artura ir tuvākā alternatīva. Paintly ir īsāka tās pašas idejas versija, bet Google Arts &amp; Culture ir bezmaksas veids, kā izpētīt daudz tālāk. <a class=\"u\" href=\"{versusUrl}\">Skatīt Artura pret DailyArt</a>."
+      },
+      {
+        "q": "Vai mākslas vēsturi var apgūt piecās minūtēs dienā?",
+        "a": "Jā, ja atgriezies pie izlasītā. Viena īsa nodarbība dienā, ko papildina regulāra atkārtošana, dažu nedēļu laikā ļauj atpazīt galvenos darbus, to autorus un virzienus. Lasīt bez atkārtošanas ir patīkami, bet lielākā daļa dažās dienās izgaist."
+      },
+      {
+        "q": "Kura lietotne palīdz atcerēties gleznas?",
+        "a": "No astoņām šeit salīdzinātajām lietotnēm Artura ir vienīgā, kas apvieno nodarbības beigu viktorīnu, ikdienas atkārtošanas kartītes no izlasītajām nodarbībām un spēles. Artly noder, lai sevi pārbaudītu viktorīnā."
+      }
+    ],
+    "readNext": "Lasi tālāk",
+    "nextStarry": "<i>Zvaigžņotā nakts</i> ar skaidrojumu",
+    "nextMovements": "Mākslas virzieni ar skaidrojumu",
+    "ctaTitle": "Izmēģini metodi uz viena šedevra."
+  }
+}

@@ -1,6 +1,8 @@
 ---
-interface Props { qa: { q: string; a: string }[]; title?: string; id?: string }
-const { qa, title = 'Frequently asked questions', id = 'faq' } = Astro.props;
+import { getDict } from '../i18n';
+interface Props { qa: { q: string; a: string }[]; title?: string; id?: string; lang?: string }
+const { qa, id = 'faq', lang = 'en' } = Astro.props;
+const { title = getDict(lang).faqTitle } = Astro.props;
 ---
 <section id={id} class="sec rule-top" aria-labelledby={`t-${id}`}>
   <div class="wrap g g-4-8">

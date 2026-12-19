@@ -1,0 +1,6 @@
+---
+import View from '../../views/Versus.astro';
+import { langPaths } from '../../i18n';
+export const getStaticPaths = langPaths;
+---
+<View lang={Astro.params.lang} />

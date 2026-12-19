@@ -1,0 +1,62 @@
+---
+import Base from '../layouts/Base.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import Cta from '../components/Cta.astro';
+import { SITE } from '../config';
+import { movements, inMovement, byFame } from '../lib/catalog';
+import { breadcrumbs, abs } from '../lib/schema';
+import { getDict, getLocale, fill, lp, longDate } from '../i18n';
+
+interface Props { lang?: string }
+const { lang = 'en' } = Astro.props;
+const t = getDict(lang);
+const p = t.movements;
+const u = (x: string) => lp(lang, x);
+const vars = { movements: movements.length };
+const mv = (m: (typeof movements)[number]) => ({ ...m, ...(lang === 'en' ? { intro: p.list[m.id as keyof typeof p.list].intro } : p.list[m.id as keyof typeof p.list]) });
+
+const site = Astro.site!;
+const path = u('/movements/');
+const title = fill(p.title, vars);
+const description = fill(p.description, vars);
+const rows = movements.map((m) => ({ m: mv(m), list: inMovement(m.id), top: byFame(inMovement(m.id))[0] }));
+const crumbs = [{ name: t.crumbs.home, path: u('/') }, { name: t.nav.movements, path }];
+const graph = [
+  breadcrumbs(site, crumbs),
+  {
+    '@type': 'CollectionPage', '@id': abs(site, path + '#page'), url: abs(site, path), name: title, description,
+    isPartOf: { '@id': abs(site, '/#website') }, inLanguage: lang === 'en' ? 'en-US' : getLocale(lang).tag, dateModified: SITE.updated,
+    mainEntity: { '@type': 'ItemList', numberOfItems: movements.length, itemListElement: rows.map(({ m }, i) => ({ '@type': 'ListItem', position: i + 1, url: abs(site, `/movements/${m.slug}/`), name: m.name })) },
+  },
+];
+---
+<Base title={title} description={description} graph={graph} remoteImages lang={lang} translated="/movements/">
+  <header class="wrap page-head">
+    <Breadcrumbs items={crumbs} lang={lang} />
+    <div class="stack">
+      <p class="kicker">{fill(p.kicker, vars)} · {fill(t.updated, { date: longDate(lang, SITE.updated) })}</p>
+      <h1 class="h1">{p.h1}</h1>
+      <p class="article-summary">{fill(p.summary, vars)}</p>
+      {lang !== 'en' && <p class="muted small">{t.englishOnly.movements}</p>}
+    </div>
+  </header>
+
+  <section class="wrap" aria-label={p.allLabel} style="padding-bottom:120px">
+    <ol style="border-top:2px solid var(--ink)">
+      {rows.map(({ m, list, top }, i) => (
+        <li style="border-bottom:1px solid var(--line)">
+          <a href={`/movements/${m.slug}/`} class="plain" style="display:grid;grid-template-columns:56px 88px minmax(0,1fr);gap:24px;align-items:center;padding:22px 0">
+            <span class="num">{String(i + 1).padStart(2, '0')}</span>
+            <img src={top.image.thumb} alt="" width="88" height="88" loading="lazy" decoding="async" style={`width:88px;height:88px;object-fit:cover;border-radius:8px;background:var(--wall);object-position:${Math.round(top.focus[0] * 100)}% ${Math.round(top.focus[1] * 100)}%`} />
+            <span>
+              <span style="display:block;font-weight:900;font-size:26px;line-height:1.15;letter-spacing:-0.02em">{m.name}</span>
+              <span class="small muted" style="display:block;margin-top:4px">{m.period} · {fill(t.works, { n: list.length })} · {m.intro}</span>
+            </span>
+          </a>
+        </li>
+      ))}
+    </ol>
+  </section>
+
+  <Cta lang={lang} />
+</Base>

@@ -1,0 +1,157 @@
+{
+  "movements": {
+    "title": "Kunstepochen einfach erklärt: {movements} Stilrichtungen | Artura",
+    "description": "Der verständliche Überblick über {movements} Kunstepochen: von Antike und Renaissance bis zu Impressionismus, Kubismus und abstrakter Kunst, mit ihren wichtigsten Werken.",
+    "kicker": "Kunstgeschichte in {movements} Sälen",
+    "h1": "Kunstepochen, von der Antike bis zur Avantgarde",
+    "summary": "Eine Kunstepoche ist ein Stil oder eine Herangehensweise, die eine Gruppe von Künstlern zu einer bestimmten Zeit an einem bestimmten Ort teilt. Der Artura-Katalog gliedert sich in {movements} davon, grob chronologisch geordnet: von der ägyptischen Skulptur um 2600 v. Chr. bis zu den abstrakten und dadaistischen Experimenten der 1920er-Jahre. Jede Seite unten erklärt die Epoche in einfachen Worten und führt ihre Schlüsselwerke auf.",
+    "allLabel": "Alle Epochen",
+    "list": {
+      "antiquity": {
+        "name": "Antike",
+        "period": "2600 v. Chr.–300 n. Chr.",
+        "intro": "Der Bereich Antike umfasst die Kunst Ägyptens, Mesopotamiens, Griechenlands und Roms, von etwa 2600 v. Chr. bis 300 n. Chr."
+      },
+      "gothic": {
+        "name": "Gotik & Protorenaissance",
+        "period": "1280–1430",
+        "intro": "Die Malerei der Gotik und Protorenaissance ist die Kunst Italiens und Nordeuropas zwischen etwa 1280 und 1430, als Maler begannen, heiligen Gestalten Gewicht, Raum und Gefühl zu verleihen."
+      },
+      "early_netherlandish": {
+        "name": "Altniederländische Malerei",
+        "period": "1420–1500",
+        "intro": "Die altniederländische Malerei ist die Kunst Flanderns und der Niederlande zwischen etwa 1420 und 1500, berühmt für ihre Ölmalerei und ihre mikroskopisch genauen Details."
+      },
+      "renaissance": {
+        "name": "Italienische Renaissance",
+        "period": "1420–1570",
+        "intro": "Die italienische Renaissance ist die Zeit von etwa 1420 bis 1570, in der Künstler in Florenz, Rom und Venedig Malerei und Skulptur auf das Studium der Natur, der Anatomie, der Perspektive und des antiken Roms neu gründeten."
+      },
+      "northern_renaissance": {
+        "name": "Nordische Renaissance",
+        "period": "1490–1570",
+        "intro": "Die nordische Renaissance ist die Kunst Deutschlands, der Niederlande und ihrer Nachbarländer zwischen etwa 1490 und 1570, als italienische Ideen auf die nördliche Vorliebe für genaue Details trafen."
+      },
+      "mannerism": {
+        "name": "Manierismus",
+        "period": "1520–1610",
+        "intro": "Der Manierismus ist der Stil, der in Italien auf die Hochrenaissance folgte, von etwa 1520 bis 1610: Künstler streckten Körper in die Länge, verdrehten Posen und wählten absichtlich seltsame Farben."
+      },
+      "baroque": {
+        "name": "Barock",
+        "period": "1600–1700",
+        "intro": "Die Kunst des Barock ist der dramatische Stil des Europas im 17. Jahrhundert: starkes Licht und tiefe Schatten, Bewegung und Gefühle, die den Betrachter packen sollen."
+      },
+      "siecledor": {
+        "name": "Goldenes Zeitalter der Niederlande",
+        "period": "1600–1700",
+        "intro": "Das Goldene Zeitalter der Niederlande ist das 17. Jahrhundert in der Republik der Vereinigten Niederlande, als eine reiche Handelsnation auf einem freien Markt Bilder aus dem Alltag, Porträts, Landschaften und Stillleben kaufte."
+      },
+      "rococo": {
+        "name": "Rokoko & 18. Jahrhundert",
+        "period": "1715–1790",
+        "intro": "Rokoko und die Malerei des 18. Jahrhunderts umfassen die leichte, verspielte Kunst von etwa 1715 bis 1790, von den eleganten Festen Watteaus bis zu den Porträts und Stadtansichten der Aufklärung."
+      },
+      "neoclassicism": {
+        "name": "Klassizismus",
+        "period": "1760–1860",
+        "intro": "Der Klassizismus ist die Bewegung von etwa 1760 bis 1860, die sich dem antiken Griechenland und Rom zuwandte, um klare Linien, ruhige Ordnung und moralische Themen zu finden."
+      },
+      "romanticism": {
+        "name": "Romantik",
+        "period": "1780–1860",
+        "intro": "Die Romantik ist die Bewegung von etwa 1780 bis 1860, die Gefühl, Fantasie und die Macht der Natur über Vernunft und Regeln stellte."
+      },
+      "ukiyoe": {
+        "name": "Ukiyo-e",
+        "period": "1680–1860",
+        "intro": "Ukiyo-e, „Bilder der fließenden Welt“, ist die japanische Kunst der Holzschnitte und Gemälde, die vom späten 17. bis zur Mitte des 19. Jahrhunderts vor allem in Edo (Tokio) entstanden."
+      },
+      "east_asian": {
+        "name": "Chinesische & japanische Malerei",
+        "period": "750–1720",
+        "intro": "Die chinesische und japanische Malerei in Artura reicht von etwa 750 bis 1720: von den Pferden der Tang-Zeit über gewaltige Landschaften der Song-Zeit bis zu goldenen japanischen Stellwänden."
+      },
+      "realism": {
+        "name": "Realismus",
+        "period": "1845–1890",
+        "intro": "Der Realismus ist die Bewegung von etwa 1845 bis 1890, die gewöhnliche Menschen und das moderne Leben so malte, wie sie wirklich waren, ohne sie zu idealisieren."
+      },
+      "american": {
+        "name": "Amerikanische Malerei",
+        "period": "1780–1930",
+        "intro": "Die amerikanische Malerei in Artura umfasst etwa 1780 bis 1930, von den ersten Malern der jungen Nation bis zu den Landschaften, Porträts und Stadtbildern eines sich rasch wandelnden Landes."
+      },
+      "preraphaelite": {
+        "name": "Präraffaeliten & viktorianische Kunst",
+        "period": "1848–1900",
+        "intro": "Die Präraffaeliten waren eine 1848 gegründete Gruppe junger englischer Maler, die die akademischen Regeln ablehnten und für leuchtende Farben und scharfe Details auf die Kunst vor Raffael zurückblickten."
+      },
+      "academic": {
+        "name": "Akademische Kunst",
+        "period": "1830–1900",
+        "intro": "Die akademische Kunst ist der geschliffene Stil, der im 19. Jahrhundert an den staatlichen Kunstschulen gelehrt und im Pariser Salon gezeigt wurde, geschätzt für perfekte Zeichnung, glatte Oberflächen und edle Themen."
+      },
+      "impressionnisme": {
+        "name": "Impressionismus",
+        "period": "1867–1910",
+        "intro": "Der Impressionismus ist die Bewegung, die in den 1860er- und 1870er-Jahren in Frankreich entstand: Ihre Maler arbeiteten schnell, oft im Freien, und hielten mit sichtbarem Pinselstrich Licht, Wetter und modernes Leben fest."
+      },
+      "neo_impressionism": {
+        "name": "Neoimpressionismus",
+        "period": "1884–1910",
+        "intro": "Der Neoimpressionismus ist die Bewegung, die Georges Seurat Mitte der 1880er-Jahre begründete: Statt der schnellen Pinselstriche der Impressionisten setzte er kleine Punkte reiner Farbe nach den Theorien der Optik."
+      },
+      "postimp": {
+        "name": "Postimpressionismus",
+        "period": "1885–1910",
+        "intro": "Postimpressionismus nennt man die Maler der 1880er- und 1890er-Jahre, die vom Impressionismus ausgingen und sehr persönliche Wege einschlugen: hin zu Struktur, Gefühl oder Symbol."
+      },
+      "symbolism": {
+        "name": "Symbolismus",
+        "period": "1860–1915",
+        "intro": "Der Symbolismus ist die Bewegung von etwa 1860 bis 1915, die sich von der sichtbaren Welt abwandte, um Träume, Mythen, Begehren, Angst und Tod zu malen."
+      },
+      "secession": {
+        "name": "Jugendstil & Wiener Secession",
+        "period": "1890–1918",
+        "intro": "Jugendstil und Wiener Secession sind die dekorativen Bewegungen von etwa 1890 bis 1918, die mit den historischen Stilen brachen und in Malerei, Plakaten und Design geschwungene Linien, Ornamente und Motive aus der Natur einsetzten."
+      },
+      "fauvism": {
+        "name": "Fauvismus",
+        "period": "1904–1917",
+        "intro": "Der Fauvismus ist die kurzlebige französische Bewegung, die zwischen 1905 und 1908 ihren Höhepunkt hatte: Ihre Maler setzten reine, unnatürliche Farben direkt aus der Tube ein, um Gefühle auszudrücken, statt die Wirklichkeit zu beschreiben."
+      },
+      "expressionism": {
+        "name": "Expressionismus",
+        "period": "1903–1925",
+        "intro": "Der Expressionismus ist die Bewegung, die in Deutschland und Österreich zwischen etwa 1903 und 1925 am stärksten war: Sie verzerrte Form und Farbe, um innere Gefühle und die Angst des modernen Lebens zu zeigen."
+      },
+      "cubism": {
+        "name": "Kubismus",
+        "period": "1909–1925",
+        "intro": "Der Kubismus ist die Bewegung, die um 1907 bis 1909 in Paris begann: Sie zerlegte Gegenstände in Flächen und zeigte sie aus mehreren Blickwinkeln zugleich."
+      },
+      "futurism": {
+        "name": "Futurismus",
+        "period": "1909–1920",
+        "intro": "Der Futurismus ist die italienische Avantgardebewegung, die 1909 antrat: Sie feierte Geschwindigkeit, Maschinen, Städte und Gewalt und versuchte, Bewegung selbst zu malen."
+      },
+      "abstraction": {
+        "name": "Abstraktion & Avantgarde",
+        "period": "1907–1930",
+        "intro": "Abstraktion und frühe Avantgarde umfassen die Jahre von etwa 1907 bis 1930, in denen Künstler erstmals Bilder malten, die gar nichts Erkennbares mehr darstellen."
+      },
+      "dada_surrealism": {
+        "name": "Dada & früher Surrealismus",
+        "period": "1912–1930",
+        "intro": "Dada und früher Surrealismus sind die Bewegungen von etwa 1912 bis 1930, die nach dem Ersten Weltkrieg die Vernunft und die Kunst selbst verspotteten und sich dann den Träumen und dem Unbewussten zuwandten."
+      },
+      "world": {
+        "name": "Afrika, Asien & Amerika",
+        "period": "1200 v. Chr.–1600",
+        "intro": "Afrika, Asien und Amerika versammelt Meisterwerke außerhalb der europäischen Tradition: vom kolossalen Olmekenkopf und der Terrakotta-Armee über eine Chola-Bronze und eine Elfenbeinmaske aus Benin bis zu einem Moai von Rapa Nui."
+      }
+    }
+  }
+}

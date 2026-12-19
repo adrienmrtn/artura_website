@@ -1,0 +1,43 @@
+{
+  "about": {
+    "title": "O aplikaciji Artura: kdo smo in kako pišemo lekcije",
+    "description": "Kdo stoji za Arturo, kako nastajajo in se preverjajo lekcije, od kod so slike umetniških del, kako primerjamo aplikacije in kako nam sporočiš napako.",
+    "kicker": "O nas",
+    "h1": "O aplikaciji Artura",
+    "summary": "Artura je mobilna aplikacija, ki uči zgodovino umetnosti z eno mojstrovino na dan. Izdaja jo {publisher}. Na tej strani pojasnjujemo, kdo smo, kako nastajajo lekcije, od kod so slike, kako primerjamo druge aplikacije in kako nam sporočiš napako.",
+    "tocLabel": "Na tej strani",
+    "toc": {
+      "who": "Kdo smo",
+      "lessons": "Kako nastajajo lekcije",
+      "images": "Slike in licence",
+      "catalog": "Katalog",
+      "comparisons": "Primerjave",
+      "corrections": "Popravki",
+      "data": "Tvoji podatki"
+    },
+    "whoTitle": "Kdo stoji za aplikacijo Artura?",
+    "who1": "Aplikacijo Artura izdaja {publisher}. Na voljo je za iPhone ({ios}) in Android ({android}). Njen vmesnik je preveden v {uiLanguages} jezikov. Ekipo lahko dosežeš na <a href=\"mailto:{email}\">{email}</a>.",
+    "who2": "Arturo smo naredili za ljudi, ki imajo radi umetnost, a je niso nikoli študirali: za tiste, ki obstanejo pred sliko, začutijo, da za njo stoji zgodba, in nimajo nikogar, ki bi jim jo povedal. Cilj je preprost: eno delo na dan, razloženo tako jasno, da ga prepoznaš in čez leto dni še vedno veš, zakaj je pomembno.",
+    "lessonsTitle": "Kako nastajajo lekcije?",
+    "lessonsIntro": "Vsaka lekcija sledi istim uredniškim pravilom:",
+    "rules": [
+      "<strong>Napisano za začetnike.</strong> Preprosta angleščina (angl. »plain American English«), kratki stavki, brez žargona. Kadar je strokovni izraz pomemben, ga lekcija pokaže na samem delu.",
+      "<strong>Najprej gledanje.</strong> Vsak približek je povezan z besedilom okrog njega: odstavek pred njim zastavi vprašanje, približek nanj odgovori, odstavek za njim nadaljuje s tistim, kar si pravkar videl. Položaje detajlov določimo z opazovanjem same slike.",
+      "<strong>Več kot opis.</strong> Lekcija združuje, kako je delo nastalo, umetnikovo življenje v tistem trenutku, tehniko in materiale, odzive ljudi in usodo dela v poznejših letih.",
+      "<strong>Samo to, v kar smo prepričani.</strong> Brez izmišljenih citatov, letnic ali anekdot. Trditev, o kateri nismo povsem prepričani, izpustimo ali jo označimo za dodatno preverjanje.",
+      "<strong>Pošteni kvizi.</strong> Na vsako vprašanje v kvizu je mogoče odgovoriti iz same lekcije."
+    ],
+    "lessonsSource": "Naslov, umetnik, datum in zbirka vsakega dela izvirajo iz njegovega kataloškega zapisa, ki vodi na Wikidata.",
+    "imagesTitle": "Od kod so slike umetniških del?",
+    "images": "Vse slike so z Wikimedia Commons. Od {artworks} del jih je {pd} v javni domeni, {cc0} jih je objavljenih pod licenco CC0, {cc} pa je fotografij v skupni rabi pod licencami Creative Commons, ki zahtevajo navedbo avtorja. Stran vsakega umetniškega dela navaja licenco in povezavo do izvorne datoteke, z navedbo avtorja povsod, kjer jo licenca zahteva.",
+    "catalogTitle": "Kako smo izbrali katalog?",
+    "catalog1": "Katalog obsega {artworks} del {artists} umetnikov, razvrščenih v {movements} umetnostnih smeri, od antike do dvajsetih let 20. stoletja. Vsebuje slike, kipe in grafike iz Evrope, Amerike, Afrike in Azije. Del, ki so še pod avtorskimi pravicami, ni v katalogu, zato tam ne boš našel Picassa, Braqua ali Dalíja.",
+    "catalog2": "Kadar stran našteva »najbolj dokumentirana« dela neke smeri, jih razvrstimo po številu jezikovnih izdaj Wikipedije, ki imajo o njih članek, kot je zapisano v Wikidata. To je merilo, kako široko je delo znano, ne merilo njegove kakovosti.",
+    "comparisonsTitle": "Kako primerjamo druge aplikacije?",
+    "comparisons": "V naši <a href=\"{compareUrl}\">primerjavi aplikacij za zgodovino umetnosti</a> je tudi Artura, naša lastna aplikacija. To povemo na vrhu vsake primerjave. Druge aplikacije opisujemo po njihovih vpisih v App Store in Google Play ter po spletnih straneh izdajateljev, z datumom zadnjega preverjanja. Nihče ni plačal za uvrstitev, ni partnerskih povezav, mi pa priporočimo drugo aplikacijo, kadar bolje ustreza cilju. Cen ne navajamo, ker se razlikujejo po državah in se pogosto spreminjajo.",
+    "correctionsTitle": "Kako obravnavamo popravke?",
+    "corrections": "Če v lekciji opaziš dejansko napako, napačno letnico, navedbo avtorja ali primerjavo, piši na <a href=\"mailto:{email}?subject=Correction\">{email}</a>. Preverimo, popravimo stran in posodobimo datum na vrhu.",
+    "dataTitle": "Kaj se zgodi z tvojimi podatki?",
+    "data": "Aplikacija Artura ne prikazuje oglasov, tvoj napredek pa se shranjuje v tvoji napravi. To spletno mesto ne uporablja piškotkov in ne sledilnikov za analitiko."
+  }
+}

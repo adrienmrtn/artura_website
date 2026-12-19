@@ -1,0 +1,18 @@
+{
+  "artworks": {
+    "title": "{artworks} tableaux célèbres expliqués, par mouvement | Artura",
+    "description": "Toutes les œuvres d’Artura, de l’Égypte antique à l’abstraction : {artworks} chefs-d’œuvre en {movements} mouvements, avec leur histoire, des détails et un quiz.",
+    "kicker": "Le catalogue d’Artura",
+    "h1": "{artworks} œuvres d’art expliquées une à une",
+    "summary": "Voici toutes les œuvres de l’application Artura : {artworks} peintures, sculptures et estampes de {artists} artistes, réparties en {movements} mouvements, de l’Égypte antique aux avant-gardes du début du XXe siècle. Chaque page raconte l’histoire de l’œuvre, en montre les détails de près et se termine par un court quiz.",
+    "inShort": "En bref",
+    "labelArtworks": "Œuvres",
+    "labelMovements": "Mouvements",
+    "labelArtists": "Artistes",
+    "labelImages": "Images",
+    "imagesValue": "Domaine public ou licences libres",
+    "start": "Par où commencer",
+    "all": "Toutes les œuvres par mouvement",
+    "aboutMovement": "À propos : {name}"
+  }
+}

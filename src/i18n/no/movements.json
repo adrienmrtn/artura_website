@@ -1,0 +1,157 @@
+{
+  "movements": {
+    "title": "Kunstretninger: {movements} epoker i kunsthistorien | Artura",
+    "description": "En enkel guide til {movements} kunstretninger, fra antikken og renessansen til impresjonisme, kubisme og abstrakt kunst, med hovedverkene forklart.",
+    "kicker": "Kunsthistorie i {movements} rom",
+    "h1": "Kunstretninger, fra antikken til avantgarden",
+    "summary": "En kunstretning er en stil eller tilnærming som en gruppe kunstnere deler på et bestemt sted og tidspunkt. Artura-katalogen er delt inn i {movements} slike, omtrent i tidsrekkefølge, fra egyptisk skulptur rundt 2600 f.Kr. til de abstrakte og dadaistiske eksperimentene på 1920-tallet. Hver side nedenfor forklarer kunstretningen med enkle ord og lister opp hovedverkene.",
+    "allLabel": "Alle kunstretninger",
+    "list": {
+      "antiquity": {
+        "name": "Antikken",
+        "period": "2600 f.Kr.–300 e.Kr.",
+        "intro": "Antikken omfatter kunst fra Egypt, Mesopotamia, Hellas og Roma, fra omtrent 2600 f.Kr. til 300 e.Kr."
+      },
+      "gothic": {
+        "name": "Gotikk og proto-renessanse",
+        "period": "1280–1430",
+        "intro": "Gotisk og proto-renessansens maleri er kunsten i Italia og Nord-Europa mellom omtrent 1280 og 1430, da malerne begynte å gi hellige skikkelser tyngde, rom og følelser."
+      },
+      "early_netherlandish": {
+        "name": "Tidlig nederlandsk maleri",
+        "period": "1420–1500",
+        "intro": "Tidlig nederlandsk maleri er kunsten i Flandern og Nederlandene mellom omtrent 1420 og 1500, kjent for oljeteknikken og de mikroskopiske detaljene."
+      },
+      "renaissance": {
+        "name": "Italiensk renessanse",
+        "period": "1420–1570",
+        "intro": "Den italienske renessansen er tiden fra omtrent 1420 til 1570, da kunstnere i Firenze, Roma og Venezia bygde opp maleriet og skulpturen på nytt med utgangspunkt i naturstudier, anatomi, perspektiv og det antikke Roma."
+      },
+      "northern_renaissance": {
+        "name": "Nordeuropeisk renessanse",
+        "period": "1490–1570",
+        "intro": "Den nordeuropeiske renessansen er kunsten i Tyskland, Nederlandene og landene rundt mellom omtrent 1490 og 1570, da italienske ideer møtte den nordlige sansen for presise detaljer."
+      },
+      "mannerism": {
+        "name": "Manierisme",
+        "period": "1520–1610",
+        "intro": "Manierismen er stilen som fulgte etter høyrenessansen i Italia, fra omtrent 1520 til 1610, da kunstnerne strakte ut kroppene, vridde stillingene og med vilje valgte merkelige farger."
+      },
+      "baroque": {
+        "name": "Barokken",
+        "period": "1600–1700",
+        "intro": "Barokken er den dramatiske stilen i Europa på 1600-tallet, bygd på sterkt lys og skygge, bevegelse og følelser som skal berøre den som ser."
+      },
+      "siecledor": {
+        "name": "Nederlands gullalder",
+        "period": "1600–1700",
+        "intro": "Nederlands gullalder er 1600-tallet i den nederlandske republikken, da en rik handelsnasjon kjøpte malerier av hverdagsliv, portretter, landskap og stilleben på et åpent marked."
+      },
+      "rococo": {
+        "name": "Rokokko og 1700-tallet",
+        "period": "1715–1790",
+        "intro": "Rokokko og maleriet på 1700-tallet dekker den lette, lekne kunsten fra omtrent 1715 til 1790, fra Watteaus elegante selskaper til opplysningstidens portretter og bybilder."
+      },
+      "neoclassicism": {
+        "name": "Nyklassisisme",
+        "period": "1760–1860",
+        "intro": "Nyklassisismen er kunstretningen fra omtrent 1760 til 1860 som vendte tilbake til antikkens Hellas og Roma for å finne klare linjer, rolig orden og moralske emner."
+      },
+      "romanticism": {
+        "name": "Romantikken",
+        "period": "1780–1860",
+        "intro": "Romantikken er kunstretningen fra omtrent 1780 til 1860 som satte følelser, fantasi og naturens kraft over fornuft og regler."
+      },
+      "ukiyoe": {
+        "name": "Ukiyo-e",
+        "period": "1680–1860",
+        "intro": "Ukiyo-e, «bilder av den flytende verden», er den japanske kunsten med tresnitt og malerier som hovedsakelig ble laget i Edo (Tokyo) fra slutten av 1600-tallet til midten av 1800-tallet."
+      },
+      "east_asian": {
+        "name": "Kinesisk og japansk maleri",
+        "period": "750–1720",
+        "intro": "Kinesisk og japansk maleri i Artura spenner fra omtrent 750 til 1720, fra hester fra Tang-dynastiet til monumentale landskap fra Song-tiden og japanske gullskjermer."
+      },
+      "realism": {
+        "name": "Realisme",
+        "period": "1845–1890",
+        "intro": "Realismen er kunstretningen fra omtrent 1845 til 1890 som valgte å male vanlige mennesker og det moderne livet slik de virkelig var, uten å forskjønne dem."
+      },
+      "american": {
+        "name": "Amerikansk maleri",
+        "period": "1780–1930",
+        "intro": "Amerikansk maleri i Artura dekker omtrent 1780 til 1930, fra den nye nasjonens første malere til landskap, portretter og bybilder fra et land i rask forandring."
+      },
+      "preraphaelite": {
+        "name": "Prerafaelittene og viktoriatiden",
+        "period": "1848–1900",
+        "intro": "Prerafaelittene var en gruppe unge engelske malere, stiftet i 1848, som avviste de akademiske reglene og så tilbake til kunsten fra før Rafael, for sterke farger og skarpe detaljer."
+      },
+      "academic": {
+        "name": "Akademisk kunst",
+        "period": "1830–1900",
+        "intro": "Akademisk kunst er den polerte stilen som ble undervist ved de offisielle kunstskolene og vist på Salongen i Paris på 1800-tallet, høyt verdsatt for perfekt tegning, glatt finish og edle motiver."
+      },
+      "impressionnisme": {
+        "name": "Impresjonismen",
+        "period": "1867–1910",
+        "intro": "Impresjonismen er kunstretningen som oppsto i Frankrike på 1860- og 1870-tallet, der malerne arbeidet raskt, ofte utendørs, for å fange lys, vær og moderne liv med synlige penselstrøk."
+      },
+      "neo_impressionism": {
+        "name": "Nyimpresjonismen",
+        "period": "1884–1910",
+        "intro": "Nyimpresjonismen er kunstretningen Georges Seurat startet midt på 1880-tallet, der de raske impresjonistiske penselstrøkene ble erstattet av små prikker av rene farger, satt sammen etter teorier om optikk."
+      },
+      "postimp": {
+        "name": "Postimpresjonismen",
+        "period": "1885–1910",
+        "intro": "Postimpresjonismen er navnet på malerne fra 1880- og 1890-årene som tok utgangspunkt i impresjonismen og gikk i svært personlige retninger, mot struktur, følelser eller symboler."
+      },
+      "symbolism": {
+        "name": "Symbolismen",
+        "period": "1860–1915",
+        "intro": "Symbolismen er kunstretningen fra omtrent 1860 til 1915 som vendte seg bort fra den synlige verden for å male drømmer, myter, begjær, angst og død."
+      },
+      "secession": {
+        "name": "Art nouveau og Wiener-secesjonen",
+        "period": "1890–1918",
+        "intro": "Art nouveau og Wiener-secesjonen er de dekorative kunstretningene fra omtrent 1890 til 1918 som brøt med de historiske stilene og brukte svungne linjer, ornamenter og natur i maleri, plakater og design."
+      },
+      "fauvism": {
+        "name": "Fauvismen",
+        "period": "1904–1917",
+        "intro": "Fauvismen er den korte franske kunstretningen, på sitt høyeste fra 1905 til 1908, der malerne brukte rene, unaturlige farger rett fra tuben for å uttrykke følelser i stedet for å beskrive virkeligheten."
+      },
+      "expressionism": {
+        "name": "Ekspresjonismen",
+        "period": "1903–1925",
+        "intro": "Ekspresjonismen er kunstretningen, sterkest i Tyskland og Østerrike mellom omtrent 1903 og 1925, som forvridde form og farger for å vise indre følelser og angsten i det moderne livet."
+      },
+      "cubism": {
+        "name": "Kubismen",
+        "period": "1909–1925",
+        "intro": "Kubismen er kunstretningen som startet i Paris rundt 1907 til 1909, og som brøt opp gjenstander i flater og viste dem fra flere vinkler samtidig."
+      },
+      "futurism": {
+        "name": "Futurismen",
+        "period": "1909–1920",
+        "intro": "Futurismen er den italienske avantgardebevegelsen som ble lansert i 1909, og som hyllet fart, maskiner, byer og vold og prøvde å male selve bevegelsen."
+      },
+      "abstraction": {
+        "name": "Abstrakt kunst og avantgarde",
+        "period": "1907–1930",
+        "intro": "Abstrakt kunst og tidlig avantgarde dekker årene rundt 1907 til 1930, da kunstnere for første gang laget malerier som ikke forestiller noe gjenkjennelig i det hele tatt."
+      },
+      "dada_surrealism": {
+        "name": "Dada og tidlig surrealisme",
+        "period": "1912–1930",
+        "intro": "Dada og tidlig surrealisme er kunstretningene fra omtrent 1912 til 1930 som etter første verdenskrig gjorde narr av fornuften og kunsten selv, og så vendte seg mot drømmer og det ubevisste."
+      },
+      "world": {
+        "name": "Afrika, Asia og Amerika",
+        "period": "1200 f.Kr.–1600",
+        "intro": "Afrika, Asia og Amerika samler mesterverk laget utenfor den europeiske tradisjonen, fra et kolossalt olmekisk hode og terrakottahæren til en bronse fra Chola-riket, en elfenbensmaske fra Benin og en moai fra Rapa Nui."
+      }
+    }
+  }
+}

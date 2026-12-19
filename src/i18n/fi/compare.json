@@ -1,0 +1,266 @@
+{
+  "compare": {
+    "title": "8 parasta taidehistoriasovellusta 2026 | Artura",
+    "description": "Vertailimme 8 taidehistoriasovellusta: Artura, DailyArt, Google Arts & Culture, Artly, Smartify, Paintly, Artips ja Smarthistory. Mikä sopii sinun tavoitteeseesi?",
+    "kicker": "Vertailu",
+    "h1": "8 parasta sovellusta taidehistorian oppimiseen vuonna 2026",
+    "summary": "Paras taidehistoriasovellus riippuu siitä, mitä haluat. Jos haluat oppia askel askeleelta ja muistaa opitun, valitse Artura. Yksi teos ja lyhyt teksti päivässä: DailyArt. Museoiden tutkimiseen ilmaiseksi: Google Arts &amp; Culture. Syvälliseen opiskeluun: Smarthistory. Tässä kaikki kahdeksan vertailussa.",
+    "byline": "Kirjoittanut <a class=\"u\" href=\"{aboutUrl}\">Arturan tiimi</a>",
+    "readTime": "9 min lukuaika",
+    "checked": "Tiedot tarkistettu {date}",
+    "inShort": "Lyhyesti",
+    "brief": [
+      "Opi askel askeleelta ja muista",
+      "Yksi teos ja lyhyt teksti joka päivä",
+      "Tutustu maailman museoihin ilmaiseksi",
+      "Testaa itseäsi tietovisalla",
+      "Museokäynnillä",
+      "Taidetarinoita sähköpostitse",
+      "Syvällinen kurssi ilmaiseksi"
+    ],
+    "disclosure": "<strong>Avoimesti sanottuna:</strong> Artura on meidän oma sovelluksemme, ja se on mukana tässä vertailussa. Muut sovellukset on kuvattu virallisten kauppasivujen ja verkkosivujen perusteella, ja suosittelemme niitä, kun ne tekevät jotain paremmin. <a class=\"u\" href=\"#methodology\">Näin vertailimme</a>",
+    "listTitle": "Vertailun 8 sovellusta",
+    "tableTitle": "Miten 8 sovellusta eroavat toisistaan?",
+    "tableText": "”Kyllä”, kun julkaisija nostaa ominaisuuden esiin, ”Osittain”, kun se on olemassa toisessa muodossa, ja ”Ei”, kun se ei ole sovelluksen tarkoitus.",
+    "tableCaption": "8 taidehistoriasovelluksen vertailu",
+    "listName": "Sovellukset taidehistorian oppimiseen",
+    "cols": {
+      "app": "Sovellus",
+      "daily": "Yksi teos päivässä",
+      "lessons": "Opastetut oppitunnit",
+      "games": "Tietovisa tai pelit",
+      "review": "Kertaus",
+      "museums": "Museokäynnit",
+      "free": "Ilmainen versio"
+    },
+    "tableSource": "Tarkistettu App Storen ja Google Playn sivuilta sekä julkaisijoiden verkkosivuilta {date}. Ominaisuudet muuttuvat: kerro meille, jos jokin on vanhentunut.",
+    "detailTitle": "8 sovellusta tarkemmin",
+    "detailText": "Oppimiseen kattavimmasta erikoistuneimpaan. Jokaisesta kerrotaan, mihin se on tarkoitettu, mikä siinä toimii hyvin, mikä puuttuu ja mitä saat ilmaiseksi.",
+    "pros": "Plussat",
+    "cons": "Miinukset",
+    "platforms": "Alustat",
+    "apps": {
+      "artura": {
+        "best": "Paras oppimiseen ja muistamiseen (meidän sovelluksemme)",
+        "desc": "Joka päivä yksi teos muuttuu viiden minuutin oppitunniksi. Luet sen lyhyen pätkän kerrallaan, ja kamera zoomaa tekstin mainitsemiin yksityiskohtiin. Sitten tietovisa tarkistaa, mitä ymmärsit. Päivittäiset kertauskortit tuovat teokset takaisin mieleen, ja neljä peliä treenaa silmääsi.",
+        "pros": "Kokonainen menetelmä: lue, katso, muista. Selkeää kieltä aloittelijoille, ei mainoksia, ja edistyminen pysyy laitteellasi.",
+        "cons": "Yksi ilmainen oppitunti päivässä, loput vaativat Artura Pron. Harkittu 560 teoksen valikoima, ei tietosanakirja.",
+        "free": "Kyllä: yksi kokonainen oppitunti päivässä, ei mainoksia",
+        "platforms": "iPhone, Android",
+        "row": {
+          "daily": "Kyllä",
+          "lessons": "Kyllä, yksityiskohtien lähikuvilla",
+          "games": "Kyllä, tietovisa ja 4 peliä",
+          "review": "Kyllä, joka päivä",
+          "museums": "Ei",
+          "free": "Yksi oppitunti päivässä, ei mainoksia"
+        }
+      },
+      "dailyart": {
+        "best": "Paras aamun taiderituaaliin",
+        "desc": "Yksi teos päivässä ja lyhyt tarina sen takaa sekä selattava tietokanta, jossa on yli 4 000 mestariteosta ja 1 200 taiteilijaelämäkertaa.",
+        "pros": "Hyvin laaja valikoima. Taidehistorioitsijoiden kirjoittamat tekstit.",
+        "cons": "Mainoksia ilmaisversiossa. Luet, mutta mikään ei auta muistamaan.",
+        "free": "Kyllä, mainoksilla",
+        "platforms": "iPhone, Android",
+        "row": {
+          "daily": "Kyllä",
+          "lessons": "Ei, lyhyet tekstit",
+          "games": "Ei",
+          "review": "Ei",
+          "museums": "Ei",
+          "free": "Kyllä, mainoksilla"
+        }
+      },
+      "google-arts-culture": {
+        "best": "Paras ilmaiseen tutkimiseen",
+        "desc": "Yli 2 000 laitoksen kokoelmat 80 maasta, virtuaalikierrokset, kuvitetut tarinat ja hauskat työkalut, kuten Art Selfie.",
+        "pros": "Ilmainen ja valtava. Hauskoja työkaluja museokokoelmiin syventymiseen.",
+        "cons": "Ei oppimispolkua eikä kertausta. Alussa on helppo eksyä.",
+        "free": "Täysin ilmainen",
+        "platforms": "iPhone, Android, verkko",
+        "row": {
+          "daily": "Ei",
+          "lessons": "Osittain, tarinat",
+          "games": "Kyllä",
+          "review": "Ei",
+          "museums": "Kyllä, virtuaalikierrokset",
+          "free": "Täysin ilmainen"
+        }
+      },
+      "artly": {
+        "best": "Paras itsensä testaamiseen",
+        "desc": "Tasoihin jaettu tietovisa: arvaa kuuluisien teosten tekijä ja opiskele sitten tärkeimmät suuntaukset renessanssista modernismiin.",
+        "pros": "Suora ja motivoiva pelimuoto.",
+        "cons": "Vähän historiallista taustaa useiden käyttäjäarvostelujen mukaan.",
+        "free": "Kyllä, lisää tilauksella",
+        "platforms": "iPhone",
+        "row": {
+          "daily": "Ei",
+          "lessons": "Osittain, suuntaukset",
+          "games": "Kyllä",
+          "review": "Ei",
+          "museums": "Ei",
+          "free": "Kyllä, lisää tilauksella"
+        }
+      },
+      "smartify": {
+        "best": "Paras museokäynnillä",
+        "desc": "Skannaa teos tunnistaaksesi sen ja kuuntele äänioppaita satojen museoiden ja kulttuuriperintökohteiden teoksista.",
+        "pros": "Erittäin hyödyllinen paikan päällä. Vierailijoille ilmainen.",
+        "cons": "Tehty käyntejä varten, ei päivittäiseen oppimiseen. Jotkin oppaat ovat maksullisia.",
+        "free": "Kyllä, osa oppaista maksullisia",
+        "platforms": "iPhone, Android",
+        "row": {
+          "daily": "Ei",
+          "lessons": "Osittain, äänioppaat",
+          "games": "Ei",
+          "review": "Ei",
+          "museums": "Kyllä, paikan päällä",
+          "free": "Kyllä, osa oppaista maksullisia"
+        }
+      },
+      "paintly": {
+        "best": "Paras kahdelle minuutille päivässä",
+        "desc": "Yksi maalaus päivässä, johon tutustut noin kahdessa minuutissa, sekä suosituksia ja putkijärjestelmä.",
+        "pros": "Erittäin lyhyt ja helppo pitää yllä.",
+        "cons": "Mainoksia ilmaisversiossa. Vähän keinoja muistamiseen.",
+        "free": "Kyllä, mainoksilla",
+        "platforms": "iPhone",
+        "row": {
+          "daily": "Kyllä",
+          "lessons": "Ei",
+          "games": "Ei",
+          "review": "Ei",
+          "museums": "Ei",
+          "free": "Kyllä, mainoksilla"
+        }
+      },
+      "artips": {
+        "best": "Paras taidetarinoihin sähköpostitse",
+        "desc": "Ranskassa alkunsa saanut ilmainen uutiskirje, joka kertoo yhden teoksen tarinan lyhyen anekdootin kautta useita kertoja viikossa. Asiantuntijat tarkistavat jokaisen tarinan ennen lähetystä.",
+        "pros": "Ilmainen, hyvin kirjoitettu, ei asennettavaa.",
+        "cons": "Vain sähköposti: ei harjoituksia eikä edistymisen seurantaa.",
+        "free": "Täysin ilmainen",
+        "platforms": "Sähköposti",
+        "row": {
+          "daily": "Osittain, sähköpostitse",
+          "lessons": "Ei",
+          "games": "Ei",
+          "review": "Ei",
+          "museums": "Ei",
+          "free": "Täysin ilmainen"
+        }
+      },
+      "smarthistory": {
+        "best": "Paras syvälliseen opiskeluun",
+        "desc": "Tuhansia taidehistorioitsijoiden tekemiä videoita ja esseitä, ilmaisia ja mainoksettomia, saatavilla myös Khan Academyn kautta.",
+        "pros": "Syvällisin vaihtoehto, ja ilmainen.",
+        "cons": "Kurssimuoto, pidempi kuin viiden minuutin tauko, eikä päivittäistä tapaa ole sisäänrakennettuna.",
+        "free": "Täysin ilmainen, ei mainoksia",
+        "platforms": "Verkko, Khan Academy",
+        "row": {
+          "daily": "Ei",
+          "lessons": "Kyllä, videot ja esseet",
+          "games": "Ei",
+          "review": "Ei",
+          "museums": "Ei",
+          "free": "Täysin ilmainen, ei mainoksia"
+        }
+      }
+    },
+    "whoTitle": "Minkä taidehistoriasovelluksen valitsisit?",
+    "whoText": "Lähde siitä, mitä haluat tehdä, älä ominaisuuslistasta.",
+    "whoSituation": "Tilanteesi",
+    "whoPick": "Suosituksemme",
+    "profiles": [
+      {
+        "need": "Aloitat tyhjästä ja haluat muistaa lukemasi.",
+        "pick": "Artura",
+        "why": "Lyhyt oppitunti, tietovisa ja päivittäinen kertaus: tämä on listan ainoa sovellus, joka kattaa koko polun."
+      },
+      {
+        "need": "Haluat vain kauniin kuvan ja tarinan joka aamu.",
+        "pick": "DailyArt tai Paintly",
+        "why": "Päivittäinen tapa ilman vaivaa. DailyArt laajan valikoimansa vuoksi, Paintly lyhyytensä vuoksi."
+      },
+      {
+        "need": "Haluat tutustua maailman museoihin maksamatta mitään.",
+        "pick": "Google Arts & Culture",
+        "why": "Tuhansia laitoksia, virtuaalikierroksia ja pelejä, kaikki ilmaiseksi."
+      },
+      {
+        "need": "Menet museoon tänä viikonloppuna.",
+        "pick": "Smartify",
+        "why": "Skannaa edessäsi olevat teokset ja kuuntele niiden äänioppaat."
+      },
+      {
+        "need": "Valmistaudut taidehistorian tenttiin.",
+        "pick": "Smarthistory, sitten Artura",
+        "why": "Syvälliset oppitunnit Smarthistoryssa, ja Artura keskeisten teosten kertaamiseen vähän joka päivä."
+      },
+      {
+        "need": "Luet mieluummin postilaatikkoasi kuin asennat uuden sovelluksen.",
+        "pick": "Artips",
+        "why": "Hyvin kerrottu anekdootti sähköpostitse, ei asennettavaa."
+      }
+    ],
+    "methodTitle": "Näin vertailimme",
+    "methodText": "Tarkastelimme jokaista sovellusta uteliaan aloittelijan silmin, jolla on viisi minuuttia päivässä, viiden kriteerin avulla.",
+    "criteria": [
+      {
+        "name": "Muoto",
+        "desc": "Lukemista, pelaamista, kuuntelua vai museokäyntejä."
+      },
+      {
+        "name": "Päivittäinen vaiva",
+        "desc": "Kuinka paljon aikaa se vaatii joka päivä."
+      },
+      {
+        "name": "Muistaminen",
+        "desc": "Tietovisat, kertaus ja kaikki, mikä auttaa muistamaan."
+      },
+      {
+        "name": "Ilmainen versio",
+        "desc": "Mitä saat maksamatta ja onko mainoksia."
+      },
+      {
+        "name": "Alustat",
+        "desc": "Puhelin, verkko tai sähköposti."
+      }
+    ],
+    "method1": "Ominaisuudet perustuvat kunkin sovelluksen App Storen ja Google Playn sivuihin sekä julkaisijan verkkosivuihin, ja ne on tarkistettu {date}. Emme ilmoita hintoja: ne vaihtelevat maittain ja muuttuvat usein, joten tarkista hinta kaupasta ennen tilaamista. Kukaan julkaisija ei ole maksanut näkyvyydestä, eikä linkkien joukossa ole kumppanilinkkejä.",
+    "method2": "Artura on meidän oma sovelluksemme. Pitääksemme vertailun reiluna kerromme sen rajoitukset yhtä suoraan kuin muidenkin ja suosittelemme toista sovellusta aina, kun se sopii tavoitteeseen paremmin. Huomasitko virheen tai uuden ominaisuuden? Kirjoita osoitteeseen <a href=\"mailto:{email}\">{email}</a>, niin päivitämme sivun ja sen päivämäärän. Lue lisää siitä, <a href=\"{aboutUrl}\">miten työskentelemme</a>.",
+    "faqTitle": "Kysymyksiä taidehistoriasovelluksista",
+    "faq": [
+      {
+        "q": "Mikä on paras sovellus taidehistorian oppimiseen?",
+        "a": "Se riippuu tavoitteestasi. Jos haluat oppia askel askeleelta ja muistaa lukemasi, valitse Artura, joka yhdistää viiden minuutin opastetut oppitunnit, tietovisan, päivittäiset kertauskortit ja pelit. Jos haluat vain tutustua yhteen teokseen päivässä, DailyArt. Museokokoelmiin ilmaiseksi: Google Arts &amp; Culture. Syvällisille kursseille: Smarthistory."
+      },
+      {
+        "q": "Onko olemassa ilmaista sovellusta taidehistorian oppimiseen?",
+        "a": "Kyllä. Google Arts &amp; Culture ja Smarthistory ovat täysin ilmaisia, ja Artips on ilmainen uutiskirje. Arturalla, DailyArtilla ja Paintlyllä on ilmaisversiot: Artura tarjoaa joka päivä yhden kokonaisen oppitunnin ilman mainoksia, kun taas DailyArtin ja Paintlyn ilmaisversioissa on mainoksia."
+      },
+      {
+        "q": "Mikä taidehistoriasovellus sopii parhaiten aloittelijalle?",
+        "a": "Artura on kirjoitettu täysin aloittelijoille: lyhyitä lauseita, ei ammattislangia, ja jokainen erikoissana näytetään itse maalauksesta. DailyArt ja Paintly ovat myös helppoja aloittaa, mutta ne eivät opeta katsomaan teosta eivätkä auta muistamaan sitä."
+      },
+      {
+        "q": "Mikä on paras vaihtoehto DailyArtille?",
+        "a": "Jos pidät DailyArtin yksi teos päivässä -rituaalista mutta haluat oppia enemmän ja muistaa opitun, Artura on lähin vaihtoehto. Paintly on lyhyempi versio samasta ideasta, ja Google Arts &amp; Culture on ilmainen tapa tutkia paljon pidemmälle. <a class=\"u\" href=\"{versusUrl}\">Katso Artura vs DailyArt</a>."
+      },
+      {
+        "q": "Voiko taidehistoriaa oppia viidessä minuutissa päivässä?",
+        "a": "Voi, jos palaat lukemaasi. Yksi lyhyt oppitunti päivässä ja säännöllinen kertaus riittävät, jotta tunnistat tärkeimmät teokset, niiden tekijät ja suuntaukset muutamassa viikossa. Lukeminen ilman kertausta on mukavaa, mutta suurin osa unohtuu muutamassa päivässä."
+      },
+      {
+        "q": "Mikä sovellus auttaa muistamaan maalauksia?",
+        "a": "Tässä vertailtavista kahdeksasta sovelluksesta Artura on ainoa, joka yhdistää oppitunnin päätteeksi tulevan tietovisan, lukemistasi oppitunneista poimitut päivittäiset kertauskortit ja pelit. Artly sopii hyvin itsensä testaamiseen tietovisalla."
+      }
+    ],
+    "readNext": "Lue seuraavaksi",
+    "nextStarry": "<i>Tähtikirkas yö</i> selitettynä",
+    "nextMovements": "Taidesuuntaukset selitettynä",
+    "ctaTitle": "Kokeile menetelmää yhteen mestariteokseen."
+  }
+}

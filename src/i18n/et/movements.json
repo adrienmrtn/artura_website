@@ -1,0 +1,157 @@
+{
+  "movements": {
+    "title": "Kunstisuunad lihtsalt selgitatud: {movements} ajajärku | Artura",
+    "description": "Lihtne ülevaade {movements} kunstisuunast, antiigist ja renessansist impressionismi, kubismi ja abstraktsioonini, koos nende tähtsamate teostega.",
+    "kicker": "Kunstiajalugu {movements} saalis",
+    "h1": "Kunstisuunad antiikajast avangardini",
+    "summary": "Kunstisuund on stiil või lähenemine, mida jagab kindlal ajal ja kohas tegutsev kunstnike rühm. Artura kataloog jaguneb {movements} suunaks, ligikaudses ajajärjekorras: Egiptuse skulptuurist umbes 2600. aastal eKr kuni 1920. aastate abstraktsete ja dadaistlike katsetusteni. Allolev leht seletab iga suunda lihtsate sõnadega ja loetleb selle tähtsamad teosed.",
+    "allLabel": "Kõik kunstisuunad",
+    "list": {
+      "antiquity": {
+        "name": "Antiikaeg",
+        "period": "2600 eKr – 300 pKr",
+        "intro": "Antiikaja all on Egiptuse, Mesopotaamia, Kreeka ja Rooma kunst umbes aastatest 2600 eKr kuni 300 pKr."
+      },
+      "gothic": {
+        "name": "Gooti kunst ja protorenessanss",
+        "period": "1280–1430",
+        "intro": "Gooti ja protorenessansi maal on Itaalia ja Põhja-Euroopa kunst umbes aastatest 1280–1430, mil maalijad hakkasid pühadele kujudele andma kaalu, ruumi ja tunnet."
+      },
+      "early_netherlandish": {
+        "name": "Varane Madalmaade maal",
+        "period": "1420–1500",
+        "intro": "Varane Madalmaade maal on Flandria ja Madalmaade kunst umbes aastatest 1420–1500, tuntud õlivärvitehnika ja mikroskoopiliselt täpsete detailide poolest."
+      },
+      "renaissance": {
+        "name": "Itaalia renessanss",
+        "period": "1420–1570",
+        "intro": "Itaalia renessanss on ajajärk umbes aastatest 1420–1570, mil Firenze, Rooma ja Veneetsia kunstnikud ehitasid maalikunsti ja skulptuuri uuesti üles looduse, anatoomia, perspektiivi ja antiik-Rooma uurimisele."
+      },
+      "northern_renaissance": {
+        "name": "Põhjamaine renessanss",
+        "period": "1490–1570",
+        "intro": "Põhjamaine renessanss on Saksamaa, Madalmaade ja nende naabrite kunst umbes aastatest 1490–1570, mil itaalia ideed kohtusid põhjamaise armastusega täpse detaili vastu."
+      },
+      "mannerism": {
+        "name": "Manerism",
+        "period": "1520–1610",
+        "intro": "Manerism on stiil, mis järgnes Itaalias kõrgrenessansile umbes aastatel 1520–1610 ja mille kunstnikud venitasid kehi, keerasid poose ja valisid meelega kummalisi värve."
+      },
+      "baroque": {
+        "name": "Barokk",
+        "period": "1600–1700",
+        "intro": "Barokk on 17. sajandi Euroopa dramaatiline stiil, mis toetub tugevale valgusele ja varjule, liikumisele ning tundele, mis peab vaatajat liigutama."
+      },
+      "siecledor": {
+        "name": "Hollandi kuldaeg",
+        "period": "1600–1700",
+        "intro": "Hollandi kuldaeg on 17. sajand Hollandi Vabariigis, mil rikas kaubariik ostis vabal turul argielumaale, portreesid, maastikke ja natüürmorte."
+      },
+      "rococo": {
+        "name": "Rokokoo ja 18. sajand",
+        "period": "1715–1790",
+        "intro": "Rokokoo ja 18. sajandi maal hõlmab kerget ja mänglevat kunsti umbes aastatest 1715–1790, Watteau elegantsetest pidudest valgustusajastu portreede ja linnavaateni."
+      },
+      "neoclassicism": {
+        "name": "Klassitsism",
+        "period": "1760–1860",
+        "intro": "Klassitsism on suund umbes aastatest 1760–1860, mis pöördus tagasi antiikse Kreeka ja Rooma poole, otsides selgeid jooni, rahulikku korda ja õpetlikke teemasid."
+      },
+      "romanticism": {
+        "name": "Romantism",
+        "period": "1780–1860",
+        "intro": "Romantism on suund umbes aastatest 1780–1860, mis seadis tunde, kujutlusvõime ja looduse jõu mõistusest ja reeglitest kõrgemale."
+      },
+      "ukiyoe": {
+        "name": "Ukiyo-e",
+        "period": "1680–1860",
+        "intro": "Ukiyo-e, „ujuva maailma pildid“, on Jaapani puulõiked ja maalid, mida tehti peamiselt Edos (Tōkyōs) 1600. aastate lõpust 1800. aastate keskpaigani."
+      },
+      "east_asian": {
+        "name": "Hiina ja Jaapani maal",
+        "period": "750–1720",
+        "intro": "Hiina ja Jaapani maal hõlmab Arturas umbes aastaid 750–1720, Tangi dünastia hobustest võimsate Songi-aegsete maastikeni ja kuldsete Jaapani vaheseinteni (byōbu)."
+      },
+      "realism": {
+        "name": "Realism",
+        "period": "1845–1890",
+        "intro": "Realism on suund umbes aastatest 1845–1890, mis otsustas maalida tavalisi inimesi ja kaasaegset elu just sellisena, nagu see oli, ilma neid ilustamata."
+      },
+      "american": {
+        "name": "Ameerika maal",
+        "period": "1780–1930",
+        "intro": "Ameerika maal hõlmab Arturas umbes aastaid 1780–1930, noore riigi esimestest maalijatest kiiresti muutuva maa maastike, portreede ja linnavaadeteni."
+      },
+      "preraphaelite": {
+        "name": "Prerafaeliidid ja viktoriaanlik kunst",
+        "period": "1848–1900",
+        "intro": "Prerafaeliidid olid 1848. aastal asutatud noorte Inglise maalijate rühm, kes lükkas tagasi akadeemilised reeglid ja vaatas tagasi enne Raffaelot loodud kunsti poole, otsides erksaid värve ja täpseid detaile."
+      },
+      "academic": {
+        "name": "Akadeemiline kunst",
+        "period": "1830–1900",
+        "intro": "Akadeemiline kunst on lihvitud stiil, mida õpetasid ametlikud kunstikoolid ja mida näidati 19. sajandil Pariisi salongis, väärtustades laitmatut joonistust, siledat viimistlust ja üllaid teemasid."
+      },
+      "impressionnisme": {
+        "name": "Impressionism",
+        "period": "1867–1910",
+        "intro": "Impressionism on Prantsusmaal 1860.–1870. aastatel sündinud suund, mille maalijad töötasid kiiresti, sageli õues, et jäädvustada nähtavate pintslitõmmetega valgust, ilma ja kaasaegset elu."
+      },
+      "neo_impressionism": {
+        "name": "Neoimpressionism",
+        "period": "1884–1910",
+        "intro": "Neoimpressionism on suund, mille käivitas Georges Seurat 1880. aastate keskel ja mis asendas impressionistide kiired pintslitõmbed optikateooriate järgi paigutatud puhaste värvide väikeste täppidega."
+      },
+      "postimp": {
+        "name": "Postimpressionism",
+        "period": "1885–1910",
+        "intro": "Postimpressionism on nimi 1880.–1890. aastate maalijatele, kes lähtusid impressionismist, kuid läksid väga isiklikesse suundadesse: ülesehituse, tunde või sümboli poole."
+      },
+      "symbolism": {
+        "name": "Sümbolism",
+        "period": "1860–1915",
+        "intro": "Sümbolism on suund umbes aastatest 1860–1915, mis pööras selja nähtavale maailmale, et maalida unenägusid, müüte, igatsust, ärevust ja surma."
+      },
+      "secession": {
+        "name": "Jugend ja Viini secessioon",
+        "period": "1890–1918",
+        "intro": "Jugend ja Viini secessioon on umbes aastatel 1890–1918 tegutsenud dekoratiivsed suunad, mis murdsid ajalooliste stiilidega ning kasutasid maalis, plakatites ja disainis looklevaid jooni, ornamenti ja loodust."
+      },
+      "fauvism": {
+        "name": "Fovism",
+        "period": "1904–1917",
+        "intro": "Fovism on lühiealine Prantsuse suund, mille tipp oli 1905–1908 ja mille maalijad kasutasid tuubist otse võetud puhast, ebaloomulikku värvi, et väljendada tunnet, mitte kirjeldada tegelikkust."
+      },
+      "expressionism": {
+        "name": "Ekspressionism",
+        "period": "1903–1925",
+        "intro": "Ekspressionism on suund, mis oli kõige tugevam Saksamaal ja Austrias umbes aastatel 1903–1925 ning moonutas vormi ja värvi, et näidata sisemist tunnet ja kaasaegse elu ärevust."
+      },
+      "cubism": {
+        "name": "Kubism",
+        "period": "1909–1925",
+        "intro": "Kubism on suund, mis sai alguse Pariisis umbes 1907–1909 ja mis lõhkus esemed tasapindadeks ning näitas neid korraga mitmest vaatenurgast."
+      },
+      "futurism": {
+        "name": "Futurism",
+        "period": "1909–1920",
+        "intro": "Futurism on Itaalia avangardisuund, mis käivitus 1909. aastal, ülistas kiirust, masinaid, linnu ja vägivalda ning püüdis maalida liikumist ennast."
+      },
+      "abstraction": {
+        "name": "Abstraktsioon ja avangard",
+        "period": "1907–1930",
+        "intro": "Abstraktsioon ja varane avangard hõlmavad aastaid umbes 1907–1930, mil kunstnikud tegid esimesi maale, mis ei kujuta üldse midagi tuntavat."
+      },
+      "dada_surrealism": {
+        "name": "Dada ja varane sürrealism",
+        "period": "1912–1930",
+        "intro": "Dada ja varane sürrealism on suunad umbes aastatest 1912–1930, mis pilkasid pärast Esimest maailmasõda mõistust ja kunsti ennast ning pöördusid seejärel unenägude ja alateadvuse poole."
+      },
+      "world": {
+        "name": "Aafrika, Aasia ja Ameerika",
+        "period": "1200 eKr – 1600",
+        "intro": "Aafrika, Aasia ja Ameerika koondab Euroopa traditsioonist väljaspool loodud meistriteoseid, olmeekide hiiglaslikust peast ja terrakotaarmeest Chola pronksi, Benini elevandiluumaski ja Rapa Nui moai kujuni."
+      }
+    }
+  }
+}

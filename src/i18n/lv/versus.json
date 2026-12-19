@@ -1,0 +1,117 @@
+{
+  "versus": {
+    "title": "Artura vai DailyArt: kuru mākslas lietotni izvēlēties?",
+    "description": "Artura vai DailyArt? Abas katru dienu rāda vienu darbu. DailyArt pastāsta stāstu minūtē, Artura pārvērš to nodarbībā un palīdz atcerēties. Salīdzini.",
+    "headline": "Artura vai DailyArt: kuru mākslas lietotni izvēlēties?",
+    "crumb": "Artura pret DailyArt",
+    "kicker": "Tiešais salīdzinājums",
+    "h1": "Artura vai DailyArt: kuru izvēlēties, lai mācītos mākslu?",
+    "summary": "Abas katru dienu rāda vienu mākslas darbu. DailyArt tā stāstu pastāsta aptuveni minūtē, un tās katalogs ir daudz lielāks. Artura pārvērš darbu piecu minūšu nodarbībā, kas pietuvinās detaļām, un tad ar viktorīnu, atkārtošanas kartītēm un spēlēm palīdz to atcerēties. Izvēlies DailyArt, lai pārlūkotu, Artura, lai mācītos.",
+    "byline": "Autors: <a class=\"u\" href=\"{aboutUrl}\">Artura komanda</a>, kas veido Artura lietotni",
+    "readTime": "6 min lasīšanai",
+    "verdictTitle": "Spriedums 30 sekundēs",
+    "chooseDaily": "Izvēlies DailyArt, ja…",
+    "chooseArtura": "Izvēlies Artura, ja…",
+    "forDaily": [
+      "katru dienu vēlies skaistu mākslas darbu un īsu tekstu, kas aizņem minūti",
+      "tev svarīgs milzīgs katalogs: vairāk nekā 4 000 darbu",
+      "reklāmas tevi netraucē vai plāno izvēlēties Premium"
+    ],
+    "forArtura": [
+      "vēlies iemācīties skatīties gleznu pa detaļām",
+      "vēlies atcerēties izlasīto ar viktorīnu, atkārtošanas kartītēm un spēlēm",
+      "vēlies lietotni bez reklāmām, rakstītu iesācējiem"
+    ],
+    "duelTitle": "Kā Artura un DailyArt salīdzinās punkts pret punktu?",
+    "duelText": "Astoņi kritēriji, no laika, ko tas prasa dienā, līdz bezmaksas versijai. Pēdējā kolonnā redzams, kura lietotne ir labāka, arī tad, ja tā nav mūsējā.",
+    "duelCaption": "Artura un DailyArt salīdzinājums pēc astoņiem kritērijiem",
+    "colCriterion": "Kritērijs",
+    "colAdvantage": "Priekšrocība",
+    "rows": [
+      {
+        "k": "Ideja",
+        "us": "Viens darbs dienā, pārvērsts vadītā nodarbībā",
+        "them": "Viens darbs dienā ar īsu tekstu",
+        "win": "Atkarīgs no tevis"
+      },
+      {
+        "k": "Laiks dienā",
+        "us": "Apmēram 5 minūtes, ieskaitot nodarbību un spēli",
+        "them": "Viena līdz divas minūtes lasīšanas",
+        "win": "DailyArt"
+      },
+      {
+        "k": "Katalogs",
+        "us": "{artworks} darbi ar padziļinātu skaidrojumu, {movements} virzieni",
+        "them": "Vairāk nekā 4 000 darbu un 1 200 mākslinieku biogrāfiju",
+        "win": "DailyArt"
+      },
+      {
+        "k": "Mācīšanās skatīties",
+        "us": "Kamera pietuvinās svarīgajām detaļām",
+        "them": "Pilns attēls, ko izpētīt pašam",
+        "win": "Artura"
+      },
+      {
+        "k": "Atcerēšanās",
+        "us": "Nodarbības beigu viktorīna, ikdienas atkārtošanas kartītes un 4 spēles",
+        "them": "Atmiņas rīki nav izcelti",
+        "win": "Artura"
+      },
+      {
+        "k": "Reklāmas",
+        "us": "Nav",
+        "them": "Bezmaksas versijā",
+        "win": "Artura"
+      },
+      {
+        "k": "Bezmaksas versija",
+        "us": "Viena pilna nodarbība dienā",
+        "them": "Dienas darbs ar reklāmām",
+        "win": "Atkarīgs no tevis"
+      },
+      {
+        "k": "Platformas",
+        "us": "iPhone (ar logrīku), Android",
+        "them": "iPhone, Android",
+        "win": "Neizšķirts"
+      }
+    ],
+    "source": "Avoti: abu lietotņu App Store lapas un to izdevēju mājaslapas, pārbaudītas {date}.",
+    "storyTitle": "Viens rituāls, divas pieejas",
+    "story1": "Abas lietotnes sākas ar vienu labu ideju: viens mākslas darbs dienā, lai māksla ieņemtu mazu vietu tavā ikdienā. Atšķirība ir tajā, kas notiek tālāk.",
+    "story2": "DailyArt parāda darbu un dažās rindkopās pastāsta tā stāstu. Tas ir ātri un patīkami, un katalogs ir milzīgs: vairāk nekā 4 000 šedevru un 1 200 mākslinieku biogrāfiju.",
+    "story3": "Artura pārvērš dienas darbu nodarbībā. Tu virzies cauri tai pa īsiem fragmentiem, kamera pāriet uz detaļu, ko apraksta teksts (zvaigzni, atspulgu, slēptu simbolu), un viktorīna beigās pārbauda, ko sapratis.",
+    "memoryTitle": "Kāpēc Artura palīdz atcerēties vairāk?",
+    "memory": "Izlasīt labu stāstu vēl nenozīmē, ka to atcerēsies pēc nedēļas. Katru dienu Artura atkārtošana atgādina kartītes no nodarbībām, ko jau esi izlasījis, pamazām, lai vārdi, gadi un idejas paliktu prātā. Četras spēles, Mīklainais tuvplāns, Laika josla, Patiesība vai meli un Palete, trenē skatienu uz kataloga darbiem.",
+    "bothTitle": "Kāpēc neizmantot abas?",
+    "both": "Tās labi papildina viena otru: DailyArt, lai plaši pārlūkotu, Artura, lai ietu dziļāk un atcerētos. Ja paturi tikai vienu un tavs mērķis ir mācīties, izvēlies to, kas liek atgriezties pie izlasītā. Pilnai ainai skaties mūsu <a href=\"{compareUrl}\">8 labāko mākslas vēstures lietotņu salīdzinājumu</a>.",
+    "asideLabel": "Detaļas piemērs no Artura nodarbības",
+    "imageAlt": "Vinsenta van Goga Zvaigžņotā nakts",
+    "cartelTitle": "<i>Zvaigžņotā nakts</i>, 1889",
+    "cartelMedium": "Eļļa uz audekla, 73,7 × 92,1 cm · Modernās mākslas muzejs, Ņujorka",
+    "detail": "Baznīca: tās logos gaisma nedeg. Kontūras novilktas ar stingriem tumšiem triepieniem, ieradumu van Gogs pārņēmis no japāņu estampām, ko krāja.",
+    "fact": "Smailais tornis vairāk atgādina Nīderlandes baznīcas, kur Vinsents uzauga, nevis zemāko Saint-Rémy zvanu torni. Pēc dzimtenes ilgojies ziemeļu tornis ir iezadzies provansiešu naktī.",
+    "readFull": "Lasīt pilnu Zvaigžņotās nakts nodarbību",
+    "faqTitle": "Jautājumi par Artura un DailyArt",
+    "faq": [
+      {
+        "q": "Vai Artura ir alternatīva DailyArt?",
+        "a": "Jā. Abas katru dienu rāda vienu mākslas darbu. Artura pievieno vadītu nodarbību, kas pietuvinās detaļām, nodarbības beigu viktorīnu, ikdienas atkārtošanas kartītes un četras spēles, lai tu to atceretos."
+      },
+      {
+        "q": "Vai Artura un DailyArt ir bezmaksas?",
+        "a": "Abām ir bezmaksas versija. Artura dod vienu pilnu nodarbību dienā bez reklāmām. DailyArt dod dienas mākslas darbu ar reklāmām. Katra piedāvā maksas abonementu ar vairāk iespējām; cenas atšķiras pa valstīm, un tās redzamas veikalos."
+      },
+      {
+        "q": "Kurai ir vairāk mākslas darbu?",
+        "a": "DailyArt, ar vairāk nekā 4 000 darbu. Artura skaidro mazāk, {artworks}, bet katru padziļināti, ar savu nodarbību un viktorīnu."
+      },
+      {
+        "q": "Vai drīkst izmantot abas?",
+        "a": "Jā, tās labi darbojas kopā: DailyArt, lai plaši pārlūkotu, Artura, lai ietu dziļāk un atcerētos."
+      }
+    ],
+    "ctaTitle": "Izmēģini uz <i>Zvaigžņotās nakts</i>."
+  }
+}

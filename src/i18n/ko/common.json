@@ -1,0 +1,79 @@
+{
+  "site": {
+    "description": "Artura는 하루에 명화 한 점씩 미술사를 알려 주는 iPhone·Android 앱이에요. 짧은 가이드 레슨, 확대해서 보는 디테일, 퀴즈, 복습 카드, 게임이 들어 있어요.",
+    "ogImageAlt": "빈센트 반 고흐의 「별이 빛나는 밤」과 Artura 앱",
+    "features": [
+      "하루 한 점, 짧은 가이드 레슨",
+      "그림 속 디테일을 확대해서 보기",
+      "레슨이 끝나면 퀴즈",
+      "매일 복습 카드",
+      "게임: 미스터리 줌, 타임라인, 참거짓, 팔레트",
+      "홈 화면·잠금 화면에서 보는 오늘의 작품 위젯",
+      "광고 없음"
+    ]
+  },
+  "platform": {
+    "ios": "iOS 17 이상",
+    "android": "Android 8 이상"
+  },
+  "nav": {
+    "skip": "본문으로 건너뛰기",
+    "main": "메인 메뉴",
+    "brand": "Artura 홈",
+    "howItWorks": "이용 방법",
+    "artworks": "작품",
+    "movements": "미술 사조",
+    "compare": "앱 비교",
+    "about": "소개",
+    "start": "시작하기",
+    "download": "지금 다운로드"
+  },
+  "crumbs": {
+    "label": "현재 위치",
+    "home": "홈"
+  },
+  "footer": {
+    "tagline": "하루 한 점의 명작, 5분이면 듣는 그 뒤의 이야기, 그리고 오래 기억하는 방법.",
+    "app": "앱",
+    "getApp": "앱 받기",
+    "faq": "자주 묻는 질문",
+    "aboutArtura": "Artura 소개",
+    "contact": "문의",
+    "comparisons": "비교",
+    "bestApps": "미술사 학습 앱 추천",
+    "versus": "Artura vs DailyArt",
+    "whichApp": "나에게 맞는 앱 고르기",
+    "artworks": "작품",
+    "starryNight": "별이 빛나는 밤",
+    "monaLisa": "모나리자",
+    "theKiss": "키스",
+    "allArtworks": "모든 작품",
+    "allMovements": "모든 미술 사조",
+    "cartelTeam": "Artura 팀",
+    "cartelTitle": "<i>Artura 웹사이트</i>, 2026",
+    "cartelMedium": "HTML, CSS, 그리고 화면 속 퍼블릭 도메인 명작",
+    "cartelSize": "크기 가변",
+    "cartelGift": "만든 사람들이 여러분의 호기심에 드리는 기증작",
+    "legalImages": "작품 이미지: 퍼블릭 도메인 또는 크리에이티브 커먼즈, 각 페이지에 출처 표기",
+    "legalTrademarks": "그 밖의 앱 이름은 각 소유자의 상표이며, Artura와 관련이 없어요.",
+    "languages": "언어"
+  },
+  "cta": {
+    "title": "첫 번째 명작이 기다리고 있어요.",
+    "text": "하루 한 번, 레슨 하나는 광고 없이 무료예요.",
+    "qrAlt": "휴대폰의 앱 스토어에서 Artura를 여는 QR 코드",
+    "qrText": "<b>컴퓨터로 보고 계신가요?</b> 휴대폰 카메라로 이 코드를 스캔하면 앱을 받을 수 있어요.",
+    "mascotAlt": "모나리자에서 영감을 받은 Artura 마스코트, 모나"
+  },
+  "faqTitle": "자주 묻는 질문",
+  "updated": "{date} 업데이트",
+  "works": "작품 {n}점",
+  "year": {
+    "bc": "기원전 {n}년",
+    "ad": "서기 {n}년"
+  },
+  "englishOnly": {
+    "artworks": "각 작품 페이지는 아직 영어로만 제공돼요.",
+    "movements": "각 미술 사조 페이지는 아직 영어로만 제공돼요."
+  }
+}

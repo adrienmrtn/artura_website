@@ -1,0 +1,43 @@
+{
+  "about": {
+    "title": "O Arturze: kto ją tworzy i jak powstają lekcje",
+    "description": "Kto tworzy Arturę, jak powstają i są sprawdzane lekcje, skąd pochodzą reprodukcje dzieł, jak porównujemy aplikacje i jak zgłosić błąd.",
+    "kicker": "O nas",
+    "h1": "O Arturze",
+    "summary": "Artura to aplikacja mobilna, która uczy historii sztuki: jedno arcydzieło dziennie. Tworzy ją {publisher}. Na tej stronie piszemy, kim jesteśmy, jak powstają lekcje, skąd biorą się obrazy, jak porównujemy inne aplikacje i jak dać nam znać o błędzie.",
+    "tocLabel": "Na tej stronie",
+    "toc": {
+      "who": "Kim jesteśmy",
+      "lessons": "Jak powstają lekcje",
+      "images": "Obrazy i licencje",
+      "catalog": "Katalog",
+      "comparisons": "Porównania",
+      "corrections": "Poprawki",
+      "data": "Twoje dane"
+    },
+    "whoTitle": "Kto tworzy Arturę?",
+    "who1": "Arturę wydaje {publisher}. Aplikacja jest dostępna na iPhone’a ({ios}) i na Androida ({android}). Jej interfejs przetłumaczono na {uiLanguages} języków. Z zespołem skontaktujesz się pod adresem <a href=\"mailto:{email}\">{email}</a>.",
+    "who2": "Stworzyliśmy Arturę dla ludzi, którzy lubią sztukę, ale nigdy się jej nie uczyli: tych, którzy zatrzymują się przed obrazem, czują, że kryje się za nim historia, i nie mają kogo o nią zapytać. Cel mamy prosty: jedno dzieło dziennie, wyjaśnione tak jasno, że jeszcze po roku je rozpoznasz i będziesz pamiętać, dlaczego jest ważne.",
+    "lessonsTitle": "Jak powstają lekcje?",
+    "lessonsIntro": "Każda lekcja opiera się na tych samych zasadach redakcyjnych:",
+    "rules": [
+      "<strong>Pisane dla początkujących.</strong> Prosta angielszczyzna, krótkie zdania, bez żargonu. Gdy liczy się pojęcie techniczne, lekcja pokazuje je na samym dziele.",
+      "<strong>Najpierw patrzysz.</strong> Każde zbliżenie jest związane z otaczającym je tekstem: akapit wcześniej stawia pytanie, zbliżenie odpowiada, a akapit po nim rozwija to, co właśnie udało Ci się dostrzec. Pozycje szczegółów ustalamy, oglądając sam obraz.",
+      "<strong>Więcej niż opis.</strong> Lekcja łączy sposób powstania dzieła, życie artysty w tamtej chwili, technikę i materiały, reakcje ludzi i dalsze losy obrazu.",
+      "<strong>Tylko to, co uważamy za prawdziwe.</strong> Żadnych zmyślonych cytatów, dat ani anegdot. Twierdzenie, którego nie jesteśmy pewni, pomijamy albo oznaczamy do ponownego sprawdzenia.",
+      "<strong>Uczciwe quizy.</strong> Na każde pytanie quizu można odpowiedzieć na podstawie samej lekcji."
+    ],
+    "lessonsSource": "Tytuł, autor, data i zbiór każdego dzieła pochodzą z jego karty w katalogu, powiązanej z Wikidata.",
+    "imagesTitle": "Skąd pochodzą reprodukcje dzieł?",
+    "images": "Każdy obraz pochodzi z Wikimedia Commons. Spośród {artworks} dzieł {pd} należy do domeny publicznej, {cc0} udostępniono na licencji CC0, a {cc} to zdjęcia na licencjach Creative Commons, które wymagają podania autora. Strona każdego dzieła podaje licencję i odsyła do pliku źródłowego, a tam, gdzie licencja tego wymaga, także do autora zdjęcia.",
+    "catalogTitle": "Jak wybraliśmy dzieła do katalogu?",
+    "catalog1": "W katalogu jest {artworks} dzieł {artists} artystów, podzielonych na {movements} kierunków, od starożytności po lata 20. XX wieku. Znajdziesz tu obrazy, rzeźby i grafiki z Europy, Ameryk, Afryki i Azji. Dzieł nadal chronionych prawem autorskim nie ma, dlatego brakuje Picassa, Braque’a czy Dalego.",
+    "catalog2": "Gdy strona wymienia „najlepiej udokumentowane” dzieła danego kierunku, ustawiamy je według liczby wersji językowych Wikipedii, które mają o nich artykuł, na podstawie danych z Wikidata. To miara tego, jak szeroko dzieło jest znane, a nie jego jakości.",
+    "comparisonsTitle": "Jak porównujemy inne aplikacje?",
+    "comparisons": "Nasze <a href=\"{compareUrl}\">porównanie aplikacji do historii sztuki</a> obejmuje także Arturę, czyli naszą własną aplikację. Piszemy o tym na początku każdego porównania. Pozostałe aplikacje opisujemy na podstawie ich stron w App Store i Google Play oraz witryn wydawców, z datą ostatniej weryfikacji. Nikt nie płacił za obecność w zestawieniu, nie ma tu linków afiliacyjnych, a gdy inna aplikacja lepiej pasuje do jakiegoś celu, ją polecamy. Nie podajemy cen, bo różnią się w zależności od kraju i często się zmieniają.",
+    "correctionsTitle": "Jak traktujemy poprawki?",
+    "corrections": "Jeśli zauważysz błąd w lekcji, w dacie, w opisie źródła lub w porównaniu, napisz na <a href=\"mailto:{email}?subject=Correction\">{email}</a>. Sprawdzimy to, poprawimy stronę i zaktualizujemy datę widoczną u góry.",
+    "dataTitle": "Co dzieje się z Twoimi danymi?",
+    "data": "Aplikacja Artura nie pokazuje reklam, a Twoje postępy zapisują się na Twoim urządzeniu. Ta strona nie używa plików cookie ani analitycznych skryptów śledzących."
+  }
+}

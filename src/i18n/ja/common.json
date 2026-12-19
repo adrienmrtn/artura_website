@@ -1,0 +1,79 @@
+{
+  "site": {
+    "description": "Arturaは、1日1作品の名画で美術史を学べるiPhone・Androidアプリです。短いガイド付きレッスン、拡大ディテール、クイズ、復習カード、ゲームがそろっています。",
+    "ogImageAlt": "フィンセント・ファン・ゴッホ『星月夜』とArturaアプリ",
+    "features": [
+      "毎日1作品、短いガイド付きレッスン",
+      "絵の中の細部をぐっと拡大",
+      "レッスンの最後にクイズ",
+      "毎日の復習カード",
+      "ゲーム：ナゾのズーム、年代ならべ、○×クイズ、パレット",
+      "今日の名画をホーム画面とロック画面に表示するウィジェット",
+      "広告なし"
+    ]
+  },
+  "platform": {
+    "ios": "iOS 17以降",
+    "android": "Android 8以降"
+  },
+  "nav": {
+    "skip": "本文へスキップ",
+    "main": "メインメニュー",
+    "brand": "Artura ホーム",
+    "howItWorks": "使い方",
+    "artworks": "名画一覧",
+    "movements": "美術様式",
+    "compare": "アプリ比較",
+    "about": "Arturaについて",
+    "start": "今すぐ始める",
+    "download": "今すぐダウンロード"
+  },
+  "crumbs": {
+    "label": "パンくずリスト",
+    "home": "ホーム"
+  },
+  "footer": {
+    "tagline": "毎日1つの名画。その物語を5分で。そして、忘れないための仕組みも。",
+    "app": "アプリについて",
+    "getApp": "アプリを入手",
+    "faq": "よくある質問",
+    "aboutArtura": "Arturaについて",
+    "contact": "お問い合わせ",
+    "comparisons": "比較",
+    "bestApps": "美術史アプリのおすすめ",
+    "versus": "Artura vs DailyArt",
+    "whichApp": "どのアプリを選ぶ？",
+    "artworks": "名画",
+    "starryNight": "星月夜",
+    "monaLisa": "モナ・リザ",
+    "theKiss": "接吻",
+    "allArtworks": "すべての名画",
+    "allMovements": "すべての美術様式",
+    "cartelTeam": "Arturaチーム",
+    "cartelTitle": "<i>Arturaウェブサイト</i>、2026年",
+    "cartelMedium": "HTML、CSS、そして画面の中のパブリックドメインの名画",
+    "cartelSize": "寸法可変",
+    "cartelGift": "寄贈：制作者より、あなたの好奇心へ",
+    "legalImages": "作品画像：パブリックドメインまたはクリエイティブ・コモンズ（各ページにクレジットを記載）",
+    "legalTrademarks": "ほかのアプリ名は各権利者の商標であり、Arturaとは関係ありません。",
+    "languages": "言語"
+  },
+  "cta": {
+    "title": "最初の名画が、あなたを待っています。",
+    "text": "毎日1つのレッスンを、すべて無料・広告なしで。",
+    "qrAlt": "スマートフォンのストアでArturaを開くQRコード",
+    "qrText": "<b>パソコンで見ていますか？</b> スマートフォンのカメラでこのコードを読み取ると、アプリを入手できます。",
+    "mascotAlt": "『モナ・リザ』から生まれたArturaのマスコット、モナ"
+  },
+  "faqTitle": "よくある質問",
+  "updated": "{date}更新",
+  "works": "{n}作品",
+  "year": {
+    "bc": "紀元前{n}年",
+    "ad": "西暦{n}年"
+  },
+  "englishOnly": {
+    "artworks": "各作品のページは、今のところ英語のみです。",
+    "movements": "各美術様式のページは、今のところ英語のみです。"
+  }
+}

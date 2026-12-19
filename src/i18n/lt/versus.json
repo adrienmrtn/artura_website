@@ -1,0 +1,117 @@
+{
+  "versus": {
+    "title": "Artura ar DailyArt: kurią dailės programėlę rinktis?",
+    "description": "Artura ar DailyArt? Abi rodo po kūrinį per dieną. DailyArt papasakoja jo istoriją per minutę; Artura paverčia ją pamoka ir padeda įsiminti. Palygink.",
+    "headline": "Artura ar DailyArt: kurią dailės programėlę rinktis?",
+    "crumb": "Artura ar DailyArt",
+    "kicker": "Akistata",
+    "h1": "Artura ar DailyArt: kurią rinktis mokantis apie meną?",
+    "summary": "Abi programėlės kasdien rodo po vieną kūrinį. DailyArt papasakoja jo istoriją maždaug per minutę ir turi gerokai didesnį katalogą. Artura paverčia jį penkių minučių pamoka, kuri priartina detales, o viktorina, kartojimo kortelės ir žaidimai padeda viską įsiminti. DailyArt rinkis naršymui, Artura – mokymuisi.",
+    "byline": "Rašo <a class=\"u\" href=\"{aboutUrl}\">Artura komanda</a>, kuriančia Artura",
+    "readTime": "6 min. skaitymo",
+    "verdictTitle": "Verdiktas per 30 sekundžių",
+    "chooseDaily": "Rinkis DailyArt, jei…",
+    "chooseArtura": "Rinkis Artura, jei…",
+    "forDaily": [
+      "nori kasdien gražaus kūrinio ir trumpo teksto per minutę",
+      "tau svarbus didžiulis katalogas: daugiau nei 4 000 kūrinių",
+      "reklamos netrukdo arba planuoji pirkti Premium"
+    ],
+    "forArtura": [
+      "nori išmokti žiūrėti į paveikslą, detalę po detalės",
+      "nori įsiminti tai, ką skaitai, su viktorina, kartojimo kortelėmis ir žaidimais",
+      "nori programėlės be reklamų, parašytos pradedantiesiems"
+    ],
+    "duelTitle": "Kaip Artura ir DailyArt palyginamos punktas po punkto?",
+    "duelText": "Aštuoni kriterijai, nuo kasdienio laiko iki nemokamos versijos. Paskutiniame stulpelyje nurodoma, kuri geresnė, net kai tai ne mes.",
+    "duelCaption": "Artura ir DailyArt palyginimas pagal aštuonis kriterijus",
+    "colCriterion": "Kriterijus",
+    "colAdvantage": "Pranašumas",
+    "rows": [
+      {
+        "k": "Idėja",
+        "us": "Kasdien vienas kūrinys, paverstas pamoka su gidu",
+        "them": "Kasdien vienas kūrinys su trumpu tekstu",
+        "win": "Priklauso nuo tavęs"
+      },
+      {
+        "k": "Laikas per dieną",
+        "us": "Apie 5 minutes, įskaitant pamoką ir žaidimą",
+        "them": "Viena–dvi minutės skaitymo",
+        "win": "DailyArt"
+      },
+      {
+        "k": "Katalogas",
+        "us": "{artworks} išsamiai paaiškintų kūrinių, {movements} meno krypčių",
+        "them": "Daugiau nei 4 000 kūrinių ir 1 200 dailininkų biografijų",
+        "win": "DailyArt"
+      },
+      {
+        "k": "Mokymasis žiūrėti",
+        "us": "Kamera priartina svarbias detales",
+        "them": "Visas vaizdas, kurį tyrinėji pats",
+        "win": "Artura"
+      },
+      {
+        "k": "Įsiminimas",
+        "us": "Pamokos pabaigos viktorina, kasdienės kartojimo kortelės ir 4 žaidimai",
+        "them": "Atminties priemonių nėra pabrėžiama",
+        "win": "Artura"
+      },
+      {
+        "k": "Reklamos",
+        "us": "Jokių",
+        "them": "Nemokamoje versijoje",
+        "win": "Artura"
+      },
+      {
+        "k": "Nemokama versija",
+        "us": "Viena pilna pamoka per dieną",
+        "them": "Dienos kūrinys su reklamomis",
+        "win": "Priklauso nuo tavęs"
+      },
+      {
+        "k": "Platformos",
+        "us": "iPhone (su valdikliu), Android",
+        "them": "iPhone, Android",
+        "win": "Lygiosios"
+      }
+    ],
+    "source": "Šaltiniai: abiejų programėlių App Store puslapiai ir leidėjų svetainės, patikrinta {date}.",
+    "storyTitle": "Tas pats ritualas, du požiūriai",
+    "story1": "Abi programėlės prasideda ta pačia gera idėja: kasdien po vieną kūrinį, kad menas užimtų nedidelę vietą tavo rutinoje. Skirtumas – kas vyksta toliau.",
+    "story2": "DailyArt parodo kūrinį ir keliose pastraipose papasakoja jo istoriją. Tai greita ir malonu, o katalogas didžiulis: daugiau nei 4 000 šedevrų ir 1 200 dailininkų biografijų.",
+    "story3": "Artura paverčia dienos kūrinį pamoka. Skaitai po vieną trumpą pastraipą, kamera nukeliauja prie detalės, kurią aprašo tekstas (žvaigždės, atspindžio, paslėpto simbolio), o pabaigoje viktorina patikrina, ką supratai.",
+    "memoryTitle": "Kodėl Artura padeda įsiminti daugiau?",
+    "memory": "Perskaityti gerą istoriją nepakanka, kad ją prisimintum po savaitės. Kasdien Artura kartojimo skyrius sugrąžina korteles iš jau perskaitytų pamokų, po truputį, kad vardai, datos ir mintys neišsitrintų. Keturi žaidimai – Slaptas fragmentas, Laiko juosta, Tiesa ar melas ir Paletė – lavina akį pagal katalogo kūrinius.",
+    "bothTitle": "Kodėl nenaudojus abiejų?",
+    "both": "Jos puikiai papildo viena kitą: DailyArt – plačiai naršyti, Artura – gilintis ir įsiminti. Jei pasiliksi tik vieną ir nori mokytis, rinkis tą, kuri sugrąžina tave prie perskaityto. Visą vaizdą rasi mūsų <a href=\"{compareUrl}\">8 geriausių dailės istorijos programėlių palyginime</a>.",
+    "asideLabel": "Detalės iš Artura pamokos pavyzdys",
+    "imageAlt": "Vincento van Gogho „Žvaigždėta naktis“",
+    "cartelTitle": "<i>Žvaigždėta naktis</i>, 1889",
+    "cartelMedium": "Aliejus ant drobės, 73,7 × 92,1 cm · Modernaus meno muziejus, Niujorkas",
+    "detail": "Bažnyčia: jos languose šviesos nėra. Kontūrai nubrėžti tvirtais tamsiais potėpiais – šį įprotį Van Goghas perėmė iš japonų raižinių, kuriuos kolekcionavo.",
+    "fact": "Smailus bokštas labiau primena Nyderlandų bažnyčias, kur augo Vincentas, nei žemesnį Saint-Rémy varpinės bokštą. Į provansalietišką naktį įsmuko namų pasiilgęs šiaurietiškas bokštas.",
+    "readFull": "Skaityti visą „Žvaigždėtos nakties“ pamoką",
+    "faqTitle": "Klausimai apie Artura ir DailyArt",
+    "faq": [
+      {
+        "q": "Ar Artura yra DailyArt alternatyva?",
+        "a": "Taip. Abi kasdien duoda po vieną kūrinį. Artura prideda pamoką su gidu, kuri priartina detales, pamokos pabaigos viktoriną, kasdienes kartojimo korteles ir keturis žaidimus, kad viskas įsimintų."
+      },
+      {
+        "q": "Ar Artura ir DailyArt nemokamos?",
+        "a": "Abi turi nemokamą versiją. Artura duoda vieną pilną pamoką per dieną be reklamų. DailyArt – dienos kūrinį su reklamomis. Abi siūlo mokamą prenumeratą už daugiau; kainos skiriasi pagal šalį ir nurodytos parduotuvėse."
+      },
+      {
+        "q": "Kuri turi daugiau kūrinių?",
+        "a": "DailyArt – daugiau nei 4 000 kūrinių. Artura paaiškina mažiau, {artworks}, bet kiekvieną išsamiai, su sava pamoka ir viktorina."
+      },
+      {
+        "q": "Ar galiu naudoti abi?",
+        "a": "Taip, jos gerai dera: DailyArt – plačiai naršyti, Artura – gilintis ir įsiminti."
+      }
+    ],
+    "ctaTitle": "Išbandyk su <i>Žvaigždėta naktimi</i>."
+  }
+}

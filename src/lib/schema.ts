@@ -1,9 +1,12 @@
 // JSON-LD builders. Every page outputs one @graph that references these ids.
 import { SITE, APP } from '../config';
+import { getDict, getLocale } from '../i18n';
 
 export const abs = (site: URL | string, path: string) => new URL(path, site).toString();
 
-export function baseGraph(site: URL | string) {
+export function baseGraph(site: URL | string, lang = 'en') {
+  const t = getDict(lang);
+  const inLanguage = lang === 'en' ? 'en-US' : getLocale(lang).tag;
   const ORG = abs(site, '/#organization');
   const WEB = abs(site, '/#website');
   const APPID = abs(site, '/#app');
@@ -27,8 +30,8 @@ export function baseGraph(site: URL | string) {
       '@id': WEB,
       url: abs(site, '/'),
       name: SITE.name,
-      description: SITE.description,
-      inLanguage: 'en-US',
+      description: t.site.description,
+      inLanguage,
       publisher: { '@id': ORG },
     },
     app: {
@@ -36,7 +39,7 @@ export function baseGraph(site: URL | string) {
       '@id': APPID,
       name: SITE.appName,
       alternateName: SITE.name,
-      description: SITE.description,
+      description: t.site.description,
       applicationCategory: 'EducationalApplication',
       operatingSystem: 'iOS 17.0 or later, Android 8.0 or later',
       publisher: { '@id': ORG },
@@ -44,15 +47,7 @@ export function baseGraph(site: URL | string) {
       isAccessibleForFree: true,
       screenshot: abs(site, '/img/widget-home-screen.webp'),
       image: abs(site, '/img/icon-192.png'),
-      featureList: [
-        'One artwork a day with a short guided lesson',
-        'Zoomed details inside each painting',
-        'Quiz at the end of each lesson',
-        'Daily review cards',
-        'Games: Mystery Zoom, Timeline, True or False, Palette',
-        'Artwork of the day widget for the Home Screen and Lock Screen',
-        'No ads',
-      ],
+      featureList: t.site.features,
       ...(sameAs.length ? { downloadUrl: sameAs, installUrl: sameAs, sameAs } : {}),
     },
   };

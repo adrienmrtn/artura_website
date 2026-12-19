@@ -1,0 +1,85 @@
+---
+import Base from '../layouts/Base.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import Cta from '../components/Cta.astro';
+import { SITE, APP } from '../config';
+import { artworks, movements, artistsOf } from '../lib/catalog';
+import { breadcrumbs, abs } from '../lib/schema';
+import { getDict, getLocale, fill, lp, longDate } from '../i18n';
+
+interface Props { lang?: string }
+const { lang = 'en' } = Astro.props;
+const t = getDict(lang);
+const a = t.about;
+const u = (p: string) => lp(lang, p);
+
+const site = Astro.site!;
+const path = u('/about/');
+const licenses = new Map<string, number>();
+artworks.forEach((x) => licenses.set(x.license, (licenses.get(x.license) ?? 0) + 1));
+const pd = licenses.get('Public domain') ?? 0;
+const cc0 = licenses.get('CC0') ?? 0;
+const vars = {
+  publisher: SITE.publisher, email: SITE.email, ios: t.platform.ios, android: t.platform.android, uiLanguages: APP.uiLanguages,
+  artworks: artworks.length, artists: artistsOf(artworks).length, movements: movements.length, pd, cc0, cc: artworks.length - pd - cc0,
+  compareUrl: u('/best-art-history-apps/'),
+};
+const f = (s: string) => fill(s, vars);
+const title = a.title;
+const description = a.description;
+const crumbs = [{ name: t.crumbs.home, path: u('/') }, { name: t.nav.about, path }];
+const graph = [
+  breadcrumbs(site, crumbs),
+  { '@type': 'AboutPage', '@id': abs(site, path) + '#page', url: abs(site, path), name: title, description, inLanguage: lang === 'en' ? 'en-US' : getLocale(lang).tag, dateModified: SITE.updated, about: { '@id': abs(site, '/#organization') }, isPartOf: { '@id': abs(site, '/#website') } },
+];
+---
+<Base title={title} description={description} graph={graph} lang={lang} translated="/about/">
+  <header class="wrap page-head">
+    <Breadcrumbs items={crumbs} lang={lang} />
+    <div class="stack" style="max-width:900px">
+      <p class="kicker">{a.kicker} · {fill(t.updated, { date: longDate(lang, SITE.updated) })}</p>
+      <h1 class="h1">{a.h1}</h1>
+      <p class="article-summary">{f(a.summary)}</p>
+    </div>
+  </header>
+
+  <section class="wrap" style="padding-bottom:120px">
+    <div class="story">
+      <nav class="toc" aria-label={a.tocLabel}>
+        <ol>
+          {Object.entries(a.toc).map(([id, label]) => <li><a href={`#${id}`}>{label}</a></li>)}
+        </ol>
+      </nav>
+      <div class="prose">
+        <h2 id="who" style="margin-top:0">{a.whoTitle}</h2>
+        <p set:html={f(a.who1)} />
+        <p>{a.who2}</p>
+
+        <h2 id="lessons">{a.lessonsTitle}</h2>
+        <p>{a.lessonsIntro}</p>
+        <ul class="list">
+          {a.rules.map((r) => <li set:html={r} />)}
+        </ul>
+        <p>{a.lessonsSource}</p>
+
+        <h2 id="images">{a.imagesTitle}</h2>
+        <p>{f(a.images)}</p>
+
+        <h2 id="catalog">{a.catalogTitle}</h2>
+        <p>{f(a.catalog1)}</p>
+        <p>{a.catalog2}</p>
+
+        <h2 id="comparisons">{a.comparisonsTitle}</h2>
+        <p set:html={f(a.comparisons)} />
+
+        <h2 id="corrections">{a.correctionsTitle}</h2>
+        <p set:html={f(a.corrections)} />
+
+        <h2 id="data">{a.dataTitle}</h2>
+        <p>{a.data}</p>
+      </div>
+    </div>
+  </section>
+
+  <Cta lang={lang} />
+</Base>

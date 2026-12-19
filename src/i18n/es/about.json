@@ -1,0 +1,43 @@
+{
+  "about": {
+    "title": "Acerca de Artura: quiénes somos y cómo escribimos",
+    "description": "Quién hace Artura, cómo se escriben y revisan las lecciones, de dónde salen las imágenes de las obras, cómo comparamos apps y cómo avisarnos de un error.",
+    "kicker": "Acerca de",
+    "h1": "Acerca de Artura",
+    "summary": "Artura es una app para móvil que enseña historia del arte con una obra maestra al día, creada por {publisher}. Esta página explica quiénes somos, cómo se escriben las lecciones, de dónde salen las imágenes, cómo comparamos otras apps y cómo avisarnos de un error.",
+    "tocLabel": "En esta página",
+    "toc": {
+      "who": "Quiénes somos",
+      "lessons": "Cómo se escriben las lecciones",
+      "images": "Imágenes y licencias",
+      "catalog": "El catálogo",
+      "comparisons": "Comparativas",
+      "corrections": "Correcciones",
+      "data": "Tus datos"
+    },
+    "whoTitle": "¿Quién hace Artura?",
+    "who1": "Artura está publicada por {publisher}. La app está disponible para iPhone ({ios}) y Android ({android}). Su interfaz está traducida a {uiLanguages} idiomas. Puedes escribir al equipo a <a href=\"mailto:{email}\">{email}</a>.",
+    "who2": "Hicimos Artura para quienes disfrutan del arte pero nunca lo han estudiado: esa persona que se para delante de un cuadro, intuye que hay una historia detrás y no tiene a nadie que se la cuente. Nuestro objetivo es sencillo: una obra al día, explicada con tanta claridad que dentro de un año la sigas reconociendo y recuerdes por qué importa.",
+    "lessonsTitle": "¿Cómo se escriben las lecciones?",
+    "lessonsIntro": "Todas las lecciones siguen las mismas reglas editoriales:",
+    "rules": [
+      "<strong>Escritas para principiantes.</strong> En inglés sencillo y claro, con frases cortas y sin jerga. Cuando un término técnico es importante, la lección lo muestra en la propia obra.",
+      "<strong>Primero, mirar.</strong> Cada zoom está ligado al texto que lo rodea: el párrafo anterior plantea una pregunta, el zoom la responde y el párrafo siguiente parte de lo que acabas de ver. La posición de cada detalle se fija mirando la propia imagen.",
+      "<strong>Más que una descripción.</strong> Una lección combina cómo se hizo la obra, la vida del artista en ese momento, la técnica y los materiales, cómo reaccionó la gente y qué fue de la obra después.",
+      "<strong>Solo lo que sabemos que es cierto.</strong> Nada de citas, fechas ni anécdotas inventadas. Lo que no tenemos claro se deja fuera o se marca para comprobarlo una segunda vez.",
+      "<strong>Tests justos.</strong> Todas las preguntas de un test se pueden responder con lo que cuenta la propia lección."
+    ],
+    "lessonsSource": "El título, el artista, la fecha y la colección de cada obra proceden de su ficha en el catálogo, que enlaza con Wikidata.",
+    "imagesTitle": "¿De dónde salen las imágenes de las obras?",
+    "images": "Todas las imágenes proceden de Wikimedia Commons. De las {artworks} obras, {pd} son de dominio público, {cc0} se publican con CC0 y {cc} son fotografías compartidas con licencias Creative Commons que exigen dar crédito. La página de cada obra indica su licencia y enlaza con el archivo original, con el crédito del autor cuando la licencia lo pide.",
+    "catalogTitle": "¿Cómo se eligió el catálogo?",
+    "catalog1": "El catálogo reúne {artworks} obras de {artists} artistas, agrupadas en {movements} movimientos que van del mundo antiguo a los años veinte del siglo XX. Incluye pinturas, esculturas y grabados de Europa, América, África y Asia. No hay obras que aún tengan derechos de autor, por eso faltan Picasso, Braque o Dalí.",
+    "catalog2": "Cuando una página enumera las obras «más documentadas» de un movimiento, las ordenamos según el número de ediciones de Wikipedia en distintos idiomas que tienen un artículo sobre ellas, tal como figura en Wikidata. Es una medida de lo conocida que es una obra, no de su calidad.",
+    "comparisonsTitle": "¿Cómo comparamos otras apps?",
+    "comparisons": "Nuestra <a href=\"{compareUrl}\">comparativa de apps de historia del arte</a> incluye a Artura, que es nuestra propia app. Lo decimos al principio de cada comparativa. Las demás apps se describen a partir de sus fichas en App Store y Google Play y de las webs de sus editores, con la fecha de la última comprobación. Nadie ha pagado por aparecer, no hay enlaces de afiliado y recomendamos otra app siempre que encaje mejor con un objetivo. No indicamos precios, porque varían según el país y cambian a menudo.",
+    "correctionsTitle": "¿Cómo gestionamos las correcciones?",
+    "corrections": "Si detectas un error en una lección, ya sea una fecha, un crédito o una comparación, escribe a <a href=\"mailto:{email}?subject=Correction\">{email}</a>. Lo comprobamos, corregimos la página y actualizamos la fecha que aparece al principio.",
+    "dataTitle": "¿Qué pasa con tus datos?",
+    "data": "La app de Artura no muestra anuncios y tu progreso se guarda en tu dispositivo. Esta web no usa cookies ni rastreadores de analítica."
+  }
+}

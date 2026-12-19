@@ -1,0 +1,266 @@
+{
+  "compare": {
+    "title": "Cele mai bune 8 aplicații de istoria artei în 2026 | Artura",
+    "description": "Am comparat 8 aplicații de istoria artei: Artura, DailyArt, Google Arts & Culture, Artly, Smartify, Paintly, Artips și Smarthistory. Care ți se potrivește?",
+    "kicker": "Comparație",
+    "h1": "Cele mai bune 8 aplicații pentru învățat istoria artei în 2026",
+    "summary": "Cea mai bună aplicație pentru istoria artei depinde de ce vrei. Ca să înveți pas cu pas și să ții minte, alege Artura. Pentru o operă și un text scurt pe zi, DailyArt. Ca să explorezi muzee gratuit, Google Arts &amp; Culture. Pentru un curs aprofundat, Smarthistory. Iată cum se compară toate opt.",
+    "byline": "De <a class=\"u\" href=\"{aboutUrl}\">echipa Artura</a>",
+    "readTime": "9 min de citit",
+    "checked": "Informații verificate la {date}",
+    "inShort": "Pe scurt",
+    "brief": [
+      "Înveți pas cu pas și ții minte",
+      "O operă și un text scurt în fiecare zi",
+      "Explorezi gratuit muzeele lumii",
+      "Te testezi cu un quiz",
+      "În timpul unei vizite la muzeu",
+      "Povești despre artă pe e-mail",
+      "Un curs aprofundat, gratuit"
+    ],
+    "disclosure": "<strong>Transparență:</strong> Artura este aplicația noastră și face parte din acest clasament. Celelalte aplicații sunt descrise după paginile lor oficiale din magazine și după site-urile lor, iar le recomandăm când fac ceva mai bine. <a class=\"u\" href=\"#methodology\">Cum am comparat</a>",
+    "listTitle": "Cele 8 aplicații din această comparație",
+    "tableTitle": "Cum se compară cele 8 aplicații?",
+    "tableText": "„Da” când editorul pune funcția în față, „Parțial” când există sub altă formă, „Nu” când nu e scopul aplicației.",
+    "tableCaption": "Comparație a 8 aplicații de istoria artei",
+    "listName": "Aplicații pentru învățat istoria artei",
+    "cols": {
+      "app": "Aplicația",
+      "daily": "O operă pe zi",
+      "lessons": "Lecții ghidate",
+      "games": "Quiz sau jocuri",
+      "review": "Recapitulare",
+      "museums": "Vizite la muzeu",
+      "free": "Versiune gratuită"
+    },
+    "tableSource": "Verificat pe paginile din App Store și Google Play și pe site-urile editorilor, la {date}. Funcțiile se schimbă: spune-ne dacă ceva e depășit.",
+    "detailTitle": "Cele 8 aplicații în detaliu",
+    "detailText": "De la cea mai completă pentru învățat la cea mai specializată. Pentru fiecare: la ce folosește, ce face bine, ce lipsește și ce primești gratuit.",
+    "pros": "Avantaje",
+    "cons": "Dezavantaje",
+    "platforms": "Platforme",
+    "apps": {
+      "artura": {
+        "best": "Cea mai bună pentru a învăța și a ține minte (aplicația noastră)",
+        "desc": "În fiecare zi, o operă devine o lecție de cinci minute. O citești bucată cu bucată, în timp ce camera se apropie de detaliile despre care vorbește textul, apoi un quiz îți verifică ce ai înțeles. Cardurile de recapitulare zilnice readuc operele în minte, iar patru jocuri îți antrenează privirea.",
+        "pros": "O metodă completă: citești, privești, ții minte. Limbaj simplu pentru începători, fără reclame, iar progresul rămâne pe dispozitivul tău.",
+        "cons": "O singură lecție gratuită pe zi; restul necesită Artura Pro. Un catalog ales, de 560 de opere, nu o enciclopedie.",
+        "free": "Da: o lecție completă pe zi, fără reclame",
+        "platforms": "iPhone, Android",
+        "row": {
+          "daily": "Da",
+          "lessons": "Da, cu detalii mărite",
+          "games": "Da, quiz și 4 jocuri",
+          "review": "Da, în fiecare zi",
+          "museums": "Nu",
+          "free": "O lecție pe zi, fără reclame"
+        }
+      },
+      "dailyart": {
+        "best": "Cea mai bună pentru un ritual de artă dimineața",
+        "desc": "O operă pe zi, cu o poveste scurtă despre ea, plus o bază de date cu peste 4.000 de capodopere și 1.200 de biografii de artiști de răsfoit.",
+        "pros": "Un catalog foarte mare. Texte scrise de istorici de artă.",
+        "cons": "Reclame în versiunea gratuită. Citești, dar nimic nu te ajută să ții minte.",
+        "free": "Da, cu reclame",
+        "platforms": "iPhone, Android",
+        "row": {
+          "daily": "Da",
+          "lessons": "Nu, texte scurte",
+          "games": "Nu",
+          "review": "Nu",
+          "museums": "Nu",
+          "free": "Da, cu reclame"
+        }
+      },
+      "google-arts-culture": {
+        "best": "Cea mai bună pentru explorat gratuit",
+        "desc": "Colecții de la peste 2.000 de instituții din 80 de țări, tururi virtuale, povești ilustrate și instrumente jucăușe precum Art Selfie.",
+        "pros": "Gratuită și uriașă. Instrumente distractive pentru a explora colecțiile muzeelor.",
+        "cons": "Fără traseu de învățare și fără recapitulare. Te poți rătăci ușor la început.",
+        "free": "Complet gratuită",
+        "platforms": "iPhone, Android, web",
+        "row": {
+          "daily": "Nu",
+          "lessons": "Parțial, povești",
+          "games": "Da",
+          "review": "Nu",
+          "museums": "Da, tururi virtuale",
+          "free": "Complet gratuită"
+        }
+      },
+      "artly": {
+        "best": "Cea mai bună pentru a te testa",
+        "desc": "Un quiz pe niveluri: ghicești artistul din spatele unor opere celebre, apoi studiezi principalele curente, de la Renaștere la modernism.",
+        "pros": "Un format de joc direct și motivant.",
+        "cons": "Puțin context istoric, potrivit mai multor recenzii ale utilizatorilor.",
+        "free": "Da, abonament pentru mai mult",
+        "platforms": "iPhone",
+        "row": {
+          "daily": "Nu",
+          "lessons": "Parțial, curente",
+          "games": "Da",
+          "review": "Nu",
+          "museums": "Nu",
+          "free": "Da, abonament pentru mai mult"
+        }
+      },
+      "smartify": {
+        "best": "Cea mai bună în timpul unei vizite la muzeu",
+        "desc": "Scanezi o operă ca s-o identifici și asculți ghiduri audio de la sute de muzee și situri de patrimoniu.",
+        "pros": "Foarte utilă la fața locului. Gratuită pentru vizitatori.",
+        "cons": "Făcută pentru vizite, nu pentru învățat zilnic. Unele ghiduri sunt cu plată.",
+        "free": "Da, unele ghiduri sunt cu plată",
+        "platforms": "iPhone, Android",
+        "row": {
+          "daily": "Nu",
+          "lessons": "Parțial, ghiduri audio",
+          "games": "Nu",
+          "review": "Nu",
+          "museums": "Da, la fața locului",
+          "free": "Da, unele ghiduri sunt cu plată"
+        }
+      },
+      "paintly": {
+        "best": "Cea mai bună pentru două minute pe zi",
+        "desc": "Un tablou pe zi, de descoperit în aproximativ două minute, cu recomandări și un sistem de serii zilnice.",
+        "pros": "Foarte scurtă și ușor de păstrat ca obicei.",
+        "cons": "Reclame în versiunea gratuită. Puține instrumente care să te ajute să ții minte.",
+        "free": "Da, cu reclame",
+        "platforms": "iPhone",
+        "row": {
+          "daily": "Da",
+          "lessons": "Nu",
+          "games": "Nu",
+          "review": "Nu",
+          "museums": "Nu",
+          "free": "Da, cu reclame"
+        }
+      },
+      "artips": {
+        "best": "Cea mai bună pentru povești despre artă pe e-mail",
+        "desc": "Un newsletter gratuit, apărut în Franța, care povestește de câteva ori pe săptămână o operă printr-o anecdotă scurtă. Fiecare poveste este verificată de specialiști înainte de trimitere.",
+        "pros": "Gratuit, bine scris, nu trebuie instalat nimic.",
+        "cons": "Doar e-mail: fără exerciții și fără urmărirea progresului.",
+        "free": "Complet gratuit",
+        "platforms": "E-mail",
+        "row": {
+          "daily": "Parțial, pe e-mail",
+          "lessons": "Nu",
+          "games": "Nu",
+          "review": "Nu",
+          "museums": "Nu",
+          "free": "Complet gratuit"
+        }
+      },
+      "smarthistory": {
+        "best": "Cea mai bună pentru studiu aprofundat",
+        "desc": "Mii de videoclipuri și eseuri scrise de istorici de artă, gratuite și fără reclame, disponibile și prin Khan Academy.",
+        "pros": "Cea mai aprofundată opțiune, și gratuită.",
+        "cons": "Format de curs, mai lung decât o pauză de cinci minute, fără un obicei zilnic încorporat.",
+        "free": "Complet gratuită, fără reclame",
+        "platforms": "Web, Khan Academy",
+        "row": {
+          "daily": "Nu",
+          "lessons": "Da, videoclipuri și eseuri",
+          "games": "Nu",
+          "review": "Nu",
+          "museums": "Nu",
+          "free": "Complet gratuită, fără reclame"
+        }
+      }
+    },
+    "whoTitle": "Ce aplicație de istoria artei să alegi?",
+    "whoText": "Pornește de la ce vrei să faci, nu de la o listă de funcții.",
+    "whoSituation": "Situația ta",
+    "whoPick": "Alegerea noastră",
+    "profiles": [
+      {
+        "need": "Pornești de la zero și vrei să ții minte ce citești.",
+        "pick": "Artura",
+        "why": "O lecție scurtă, un quiz, apoi recapitulare zilnică: este singura aplicație din listă care acoperă tot drumul."
+      },
+      {
+        "need": "Vrei doar o imagine frumoasă și o poveste în fiecare dimineață.",
+        "pick": "DailyArt sau Paintly",
+        "why": "Un obicei zilnic fără efort. DailyArt pentru mărimea catalogului, Paintly pentru concizie."
+      },
+      {
+        "need": "Vrei să explorezi muzeele lumii fără să plătești.",
+        "pick": "Google Arts & Culture",
+        "why": "Mii de instituții, tururi virtuale și jocuri, totul gratuit."
+      },
+      {
+        "need": "Vizitezi un muzeu în weekendul acesta.",
+        "pick": "Smartify",
+        "why": "Scanezi operele din fața ta și asculți ghidul lor audio."
+      },
+      {
+        "need": "Te pregătești pentru un examen de istoria artei.",
+        "pick": "Smarthistory, apoi Artura",
+        "why": "Lecții aprofundate pe Smarthistory, iar Artura ca să recapitulezi puțin în fiecare zi operele-cheie."
+      },
+      {
+        "need": "Preferi să-ți citești e-mailurile decât să instalezi încă o aplicație.",
+        "pick": "Artips",
+        "why": "O anecdotă bine spusă pe e-mail, fără nimic de instalat."
+      }
+    ],
+    "methodTitle": "Cum le-am comparat",
+    "methodText": "Ne-am uitat la fiecare aplicație prin ochii unui începător curios, care are cinci minute pe zi, după cinci criterii.",
+    "criteria": [
+      {
+        "name": "Format",
+        "desc": "Citit, joc, ascultat sau vizitat."
+      },
+      {
+        "name": "Efort zilnic",
+        "desc": "Cât timp îți cere în fiecare zi."
+      },
+      {
+        "name": "Memorie",
+        "desc": "Quizuri, recapitulare și tot ce te ajută să ții minte."
+      },
+      {
+        "name": "Versiune gratuită",
+        "desc": "Ce primești fără să plătești și dacă există reclame."
+      },
+      {
+        "name": "Platforme",
+        "desc": "Telefon, web sau e-mail."
+      }
+    ],
+    "method1": "Funcțiile provin din paginile fiecărei aplicații din App Store și Google Play și de pe site-ul editorului ei, verificate la {date}. Nu afișăm prețuri: diferă de la o țară la alta și se schimbă des, așa că verifică magazinul înainte să te abonezi. Niciun editor n-a plătit ca să apară aici, iar niciunul dintre linkuri nu este link de afiliere.",
+    "method2": "Artura este aplicația noastră. Ca să păstrăm comparația corectă, îi enumerăm limitele la fel de deschis ca pe ale celorlalte și recomandăm altă aplicație ori de câte ori se potrivește mai bine unui scop. Ai observat o greșeală sau o funcție nouă? Scrie-ne la <a href=\"mailto:{email}\">{email}</a> și vom actualiza pagina și data. Citește mai multe despre <a href=\"{aboutUrl}\">cum lucrăm</a>.",
+    "faqTitle": "Întrebări despre aplicațiile de istoria artei",
+    "faq": [
+      {
+        "q": "Care este cea mai bună aplicație pentru învățat istoria artei?",
+        "a": "Depinde de scopul tău. Ca să înveți pas cu pas și să ții minte ce citești, Artura, care îmbină lecții ghidate de cinci minute, un quiz, carduri de recapitulare zilnice și jocuri. Ca să descoperi pur și simplu o operă pe zi, DailyArt. Ca să explorezi gratuit colecțiile muzeelor, Google Arts &amp; Culture. Pentru cursuri aprofundate, Smarthistory."
+      },
+      {
+        "q": "Există o aplicație gratuită pentru învățat istoria artei?",
+        "a": "Da. Google Arts &amp; Culture și Smarthistory sunt complet gratuite, iar Artips este un newsletter gratuit. Artura, DailyArt și Paintly au versiuni gratuite: Artura îți oferă o lecție completă pe zi, fără reclame, în timp ce versiunile gratuite ale DailyArt și Paintly afișează reclame."
+      },
+      {
+        "q": "Ce aplicație de istoria artei e cea mai bună pentru începători?",
+        "a": "Artura este scrisă pentru începători totali: propoziții scurte, fără jargon, iar fiecare termen tehnic îl vezi chiar pe tablou. DailyArt și Paintly sunt și ele ușor de început, dar nu te învață cum să privești o operă și nici nu te ajută s-o ții minte."
+      },
+      {
+        "q": "Care este cea mai bună alternativă la DailyArt?",
+        "a": "Dacă îți place ritualul DailyArt, o operă pe zi, dar vrei să înveți mai mult și să ții minte, Artura este cea mai apropiată alternativă. Paintly este o variantă mai scurtă a aceleiași idei, iar Google Arts &amp; Culture este un mod gratuit de a explora mult mai departe. <a class=\"u\" href=\"{versusUrl}\">Vezi Artura vs DailyArt</a>."
+      },
+      {
+        "q": "Se poate învăța istoria artei în cinci minute pe zi?",
+        "a": "Da, dacă te întorci la ce ai citit. O lecție scurtă pe zi, urmată de recapitulare regulată, ajunge ca în câteva săptămâni să recunoști operele majore, artiștii și curentele lor. Cititul fără recapitulare e plăcut, dar cea mai mare parte se uită în câteva zile."
+      },
+      {
+        "q": "Ce aplicație te ajută să ții minte tablourile?",
+        "a": "Dintre cele opt aplicații comparate aici, Artura este singura care îmbină un quiz la finalul lecției, carduri de recapitulare zilnice extrase din lecțiile citite și jocuri. Artly este utilă ca să te testezi cu un quiz."
+      }
+    ],
+    "readNext": "Citește în continuare",
+    "nextStarry": "<i>Noapte înstelată</i>, explicată",
+    "nextMovements": "Curentele artistice, explicate",
+    "ctaTitle": "Încearcă metoda pe o singură capodoperă."
+  }
+}

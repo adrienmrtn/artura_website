@@ -1,0 +1,162 @@
+{
+  "home": {
+    "title": "Artura: Learn Art History, One Masterpiece a Day",
+    "description": "Artura is a free iPhone and Android app that turns one masterpiece a day into a five-minute lesson, with zoomed details, a quiz, review cards and games.",
+    "h1": "Learn art history, one masterpiece a day.",
+    "lead": "Artura is a free iPhone and Android app that turns one masterpiece a day into a five-minute lesson. You read its story, the camera zooms into its details, then a quiz, review cards and games help you remember it.",
+    "facts": [
+      "No ads",
+      "5 minutes a day",
+      "{artworks} artworks, {movements} movements"
+    ],
+    "heroAlt": "The Starry Night by Vincent van Gogh: a swirling night sky over a village, with a dark cypress in the foreground",
+    "heroCaption": "<strong>Vincent van Gogh</strong>, <i>The Starry Night</i>, June 1889. Oil on canvas, 73.7 × 92.1 cm. Museum of Modern Art, New York.",
+    "readLesson": "Read the lesson",
+    "spots": [
+      {
+        "label": "The moon",
+        "title": "Moon or sun?",
+        "text": "An orange crescent sits inside a yellow disc of light, itself ringed with pale green."
+      },
+      {
+        "label": "The morning star",
+        "title": "The morning star",
+        "text": "Just right of the cypress, low in the sky."
+      },
+      {
+        "label": "The church",
+        "title": "The church",
+        "text": "Its own windows stay dark."
+      }
+    ],
+    "wall": {
+      "title": "From Leonardo to Klimt.",
+      "text": "{artworks} masterpieces, from ancient Egypt to the first abstract paintings, from Florence to Edo. Every day, Artura picks one and tells you what it hides.",
+      "link": "Browse all {artworks} artworks"
+    },
+    "lesson": {
+      "phoneLabel": "An Artura lesson on The Starry Night, as it appears on a phone",
+      "artworkTitle": "The Starry Night",
+      "artworkMeta": "Vincent van Gogh · 1889 · Museum of Modern Art, New York",
+      "intro": "He painted it in June, a month after checking himself into the asylum of Saint-Paul-de-Mausole, near Saint-Rémy in the south of France.",
+      "didYouKnow": "Did you know?",
+      "fact": "Van Gogh was not allowed to paint in his bedroom.",
+      "continue": "Continue",
+      "keyLabel": "Key takeaway",
+      "key": "This is not a view through a window.",
+      "title": "Five minutes, three steps.",
+      "text": "An Artura lesson feels like looking at a painting with a friend who knows it well.",
+      "steps": [
+        {
+          "name": "Read",
+          "text": "The story of the work, one short block at a time. Plain words, no jargon: when a technique matters, you see it on the painting."
+        },
+        {
+          "name": "Look",
+          "text": "The camera moves to the detail the text is talking about: a star, a reflection, a symbol hidden in a corner."
+        },
+        {
+          "name": "Remember",
+          "text": "A quiz at the end, then review cards that bring the work back on the days that follow, and games to train your eye."
+        }
+      ]
+    },
+    "keep": {
+      "title": "Made to stick.",
+      "text": "A good story fades in a week. Artura brings you back to it, a few playful minutes a day.",
+      "quizTitle": "A quiz after every lesson",
+      "quizText": "Four to six questions on what you just read and saw, each with its explanation.",
+      "quizLabel": "Quiz question from the Starry Night lesson, with the correct answer highlighted",
+      "quizQuestion": "When was the night sky actually painted?",
+      "quizOptions": [
+        "At night, outdoors, by lamplight",
+        "At night, from his bedroom window",
+        "In daylight, in a ground-floor studio"
+      ],
+      "quizExplanation": "He was not allowed to paint in his bedroom, so he worked by day from memory and sketches.",
+      "reviewTitle": "Review, a little every day",
+      "reviewText": "Review brings back cards from the lessons you have read, so names, dates and ideas stay with you. Want more? Practice freely on any movement or artist.",
+      "reviewCount": "{n} cards in today’s review",
+      "reviewCard": "Who painted <i>The Kiss</i>?",
+      "reviewFlip": "Tap to flip the card",
+      "gamesTitle": "Four two-minute games",
+      "gamesText": "Quick rounds drawn from the whole catalog, to train your eye between lessons.",
+      "gameAlt": "{name} game screen",
+      "games": [
+        {
+          "name": "Mystery Zoom",
+          "text": "Guess the artwork from a tiny detail."
+        },
+        {
+          "name": "Timeline",
+          "text": "Put paintings in the right order."
+        },
+        {
+          "name": "True or False",
+          "text": "Test the stories you thought you knew."
+        },
+        {
+          "name": "Palette",
+          "text": "Spot the colors behind the masterpiece."
+        }
+      ],
+      "widgetTitle": "The artwork of the day on your Home Screen",
+      "widgetText": "A widget for the Home Screen and Lock Screen, so you meet it without opening the app.",
+      "widgetLabel": "Artwork of the day",
+      "widgetArtwork": "Sunflowers",
+      "widgetTeaser": "Painted to decorate a guest room. The guest stayed nine weeks and never forgot the walls."
+    },
+    "index": {
+      "title": "{movements} movements, from the ancient world to the avant-garde.",
+      "text": "Each movement has its own page: its dates, its artists, its key works and the lessons to read in the app.",
+      "featured": "Featured artworks"
+    },
+    "choose": {
+      "title": "Which art app should you choose?",
+      "text": "We compared eight apps for learning art history. One of them is ours: we say so, and we recommend the others when they do something better.",
+      "linkBest": "The 8 best apps to learn art history",
+      "linkGoal": "Which app for which goal",
+      "caption": "Four art apps compared on daily artwork, guided lessons and review",
+      "source": "Checked on each app’s store listing and website on {date}."
+    },
+    "faq": [
+      {
+        "q": "What is Artura?",
+        "a": "Artura is an iPhone and Android app for learning art history in about five minutes a day. Each day it gives you one masterpiece and turns its story into a short guided lesson, followed by a quiz, review cards and games to help you remember it."
+      },
+      {
+        "q": "Is Artura free?",
+        "a": "Yes. Artura is free to download and gives you one full lesson every day, with no ads. An optional Artura Pro subscription unlocks every lesson, the end-of-lesson quiz and all games with no daily limit. New subscribers can start with a free trial."
+      },
+      {
+        "q": "Do I need to know anything about art?",
+        "a": "No. Lessons are written for curious beginners, in plain words. When a technical term matters, such as impasto or chiaroscuro, the lesson shows it to you on the painting itself."
+      },
+      {
+        "q": "How much time does it take each day?",
+        "a": "About five minutes. A lesson is read one short block at a time in a few minutes, and a game lasts one or two minutes."
+      },
+      {
+        "q": "Which phones does Artura work on?",
+        "a": "iPhone with {ios}, including an \"Artwork of the day\" widget for the Home Screen and Lock Screen, and Android phones with {android}."
+      },
+      {
+        "q": "How many artworks are in Artura?",
+        "a": "{artworks} artworks from {movements} movements, from ancient Egypt to the abstract and Dada avant-gardes of the early 20th century. Each one has its own lesson, and every image is in the public domain or under an open license."
+      },
+      {
+        "q": "Which languages is Artura available in?",
+        "a": "The app itself is available in {uiLanguages} languages. Lessons are written in English, and {translatedLessons} of them are also translated into {otherLanguages} other languages."
+      },
+      {
+        "q": "How is Artura different from DailyArt?",
+        "a": "Both show you one artwork a day. DailyArt pairs it with a short text and a very large catalog. Artura turns it into a guided lesson that zooms into the details, then adds a quiz, daily review cards and four games to help you remember. <a class=\"u\" href=\"{versusUrl}\">Read the full comparison</a>."
+      },
+      {
+        "q": "Where is my progress stored?",
+        "a": "Your progress is stored on your device. Artura also shows no ads."
+      }
+    ],
+    "faqMore": "Another question?"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "site": {
+    "description": "Artura to aplikacja na iPhone’a i Androida, która uczy historii sztuki: jedno arcydzieło dziennie, krótkie lekcje z przewodnikiem, zbliżenia na szczegóły, quizy, fiszki i gry.",
+    "ogImageAlt": "„Gwiaździsta noc” Vincenta van Gogha na ekranie aplikacji Artura",
+    "features": [
+      "Jedno dzieło dziennie i krótka lekcja z przewodnikiem",
+      "Zbliżenia na szczegóły wewnątrz każdego obrazu",
+      "Quiz na końcu każdej lekcji",
+      "Codzienne fiszki do powtórek",
+      "Gry: Tajemnicze zbliżenie, Oś czasu, Prawda czy fałsz, Paleta",
+      "Widżet „Dzieło dnia” na ekran początkowy i ekran blokady",
+      "Bez reklam"
+    ]
+  },
+  "platform": {
+    "ios": "iOS 17 lub nowszy",
+    "android": "Android 8 lub nowszy"
+  },
+  "nav": {
+    "skip": "Przejdź do treści",
+    "main": "Menu główne",
+    "brand": "Artura, strona główna",
+    "howItWorks": "Jak to działa",
+    "artworks": "Dzieła",
+    "movements": "Kierunki w sztuce",
+    "compare": "Porównanie aplikacji",
+    "about": "O nas",
+    "start": "Zacznij teraz",
+    "download": "Pobierz teraz"
+  },
+  "crumbs": {
+    "label": "Ścieżka nawigacji",
+    "home": "Strona główna"
+  },
+  "footer": {
+    "tagline": "Jedno arcydzieło dziennie, jego historia w pięć minut i sposób, żeby ją zapamiętać.",
+    "app": "Aplikacja",
+    "getApp": "Pobierz aplikację",
+    "faq": "Najczęstsze pytania",
+    "aboutArtura": "O Arturze",
+    "contact": "Kontakt",
+    "comparisons": "Porównania",
+    "bestApps": "Najlepsze aplikacje do nauki historii sztuki",
+    "versus": "Artura czy DailyArt",
+    "whichApp": "Którą aplikację wybrać",
+    "artworks": "Dzieła",
+    "starryNight": "Gwiaździsta noc",
+    "monaLisa": "Mona Lisa",
+    "theKiss": "Pocałunek",
+    "allArtworks": "Wszystkie dzieła",
+    "allMovements": "Wszystkie kierunki",
+    "cartelTeam": "Zespół Artury",
+    "cartelTitle": "<i>Strona internetowa Artury</i>, 2026",
+    "cartelMedium": "HTML, CSS i arcydzieła z domeny publicznej na ekranie",
+    "cartelSize": "Wymiary zmienne",
+    "cartelGift": "Dar autorów dla Twojej ciekawości",
+    "legalImages": "Reprodukcje dzieł: domena publiczna lub Creative Commons, z podaniem źródła na każdej stronie",
+    "legalTrademarks": "Nazwy innych aplikacji są znakami towarowymi ich właścicieli i nie mają związku z Arturą.",
+    "languages": "Języki"
+  },
+  "cta": {
+    "title": "Twoje pierwsze arcydzieło już czeka.",
+    "text": "Jedna pełna lekcja dziennie jest za darmo i bez reklam.",
+    "qrAlt": "Kod QR, który otwiera Arturę w sklepie z aplikacjami na Twoim telefonie",
+    "qrText": "<b>Jesteś przy komputerze?</b> Zeskanuj ten kod aparatem telefonu, żeby pobrać aplikację.",
+    "mascotAlt": "Mona, maskotka Artury, inspirowana Mona Lisą"
+  },
+  "faqTitle": "Najczęstsze pytania",
+  "updated": "Zaktualizowano: {date}",
+  "works": "Dzieła: {n}",
+  "year": {
+    "bc": "{n} p.n.e.",
+    "ad": "{n} n.e."
+  },
+  "englishOnly": {
+    "artworks": "Strona każdego dzieła jest na razie tylko po angielsku.",
+    "movements": "Strona każdego kierunku jest na razie tylko po angielsku."
+  }
+}

@@ -1,0 +1,266 @@
+{
+  "compare": {
+    "title": "A 8 legjobb app művészettörténet tanulásához, 2026 | Artura",
+    "description": "8 művészettörténeti app összehasonlítása: Artura, DailyArt, Google Arts & Culture, Artly, Smartify, Paintly, Artips, Smarthistory. Melyik illik hozzád?",
+    "kicker": "Összehasonlítás",
+    "h1": "A 8 legjobb app művészettörténet tanulásához 2026-ban",
+    "summary": "A legjobb művészettörténeti app attól függ, mit szeretnél. Ha lépésről lépésre tanulnál, és meg is akarod jegyezni, válaszd az Arturát. Napi egy műalkotáshoz és rövid szöveghez a DailyArtot. Múzeumok ingyenes felfedezéséhez a Google Arts &amp; Culture-t. Mélyreható kurzushoz a Smarthistoryt. Íme, hogyan viszonyul egymáshoz mind a nyolc.",
+    "byline": "Az <a class=\"u\" href=\"{aboutUrl}\">Artura csapatától</a>",
+    "readTime": "9 perc olvasás",
+    "checked": "Tények ellenőrizve: {date}",
+    "inShort": "Röviden",
+    "brief": [
+      "Lépésről lépésre tanulni és megjegyezni",
+      "Naponta egy műalkotás és egy rövid szöveg",
+      "A világ múzeumainak ingyenes felfedezése",
+      "Tesztelheted magad kvízzel",
+      "Múzeumlátogatás közben",
+      "Művészettörténetek e-mailben",
+      "Mélyreható, ingyenes kurzus"
+    ],
+    "disclosure": "<strong>Teljes nyíltsággal:</strong> az Artura a mi appunk, és szerepel ebben a rangsorban. A többi appot a hivatalos áruházi oldalaik és weboldalaik alapján mutatjuk be, és ajánljuk őket, ha valamiben jobbak. <a class=\"u\" href=\"#methodology\">Hogyan hasonlítottunk össze?</a>",
+    "listTitle": "A 8 app ebben az összehasonlításban",
+    "tableTitle": "Hogyan viszonyul egymáshoz a 8 app?",
+    "tableText": "„Igen”, ha a kiadó hangsúlyozza a funkciót, „Részben”, ha más formában létezik, „Nem”, ha nem ez az app célja.",
+    "tableCaption": "8 művészettörténeti app összehasonlítása",
+    "listName": "Appok művészettörténet tanulásához",
+    "cols": {
+      "app": "App",
+      "daily": "Napi egy műalkotás",
+      "lessons": "Vezetett leckék",
+      "games": "Kvíz vagy játékok",
+      "review": "Ismétlés",
+      "museums": "Múzeumlátogatás",
+      "free": "Ingyenes változat"
+    },
+    "tableSource": "Ellenőrizve az App Store és a Google Play oldalakon, valamint a kiadók weboldalain, {date}. A funkciók változnak: szólj, ha valami elavult.",
+    "detailTitle": "A 8 app részletesen",
+    "detailText": "A tanulásra legalkalmasabbtól a leginkább specializáltig. Mindegyiknél: mire való, miben jó, mi hiányzik belőle, és mit kapsz ingyen.",
+    "pros": "Előnyök",
+    "cons": "Hátrányok",
+    "platforms": "Platformok",
+    "apps": {
+      "artura": {
+        "best": "A legjobb tanuláshoz és megjegyzéshez (a mi appunk)",
+        "desc": "Minden nap egy műalkotásból ötperces lecke lesz. Rövid blokkonként olvasod, miközben a kamera ráközelít a szöveg által említett részletekre, majd egy kvíz ellenőrzi, mit értettél meg. A napi ismétlőkártyák visszahozzák a műveket, négy játék pedig edzi a szemed.",
+        "pros": "Teljes módszer: olvasás, nézés, megjegyzés. Közérthető nyelv kezdőknek, reklámok nélkül, az előrehaladásod pedig az eszközödön marad.",
+        "cons": "Naponta egy lecke ingyenes, a többihez Artura Pro kell. Válogatott, 560 műves katalógus, nem enciklopédia.",
+        "free": "Igen: naponta egy teljes lecke, reklámok nélkül",
+        "platforms": "iPhone, Android",
+        "row": {
+          "daily": "Igen",
+          "lessons": "Igen, nagyított részletekkel",
+          "games": "Igen, kvíz és 4 játék",
+          "review": "Igen, minden nap",
+          "museums": "Nem",
+          "free": "Naponta egy lecke, reklámok nélkül"
+        }
+      },
+      "dailyart": {
+        "best": "A legjobb egy reggeli művészeti rituáléhoz",
+        "desc": "Naponta egy műalkotás rövid történettel, plusz egy több mint 4 000 remekművet és 1 200 művészéletrajzot tartalmazó adatbázis a böngészéshez.",
+        "pros": "Nagyon nagy katalógus. Művészettörténészek írta szövegek.",
+        "cons": "Az ingyenes változatban reklámok vannak. Olvasol, de semmi nem segít megjegyezni.",
+        "free": "Igen, reklámokkal",
+        "platforms": "iPhone, Android",
+        "row": {
+          "daily": "Igen",
+          "lessons": "Nem, rövid szövegek",
+          "games": "Nem",
+          "review": "Nem",
+          "museums": "Nem",
+          "free": "Igen, reklámokkal"
+        }
+      },
+      "google-arts-culture": {
+        "best": "A legjobb ingyenes felfedezéshez",
+        "desc": "80 ország több mint 2 000 intézményének gyűjteményei, virtuális séták, illusztrált történetek és játékos eszközök, például az Art Selfie.",
+        "pros": "Ingyenes és hatalmas. Szórakoztató eszközök a múzeumi gyűjtemények böngészéséhez.",
+        "cons": "Nincs tanulási út és nincs ismétlés. Kezdőként könnyű elveszni benne.",
+        "free": "Teljesen ingyenes",
+        "platforms": "iPhone, Android, web",
+        "row": {
+          "daily": "Nem",
+          "lessons": "Részben, történetek",
+          "games": "Igen",
+          "review": "Nem",
+          "museums": "Igen, virtuális séták",
+          "free": "Teljesen ingyenes"
+        }
+      },
+      "artly": {
+        "best": "A legjobb önteszteléshez",
+        "desc": "Szintekre épülő kvíz: találd ki, ki festette a híres műveket, majd ismerd meg a főbb irányzatokat a reneszánsztól a modernizmusig.",
+        "pros": "Közvetlen, motiváló játékformátum.",
+        "cons": "Több felhasználói vélemény szerint kevés a történelmi háttér.",
+        "free": "Igen, többért előfizetés",
+        "platforms": "iPhone",
+        "row": {
+          "daily": "Nem",
+          "lessons": "Részben, irányzatok",
+          "games": "Igen",
+          "review": "Nem",
+          "museums": "Nem",
+          "free": "Igen, többért előfizetés"
+        }
+      },
+      "smartify": {
+        "best": "A legjobb múzeumlátogatás közben",
+        "desc": "Olvass be egy műalkotást, hogy azonosítsd, és hallgass hangos tárlatvezetést több száz múzeumból és örökségi helyszínről.",
+        "pros": "Helyszínen nagyon hasznos. A látogatóknak ingyenes.",
+        "cons": "Látogatásra készült, nem napi tanulásra. Egyes tárlatvezetések fizetősek.",
+        "free": "Igen, egyes tárlatvezetések fizetősek",
+        "platforms": "iPhone, Android",
+        "row": {
+          "daily": "Nem",
+          "lessons": "Részben, hangos tárlatvezetések",
+          "games": "Nem",
+          "review": "Nem",
+          "museums": "Igen, a helyszínen",
+          "free": "Igen, egyes tárlatvezetések fizetősek"
+        }
+      },
+      "paintly": {
+        "best": "A legjobb napi két percre",
+        "desc": "Naponta egy festmény, amelyet nagyjából két perc alatt ismerhetsz meg, ajánlásokkal és sorozatszámlálóval.",
+        "pros": "Nagyon rövid, könnyű vele rendszeresnek maradni.",
+        "cons": "Az ingyenes változatban reklámok vannak. Kevés eszköz segít megjegyezni.",
+        "free": "Igen, reklámokkal",
+        "platforms": "iPhone",
+        "row": {
+          "daily": "Igen",
+          "lessons": "Nem",
+          "games": "Nem",
+          "review": "Nem",
+          "museums": "Nem",
+          "free": "Igen, reklámokkal"
+        }
+      },
+      "artips": {
+        "best": "A legjobb művészettörténetekhez e-mailben",
+        "desc": "Franciaországban indult ingyenes hírlevél, amely hetente többször egy-egy rövid anekdotával meséli el egy műalkotás történetét. Minden történetet szakértők ellenőriznek a kiküldés előtt.",
+        "pros": "Ingyenes, jól megírt, nem kell semmit telepíteni.",
+        "cons": "Csak e-mail: nincsenek feladatok, és nem követi az előrehaladást.",
+        "free": "Teljesen ingyenes",
+        "platforms": "E-mail",
+        "row": {
+          "daily": "Részben, e-mailben",
+          "lessons": "Nem",
+          "games": "Nem",
+          "review": "Nem",
+          "museums": "Nem",
+          "free": "Teljesen ingyenes"
+        }
+      },
+      "smarthistory": {
+        "best": "A legjobb mélyreható tanuláshoz",
+        "desc": "Művészettörténészek több ezer videója és esszéje, ingyenesen és reklámmentesen, a Khan Academyn keresztül is elérhetők.",
+        "pros": "A legalaposabb választás, ráadásul ingyenes.",
+        "cons": "Kurzusformátum, hosszabb egy ötperces szünetnél, és nincs beépített napi szokás.",
+        "free": "Teljesen ingyenes, reklámok nélkül",
+        "platforms": "Web, Khan Academy",
+        "row": {
+          "daily": "Nem",
+          "lessons": "Igen, videók és esszék",
+          "games": "Nem",
+          "review": "Nem",
+          "museums": "Nem",
+          "free": "Teljesen ingyenes, reklámok nélkül"
+        }
+      }
+    },
+    "whoTitle": "Melyik művészettörténeti appot válaszd?",
+    "whoText": "Abból indulj ki, mit szeretnél csinálni, ne a funkciók listájából.",
+    "whoSituation": "A helyzeted",
+    "whoPick": "Az ajánlásunk",
+    "profiles": [
+      {
+        "need": "Nulláról indulsz, és meg szeretnéd jegyezni, amit olvasol.",
+        "pick": "Artura",
+        "why": "Rövid lecke, kvíz, majd napi ismétlés: ez az egyetlen app a listán, amely az egész utat lefedi."
+      },
+      {
+        "need": "Csak egy szép képet és egy történetet szeretnél minden reggel.",
+        "pick": "DailyArt vagy Paintly",
+        "why": "Napi szokás erőfeszítés nélkül. A DailyArt a katalógus mérete miatt, a Paintly a rövidsége miatt."
+      },
+      {
+        "need": "Fizetés nélkül szeretnéd felfedezni a világ múzeumait.",
+        "pick": "Google Arts & Culture",
+        "why": "Intézmények ezrei, virtuális séták és játékok, mind ingyen."
+      },
+      {
+        "need": "A hétvégén múzeumba mész.",
+        "pick": "Smartify",
+        "why": "Olvasd be az előtted lévő műveket, és hallgasd meg a hangos tárlatvezetést."
+      },
+      {
+        "need": "Művészettörténet-vizsgára készülsz.",
+        "pick": "Smarthistory, majd Artura",
+        "why": "Mélyreható leckék a Smarthistoryn, az Arturával pedig naponta egy kicsit átismételheted a kulcsműveket."
+      },
+      {
+        "need": "Inkább a postaládádat olvasnád, mint hogy újabb appot telepíts.",
+        "pick": "Artips",
+        "why": "Jól elmesélt anekdota e-mailben, telepítés nélkül."
+      }
+    ],
+    "methodTitle": "Hogyan hasonlítottuk össze őket?",
+    "methodText": "Minden appot egy kíváncsi kezdő szemével néztünk, aki napi öt percet szán rá, öt szempont alapján.",
+    "criteria": [
+      {
+        "name": "Formátum",
+        "desc": "Olvasás, játék, hallgatás vagy látogatás."
+      },
+      {
+        "name": "Napi ráfordítás",
+        "desc": "Mennyi időt kér tőled naponta."
+      },
+      {
+        "name": "Megjegyzés",
+        "desc": "Kvízek, ismétlés és minden, ami segít emlékezni."
+      },
+      {
+        "name": "Ingyenes változat",
+        "desc": "Mit kapsz fizetés nélkül, és vannak-e reklámok."
+      },
+      {
+        "name": "Platformok",
+        "desc": "Telefon, web vagy e-mail."
+      }
+    ],
+    "method1": "A funkciókat az egyes appok App Store és Google Play oldalairól, valamint a kiadójuk weboldaláról vettük, az ellenőrzés dátuma: {date}. Árakat nem közlünk: országonként eltérnek és gyakran változnak, ezért előfizetés előtt nézd meg az áruházban. Egyik kiadó sem fizetett a megjelenésért, és egyik hivatkozás sem partnerlink.",
+    "method2": "Az Artura a saját appunk. Hogy az összehasonlítás tisztességes maradjon, a korlátait ugyanolyan nyíltan soroljuk fel, mint a többiekét, és mindig másik appot ajánlunk, ha az jobban illik egy célhoz. Hibát vagy új funkciót találtál? Írj a <a href=\"mailto:{email}\">{email}</a> címre, és frissítjük az oldalt és a dátumát. Olvass többet arról, <a href=\"{aboutUrl}\">hogyan dolgozunk</a>.",
+    "faqTitle": "Kérdések a művészettörténeti appokról",
+    "faq": [
+      {
+        "q": "Melyik a legjobb app művészettörténet tanulásához?",
+        "a": "A céltól függ. Ha lépésről lépésre tanulnál, és meg is akarod jegyezni, amit olvasol, az Artura, amely ötperces vezetett leckéket, kvízt, napi ismétlőkártyákat és játékokat ötvöz. Ha csak naponta egy műalkotást szeretnél megismerni, a DailyArt. Múzeumi gyűjtemények ingyenes felfedezéséhez a Google Arts &amp; Culture. Mélyreható kurzusokhoz a Smarthistory."
+      },
+      {
+        "q": "Van ingyenes app művészettörténet tanulásához?",
+        "a": "Igen. A Google Arts &amp; Culture és a Smarthistory teljesen ingyenes, az Artips pedig ingyenes hírlevél. Az Arturának, a DailyArtnak és a Paintlynek van ingyenes változata: az Artura naponta egy teljes leckét ad reklámok nélkül, a DailyArt és a Paintly ingyenes változata viszont reklámokat mutat."
+      },
+      {
+        "q": "Melyik művészettörténeti app a legjobb kezdőknek?",
+        "a": "Az Artura teljesen kezdőknek készült: rövid mondatok, szakzsargon nélkül, és minden szakszót magán a festményen mutat meg. A DailyArttal és a Paintlyvel is könnyű kezdeni, de ezek nem tanítanak meg egy művet nézni, és nem segítenek megjegyezni."
+      },
+      {
+        "q": "Mi a legjobb alternatíva a DailyArt helyett?",
+        "a": "Ha tetszik a DailyArt napi egy műalkotásos rituáléja, de többet szeretnél tanulni és meg is jegyezni, az Artura a legközelebbi alternatíva. A Paintly ugyanennek az ötletnek a rövidebb változata, a Google Arts &amp; Culture pedig ingyenes módja annak, hogy sokkal messzebbre jusd. <a class=\"u\" href=\"{versusUrl}\">Artura vagy DailyArt: összehasonlítás</a>."
+      },
+      {
+        "q": "Meg lehet tanulni a művészettörténetet napi öt perc alatt?",
+        "a": "Igen, ha visszatérsz ahhoz, amit olvastál. Napi egy rövid lecke, rendszeres ismétléssel, néhány hét alatt elég ahhoz, hogy felismerd a nagy műveket, alkotóikat és irányzataikat. Az ismétlés nélküli olvasás kellemes, de nagy része pár nap alatt elhalványul."
+      },
+      {
+        "q": "Melyik app segít megjegyezni a festményeket?",
+        "a": "Az itt összehasonlított nyolc app közül az Artura az egyetlen, amely a leckék végi kvízt, az elolvasott leckékből összeállított napi ismétlőkártyákat és a játékokat egyesíti. Az Artly jó arra, hogy kvízzel teszteld magad."
+      }
+    ],
+    "readNext": "Olvass tovább",
+    "nextStarry": "<i>A csillagos éj</i>, elmagyarázva",
+    "nextMovements": "Művészeti irányzatok, elmagyarázva",
+    "ctaTitle": "Próbáld ki a módszert egy remekművön."
+  }
+}

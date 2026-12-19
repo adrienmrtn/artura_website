@@ -1,0 +1,162 @@
+{
+  "home": {
+    "title": "Artura: Sanat Tarihini Günde Bir Başyapıtla Öğren",
+    "description": "Artura, günde bir başyapıtı beş dakikalık derse çeviren ücretsiz iPhone ve Android uygulaması: yakınlaştırılmış ayrıntılar, sınav, tekrar kartları ve oyunlar.",
+    "h1": "Sanat tarihini günde bir başyapıtla öğren.",
+    "lead": "Artura, günde bir başyapıtı beş dakikalık derse çeviren ücretsiz bir iPhone ve Android uygulaması. Eserin hikâyesini okursun, kamera ayrıntılarına yaklaşır; sonra bir sınav, tekrar kartları ve oyunlar eseri aklında tutmana yardım eder.",
+    "facts": [
+      "Reklam yok",
+      "Günde 5 dakika",
+      "{artworks} eser, {movements} akım"
+    ],
+    "heroAlt": "Vincent van Gogh’un Yıldızlı Gece tablosu: bir köyün üzerinde dönen gece gökyüzü ve ön planda koyu bir selvi",
+    "heroCaption": "<strong>Vincent van Gogh</strong>, <i>Yıldızlı Gece</i>, Haziran 1889. Tuval üzerine yağlıboya, 73,7 × 92,1 cm. Modern Sanat Müzesi, New York.",
+    "readLesson": "Dersi oku",
+    "spots": [
+      {
+        "label": "Ay",
+        "title": "Ay mı, güneş mi?",
+        "text": "Turuncu bir hilal, sarı bir ışık halkasının içinde duruyor; onu da soluk yeşil bir çember sarıyor."
+      },
+      {
+        "label": "Sabah yıldızı",
+        "title": "Sabah yıldızı",
+        "text": "Selvinin hemen sağında, gökyüzünün alçak bir köşesinde."
+      },
+      {
+        "label": "Kilise",
+        "title": "Kilise",
+        "text": "Kendi pencereleri karanlık kalıyor."
+      }
+    ],
+    "wall": {
+      "title": "Leonardo’dan Klimt’e.",
+      "text": "Antik Mısır’dan ilk soyut resimlere, Floransa’dan Edo’ya {artworks} başyapıt. Artura her gün birini seçer ve sana neyi sakladığını anlatır.",
+      "link": "{artworks} eserin hepsine göz at"
+    },
+    "lesson": {
+      "phoneLabel": "Yıldızlı Gece üzerine bir Artura dersi, telefonda göründüğü haliyle",
+      "artworkTitle": "Yıldızlı Gece",
+      "artworkMeta": "Vincent van Gogh · 1889 · Modern Sanat Müzesi, New York",
+      "intro": "Tabloyu haziranda yaptı; Fransa’nın güneyinde, Saint-Rémy yakınlarındaki Saint-Paul-de-Mausole akıl hastanesine kendi isteğiyle yatışından bir ay sonra.",
+      "didYouKnow": "Biliyor muydun?",
+      "fact": "Van Gogh’un yatak odasında resim yapmasına izin verilmiyordu.",
+      "continue": "Devam",
+      "keyLabel": "Akılda kalacak nokta",
+      "key": "Bu, bir pencereden görünen manzara değil.",
+      "title": "Beş dakika, üç adım.",
+      "text": "Bir Artura dersi, bir tabloya onu iyi tanıyan bir arkadaşınla bakmak gibi.",
+      "steps": [
+        {
+          "name": "Oku",
+          "text": "Eserin hikâyesi, kısa kısa bölümler halinde. Sade bir dil, süslü terim yok: bir teknik önemliyse onu tablonun üzerinde görürsün."
+        },
+        {
+          "name": "Bak",
+          "text": "Kamera, metnin anlattığı ayrıntıya gider: bir yıldız, bir yansıma, köşeye gizlenmiş bir sembol."
+        },
+        {
+          "name": "Hatırla",
+          "text": "Sonda bir sınav; ardından eseri izleyen günlerde yeniden önüne getiren tekrar kartları ve gözünü eğiten oyunlar."
+        }
+      ]
+    },
+    "keep": {
+      "title": "Akılda kalsın diye.",
+      "text": "İyi bir hikâye bir haftada unutulur. Artura seni ona geri getirir; günde birkaç keyifli dakikayla.",
+      "quizTitle": "Her dersin ardından bir sınav",
+      "quizText": "Az önce okuduğun ve gördüğün şeyler üzerine dört ila altı soru; her birinin açıklamasıyla.",
+      "quizLabel": "Yıldızlı Gece dersinden bir sınav sorusu, doğru cevap vurgulanmış",
+      "quizQuestion": "Gece gökyüzü aslında ne zaman resmedildi?",
+      "quizOptions": [
+        "Geceleyin, açık havada, lamba ışığında",
+        "Geceleyin, yatak odasının penceresinden",
+        "Gündüz, zemin kattaki bir atölyede"
+      ],
+      "quizExplanation": "Yatak odasında resim yapmasına izin verilmediği için gündüz, hafızasından ve eskizlerinden çalıştı.",
+      "reviewTitle": "Tekrar: her gün azar azar",
+      "reviewText": "Tekrar, okuduğun derslerdeki kartları sana geri getirir; böylece adlar, tarihler ve fikirler aklında kalır. Daha fazlası mı istiyorsun? Dilediğin akım ya da sanatçı üzerinde serbestçe çalışabilirsin.",
+      "reviewCount": "Bugünkü tekrarda {n} kart var",
+      "reviewCard": "<i>Öpücük</i>’ü kim yaptı?",
+      "reviewFlip": "Kartı çevirmek için dokun",
+      "gamesTitle": "İki dakikalık dört oyun",
+      "gamesText": "Tüm katalogdan seçilen hızlı turlar; dersler arasında gözünü eğitmek için.",
+      "gameAlt": "{name} oyunu ekranı",
+      "games": [
+        {
+          "name": "Gizemli Yakınlaştırma",
+          "text": "Küçücük bir ayrıntıdan eseri tahmin et."
+        },
+        {
+          "name": "Zaman Çizelgesi",
+          "text": "Tabloları doğru sıraya diz."
+        },
+        {
+          "name": "Doğru mu Yanlış mı",
+          "text": "Bildiğini sandığın hikâyeleri sına."
+        },
+        {
+          "name": "Palet",
+          "text": "Başyapıtın ardındaki renkleri bul."
+        }
+      ],
+      "widgetTitle": "Günün eseri Ana Ekranında",
+      "widgetText": "Ana Ekran ve Kilit Ekranı için bir widget; uygulamayı açmadan eserle karşılaşırsın.",
+      "widgetLabel": "Günün eseri",
+      "widgetArtwork": "Ayçiçekleri",
+      "widgetTeaser": "Bir misafir odasını süslemek için yapıldı. Misafir dokuz hafta kaldı ve o duvarları hiç unutmadı."
+    },
+    "index": {
+      "title": "Antik dünyadan avangarda {movements} akım.",
+      "text": "Her akımın kendi sayfası var: tarihleri, sanatçıları, önemli eserleri ve uygulamada okuyabileceğin dersler.",
+      "featured": "Öne çıkan eserler"
+    },
+    "choose": {
+      "title": "Hangi sanat uygulamasını seçmeli?",
+      "text": "Sanat tarihi öğrenmek için sekiz uygulamayı karşılaştırdık. Biri bizim: bunu açıkça söylüyoruz ve başkaları daha iyi bir şey yapıyorsa onları öneriyoruz.",
+      "linkBest": "Sanat tarihi öğrenmek için en iyi 8 uygulama",
+      "linkGoal": "Hangi amaç için hangi uygulama?",
+      "caption": "Dört sanat uygulaması günün eseri, rehberli dersler ve tekrar açısından karşılaştırıldı",
+      "source": "Her uygulamanın mağaza sayfasından ve web sitesinden {date} tarihinde kontrol edildi."
+    },
+    "faq": [
+      {
+        "q": "Artura nedir?",
+        "a": "Artura, günde yaklaşık beş dakikada sanat tarihi öğrenmeni sağlayan bir iPhone ve Android uygulaması. Her gün sana bir başyapıt verir, hikâyesini kısa ve rehberli bir derse dönüştürür; ardından bir sınav, tekrar kartları ve oyunlar eseri aklında tutmana yardım eder."
+      },
+      {
+        "q": "Artura ücretsiz mi?",
+        "a": "Evet. Artura’yı indirmek ücretsiz; her gün bir tam ders sunar ve reklam göstermez. İsteğe bağlı Artura Pro aboneliği tüm dersleri, ders sonu sınavını ve tüm oyunları günlük sınır olmadan açar. Yeni aboneler ücretsiz deneme süresiyle başlayabilir."
+      },
+      {
+        "q": "Sanat hakkında bir şey bilmem gerekiyor mu?",
+        "a": "Hayır. Dersler meraklı yeni başlayanlar için, sade bir dille yazıldı. Empasto ya da kiyaroskuro gibi bir terim önemli olduğunda ders onu sana doğrudan tablonun üzerinde gösterir."
+      },
+      {
+        "q": "Günde ne kadar zaman alıyor?",
+        "a": "Yaklaşık beş dakika. Bir dersi kısa kısa bölümler halinde birkaç dakikada okursun; bir oyun da bir ya da iki dakika sürer."
+      },
+      {
+        "q": "Artura hangi telefonlarda çalışıyor?",
+        "a": "{ios} sürümünü çalıştıran iPhone’larda (Ana Ekran ve Kilit Ekranı için “Günün eseri” widget’ı dahil) ve {android} sürümünü çalıştıran Android telefonlarda."
+      },
+      {
+        "q": "Artura’da kaç eser var?",
+        "a": "Antik Mısır’dan 20. yüzyıl başının soyut ve Dada avangardlarına uzanan {movements} akımdan {artworks} eser. Her birinin kendi dersi var ve her görsel kamu malı ya da açık lisanslı."
+      },
+      {
+        "q": "Artura hangi dillerde kullanılabilir?",
+        "a": "Uygulamanın arayüzü {uiLanguages} dilde kullanılabilir. Dersler İngilizce yazıldı; bunların {translatedLessons} tanesi ayrıca {otherLanguages} başka dile çevrildi."
+      },
+      {
+        "q": "Artura, DailyArt’tan nasıl ayrılıyor?",
+        "a": "İkisi de her gün bir eser gösterir. DailyArt eseri kısa bir metin ve çok geniş bir katalogla sunar. Artura ise eseri ayrıntılarına yakınlaşan rehberli bir derse çevirir; ardından aklında kalması için bir sınav, günlük tekrar kartları ve dört oyun ekler. <a class=\"u\" href=\"{versusUrl}\">Karşılaştırmanın tamamını oku</a>."
+      },
+      {
+        "q": "İlerlemem nerede saklanıyor?",
+        "a": "İlerlemen cihazında saklanır. Artura ayrıca hiç reklam göstermez."
+      }
+    ],
+    "faqMore": "Başka bir sorun mu var?"
+  }
+}

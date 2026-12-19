@@ -1,0 +1,79 @@
+{
+  "site": {
+    "description": "Artura – iPhone ir Android programėlė, kuri moko dailės istorijos po vieną šedevrą per dieną: trumpos pamokos, priartintos detalės, viktorinos, kartojimo kortelės ir žaidimai.",
+    "ogImageAlt": "Vincento van Gogho „Žvaigždėta naktis“ ir Artura programėlė",
+    "features": [
+      "Kasdien vienas kūrinys ir trumpa pamoka su gidu",
+      "Priartintos kiekvieno paveikslo detalės",
+      "Viktorina pamokos pabaigoje",
+      "Kasdienės kartojimo kortelės",
+      "Žaidimai: Slaptas fragmentas, Laiko juosta, Tiesa ar melas, Paletė",
+      "Dienos kūrinio valdiklis Pagrindiniam ir Užrakinimo ekranui",
+      "Be reklamų"
+    ]
+  },
+  "platform": {
+    "ios": "iOS 17 ar naujesnė",
+    "android": "Android 8 ar naujesnė"
+  },
+  "nav": {
+    "skip": "Pereiti prie turinio",
+    "main": "Pagrindinis meniu",
+    "brand": "Artura, pradžia",
+    "howItWorks": "Kaip tai veikia",
+    "artworks": "Kūriniai",
+    "movements": "Meno kryptys",
+    "compare": "Programėlių palyginimas",
+    "about": "Apie mus",
+    "start": "Pradėti dabar",
+    "download": "Atsisiųsti dabar"
+  },
+  "crumbs": {
+    "label": "Naršymo kelias",
+    "home": "Pradžia"
+  },
+  "footer": {
+    "tagline": "Kasdien vienas šedevras, jo istorija per penkias minutes ir būdas ją įsiminti.",
+    "app": "Programėlė",
+    "getApp": "Gauti programėlę",
+    "faq": "DUK",
+    "aboutArtura": "Apie Artura",
+    "contact": "Kontaktai",
+    "comparisons": "Palyginimai",
+    "bestApps": "Geriausios dailės istorijos programėlės",
+    "versus": "Artura ar DailyArt",
+    "whichApp": "Kurią programėlę rinktis",
+    "artworks": "Kūriniai",
+    "starryNight": "Žvaigždėta naktis",
+    "monaLisa": "Mona Liza",
+    "theKiss": "Bučinys",
+    "allArtworks": "Visi kūriniai",
+    "allMovements": "Visos meno kryptys",
+    "cartelTeam": "Artura komanda",
+    "cartelTitle": "<i>Artura svetainė</i>, 2026",
+    "cartelMedium": "HTML, CSS ir visuomenės nuosavybe tapę šedevrai ekrane",
+    "cartelSize": "Matmenys kintami",
+    "cartelGift": "Autorių dovana tavo smalsumui",
+    "legalImages": "Kūrinių vaizdai: visuomenės nuosavybė arba Creative Commons, kiekviename puslapyje nurodytas autorystės šaltinis",
+    "legalTrademarks": "Kitų programėlių pavadinimai yra jų savininkų prekių ženklai; su Artura jie nesusiję.",
+    "languages": "Kalbos"
+  },
+  "cta": {
+    "title": "Pirmasis šedevras jau laukia.",
+    "text": "Viena pilna pamoka per dieną – nemokamai ir be reklamų.",
+    "qrAlt": "QR kodas, atidarantis Artura tavo telefono programėlių parduotuvėje",
+    "qrText": "<b>Prie kompiuterio?</b> Nuskenuok šį kodą telefono kamera ir gauk programėlę.",
+    "mascotAlt": "Mona, Artura talismanas, įkvėptas Monos Lizos"
+  },
+  "faqTitle": "Dažniausiai užduodami klausimai",
+  "updated": "Atnaujinta {date}",
+  "works": "Kūrinių: {n}",
+  "year": {
+    "bc": "{n} m. pr. Kr.",
+    "ad": "{n} m. po Kr."
+  },
+  "englishOnly": {
+    "artworks": "Kol kas kiekvieno kūrinio puslapis yra tik anglų kalba.",
+    "movements": "Kol kas kiekvienos meno krypties puslapis yra tik anglų kalba."
+  }
+}

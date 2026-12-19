@@ -1,0 +1,18 @@
+{
+  "artworks": {
+    "title": "{artworks} znamenitih umetniških del, razloženih | Artura",
+    "description": "Vsa umetniška dela v aplikaciji Artura, od starega Egipta do prvih abstraktnih slik: {artworks} znamenitih del v {movements} smereh, vsako z zgodbo, detajli in kvizom.",
+    "kicker": "Katalog aplikacije Artura",
+    "h1": "{artworks} umetniških del, razloženih po eno",
+    "summary": "Tu so vsa dela v aplikaciji Artura: {artworks} slik, kipov in grafik {artists} umetnikov, razvrščenih v {movements} umetnostnih smeri, od starega Egipta do avantgarde z začetka 20. stoletja. Vsaka stran pripoveduje zgodbo dela, od blizu pokaže ključne detajle in se konča s kratkim kvizom.",
+    "inShort": "Na kratko",
+    "labelArtworks": "Umetniška dela",
+    "labelMovements": "Umetnostne smeri",
+    "labelArtists": "Umetniki",
+    "labelImages": "Slike",
+    "imagesValue": "Javna domena ali odprte licence",
+    "start": "Kje začeti",
+    "all": "Vsa umetniška dela po smereh",
+    "aboutMovement": "O smeri: {name}"
+  }
+}

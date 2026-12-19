@@ -1,0 +1,157 @@
+{
+  "movements": {
+    "title": "Kunststromingen uitgelegd: {movements} perioden | Artura",
+    "description": "Een heldere gids door {movements} kunststromingen, van de oudheid en de renaissance tot impressionisme, kubisme en abstracte kunst, met hun belangrijkste werken.",
+    "kicker": "Kunstgeschiedenis in {movements} zalen",
+    "h1": "Kunststromingen, van de oudheid tot de avant-garde",
+    "summary": "Een kunststroming is een stijl of werkwijze die een groep kunstenaars op een bepaald moment en op een bepaalde plek met elkaar deelt. De catalogus van Artura is verdeeld over {movements} stromingen, grofweg op volgorde van tijd: van Egyptische beeldhouwkunst rond 2600 v.Chr. tot de abstracte en dadaïstische experimenten van de jaren 1920. Elke pagina hieronder legt de stroming uit in gewone woorden en noemt de belangrijkste werken.",
+    "allLabel": "Alle stromingen",
+    "list": {
+      "antiquity": {
+        "name": "Oudheid",
+        "period": "2600 v.Chr.-300 n.Chr.",
+        "intro": "Het onderdeel Oudheid behandelt kunst uit Egypte, Mesopotamië, Griekenland en Rome, van ongeveer 2600 v.Chr. tot 300 n.Chr."
+      },
+      "gothic": {
+        "name": "Gotiek & proto-renaissance",
+        "period": "1280-1430",
+        "intro": "Gotische en proto-renaissancistische schilderkunst is de kunst van Italië en Noord-Europa tussen ongeveer 1280 en 1430, toen schilders heilige figuren gewicht, ruimte en gevoel begonnen te geven."
+      },
+      "early_netherlandish": {
+        "name": "Vroegnederlandse schilderkunst",
+        "period": "1420-1500",
+        "intro": "De Vroegnederlandse schilderkunst is de kunst van Vlaanderen en de Lage Landen tussen ongeveer 1420 en 1500, beroemd om de olieverftechniek en de microscopisch kleine details."
+      },
+      "renaissance": {
+        "name": "Italiaanse renaissance",
+        "period": "1420-1570",
+        "intro": "De Italiaanse renaissance is de periode van ongeveer 1420 tot 1570 waarin kunstenaars in Florence, Rome en Venetië de schilder- en beeldhouwkunst opnieuw opbouwden op het bestuderen van de natuur, de anatomie, het perspectief en het oude Rome."
+      },
+      "northern_renaissance": {
+        "name": "Noordelijke renaissance",
+        "period": "1490-1570",
+        "intro": "De Noordelijke renaissance is de kunst van Duitsland, de Nederlanden en hun buurlanden tussen ongeveer 1490 en 1570, toen Italiaanse ideeën samenkwamen met de noordelijke smaak voor nauwkeurig detail."
+      },
+      "mannerism": {
+        "name": "Maniërisme",
+        "period": "1520-1610",
+        "intro": "Het maniërisme is de stijl die in Italië op de hoogrenaissance volgde, van ongeveer 1520 tot 1610, toen kunstenaars lichamen uitrekten, houdingen verdraaiden en bewust vreemde kleuren kozen."
+      },
+      "baroque": {
+        "name": "Barok",
+        "period": "1600-1700",
+        "intro": "Barokkunst is de dramatische stijl van het Europa van de 17e eeuw, gebouwd op sterk licht en donker, beweging en emotie die de toeschouwer moeten raken."
+      },
+      "siecledor": {
+        "name": "Gouden Eeuw",
+        "period": "1600-1700",
+        "intro": "De Gouden Eeuw is de 17e eeuw in de Republiek der Nederlanden, toen een rijk handelsland op een open markt schilderijen kocht van het dagelijks leven, portretten, landschappen en stillevens."
+      },
+      "rococo": {
+        "name": "Rococo & 18e eeuw",
+        "period": "1715-1790",
+        "intro": "Rococo en de schilderkunst van de 18e eeuw: de lichte, speelse kunst van ongeveer 1715 tot 1790, van de elegante feesten van Watteau tot de portretten en stadsgezichten van de Verlichting."
+      },
+      "neoclassicism": {
+        "name": "Classicisme",
+        "period": "1760-1860",
+        "intro": "Het classicisme is de stroming van ongeveer 1760 tot 1860 die zich weer richtte op het oude Griekenland en Rome, voor heldere lijnen, rustige orde en zedelijke onderwerpen."
+      },
+      "romanticism": {
+        "name": "Romantiek",
+        "period": "1780-1860",
+        "intro": "De romantiek is de stroming van ongeveer 1780 tot 1860 die emotie, verbeelding en de kracht van de natuur boven verstand en regels stelde."
+      },
+      "ukiyoe": {
+        "name": "Ukiyo-e",
+        "period": "1680-1860",
+        "intro": "Ukiyo-e, “beelden van de vergankelijke wereld”, is de Japanse kunst van houtsneden en schilderijen die vooral in Edo (Tokio) werd gemaakt, van het eind van de 17e eeuw tot het midden van de 19e."
+      },
+      "east_asian": {
+        "name": "Chinese & Japanse schilderkunst",
+        "period": "750-1720",
+        "intro": "De Chinese en Japanse schilderkunst in Artura loopt van ongeveer 750 tot 1720, van paarden uit de Tang-dynastie en monumentale Song-landschappen tot gouden Japanse kamerschermen."
+      },
+      "realism": {
+        "name": "Realisme",
+        "period": "1845-1890",
+        "intro": "Het realisme is de stroming van ongeveer 1845 tot 1890 die koos om gewone mensen en het moderne leven te schilderen zoals ze echt waren, zonder ze te idealiseren."
+      },
+      "american": {
+        "name": "Amerikaanse schilderkunst",
+        "period": "1780-1930",
+        "intro": "De Amerikaanse schilderkunst in Artura omvat ongeveer 1780 tot 1930, van de eerste schilders van de nieuwe natie tot de landschappen, portretten en stadsgezichten van een snel veranderend land."
+      },
+      "preraphaelite": {
+        "name": "Prerafaëlieten & Victoriaanse kunst",
+        "period": "1848-1900",
+        "intro": "De Prerafaëlieten waren een groep jonge Engelse schilders, opgericht in 1848, die de academische regels afwezen en terugkeken naar kunst van vóór Rafaël, voor heldere kleuren en scherp detail."
+      },
+      "academic": {
+        "name": "Academische kunst",
+        "period": "1830-1900",
+        "intro": "Academische kunst is de gepolijste stijl die in de 19e eeuw op de officiële kunstacademies werd onderwezen en op de Parijse Salon werd getoond, gewaardeerd om perfecte tekenkunst, gladde afwerking en verheven onderwerpen."
+      },
+      "impressionnisme": {
+        "name": "Impressionisme",
+        "period": "1867-1910",
+        "intro": "Het impressionisme is de stroming die in de jaren 1860 en 1870 in Frankrijk ontstond, met schilders die snel werkten, vaak buiten, om licht, weer en het moderne leven vast te leggen in zichtbare penseelstreken."
+      },
+      "neo_impressionism": {
+        "name": "Neo-impressionisme",
+        "period": "1884-1910",
+        "intro": "Het neo-impressionisme is de stroming die Georges Seurat halverwege de jaren 1880 begon en die de snelle penseelstreken van het impressionisme verving door kleine stippen zuivere kleur, geplaatst volgens theorieën over optica."
+      },
+      "postimp": {
+        "name": "Post-impressionisme",
+        "period": "1885-1910",
+        "intro": "Post-impressionisme is de naam voor de schilders van de jaren 1880 en 1890 die uitgingen van het impressionisme en heel persoonlijke wegen insloegen, richting structuur, emotie of symbool."
+      },
+      "symbolism": {
+        "name": "Symbolisme",
+        "period": "1860-1915",
+        "intro": "Het symbolisme is de stroming van ongeveer 1860 tot 1915 die zich afkeerde van de zichtbare wereld om dromen, mythen, verlangen, angst en dood te schilderen."
+      },
+      "secession": {
+        "name": "Art nouveau & Weense Secessie",
+        "period": "1890-1918",
+        "intro": "Art nouveau en de Weense Secessie zijn de decoratieve stromingen van ongeveer 1890 tot 1918 die braken met historische stijlen en kronkelende lijnen, ornament en natuur gebruikten in schilderkunst, affiches en design."
+      },
+      "fauvism": {
+        "name": "Fauvisme",
+        "period": "1904-1917",
+        "intro": "Het fauvisme is de kortstondige Franse stroming, op haar hoogtepunt van 1905 tot 1908, waarvan de schilders zuivere, onnatuurlijke kleur rechtstreeks uit de tube gebruikten om gevoel uit te drukken in plaats van de werkelijkheid te beschrijven."
+      },
+      "expressionism": {
+        "name": "Expressionisme",
+        "period": "1903-1925",
+        "intro": "Het expressionisme is de stroming, het sterkst in Duitsland en Oostenrijk tussen ongeveer 1903 en 1925, die vorm en kleur vervormde om innerlijke emotie en de angst van het moderne leven te tonen."
+      },
+      "cubism": {
+        "name": "Kubisme",
+        "period": "1909-1925",
+        "intro": "Het kubisme is de stroming die rond 1907 tot 1909 in Parijs begon en voorwerpen opdeelde in vlakken en ze vanuit meerdere hoeken tegelijk toonde."
+      },
+      "futurism": {
+        "name": "Futurisme",
+        "period": "1909-1920",
+        "intro": "Het futurisme is de Italiaanse avant-gardestroming die in 1909 begon, die snelheid, machines, steden en geweld bejubelde en beweging zelf probeerde te schilderen."
+      },
+      "abstraction": {
+        "name": "Abstracte kunst & avant-garde",
+        "period": "1907-1930",
+        "intro": "Abstracte kunst en de vroege avant-garde beslaan de jaren rond 1907 tot 1930, toen kunstenaars voor het eerst schilderijen maakten die helemaal niets herkenbaars voorstellen."
+      },
+      "dada_surrealism": {
+        "name": "Dada & vroeg surrealisme",
+        "period": "1912-1930",
+        "intro": "Dada en het vroege surrealisme zijn de stromingen van ongeveer 1912 tot 1930 die na de Eerste Wereldoorlog de spot dreven met de rede en met de kunst zelf, en zich daarna op dromen en het onbewuste richtten."
+      },
+      "world": {
+        "name": "Afrika, Azië & Amerika",
+        "period": "1200 v.Chr.-1600",
+        "intro": "Afrika, Azië en Amerika brengt meesterwerken samen die buiten de Europese traditie zijn gemaakt, van een kolossaal Olmeeks hoofd en het Terracottaleger tot een Chola-brons, een ivoren masker uit Benin en een moai van Rapa Nui."
+      }
+    }
+  }
+}

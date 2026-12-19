@@ -1,0 +1,79 @@
+{
+  "site": {
+    "description": "Artura est une application iPhone et Android qui enseigne l’histoire de l’art à raison d’un chef-d’œuvre par jour, avec de courtes leçons guidées, des détails en gros plan, des quiz, des cartes de révision et des jeux.",
+    "ogImageAlt": "La Nuit étoilée de Vincent van Gogh, avec l’application Artura",
+    "features": [
+      "Une œuvre par jour, avec une courte leçon guidée",
+      "Des détails en gros plan dans chaque tableau",
+      "Un quiz à la fin de chaque leçon",
+      "Des cartes de révision quotidiennes",
+      "Des jeux : Zoom mystère, Frise chronologique, Vrai ou faux, Palette",
+      "Un widget « Œuvre du jour » pour l’écran d’accueil et l’écran de verrouillage",
+      "Aucune publicité"
+    ]
+  },
+  "platform": {
+    "ios": "iOS 17 ou version ultérieure",
+    "android": "Android 8 ou version ultérieure"
+  },
+  "nav": {
+    "skip": "Aller au contenu",
+    "main": "Navigation principale",
+    "brand": "Artura, accueil",
+    "howItWorks": "Comment ça marche",
+    "artworks": "Œuvres",
+    "movements": "Mouvements",
+    "compare": "Comparatif des applis",
+    "about": "À propos",
+    "start": "Commencer",
+    "download": "Télécharger"
+  },
+  "crumbs": {
+    "label": "Fil d’Ariane",
+    "home": "Accueil"
+  },
+  "footer": {
+    "tagline": "Un chef-d’œuvre par jour, son histoire en cinq minutes, et de quoi s’en souvenir.",
+    "app": "L’application",
+    "getApp": "Télécharger l’application",
+    "faq": "FAQ",
+    "aboutArtura": "À propos d’Artura",
+    "contact": "Contact",
+    "comparisons": "Comparatifs",
+    "bestApps": "Meilleures applis d’histoire de l’art",
+    "versus": "Artura ou DailyArt",
+    "whichApp": "Quelle appli choisir",
+    "artworks": "Œuvres",
+    "starryNight": "La Nuit étoilée",
+    "monaLisa": "La Joconde",
+    "theKiss": "Le Baiser",
+    "allArtworks": "Toutes les œuvres",
+    "allMovements": "Tous les mouvements",
+    "cartelTeam": "L’équipe Artura",
+    "cartelTitle": "<i>Le site d’Artura</i>, 2026",
+    "cartelMedium": "HTML, CSS et chefs-d’œuvre du domaine public sur écran",
+    "cartelSize": "Dimensions variables",
+    "cartelGift": "Don des auteurs à votre curiosité",
+    "legalImages": "Images des œuvres : domaine public ou Creative Commons, avec mention de la source sur chaque page",
+    "legalTrademarks": "Les autres noms d’applications sont des marques de leurs propriétaires et ne sont pas affiliés à Artura.",
+    "languages": "Langues"
+  },
+  "cta": {
+    "title": "Votre premier chef-d’œuvre vous attend.",
+    "text": "Une leçon complète par jour est gratuite, sans publicité.",
+    "qrAlt": "QR code qui ouvre Artura dans la boutique d’applications de votre téléphone",
+    "qrText": "<b>Sur ordinateur ?</b> Scannez ce code avec l’appareil photo de votre téléphone pour obtenir l’application.",
+    "mascotAlt": "Mona, la mascotte d’Artura, inspirée de La Joconde"
+  },
+  "faqTitle": "Questions fréquentes",
+  "updated": "Mis à jour le {date}",
+  "works": "{n} œuvres",
+  "year": {
+    "bc": "{n} av. J.-C.",
+    "ad": "{n} apr. J.-C."
+  },
+  "englishOnly": {
+    "artworks": "La page de chaque œuvre n’est disponible qu’en anglais pour le moment.",
+    "movements": "La page de chaque mouvement n’est disponible qu’en anglais pour le moment."
+  }
+}

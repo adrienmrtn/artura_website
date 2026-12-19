@@ -1,0 +1,266 @@
+{
+  "compare": {
+    "title": "8 parimat rakendust kunstiajaloo õppimiseks 2026 | Artura",
+    "description": "Võrdlesime 8 kunstiajaloo rakendust: Artura, DailyArt, Google Arts & Culture, Artly, Smartify, Paintly, Artips ja Smarthistory. Milline sobib sinu eesmärgiga?",
+    "kicker": "Võrdlus",
+    "h1": "8 parimat rakendust kunstiajaloo õppimiseks 2026",
+    "summary": "Parim kunstiajaloo rakendus sõltub sellest, mida sa tahad. Et õppida samm-sammult ja meelde jätta, vali Artura. Päevaks ühe kunstiteose ja lühikese teksti jaoks DailyArt. Muuseumide tasuta avastamiseks Google Arts &amp; Culture. Põhjaliku kursuse jaoks Smarthistory. Siin on kõik kaheksa kõrvuti.",
+    "byline": "Autor: <a class=\"u\" href=\"{aboutUrl}\">Artura tiim</a>",
+    "readTime": "9 min lugemist",
+    "checked": "Faktid kontrollitud {date}",
+    "inShort": "Lühidalt",
+    "brief": [
+      "Õpi samm-sammult ja jäta meelde",
+      "Üks kunstiteos ja lühike tekst päevas",
+      "Avasta maailma muuseume tasuta",
+      "Proovi end viktoriiniga",
+      "Muuseumikülastuse ajal",
+      "Kunstilood e-postiga",
+      "Põhjalik kursus tasuta"
+    ],
+    "disclosure": "<strong>Ausalt öeldes:</strong> Artura on meie enda rakendus ja ta on selles edetabelis sees. Teisi rakendusi kirjeldame nende ametlike poelehtede ja veebilehtede põhjal ning soovitame neid, kui nad teevad midagi paremini. <a class=\"u\" href=\"#methodology\">Kuidas me võrdlesime</a>",
+    "listTitle": "Selle võrdluse 8 rakendust",
+    "tableTitle": "Kuidas need 8 rakendust omavahel võrduvad?",
+    "tableText": "„Jah“, kui väljaandja toob selle võimaluse esile, „Osaliselt“, kui see on olemas teisel kujul, „Ei“, kui see pole rakenduse eesmärk.",
+    "tableCaption": "8 kunstiajaloo rakenduse võrdlus",
+    "listName": "Kunstiajaloo õppimise rakendused",
+    "cols": {
+      "app": "Rakendus",
+      "daily": "Üks teos päevas",
+      "lessons": "Juhendatud tunnid",
+      "games": "Viktoriin või mängud",
+      "review": "Kordamine",
+      "museums": "Muuseumikülastused",
+      "free": "Tasuta versioon"
+    },
+    "tableSource": "Kontrollitud App Store’i ja Google Play lehtedel ning väljaandjate veebilehtedel {date}. Funktsioonid muutuvad: anna teada, kui midagi on aegunud.",
+    "detailTitle": "Kõik 8 rakendust lähemalt",
+    "detailText": "Õppimiseks kõige täielikumast kõige spetsiifilisemani. Iga rakenduse kohta: milleks see on, mis tal hästi välja tuleb, mis puudub ja mida saad tasuta.",
+    "pros": "Plussid",
+    "cons": "Miinused",
+    "platforms": "Platvormid",
+    "apps": {
+      "artura": {
+        "best": "Parim õppimiseks ja meeldejätmiseks (meie rakendus)",
+        "desc": "Iga päev muutub üks kunstiteos viieminutiliseks tunniks. Loed seda ühe lühikese lõigu kaupa, kaamera suumib detailidele, millest tekst räägib, ja viktoriin kontrollib, mida said aru. Igapäevased kordamiskaardid toovad teosed tagasi ning neli mängu lihvivad silma.",
+        "pros": "Terviklik meetod: loe, vaata, jäta meelde. Selge keel algajatele, ilma reklaamideta, ja edusammud jäävad sinu seadmesse.",
+        "cons": "Päevas üks tasuta tund, ülejäänu jaoks on vaja Artura Prot. Valitud 560 teosega kataloog, mitte entsüklopeedia.",
+        "free": "Jah: üks täistund päevas, ilma reklaamideta",
+        "platforms": "iPhone, Android",
+        "row": {
+          "daily": "Jah",
+          "lessons": "Jah, suumitud detailidega",
+          "games": "Jah, viktoriin ja 4 mängu",
+          "review": "Jah, iga päev",
+          "museums": "Ei",
+          "free": "Üks tund päevas, ilma reklaamideta"
+        }
+      },
+      "dailyart": {
+        "best": "Parim hommikuseks kunstirituaaliks",
+        "desc": "Üks kunstiteos päevas koos lühikese looga, lisaks andmebaas, kus saab sirvida üle 4000 meistriteose ja 1200 kunstniku elulugu.",
+        "pros": "Väga suur kataloog. Kunstiloolaste kirjutatud tekstid.",
+        "cons": "Tasuta versioonis on reklaame. Sa loed, aga miski ei aita meelde jätta.",
+        "free": "Jah, reklaamidega",
+        "platforms": "iPhone, Android",
+        "row": {
+          "daily": "Jah",
+          "lessons": "Ei, lühikesed tekstid",
+          "games": "Ei",
+          "review": "Ei",
+          "museums": "Ei",
+          "free": "Jah, reklaamidega"
+        }
+      },
+      "google-arts-culture": {
+        "best": "Parim tasuta avastamiseks",
+        "desc": "Kogud rohkem kui 2000 asutuselt 80 riigist, virtuaalsed ringkäigud, illustreeritud lood ja mänguliselt lahedad tööriistad nagu Art Selfie.",
+        "pros": "Tasuta ja tohutu. Lõbusad vahendid muuseumikogudesse sukeldumiseks.",
+        "cons": "Õpperada ja kordamist ei ole. Alustajal on kerge ära eksida.",
+        "free": "Täiesti tasuta",
+        "platforms": "iPhone, Android, veeb",
+        "row": {
+          "daily": "Ei",
+          "lessons": "Osaliselt, lood",
+          "games": "Jah",
+          "review": "Ei",
+          "museums": "Jah, virtuaalsed ringkäigud",
+          "free": "Täiesti tasuta"
+        }
+      },
+      "artly": {
+        "best": "Parim enda proovilepanemiseks",
+        "desc": "Tasemetel põhinev viktoriin: arva ära kuulsate teoste autor ja õpi seejärel tundma peamisi suundi renessansist modernismini.",
+        "pros": "Otsene ja motiveeriv mänguformaat.",
+        "cons": "Mitme kasutajaarvustuse järgi vähe ajaloolist tausta.",
+        "free": "Jah, rohkema jaoks tellimus",
+        "platforms": "iPhone",
+        "row": {
+          "daily": "Ei",
+          "lessons": "Osaliselt, kunstisuunad",
+          "games": "Jah",
+          "review": "Ei",
+          "museums": "Ei",
+          "free": "Jah, rohkema jaoks tellimus"
+        }
+      },
+      "smartify": {
+        "best": "Parim muuseumikülastuse ajal",
+        "desc": "Skaneeri kunstiteos, et see ära tunda, ja kuula audiogiide sadadest muuseumidest ja pärandipaikadest.",
+        "pros": "Väga kasulik kohapeal. Külastajatele tasuta.",
+        "cons": "Mõeldud külastusteks, mitte igapäevaseks õppimiseks. Mõned giidid on tasulised.",
+        "free": "Jah, mõned giidid tasulised",
+        "platforms": "iPhone, Android",
+        "row": {
+          "daily": "Ei",
+          "lessons": "Osaliselt, audiogiidid",
+          "games": "Ei",
+          "review": "Ei",
+          "museums": "Jah, kohapeal",
+          "free": "Jah, mõned giidid tasulised"
+        }
+      },
+      "paintly": {
+        "best": "Parim kahe minuti jaoks päevas",
+        "desc": "Üks maal päevas, mida saab tundma õppida umbes kahe minutiga, koos soovituste ja järjepidevuse jadaga.",
+        "pros": "Väga lühike ja kerge järjepidevalt kasutada.",
+        "cons": "Tasuta versioonis on reklaame. Vähe vahendeid meelde jätmiseks.",
+        "free": "Jah, reklaamidega",
+        "platforms": "iPhone",
+        "row": {
+          "daily": "Jah",
+          "lessons": "Ei",
+          "games": "Ei",
+          "review": "Ei",
+          "museums": "Ei",
+          "free": "Jah, reklaamidega"
+        }
+      },
+      "artips": {
+        "best": "Parim kunstilugude jaoks e-postis",
+        "desc": "Tasuta e-posti uudiskiri, mis sai alguse Prantsusmaal ja jutustab mitu korda nädalas ühe kunstiteose loo lühikese anekdoodi kaudu. Iga loo kontrollivad spetsialistid enne saatmist üle.",
+        "pros": "Tasuta, hästi kirjutatud, midagi pole vaja installida.",
+        "cons": "Ainult e-post: harjutusi ega edusammude jälgimist ei ole.",
+        "free": "Täiesti tasuta",
+        "platforms": "E-post",
+        "row": {
+          "daily": "Osaliselt, e-postiga",
+          "lessons": "Ei",
+          "games": "Ei",
+          "review": "Ei",
+          "museums": "Ei",
+          "free": "Täiesti tasuta"
+        }
+      },
+      "smarthistory": {
+        "best": "Parim põhjalikuks õppimiseks",
+        "desc": "Tuhanded kunstiloolaste videod ja esseed, tasuta ja reklaamideta, saadaval ka Khan Academy kaudu.",
+        "pros": "Kõige põhjalikum valik ja tasuta.",
+        "cons": "Kursuse formaat, pikem kui viieminutiline paus, ja päevast harjumust sisse ehitatud ei ole.",
+        "free": "Täiesti tasuta, ilma reklaamideta",
+        "platforms": "Veeb, Khan Academy",
+        "row": {
+          "daily": "Ei",
+          "lessons": "Jah, videod ja esseed",
+          "games": "Ei",
+          "review": "Ei",
+          "museums": "Ei",
+          "free": "Täiesti tasuta, ilma reklaamideta"
+        }
+      }
+    },
+    "whoTitle": "Millist kunstiajaloo rakendust valida?",
+    "whoText": "Alusta sellest, mida tahad teha, mitte funktsioonide nimekirjast.",
+    "whoSituation": "Sinu olukord",
+    "whoPick": "Meie valik",
+    "profiles": [
+      {
+        "need": "Alustad nullist ja tahad loetu meelde jätta.",
+        "pick": "Artura",
+        "why": "Lühike tund, viktoriin ja seejärel igapäevane kordamine: see on ainus rakendus selles nimekirjas, mis katab kogu tee."
+      },
+      {
+        "need": "Tahad igal hommikul lihtsalt ilusat pilti ja lugu.",
+        "pick": "DailyArt või Paintly",
+        "why": "Päevane harjumus ilma vaevata. DailyArt kataloogi suuruse, Paintly lühiduse pärast."
+      },
+      {
+        "need": "Tahad avastada maailma muuseume maksmata.",
+        "pick": "Google Arts & Culture",
+        "why": "Tuhanded asutused, virtuaalsed ringkäigud ja mängud, kõik tasuta."
+      },
+      {
+        "need": "Külastad sel nädalavahetusel muuseumi.",
+        "pick": "Smartify",
+        "why": "Skaneeri enda ees olevaid teoseid ja kuula nende audiogiidi."
+      },
+      {
+        "need": "Valmistud kunstiloo eksamiks.",
+        "pick": "Smarthistory, seejärel Artura",
+        "why": "Põhjalikud tunnid Smarthistorys ja Artura, et tähtsamaid teoseid veidi iga päev kordata."
+      },
+      {
+        "need": "Loed pigem oma postkasti kui installid veel ühe rakenduse.",
+        "pick": "Artips",
+        "why": "Hästi jutustatud anekdoot e-postiga, midagi pole vaja installida."
+      }
+    ],
+    "methodTitle": "Kuidas me võrdlesime",
+    "methodText": "Vaatasime iga rakendust uudishimuliku algaja pilgu läbi, kellel on päevas viis minutit, ja kasutasime viit kriteeriumi.",
+    "criteria": [
+      {
+        "name": "Formaat",
+        "desc": "Lugemine, mängimine, kuulamine või külastamine."
+      },
+      {
+        "name": "Päevane vaev",
+        "desc": "Kui palju aega see sinult iga päev nõuab."
+      },
+      {
+        "name": "Mälu",
+        "desc": "Viktoriinid, kordamine ja kõik, mis aitab meelde jätta."
+      },
+      {
+        "name": "Tasuta versioon",
+        "desc": "Mida saad maksmata ja kas on reklaame."
+      },
+      {
+        "name": "Platvormid",
+        "desc": "Telefon, veeb või e-post."
+      }
+    ],
+    "method1": "Funktsioonid pärinevad iga rakenduse App Store’i ja Google Play lehelt ning väljaandja veebilehelt, kontrollitud {date}. Hindu me ei too: need erinevad riigiti ja muutuvad tihti, nii et vaata enne tellimist poest järele. Ükski väljaandja pole maksnud siin olemise eest ja ükski link pole partnerlink.",
+    "method2": "Artura on meie enda rakendus. Et võrdlus oleks aus, toome selle piirangud sama otsekoheselt välja nagu teistelgi ja soovitame teist rakendust alati, kui see sobib eesmärgiga paremini. Märkasid vea või uue funktsiooni? Kirjuta aadressil <a href=\"mailto:{email}\">{email}</a> ja uuendame lehte ning selle kuupäeva. Loe lähemalt, <a href=\"{aboutUrl}\">kuidas me töötame</a>.",
+    "faqTitle": "Küsimused kunstiajaloo rakenduste kohta",
+    "faq": [
+      {
+        "q": "Mis on parim rakendus kunstiajaloo õppimiseks?",
+        "a": "See sõltub sinu eesmärgist. Et õppida samm-sammult ja loetu meelde jätta, sobib Artura, mis ühendab viieminutilised juhendatud tunnid, viktoriini, igapäevased kordamiskaardid ja mängud. Lihtsalt ühe kunstiteose päevas avastamiseks DailyArt. Muuseumikogude tasuta uurimiseks Google Arts &amp; Culture. Põhjalike kursuste jaoks Smarthistory."
+      },
+      {
+        "q": "Kas kunstiajaloo õppimiseks on tasuta rakendus?",
+        "a": "Jah. Google Arts &amp; Culture ja Smarthistory on täiesti tasuta ning Artips on tasuta uudiskiri. Artural, DailyArtil ja Paintlyl on tasuta versioonid: Artura annab iga päev ühe täistunni ilma reklaamideta, DailyArti ja Paintly tasuta versioonides on reklaame."
+      },
+      {
+        "q": "Milline kunstiajaloo rakendus sobib algajale kõige paremini?",
+        "a": "Artura on kirjutatud päris algajatele: lühikesed laused, ei mingit erialakeelt ja iga terminit näidatakse maalil endal. Ka DailyArtiga ja Paintlyga on kerge alustada, kuid need ei õpeta sulle teost vaatama ega aita seda meelde jätta."
+      },
+      {
+        "q": "Milline on DailyArti parim alternatiiv?",
+        "a": "Kui sulle meeldib DailyArti rituaal „üks kunstiteos päevas“, aga tahad rohkem õppida ja meelde jätta, on Artura lähim alternatiiv. Paintly on sama idee lühem variant ja Google Arts &amp; Culture on tasuta viis palju kaugemale avastama minna. <a class=\"u\" href=\"{versusUrl}\">Vaata Artura vs DailyArt</a>."
+      },
+      {
+        "q": "Kas kunstiajalugu saab õppida viie minutiga päevas?",
+        "a": "Jah, kui pöördud loetu juurde tagasi. Üks lühike tund päevas ja sellele järgnev korrapärane kordamine aitavad mõne nädalaga ära tunda suuremad teosed, nende autorid ja kunstisuunad. Lugemine ilma kordamiseta on meeldiv, kuid enamik sellest ununeb päevadega."
+      },
+      {
+        "q": "Milline rakendus aitab maale meelde jätta?",
+        "a": "Siin võrreldud kaheksast rakendusest on Artura ainus, mis ühendab tunni lõpu viktoriini, loetud tundidest võetud igapäevased kordamiskaardid ja mängud. Artly sobib enda proovilepanemiseks viktoriiniga."
+      }
+    ],
+    "readNext": "Loe edasi",
+    "nextStarry": "<i>Tähistaevane öö</i> selgitatud",
+    "nextMovements": "Kunstisuunad selgitatud",
+    "ctaTitle": "Proovi meetodit ühe meistriteose peal."
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "about": {
+    "title": "Par Artura: kas mēs esam un kā rakstām nodarbības",
+    "description": "Kas veido Artura, kā tiek rakstītas un pārbaudītas nodarbības, no kurienes ir attēli, kā salīdzinām lietotnes un kā ziņot par kļūdu.",
+    "kicker": "Par mums",
+    "h1": "Par Artura",
+    "summary": "Artura ir mobilā lietotne, kas māca mākslas vēsturi, katru dienu vienu šedevru. To veido {publisher}. Šajā lapā pastāstām, kas mēs esam, kā tiek rakstītas nodarbības, no kurienes ir attēli, kā salīdzinām citas lietotnes un kā mums pateikt par kļūdu.",
+    "tocLabel": "Šajā lapā",
+    "toc": {
+      "who": "Kas mēs esam",
+      "lessons": "Kā rakstām nodarbības",
+      "images": "Attēli un licences",
+      "catalog": "Katalogs",
+      "comparisons": "Salīdzinājumi",
+      "corrections": "Labojumi",
+      "data": "Tavi dati"
+    },
+    "whoTitle": "Kas veido Artura?",
+    "who1": "Artura izdevējs ir {publisher}. Lietotne ir pieejama iPhone ({ios}) un Android ({android}). Tās saskarne ir tulkota {uiLanguages} valodās. Komandai vari rakstīt uz <a href=\"mailto:{email}\">{email}</a>.",
+    "who2": "Mēs veidojām Artura cilvēkiem, kam māksla patīk, bet kuri to nav studējuši: tiem, kas apstājas pie gleznas, nojauš, ka aiz tās ir stāsts, un nav, kas to pastāsta. Mūsu mērķis ir vienkāršs: katru dienu viens darbs, izskaidrots tik skaidri, lai tu to atpazītu un gadu vēlāk atcerētos, kāpēc tas ir svarīgs.",
+    "lessonsTitle": "Kā tiek rakstītas nodarbības?",
+    "lessonsIntro": "Katra nodarbība seko vieniem un tiem pašiem redakcionālajiem principiem:",
+    "rules": [
+      "<strong>Rakstīts iesācējiem.</strong> Vienkārša angļu valoda, īsi teikumi, bez žargona. Ja svarīgs kāds specifisks termins, nodarbība to parāda uz paša darba.",
+      "<strong>Vispirms skatīšanās.</strong> Katrs tuvplāns ir saistīts ar apkārtējo tekstu: iepriekšējā rindkopa uzdod jautājumu, tuvplāns uz to atbild, nākamā rindkopa balstās uz to, ko tikko redzēji. Detaļu vietas nosaka, aplūkojot pašu attēlu.",
+      "<strong>Vairāk nekā apraksts.</strong> Nodarbībā ir gan darba tapšanas stāsts, gan mākslinieka dzīve tajā brīdī, gan tehnika un materiāli, gan tas, kā cilvēki reaģēja un kas ar darbu notika vēlāk.",
+      "<strong>Tikai tas, ko droši zinām.</strong> Nekādu izdomātu citātu, datumu vai anekdošu. Apgalvojumu, kurā neesam droši, vai nu izlaižam, vai atzīmējam atkārtotai pārbaudei.",
+      "<strong>Godīgas viktorīnas.</strong> Uz katru viktorīnas jautājumu var atbildēt, balstoties uz pašu nodarbību."
+    ],
+    "lessonsSource": "Katra darba nosaukums, mākslinieks, datējums un kolekcija ņemti no tā kataloga ieraksta, kas ir saistīts ar Wikidata.",
+    "imagesTitle": "No kurienes ir mākslas darbu attēli?",
+    "images": "Katrs attēls ir no Wikimedia Commons. No {artworks} darbiem {pd} ir publiskā īpašumā, {cc0} publicēti ar CC0, bet {cc} ir fotogrāfijas, kas koplietotas ar Creative Commons licencēm, kuras prasa norādīt autoru. Katras darba lapā ir norādīta licence un saite uz avota failu, ar autora norādi, ja to prasa licence.",
+    "catalogTitle": "Kā tika izvēlēts katalogs?",
+    "catalog1": "Katalogā ir {artworks} darbi, ko radījuši {artists} mākslinieki, sadalīti {movements} virzienos no senās pasaules līdz 20. gadsimta 20. gadiem. Tajā ir gleznas, skulptūras un grafikas no Eiropas, Amerikas, Āfrikas un Āzijas. Darbi, kas vēl aizsargāti ar autortiesībām, nav iekļauti, tāpēc trūkst Pikaso, Braka vai Dalī.",
+    "catalog2": "Kad lapā ir minēti virziena „visplašāk dokumentētie” darbi, tos sakārtojam pēc tā, cik Wikipedia valodu versijās par tiem ir raksts, kā tas fiksēts Wikidata. Tas rāda, cik plaši darbs ir pazīstams, nevis cik tas ir labs.",
+    "comparisonsTitle": "Kā salīdzinām citas lietotnes?",
+    "comparisons": "Mūsu <a href=\"{compareUrl}\">mākslas vēstures lietotņu salīdzinājumā</a> ir arī Artura, kas ir mūsu pašu lietotne. To sakām katra salīdzinājuma sākumā. Citas lietotnes aprakstām pēc to App Store un Google Play lapām un izdevēju mājaslapām, norādot pēdējās pārbaudes datumu. Neviens nav maksājis par iekļaušanu, partneru saišu nav, un mēs iesakām citu lietotni, kad tā mērķim der labāk. Cenas nenorādām, jo tās atšķiras pa valstīm un bieži mainās.",
+    "correctionsTitle": "Kā rīkojamies ar labojumiem?",
+    "corrections": "Ja pamani faktu kļūdu nodarbībā, datumā, autora norādē vai salīdzinājumā, raksti uz <a href=\"mailto:{email}?subject=Correction\">{email}</a>. Mēs to pārbaudām, izlabojam lapu un atjaunojam augšā redzamo datumu.",
+    "dataTitle": "Kas notiek ar taviem datiem?",
+    "data": "Artura lietotne nerāda reklāmas, un tavs progress tiek glabāts tavā ierīcē. Šī mājaslapa neizmanto sīkdatnes un analītikas izsekotājus."
+  }
+}

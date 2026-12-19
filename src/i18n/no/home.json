@@ -1,0 +1,162 @@
+{
+  "home": {
+    "title": "Artura: Lær kunsthistorie, ett mesterverk om dagen",
+    "description": "Artura er en gratis app for iPhone og Android. Ett mesterverk om dagen blir en leksjon på fem minutter, med inn-zoomede detaljer, quiz, repetisjon og spill.",
+    "h1": "Lær kunsthistorie, ett mesterverk om dagen.",
+    "lead": "Artura er en gratis app for iPhone og Android som gjør ett mesterverk om dagen til en leksjon på fem minutter. Du leser historien bak, kameraet zoomer inn på detaljene, og så hjelper quiz, repetisjonskort og spill deg å huske det.",
+    "facts": [
+      "Ingen reklame",
+      "5 minutter om dagen",
+      "{artworks} kunstverk, {movements} kunstretninger"
+    ],
+    "heroAlt": "Stjernenatten av Vincent van Gogh: en virvlende nattehimmel over en landsby, med et mørkt sypresstre i forgrunnen",
+    "heroCaption": "<strong>Vincent van Gogh</strong>, <i>Stjernenatten</i>, juni 1889. Olje på lerret, 73,7 × 92,1 cm. Museum of Modern Art, New York.",
+    "readLesson": "Les leksjonen",
+    "spots": [
+      {
+        "label": "Månen",
+        "title": "Måne eller sol?",
+        "text": "En oransje halvmåne ligger inni en gul lysskive, omkranset av blekgrønt."
+      },
+      {
+        "label": "Morgenstjernen",
+        "title": "Morgenstjernen",
+        "text": "Rett til høyre for sypressen, lavt på himmelen."
+      },
+      {
+        "label": "Kirken",
+        "title": "Kirken",
+        "text": "Vinduene i selve kirken er mørke."
+      }
+    ],
+    "wall": {
+      "title": "Fra Leonardo til Klimt.",
+      "text": "{artworks} mesterverk, fra det gamle Egypt til de første abstrakte maleriene, fra Firenze til Edo. Hver dag velger Artura ut ett og forteller deg hva det skjuler.",
+      "link": "Se alle {artworks} kunstverkene"
+    },
+    "lesson": {
+      "phoneLabel": "En Artura-leksjon om Stjernenatten, slik den ser ut på en telefon",
+      "artworkTitle": "Stjernenatten",
+      "artworkMeta": "Vincent van Gogh · 1889 · Museum of Modern Art, New York",
+      "intro": "Han malte det i juni, en måned etter at han hadde lagt seg inn på sinnssykehuset Saint-Paul-de-Mausole, ved Saint-Rémy i Sør-Frankrike.",
+      "didYouKnow": "Visste du at …",
+      "fact": "Van Gogh fikk ikke lov til å male på soverommet sitt.",
+      "continue": "Fortsett",
+      "keyLabel": "Det viktigste",
+      "key": "Dette er ikke utsikten fra et vindu.",
+      "title": "Fem minutter, tre steg.",
+      "text": "En Artura-leksjon er som å se på et maleri sammen med en venn som kjenner det godt.",
+      "steps": [
+        {
+          "name": "Les",
+          "text": "Historien bak verket, ett kort avsnitt om gangen. Enkle ord, ingen fagspråk: når en teknikk er viktig, ser du den på selve maleriet."
+        },
+        {
+          "name": "Se",
+          "text": "Kameraet flytter seg til detaljen teksten snakker om: en stjerne, en refleksjon, et symbol gjemt i et hjørne."
+        },
+        {
+          "name": "Husk",
+          "text": "En quiz på slutten, så repetisjonskort som henter verket frem igjen dagene etter, og spill som trener blikket ditt."
+        }
+      ]
+    },
+    "keep": {
+      "title": "Så det faktisk sitter.",
+      "text": "En god historie er glemt etter en uke. Artura tar deg med tilbake til den, noen lekne minutter om dagen.",
+      "quizTitle": "En quiz etter hver leksjon",
+      "quizText": "Fire til seks spørsmål om det du nettopp har lest og sett, alle med forklaring.",
+      "quizLabel": "Quizspørsmål fra leksjonen om Stjernenatten, med det riktige svaret uthevet",
+      "quizQuestion": "Når ble nattehimmelen egentlig malt?",
+      "quizOptions": [
+        "Om natten, utendørs, i lyset fra en lampe",
+        "Om natten, fra soveromsvinduet",
+        "På dagtid, i et atelier i første etasje"
+      ],
+      "quizExplanation": "Han fikk ikke male på soverommet, så han jobbet på dagtid, etter hukommelsen og skisser.",
+      "reviewTitle": "Repetisjon, litt hver dag",
+      "reviewText": "Repetisjonen henter frem kort fra leksjonene du har lest, så navn, årstall og ideer blir hos deg. Vil du ha mer? Øv fritt på en hvilken som helst kunstretning eller kunstner.",
+      "reviewCount": "{n} kort i dagens repetisjon",
+      "reviewCard": "Hvem malte <i>Kysset</i>?",
+      "reviewFlip": "Trykk for å snu kortet",
+      "gamesTitle": "Fire spill på to minutter",
+      "gamesText": "Raske runder hentet fra hele katalogen, som trener blikket ditt mellom leksjonene.",
+      "gameAlt": "Skjermbilde fra spillet {name}",
+      "games": [
+        {
+          "name": "Mysteriezoom",
+          "text": "Gjett kunstverket ut fra en bitteliten detalj."
+        },
+        {
+          "name": "Tidslinje",
+          "text": "Sett maleriene i riktig rekkefølge."
+        },
+        {
+          "name": "Sant eller usant",
+          "text": "Test historiene du trodde du kunne."
+        },
+        {
+          "name": "Palett",
+          "text": "Finn fargene bak mesterverket."
+        }
+      ],
+      "widgetTitle": "Dagens kunstverk på Hjem-skjermen",
+      "widgetText": "En widget for Hjem-skjermen og Låst skjerm, så du møter kunstverket uten å åpne appen.",
+      "widgetLabel": "Dagens kunstverk",
+      "widgetArtwork": "Solsikker",
+      "widgetTeaser": "Malt for å pynte et gjesterom. Gjesten ble i ni uker og glemte aldri veggene."
+    },
+    "index": {
+      "title": "{movements} kunstretninger, fra antikken til avantgarden.",
+      "text": "Hver kunstretning har sin egen side: årstall, kunstnere, hovedverk og leksjonene du kan lese i appen.",
+      "featured": "Utvalgte kunstverk"
+    },
+    "choose": {
+      "title": "Hvilken kunstapp bør du velge?",
+      "text": "Vi har sammenlignet åtte apper for å lære kunsthistorie. Én av dem er vår egen: det sier vi åpent, og vi anbefaler de andre når de gjør noe bedre.",
+      "linkBest": "De 8 beste appene for å lære kunsthistorie",
+      "linkGoal": "Hvilken app passer til hvilket mål?",
+      "caption": "Fire kunstapper sammenlignet på dagens kunstverk, veiledede leksjoner og repetisjon",
+      "source": "Kontrollert mot appbutikkoppføringen og nettstedet til hver app den {date}."
+    },
+    "faq": [
+      {
+        "q": "Hva er Artura?",
+        "a": "Artura er en app for iPhone og Android som lærer deg kunsthistorie på omtrent fem minutter om dagen. Hver dag får du ett mesterverk, og historien bak blir til en kort, veiledet leksjon, etterfulgt av quiz, repetisjonskort og spill som hjelper deg å huske det."
+      },
+      {
+        "q": "Er Artura gratis?",
+        "a": "Ja. Artura er gratis å laste ned og gir deg én hel leksjon hver dag, uten reklame. Med et valgfritt abonnement på Artura Pro får du alle leksjonene, quizen på slutten av leksjonen og alle spillene uten daglig grense. Nye abonnenter kan starte med en gratis prøveperiode."
+      },
+      {
+        "q": "Må jeg kunne noe om kunst på forhånd?",
+        "a": "Nei. Leksjonene er skrevet for nysgjerrige nybegynnere, med enkle ord. Når et fagord er viktig, for eksempel impasto eller chiaroscuro, viser leksjonen deg det på selve maleriet."
+      },
+      {
+        "q": "Hvor lang tid tar det hver dag?",
+        "a": "Omtrent fem minutter. Du leser en leksjon ett kort avsnitt om gangen på noen få minutter, og et spill varer ett til to minutter."
+      },
+      {
+        "q": "Hvilke telefoner fungerer Artura på?",
+        "a": "iPhone med {ios}, inkludert en widget med «Dagens kunstverk» for Hjem-skjermen og Låst skjerm, og Android-telefoner med {android}."
+      },
+      {
+        "q": "Hvor mange kunstverk finnes i Artura?",
+        "a": "{artworks} kunstverk fordelt på {movements} kunstretninger, fra det gamle Egypt til de abstrakte og dadaistiske avantgardene tidlig på 1900-tallet. Hvert verk har sin egen leksjon, og alle bildene er i det fri eller har en åpen lisens."
+      },
+      {
+        "q": "Hvilke språk finnes Artura på?",
+        "a": "Selve appen finnes på {uiLanguages} språk. Leksjonene er skrevet på engelsk, og {translatedLessons} av dem er også oversatt til {otherLanguages} andre språk."
+      },
+      {
+        "q": "Hva er forskjellen på Artura og DailyArt?",
+        "a": "Begge viser deg ett kunstverk om dagen. DailyArt kombinerer det med en kort tekst og en veldig stor katalog. Artura gjør det til en veiledet leksjon som zoomer inn på detaljene, og legger til en quiz, daglige repetisjonskort og fire spill som hjelper deg å huske. <a class=\"u\" href=\"{versusUrl}\">Les hele sammenligningen</a>."
+      },
+      {
+        "q": "Hvor lagres fremgangen min?",
+        "a": "Fremgangen din lagres på enheten din. Artura viser heller ingen reklame."
+      }
+    ],
+    "faqMore": "Et annet spørsmål?"
+  }
+}

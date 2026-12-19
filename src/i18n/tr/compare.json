@@ -1,0 +1,266 @@
+{
+  "compare": {
+    "title": "Sanat Tarihi Öğrenmek İçin En İyi 8 Uygulama (2026) | Artura",
+    "description": "8 sanat tarihi uygulamasını karşılaştırdık: Artura, DailyArt, Google Arts & Culture, Artly, Smartify, Paintly, Artips, Smarthistory. Hangisi sana uygun?",
+    "kicker": "Karşılaştırma",
+    "h1": "Sanat tarihi öğrenmek için 2026’nın en iyi 8 uygulaması",
+    "summary": "Sanat tarihi öğrenmek için en iyi uygulama ne istediğine bağlı. Adım adım öğrenip aklında tutmak için Artura. Her gün tek bir eser ve kısa bir metin için DailyArt. Müzeleri ücretsiz gezmek için Google Arts &amp; Culture. Derinlemesine bir kurs için Smarthistory. Sekizinin karşılaştırması aşağıda.",
+    "byline": "<a class=\"u\" href=\"{aboutUrl}\">Artura ekibinden</a>",
+    "readTime": "9 dk okuma",
+    "checked": "Bilgiler {date} tarihinde kontrol edildi",
+    "inShort": "Kısaca",
+    "brief": [
+      "Adım adım öğrenmek ve aklında tutmak",
+      "Her gün bir eser ve kısa bir metin",
+      "Dünyanın müzelerini ücretsiz gezmek",
+      "Sınavla kendini sınamak",
+      "Müze gezisi sırasında",
+      "E-postayla sanat hikâyeleri",
+      "Ücretsiz, derinlemesine bir kurs"
+    ],
+    "disclosure": "<strong>Açık konuşalım:</strong> Artura bizim uygulamamız ve bu sıralamanın içinde. Diğer uygulamalar resmî mağaza sayfalarından ve web sitelerinden anlatıldı; daha iyi bir şey yaptıklarında onları öneriyoruz. <a class=\"u\" href=\"#methodology\">Nasıl karşılaştırdık?</a>",
+    "listTitle": "Bu karşılaştırmadaki 8 uygulama",
+    "tableTitle": "8 uygulama nasıl karşılaştırılıyor?",
+    "tableText": "Yayıncı özelliği öne çıkarıyorsa “Evet”, başka bir biçimde varsa “Kısmen”, uygulamanın amacı bu değilse “Hayır”.",
+    "tableCaption": "8 sanat tarihi uygulamasının karşılaştırması",
+    "listName": "Sanat tarihi öğrenme uygulamaları",
+    "cols": {
+      "app": "Uygulama",
+      "daily": "Günde bir eser",
+      "lessons": "Rehberli dersler",
+      "games": "Sınav veya oyun",
+      "review": "Tekrar",
+      "museums": "Müze gezisi",
+      "free": "Ücretsiz sürüm"
+    },
+    "tableSource": "App Store ve Google Play sayfalarından ve yayıncıların web sitelerinden {date} tarihinde kontrol edildi. Özellikler değişir: güncel olmayan bir şey görürsen bize haber ver.",
+    "detailTitle": "8 uygulama ayrıntılarıyla",
+    "detailText": "Öğrenmek için en kapsamlıdan en uzmanlaşmışa doğru. Her biri için: ne işe yarar, neyi iyi yapar, neyi eksik, ücretsiz olarak ne sunar.",
+    "pros": "Artıları",
+    "cons": "Eksileri",
+    "platforms": "Platformlar",
+    "apps": {
+      "artura": {
+        "best": "Öğrenmek ve aklında tutmak için en iyisi (bizim uygulamamız)",
+        "desc": "Her gün bir eser beş dakikalık bir derse dönüşür. Kısa kısa bölümler halinde okursun; kamera metnin anlattığı ayrıntılara yakınlaşır, ardından bir sınav ne anladığını yoklar. Günlük tekrar kartları eserleri sana geri getirir, dört oyun da gözünü eğitir.",
+        "pros": "Eksiksiz bir yöntem: oku, bak, hatırla. Yeni başlayanlar için sade dil, reklam yok ve ilerleme cihazında kalır.",
+        "cons": "Günde bir ücretsiz ders; gerisi için Artura Pro gerekir. 560 eserlik özenle seçilmiş bir katalog; bir ansiklopedi değil.",
+        "free": "Evet: günde bir tam ders, reklamsız",
+        "platforms": "iPhone, Android",
+        "row": {
+          "daily": "Evet",
+          "lessons": "Evet, yakınlaştırılmış ayrıntılarla",
+          "games": "Evet, sınav ve 4 oyun",
+          "review": "Evet, her gün",
+          "museums": "Hayır",
+          "free": "Günde bir ders, reklamsız"
+        }
+      },
+      "dailyart": {
+        "best": "Sabahları sanatla başlamak için en iyisi",
+        "desc": "Günde bir eser ve hakkında kısa bir hikâye; ayrıca göz atabileceğin 4.000’den fazla başyapıtlık ve 1.200 sanatçı biyografisi içeren bir veri tabanı.",
+        "pros": "Çok geniş bir katalog. Sanat tarihçilerinin yazdığı metinler.",
+        "cons": "Ücretsiz sürümde reklam var. Okursun ama aklında tutmana yardım eden bir şey yok.",
+        "free": "Evet, reklamlı",
+        "platforms": "iPhone, Android",
+        "row": {
+          "daily": "Evet",
+          "lessons": "Hayır, kısa metinler",
+          "games": "Hayır",
+          "review": "Hayır",
+          "museums": "Hayır",
+          "free": "Evet, reklamlı"
+        }
+      },
+      "google-arts-culture": {
+        "best": "Ücretsiz keşfetmek için en iyisi",
+        "desc": "80 ülkede 2.000’den fazla kurumun koleksiyonları, sanal turlar, resimli hikâyeler ve Art Selfie gibi eğlenceli araçlar.",
+        "pros": "Ücretsiz ve devasa. Müze koleksiyonlarını kurcalamak için eğlenceli araçlar.",
+        "cons": "Öğrenme yolu ve tekrar yok. Yeni başlarken kaybolmak kolay.",
+        "free": "Tamamen ücretsiz",
+        "platforms": "iPhone, Android, web",
+        "row": {
+          "daily": "Hayır",
+          "lessons": "Kısmen, hikâyeler",
+          "games": "Evet",
+          "review": "Hayır",
+          "museums": "Evet, sanal turlar",
+          "free": "Tamamen ücretsiz"
+        }
+      },
+      "artly": {
+        "best": "Kendini sınamak için en iyisi",
+        "desc": "Seviyelere dayalı bir sınav: ünlü eserlerin sanatçısını tahmin et, sonra Rönesans’tan Modernizm’e başlıca akımları çalış.",
+        "pros": "Doğrudan ve motive edici bir oyun biçimi.",
+        "cons": "Birçok kullanıcı yorumuna göre tarihsel bağlam az.",
+        "free": "Evet, daha fazlası için abonelik",
+        "platforms": "iPhone",
+        "row": {
+          "daily": "Hayır",
+          "lessons": "Kısmen, akımlar",
+          "games": "Evet",
+          "review": "Hayır",
+          "museums": "Hayır",
+          "free": "Evet, daha fazlası için abonelik"
+        }
+      },
+      "smartify": {
+        "best": "Müze gezisi sırasında en iyisi",
+        "desc": "Bir eseri tarayıp tanı ve yüzlerce müzenin ve miras alanının sesli rehberlerini dinle.",
+        "pros": "Yerinde çok işe yarar. Ziyaretçiler için ücretsiz.",
+        "cons": "Günlük öğrenme için değil, geziler için tasarlandı. Bazı rehberler ücretli.",
+        "free": "Evet, bazı rehberler ücretli",
+        "platforms": "iPhone, Android",
+        "row": {
+          "daily": "Hayır",
+          "lessons": "Kısmen, sesli rehberler",
+          "games": "Hayır",
+          "review": "Hayır",
+          "museums": "Evet, yerinde",
+          "free": "Evet, bazı rehberler ücretli"
+        }
+      },
+      "paintly": {
+        "best": "Günde iki dakika için en iyisi",
+        "desc": "Günde bir tablo, yaklaşık iki dakikada keşfet; öneriler ve seri sistemiyle.",
+        "pros": "Çok kısa ve sürdürmesi kolay.",
+        "cons": "Ücretsiz sürümde reklam var. Aklında tutmana yardım eden az araç var.",
+        "free": "Evet, reklamlı",
+        "platforms": "iPhone",
+        "row": {
+          "daily": "Evet",
+          "lessons": "Hayır",
+          "games": "Hayır",
+          "review": "Hayır",
+          "museums": "Hayır",
+          "free": "Evet, reklamlı"
+        }
+      },
+      "artips": {
+        "best": "E-postayla sanat hikâyeleri için en iyisi",
+        "desc": "Fransa’da başlayan ücretsiz bir e-posta bülteni; haftada birkaç kez, kısa bir anekdotla bir eserin hikâyesini anlatır. Her hikâye gönderilmeden önce uzmanlarca kontrol edilir.",
+        "pros": "Ücretsiz, iyi yazılmış, kurulacak bir şey yok.",
+        "cons": "Yalnızca e-posta: alıştırma ve ilerleme takibi yok.",
+        "free": "Tamamen ücretsiz",
+        "platforms": "E-posta",
+        "row": {
+          "daily": "Kısmen, e-postayla",
+          "lessons": "Hayır",
+          "games": "Hayır",
+          "review": "Hayır",
+          "museums": "Hayır",
+          "free": "Tamamen ücretsiz"
+        }
+      },
+      "smarthistory": {
+        "best": "Derinlemesine çalışmak için en iyisi",
+        "desc": "Sanat tarihçilerinin hazırladığı binlerce video ve deneme; ücretsiz ve reklamsız, Khan Academy üzerinden de erişilebilir.",
+        "pros": "En derinlemesine seçenek ve ücretsiz.",
+        "cons": "Bir kurs biçimi; beş dakikalık bir moladan uzun ve günlük alışkanlık oluşturmuyor.",
+        "free": "Tamamen ücretsiz, reklamsız",
+        "platforms": "Web, Khan Academy",
+        "row": {
+          "daily": "Hayır",
+          "lessons": "Evet, videolar ve denemeler",
+          "games": "Hayır",
+          "review": "Hayır",
+          "museums": "Hayır",
+          "free": "Tamamen ücretsiz, reklamsız"
+        }
+      }
+    },
+    "whoTitle": "Hangi sanat tarihi uygulamasını seçmeli?",
+    "whoText": "Özellik listesinden değil, ne yapmak istediğinden yola çık.",
+    "whoSituation": "Durumun",
+    "whoPick": "Bizim önerimiz",
+    "profiles": [
+      {
+        "need": "Sıfırdan başlıyorsun ve okuduklarını aklında tutmak istiyorsun.",
+        "pick": "Artura",
+        "why": "Kısa bir ders, bir sınav, sonra günlük tekrar: bu listede yolun tamamını kapsayan tek uygulama."
+      },
+      {
+        "need": "Her sabah sadece güzel bir görsel ve bir hikâye istiyorsun.",
+        "pick": "DailyArt veya Paintly",
+        "why": "Zahmetsiz bir günlük alışkanlık. Katalogunun büyüklüğü için DailyArt, kısalığı için Paintly."
+      },
+      {
+        "need": "Dünyanın müzelerini para ödemeden gezmek istiyorsun.",
+        "pick": "Google Arts & Culture",
+        "why": "Binlerce kurum, sanal turlar ve oyunlar; hepsi ücretsiz."
+      },
+      {
+        "need": "Bu hafta sonu bir müzeyi ziyaret edeceksin.",
+        "pick": "Smartify",
+        "why": "Önündeki eserleri tara ve sesli rehberlerini dinle."
+      },
+      {
+        "need": "Sanat tarihi sınavına hazırlanıyorsun.",
+        "pick": "Önce Smarthistory, sonra Artura",
+        "why": "Derinlemesine dersler için Smarthistory, önemli eserleri her gün azar azar tekrar etmek için Artura."
+      },
+      {
+        "need": "Bir uygulama daha kurmaktansa gelen kutunu okumayı tercih ediyorsun.",
+        "pick": "Artips",
+        "why": "E-postayla iyi anlatılmış bir anekdot, kurulacak hiçbir şey yok."
+      }
+    ],
+    "methodTitle": "Nasıl karşılaştırdık?",
+    "methodText": "Her uygulamaya, günde beş dakikası olan meraklı bir yeni başlayanın gözüyle, beş ölçütle baktık.",
+    "criteria": [
+      {
+        "name": "Biçim",
+        "desc": "Okuma, oyun, dinleme ya da gezme."
+      },
+      {
+        "name": "Günlük çaba",
+        "desc": "Senden her gün ne kadar zaman istediği."
+      },
+      {
+        "name": "Hafıza",
+        "desc": "Sınavlar, tekrar ve aklında tutmana yardım eden her şey."
+      },
+      {
+        "name": "Ücretsiz sürüm",
+        "desc": "Ödemeden ne elde ettiğin ve reklam olup olmadığı."
+      },
+      {
+        "name": "Platformlar",
+        "desc": "Telefon, web ya da e-posta."
+      }
+    ],
+    "method1": "Özellikler, her uygulamanın App Store ve Google Play sayfalarından ve yayıncısının web sitesinden alındı; {date} tarihinde kontrol edildi. Fiyat yazmıyoruz: ülkeye göre değişiyor ve sık sık güncelleniyor; abone olmadan önce mağazaya bak. Hiçbir yayıncı burada yer almak için ödeme yapmadı ve hiçbir bağlantı bağlı kuruluş (affiliate) bağlantısı değil.",
+    "method2": "Artura bizim kendi uygulamamız. Karşılaştırmayı adil tutmak için sınırlarını diğerlerininki kadar açık yazıyoruz ve bir amaca başka bir uygulama daha uygunsa onu öneriyoruz. Bir hata ya da yeni bir özellik mi gördün? <a href=\"mailto:{email}\">{email}</a> adresine yaz, sayfayı ve tarihini güncelleyelim. <a href=\"{aboutUrl}\">Nasıl çalıştığımızı</a> daha ayrıntılı oku.",
+    "faqTitle": "Sanat tarihi uygulamaları hakkında sorular",
+    "faq": [
+      {
+        "q": "Sanat tarihi öğrenmek için en iyi uygulama hangisi?",
+        "a": "Hedefine bağlı. Adım adım öğrenmek ve okuduklarını aklında tutmak için beş dakikalık rehberli dersleri, bir sınavı, günlük tekrar kartlarını ve oyunları bir araya getiren Artura. Günde sadece bir eser keşfetmek için DailyArt. Müze koleksiyonlarını ücretsiz gezmek için Google Arts &amp; Culture. Derinlemesine dersler için Smarthistory."
+      },
+      {
+        "q": "Sanat tarihi öğrenmek için ücretsiz bir uygulama var mı?",
+        "a": "Evet. Google Arts &amp; Culture ve Smarthistory tamamen ücretsiz, Artips ise ücretsiz bir bülten. Artura, DailyArt ve Paintly’nin ücretsiz sürümleri var: Artura günde bir tam ders sunar ve reklam göstermez; DailyArt ve Paintly’nin ücretsiz sürümlerinde ise reklam var."
+      },
+      {
+        "q": "Yeni başlayanlar için en iyi sanat tarihi uygulaması hangisi?",
+        "a": "Artura, tamamen yeni başlayanlar için yazıldı: kısa cümleler, jargon yok ve her teknik sözcük doğrudan tablonun üzerinde gösteriliyor. DailyArt ve Paintly ile de başlamak kolay, ama bir esere nasıl bakılacağını öğretmiyor ve aklında tutmana yardım etmiyorlar."
+      },
+      {
+        "q": "DailyArt’a en iyi alternatif hangisi?",
+        "a": "DailyArt’ın günde bir eser ritüelini seviyor ama daha çok öğrenip bunu aklında tutmak istiyorsan, en yakın alternatif Artura. Paintly aynı fikrin daha kısa bir versiyonu, Google Arts &amp; Culture ise çok daha ileri gitmek için ücretsiz bir yol. <a class=\"u\" href=\"{versusUrl}\">Artura ve DailyArt karşılaştırmasına bak</a>."
+      },
+      {
+        "q": "Günde beş dakikayla sanat tarihi öğrenilir mi?",
+        "a": "Evet, okuduklarına geri dönersen. Günde kısa bir ders ve ardından düzenli tekrar, birkaç hafta içinde büyük eserleri, sanatçılarını ve akımlarını tanımaya yeter. Tekrarsız okumak keyiflidir ama çoğu birkaç gün içinde unutulur."
+      },
+      {
+        "q": "Hangi uygulama tabloları hatırlamaya yardım eder?",
+        "a": "Burada karşılaştırılan sekiz uygulama arasında, ders sonu sınavını, okuduğun derslerden seçilen günlük tekrar kartlarını ve oyunları bir araya getiren tek uygulama Artura. Artly ise bir sınavla kendini sınamak için işe yarar."
+      }
+    ],
+    "readNext": "Sıradaki yazı",
+    "nextStarry": "<i>Yıldızlı Gece</i> anlatıldı",
+    "nextMovements": "Sanat akımları anlatıldı",
+    "ctaTitle": "Yöntemi tek bir başyapıtta dene."
+  }
+}

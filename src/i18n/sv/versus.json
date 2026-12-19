@@ -1,0 +1,117 @@
+{
+  "versus": {
+    "title": "Artura eller DailyArt: vilken konstapp passar dig?",
+    "description": "Artura eller DailyArt? Båda visar ett konstverk om dagen. DailyArt berättar på en minut; Artura gör verket till en lektion och hjälper dig komma ihåg det.",
+    "headline": "Artura eller DailyArt: vilken konstapp ska du välja?",
+    "crumb": "Artura mot DailyArt",
+    "kicker": "Öga mot öga",
+    "h1": "Artura eller DailyArt: vilken app ska du välja för att lära dig om konst?",
+    "summary": "Båda visar dig ett konstverk om dagen. DailyArt berättar om det på ungefär en minut och har en mycket större samling. Artura gör det till en lektion på fem minuter som zoomar in på detaljerna och hjälper dig sedan att komma ihåg med quiz, repetitionskort och spel. Välj DailyArt för att bläddra, Artura för att lära dig.",
+    "byline": "Av <a class=\"u\" href=\"{aboutUrl}\">Artura-teamet</a>, som gör Artura",
+    "readTime": "6 minuters läsning",
+    "verdictTitle": "Domen på 30 sekunder",
+    "chooseDaily": "Välj DailyArt om …",
+    "chooseArtura": "Välj Artura om …",
+    "forDaily": [
+      "du vill ha ett vackert konstverk och en kort text varje dag, på en minut",
+      "en enorm samling är viktig för dig: mer än 4 000 verk",
+      "du inte störs av annonser, eller tänker skaffa Premium"
+    ],
+    "forArtura": [
+      "du vill lära dig att titta på en målning, detalj för detalj",
+      "du vill komma ihåg det du läser, med quiz, repetitionskort och spel",
+      "du vill ha en app utan annonser, skriven för nybörjare"
+    ],
+    "duelTitle": "Hur står sig Artura och DailyArt, punkt för punkt?",
+    "duelText": "Åtta kriterier, från tiden det tar varje dag till gratisversionen. Sista kolumnen visar vem som är bäst, även när det inte är vi.",
+    "duelCaption": "Artura och DailyArt jämförda på åtta kriterier",
+    "colCriterion": "Kriterium",
+    "colAdvantage": "Fördel",
+    "rows": [
+      {
+        "k": "Idén",
+        "us": "Ett konstverk om dagen, omgjort till en guidad lektion",
+        "them": "Ett konstverk om dagen, med en kort text",
+        "win": "Beror på dig"
+      },
+      {
+        "k": "Tid per dag",
+        "us": "Ungefär 5 minuter, lektion och spel inräknade",
+        "them": "En till två minuters läsning",
+        "win": "DailyArt"
+      },
+      {
+        "k": "Samling",
+        "us": "{artworks} verk förklarade på djupet, {movements} konstriktningar",
+        "them": "Mer än 4 000 verk och 1 200 konstnärsbiografier",
+        "win": "DailyArt"
+      },
+      {
+        "k": "Att lära sig titta",
+        "us": "Kameran zoomar in på de detaljer som spelar roll",
+        "them": "Hela bilden, som du utforskar på egen hand",
+        "win": "Artura"
+      },
+      {
+        "k": "Att komma ihåg",
+        "us": "Quiz efter lektionen, dagliga repetitionskort och 4 spel",
+        "them": "Inga minneshjälpmedel som lyfts fram",
+        "win": "Artura"
+      },
+      {
+        "k": "Annonser",
+        "us": "Inga",
+        "them": "I gratisversionen",
+        "win": "Artura"
+      },
+      {
+        "k": "Gratisversion",
+        "us": "En hel lektion om dagen",
+        "them": "Dagens konstverk, med annonser",
+        "win": "Beror på dig"
+      },
+      {
+        "k": "Plattformar",
+        "us": "iPhone (med widget), Android",
+        "them": "iPhone, Android",
+        "win": "Lika"
+      }
+    ],
+    "source": "Källor: båda apparnas sidor i App Store och utgivarnas webbplatser, kontrollerade den {date}.",
+    "storyTitle": "Samma ritual, två sätt att göra det",
+    "story1": "Båda apparna utgår från samma goda idé: ett konstverk om dagen, så att konsten får en liten plats i din vardag. Skillnaden ligger i det som händer sedan.",
+    "story2": "DailyArt visar dig verket och berättar dess historia i några stycken. Det går fort och är trevligt, och samlingen är enorm: mer än 4 000 mästerverk och 1 200 konstnärsbiografier.",
+    "story3": "Artura gör dagens verk till en lektion. Du tar dig igenom den ett kort stycke i taget, kameran går till den detalj som texten beskriver (en stjärna, en spegling, en dold symbol), och ett quiz på slutet kontrollerar vad du har förstått.",
+    "memoryTitle": "Varför hjälper Artura dig att komma ihåg mer?",
+    "memory": "Att läsa en bra historia räcker inte för att minnas den en vecka senare. Varje dag tar Arturas repetition tillbaka kort från lektioner du redan har läst, lite i taget, så att namn, årtal och idéer sitter kvar. De fyra spelen, Mysteriezoom, Tidslinje, Sant eller falskt och Palett, tränar ditt öga på verken i samlingen.",
+    "bothTitle": "Varför inte använda båda?",
+    "both": "De kompletterar varandra bra: DailyArt för att bläddra brett, Artura för att gå på djupet och komma ihåg. Om du bara behåller en och målet är att lära dig, välj den som får dig att återvända till det du läst. Vill du se hela bilden finns vår <a href=\"{compareUrl}\">jämförelse av de 8 bästa apparna för konsthistoria</a>.",
+    "asideLabel": "Exempel på en detalj ur en Artura-lektion",
+    "imageAlt": "Stjärnklar natt av Vincent van Gogh",
+    "cartelTitle": "<i>Stjärnklar natt</i>, 1889",
+    "cartelMedium": "Olja på duk, 73,7 × 92,1 cm · Museum of Modern Art, New York",
+    "detail": "Kyrkan: Dess egna fönster förblir mörka. Konturerna är dragna med fasta mörka streck, en vana Van Gogh hämtade från de japanska träsnitt han samlade på.",
+    "fact": "Den spetsiga kyrktornsspiran liknar mer kyrkorna i Nederländerna, där Vincent växte upp, än det kortare klocktornet i Saint-Rémy. Ett hemlängtande torn från norr har smugit sig in i en provensalsk natt.",
+    "readFull": "Läs hela lektionen om Stjärnklar natt",
+    "faqTitle": "Frågor om Artura och DailyArt",
+    "faq": [
+      {
+        "q": "Är Artura ett alternativ till DailyArt?",
+        "a": "Ja. Båda ger dig ett konstverk om dagen. Artura lägger till en guidad lektion som zoomar in på detaljerna, ett quiz efter lektionen, dagliga repetitionskort och fyra spel som hjälper dig att komma ihåg."
+      },
+      {
+        "q": "Är Artura och DailyArt gratis?",
+        "a": "Båda har en gratisversion. Arturas ger dig en hel lektion om dagen, utan annonser. DailyArts ger dig dagens konstverk, med annonser. Båda erbjuder en betald prenumeration för mer; priserna varierar från land till land och visas i butikerna."
+      },
+      {
+        "q": "Vilken har flest konstverk?",
+        "a": "DailyArt, med mer än 4 000 verk. Artura förklarar färre, {artworks}, men varje verk på djupet, med egen lektion och eget quiz."
+      },
+      {
+        "q": "Kan jag använda båda?",
+        "a": "Ja, de fungerar bra tillsammans: DailyArt för att bläddra brett, Artura för att gå djupare och komma ihåg."
+      }
+    ],
+    "ctaTitle": "Prova med <i>Stjärnklar natt</i>."
+  }
+}

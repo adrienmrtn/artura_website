@@ -102,13 +102,14 @@ export const FUNNEL = {
 /** Host of the artwork images (public storage of the app's catalog). */
 export const IMAGE_HOST = 'https://dsbhaddvzpswkjzqskhv.supabase.co';
 
+/** Main menu. The labels are in src/i18n/<language>/common.json, under "nav". */
 export const NAV = [
-  { href: '/#how-it-works', label: 'How it works' },
-  { href: '/artworks/', label: 'Artworks' },
-  { href: '/movements/', label: 'Movements' },
-  { href: '/best-art-history-apps/', label: 'Compare apps' },
-  { href: '/about/', label: 'About' },
-];
+  { href: '/#how-it-works', key: 'howItWorks' },
+  { href: '/artworks/', key: 'artworks' },
+  { href: '/movements/', key: 'movements' },
+  { href: '/best-art-history-apps/', key: 'compare' },
+  { href: '/about/', key: 'about' },
+] as const;
 
 export const FEATURED = [
   'gogh-the-starry-night',

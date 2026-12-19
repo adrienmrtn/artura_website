@@ -1,0 +1,162 @@
+{
+  "home": {
+    "title": "Artura: istorija umetnosti, jedno remek-delo dnevno",
+    "description": "Besplatna aplikacija za iPhone i Android: remek-delo dana postaje petominutna lekcija sa zumiranim detaljima, kvizom, karticama za ponavljanje i igrama.",
+    "h1": "Uči istoriju umetnosti, jedno remek-delo dnevno.",
+    "lead": "Artura je besplatna aplikacija za iPhone i Android koja jedno remek-delo dnevno pretvara u petominutnu lekciju. Pročitaš priču o delu, kamera zumira njegove detalje, a kviz, kartice za ponavljanje i igre pomažu ti da ga zapamtiš.",
+    "facts": [
+      "Bez reklama",
+      "5 minuta dnevno",
+      "{artworks} dela, {movements} pravaca"
+    ],
+    "heroAlt": "Zvezdana noć Vinsenta van Goga: uskovitlano noćno nebo nad selom, s tamnim čempresom u prvom planu",
+    "heroCaption": "<strong>Vinsent van Gog</strong>, <i>Zvezdana noć</i>, jun 1889. Ulje na platnu, 73,7 × 92,1 cm. Muzej moderne umetnosti, Njujork.",
+    "readLesson": "Pročitaj lekciju",
+    "spots": [
+      {
+        "label": "Mesec",
+        "title": "Mesec ili sunce?",
+        "text": "Narandžasti srp stoji unutar žutog diska svetlosti, koji opet opasuje bledozeleni krug."
+      },
+      {
+        "label": "Zvezda Danica",
+        "title": "Zvezda Danica",
+        "text": "Odmah desno od čempresa, nisko na nebu."
+      },
+      {
+        "label": "Crkva",
+        "title": "Crkva",
+        "text": "Njeni prozori ostaju mračni."
+      }
+    ],
+    "wall": {
+      "title": "Od Leonarda do Klimta.",
+      "text": "{artworks} remek-dela, od starog Egipta do prvih apstraktnih slika, od Firence do Edoa. Svakog dana Artura izabere jedno i otkrije ti šta krije.",
+      "link": "Pogledaj svih {artworks} dela"
+    },
+    "lesson": {
+      "phoneLabel": "Lekcija u aplikaciji Artura o Zvezdanoj noći, onako kako izgleda na telefonu",
+      "artworkTitle": "Zvezdana noć",
+      "artworkMeta": "Vinsent van Gog · 1889. · Muzej moderne umetnosti, Njujork",
+      "intro": "Naslikao ju je u junu, mesec dana pošto je sam ušao u umobolnicu Sen-Pol-de-Mozol, kraj Sen-Remija na jugu Francuske.",
+      "didYouKnow": "Da li to znaš?",
+      "fact": "Van Gogu nisu dozvoljavali da slika u spavaćoj sobi.",
+      "continue": "Nastavi",
+      "keyLabel": "Najvažnije",
+      "key": "Ovo nije pogled kroz prozor.",
+      "title": "Pet minuta, tri koraka.",
+      "text": "Lekcija u Arturi liči na gledanje slike s prijateljem koji je dobro poznaje.",
+      "steps": [
+        {
+          "name": "Čitaj",
+          "text": "Priča o delu, jedan kratak blok po jedan. Jednostavne reči, bez žargona: kad je neka tehnika važna, vidiš je na samoj slici."
+        },
+        {
+          "name": "Gledaj",
+          "text": "Kamera prelazi na detalj o kom tekst govori: zvezdu, odsjaj, simbol skriven u uglu."
+        },
+        {
+          "name": "Pamti",
+          "text": "Na kraju kviz, zatim kartice za ponavljanje koje ti vraćaju delo narednih dana, i igre za treniranje oka."
+        }
+      ]
+    },
+    "keep": {
+      "title": "Da ostane u sećanju.",
+      "text": "Lepa priča izbledi za nedelju dana. Artura te vraća njoj, kroz nekoliko razigranih minuta dnevno.",
+      "quizTitle": "Kviz posle svake lekcije",
+      "quizText": "Od četiri do šest pitanja o upravo pročitanom i viđenom, svako s objašnjenjem.",
+      "quizLabel": "Pitanje iz kviza uz lekciju o Zvezdanoj noći, s istaknutim tačnim odgovorom",
+      "quizQuestion": "Kada je zapravo naslikano noćno nebo?",
+      "quizOptions": [
+        "Noću, napolju, uz svetlost lampe",
+        "Noću, s prozora njegove spavaće sobe",
+        "Danju, u ateljeu u prizemlju"
+      ],
+      "quizExplanation": "Nije smeo da slika u spavaćoj sobi, pa je radio danju, po sećanju i na osnovu skica.",
+      "reviewTitle": "Ponavljanje, malo svakog dana",
+      "reviewText": "Ponavljanje ti vraća kartice iz pročitanih lekcija, da ti imena, datumi i ideje ostanu u glavi. Hoćeš još? Vežbaj slobodno bilo koji pravac ili umetnika.",
+      "reviewCount": "{n} kartica u današnjem ponavljanju",
+      "reviewCard": "Ko je naslikao <i>Poljubac</i>?",
+      "reviewFlip": "Dodirni da okreneš karticu",
+      "gamesTitle": "Četiri igre od po dva minuta",
+      "gamesText": "Brze runde iz celog kataloga, da treniraš oko između lekcija.",
+      "gameAlt": "Ekran igre: {name}",
+      "games": [
+        {
+          "name": "Zagonetni zum",
+          "text": "Pogodi delo po sitnom detalju."
+        },
+        {
+          "name": "Vremenska crta",
+          "text": "Poređaj slike pravilnim redom."
+        },
+        {
+          "name": "Tačno ili netačno",
+          "text": "Proveri priče koje misliš da znaš."
+        },
+        {
+          "name": "Paleta",
+          "text": "Prepoznaj boje iza remek-dela."
+        }
+      ],
+      "widgetTitle": "Delo dana na tvom početnom ekranu",
+      "widgetText": "Vidžet za početni i zaključani ekran, da se susretneš sa delom i bez otvaranja aplikacije.",
+      "widgetLabel": "Delo dana",
+      "widgetArtwork": "Suncokreti",
+      "widgetTeaser": "Naslikani da ukrase sobu za goste. Gost je ostao devet nedelja i nikad nije zaboravio te zidove."
+    },
+    "index": {
+      "title": "{movements} pravaca, od antičkog sveta do avangarde.",
+      "text": "Svaki pravac ima svoju stranicu: datume, umetnike, ključna dela i lekcije koje čitaš u aplikaciji.",
+      "featured": "Izdvojena dela"
+    },
+    "choose": {
+      "title": "Koju aplikaciju za umetnost izabrati?",
+      "text": "Uporedili smo osam aplikacija za učenje istorije umetnosti. Jedna od njih je naša: to otvoreno kažemo, a druge preporučujemo kad nešto rade bolje.",
+      "linkBest": "8 najboljih aplikacija za učenje istorije umetnosti",
+      "linkGoal": "Koja aplikacija za koji cilj",
+      "caption": "Četiri aplikacije za umetnost, upoređene po delu dana, vođenim lekcijama i ponavljanju",
+      "source": "Provereno na stranici svake aplikacije u prodavnici i na njenom veb-sajtu, {date}."
+    },
+    "faq": [
+      {
+        "q": "Šta je Artura?",
+        "a": "Artura je aplikacija za iPhone i Android za učenje istorije umetnosti za otprilike pet minuta dnevno. Svakog dana dobiješ jedno remek-delo, a njegova priča postaje kratka vođena lekcija, nakon koje slede kviz, kartice za ponavljanje i igre koje ti pomažu da ga zapamtiš."
+      },
+      {
+        "q": "Da li je Artura besplatna?",
+        "a": "Da. Artura se besplatno preuzima i svakog dana nudi jednu celu lekciju, bez reklama. Opciona pretplata Artura Pro otključava sve lekcije, kviz na kraju lekcije i sve igre bez dnevnog ograničenja. Novi pretplatnici mogu da počnu s besplatnim probnim periodom."
+      },
+      {
+        "q": "Moram li nešto da znam o umetnosti?",
+        "a": "Ne. Lekcije su pisane za radoznale početnike, jednostavnim rečima. Kad je neki stručni pojam važan, kao impasto ili kjaroskuro, lekcija ti ga pokazuje na samoj slici."
+      },
+      {
+        "q": "Koliko vremena dnevno treba izdvojiti?",
+        "a": "Oko pet minuta. Lekcija se čita blok po blok za nekoliko minuta, a jedna igra traje jedan do dva minuta."
+      },
+      {
+        "q": "Na kojim telefonima radi Artura?",
+        "a": "Na iPhone-u sa sistemom {ios}, uz vidžet „Delo dana“ za početni i zaključani ekran, i na Android telefonima sa sistemom {android}."
+      },
+      {
+        "q": "Koliko dela ima u aplikaciji Artura?",
+        "a": "{artworks} dela iz {movements} pravaca, od starog Egipta do apstraktne i dadaističke avangarde s početka 20. veka. Svako delo ima svoju lekciju, a svaka slika je u javnom domenu ili pod otvorenom licencom."
+      },
+      {
+        "q": "Na kojim jezicima je Artura dostupna?",
+        "a": "Sama aplikacija dostupna je na {uiLanguages} jezika. Lekcije su napisane na engleskom, a {translatedLessons} njih prevedeno je i na još {otherLanguages} jezika."
+      },
+      {
+        "q": "Po čemu se Artura razlikuje od aplikacije DailyArt?",
+        "a": "Obe ti prikazuju jedno delo dnevno. DailyArt uz njega daje kratak tekst i vrlo veliki katalog. Artura ga pretvara u vođenu lekciju koja zumira detalje, a zatim dodaje kviz, dnevne kartice za ponavljanje i četiri igre koje pomažu da zapamtiš. <a class=\"u\" href=\"{versusUrl}\">Pročitaj celo poređenje</a>."
+      },
+      {
+        "q": "Gde se čuva moj napredak?",
+        "a": "Tvoj napredak se čuva na tvom uređaju. Artura takođe nema reklame."
+      }
+    ],
+    "faqMore": "Imaš drugo pitanje?"
+  }
+}

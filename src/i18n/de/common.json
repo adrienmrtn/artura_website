@@ -1,0 +1,79 @@
+{
+  "site": {
+    "description": "Artura ist eine App für iPhone und Android, die Kunstgeschichte vermittelt: täglich ein Meisterwerk, mit kurzer geführter Lektion, Detailzooms, Quiz, Wiederholungskarten und Spielen.",
+    "ogImageAlt": "Die Sternennacht von Vincent van Gogh, mit der Artura-App",
+    "features": [
+      "Jeden Tag ein Kunstwerk mit kurzer geführter Lektion",
+      "Detailzooms in jedem Gemälde",
+      "Quiz am Ende jeder Lektion",
+      "Tägliche Wiederholungskarten",
+      "Spiele: Detailrätsel, Zeitstrahl, Wahr oder falsch, Palette",
+      "Widget „Kunstwerk des Tages“ für den Home-Bildschirm und den Sperrbildschirm",
+      "Keine Werbung"
+    ]
+  },
+  "platform": {
+    "ios": "iOS 17 oder neuer",
+    "android": "Android 8 oder neuer"
+  },
+  "nav": {
+    "skip": "Zum Inhalt springen",
+    "main": "Hauptmenü",
+    "brand": "Artura, Startseite",
+    "howItWorks": "So funktioniert’s",
+    "artworks": "Kunstwerke",
+    "movements": "Epochen",
+    "compare": "Apps im Vergleich",
+    "about": "Über uns",
+    "start": "Jetzt starten",
+    "download": "Jetzt laden"
+  },
+  "crumbs": {
+    "label": "Brotkrumennavigation",
+    "home": "Startseite"
+  },
+  "footer": {
+    "tagline": "Jeden Tag ein Meisterwerk, die Geschichte dahinter in fünf Minuten – und ein Weg, sie zu behalten.",
+    "app": "Die App",
+    "getApp": "App laden",
+    "faq": "Häufige Fragen",
+    "aboutArtura": "Über Artura",
+    "contact": "Kontakt",
+    "comparisons": "Vergleiche",
+    "bestApps": "Die besten Kunstgeschichte-Apps",
+    "versus": "Artura oder DailyArt",
+    "whichApp": "Welche App passt zu dir?",
+    "artworks": "Kunstwerke",
+    "starryNight": "Die Sternennacht",
+    "monaLisa": "Mona Lisa",
+    "theKiss": "Der Kuss",
+    "allArtworks": "Alle Kunstwerke",
+    "allMovements": "Alle Epochen",
+    "cartelTeam": "Das Artura-Team",
+    "cartelTitle": "<i>Die Artura-Website</i>, 2026",
+    "cartelMedium": "HTML, CSS und gemeinfreie Meisterwerke auf dem Bildschirm",
+    "cartelSize": "Maße variabel",
+    "cartelGift": "Schenkung der Autoren an deine Neugier",
+    "legalImages": "Bilder der Kunstwerke: gemeinfrei oder unter Creative Commons, auf jeder Seite mit Quelle angegeben",
+    "legalTrademarks": "Die Namen anderer Apps sind Marken ihrer Inhaber und stehen in keiner Verbindung zu Artura.",
+    "languages": "Sprachen"
+  },
+  "cta": {
+    "title": "Dein erstes Meisterwerk wartet schon.",
+    "text": "Eine komplette Lektion pro Tag ist kostenlos und ohne Werbung.",
+    "qrAlt": "QR-Code, der Artura im App-Store deines Handys öffnet",
+    "qrText": "<b>Am Computer?</b> Scanne diesen Code mit der Kamera deines Handys und lade die App.",
+    "mascotAlt": "Mona, das Maskottchen von Artura, inspiriert von der Mona Lisa"
+  },
+  "faqTitle": "Häufige Fragen",
+  "updated": "Aktualisiert am {date}",
+  "works": "{n} Werke",
+  "year": {
+    "bc": "{n} v. Chr.",
+    "ad": "{n} n. Chr."
+  },
+  "englishOnly": {
+    "artworks": "Die Seite zu jedem Kunstwerk gibt es vorerst nur auf Englisch.",
+    "movements": "Die Seite zu jeder Epoche gibt es vorerst nur auf Englisch."
+  }
+}

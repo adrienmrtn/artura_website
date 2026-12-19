@@ -1,0 +1,79 @@
+{
+  "site": {
+    "description": "Artura je aplikácia pre iPhone a Android, ktorá ťa učí dejiny umenia jedným majstrovským dielom denne: s krátkymi sprievodnými lekciami, detailmi z blízka, kvízmi, opakovacími kartami a hrami.",
+    "ogImageAlt": "Hviezdnatá noc od Vincenta van Gogha v aplikácii Artura",
+    "features": [
+      "Jedno dielo denne s krátkou sprievodnou lekciou",
+      "Detaily priblížené priamo v obraze",
+      "Kvíz na konci každej lekcie",
+      "Denné opakovacie karty",
+      "Hry: Tajomný zoom, Časová os, Pravda alebo lož, Paleta",
+      "Widget Dielo dňa pre plochu a uzamknutú obrazovku",
+      "Bez reklám"
+    ]
+  },
+  "platform": {
+    "ios": "iOS 17 alebo novší",
+    "android": "Android 8 alebo novší"
+  },
+  "nav": {
+    "skip": "Preskočiť na obsah",
+    "main": "Hlavná navigácia",
+    "brand": "Artura, domov",
+    "howItWorks": "Ako to funguje",
+    "artworks": "Diela",
+    "movements": "Umelecké smery",
+    "compare": "Porovnanie aplikácií",
+    "about": "O nás",
+    "start": "Začni teraz",
+    "download": "Stiahni teraz"
+  },
+  "crumbs": {
+    "label": "Cesta na stránke",
+    "home": "Domov"
+  },
+  "footer": {
+    "tagline": "Jedno majstrovské dielo denne, jeho príbeh za päť minút a spôsob, ako si ho zapamätať.",
+    "app": "Aplikácia",
+    "getApp": "Stiahni aplikáciu",
+    "faq": "Časté otázky",
+    "aboutArtura": "O Artura",
+    "contact": "Kontakt",
+    "comparisons": "Porovnania",
+    "bestApps": "Najlepšie aplikácie na dejiny umenia",
+    "versus": "Artura vs DailyArt",
+    "whichApp": "Ktorú aplikáciu si vybrať",
+    "artworks": "Diela",
+    "starryNight": "Hviezdnatá noc",
+    "monaLisa": "Mona Lisa",
+    "theKiss": "Bozk",
+    "allArtworks": "Všetky diela",
+    "allMovements": "Všetky umelecké smery",
+    "cartelTeam": "Tím Artura",
+    "cartelTitle": "<i>Web Artura</i>, 2026",
+    "cartelMedium": "HTML, CSS a majstrovské diela vo verejnej doméne na obrazovke",
+    "cartelSize": "Rozmery variabilné",
+    "cartelGift": "Dar autorov tvojej zvedavosti",
+    "legalImages": "Obrázky diel: verejná doména alebo Creative Commons, zdroj je uvedený na každej stránke",
+    "legalTrademarks": "Názvy ostatných aplikácií sú ochranné známky ich vlastníkov a s Artura nijako nesúvisia.",
+    "languages": "Jazyky"
+  },
+  "cta": {
+    "title": "Tvoje prvé majstrovské dielo už čaká.",
+    "text": "Jedna celá lekcia denne je zadarmo a bez reklám.",
+    "qrAlt": "QR kód, ktorý otvorí Artura v obchode s aplikáciami v tvojom telefóne",
+    "qrText": "<b>Si pri počítači?</b> Naskenuj tento kód fotoaparátom telefónu a stiahni si aplikáciu.",
+    "mascotAlt": "Mona, maskot Artura, inšpirovaná Monou Lisou"
+  },
+  "faqTitle": "Časté otázky",
+  "updated": "Aktualizované {date}",
+  "works": "{n} diel",
+  "year": {
+    "bc": "{n} pred Kr.",
+    "ad": "{n} po Kr."
+  },
+  "englishOnly": {
+    "artworks": "Stránka každého diela je zatiaľ len v angličtine.",
+    "movements": "Stránka každého umeleckého smeru je zatiaľ len v angličtine."
+  }
+}
