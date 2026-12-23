@@ -154,7 +154,23 @@ share.addEventListener('click', async () => {
 });
 $('[data-print-btn]').addEventListener('click', () => window.print());
 // Another gift: a new customer, and its own package.
-$('[data-again]').addEventListener('click', () => { view('offer'); void loadPrice(); });
+$('[data-again]').addEventListener('click', () => { listMine(); view('offer'); void loadPrice(); });
+
+/** The offer lists the codes bought in this browser, so the buyer always finds them again here. */
+function listMine() {
+  const mine = read<string[]>(GIFTS_KEY, []);
+  const list = $('[data-mine-list]');
+  list.replaceChildren(...mine.map((c) => {
+    const li = document.createElement('li');
+    const a = document.createElement('a');
+    a.href = `?code=${c}`;
+    a.textContent = pretty(c);
+    a.addEventListener('click', (e) => { e.preventDefault(); showCode(c); });
+    li.append(a);
+    return li;
+  }));
+  $('[data-mine]').hidden = !mine.length;
+}
 
 // ---------- Start
 
@@ -172,4 +188,5 @@ void (async () => {
   const again = new URLSearchParams(location.search).get('code');
   const mine = read<string[]>(GIFTS_KEY, []);
   if (again && mine.includes(again)) return showCode(again);
+  listMine();
 })().finally(() => void loadPrice());

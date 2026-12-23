@@ -40,3 +40,7 @@
   body.gf [data-print] { position: absolute; top: 40px; left: 50%; transform: translateX(-50%); -webkit-print-color-adjust: exact; print-color-adjust: exact; box-shadow: none; }
   .lr-top { display: none; }
 }
+
+.gf-mine { width: 100%; padding: 14px 18px; border-radius: 16px; background: var(--wall); text-align: left; }
+.gf-mine ul { margin: 6px 0 0; padding: 0; list-style: none; display: grid; gap: 4px; }
+.gf-mine a { font: 700 16px ui-monospace, 'SF Mono', Menlo, monospace; letter-spacing: 0.04em; }

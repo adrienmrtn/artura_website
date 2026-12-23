@@ -54,6 +54,10 @@ const site = new URL(Astro.site ?? 'https://artura-app.com').host;
       <div class="fn-cta"><button class="bp" type="button" data-buy>Buy the gift</button></div>
       <p class="fn-error" data-error hidden></p>
       <PayMethods />
+      <div class="gf-mine" data-mine hidden>
+        <b>Your gift codes</b>
+        <ul data-mine-list></ul>
+      </div>
       <p class="fn-note">Right after paying you get a gift code to print, send or slip in a card. Questions? <a href={`mailto:${SITE.email}`}>{SITE.email}</a></p>
     </section>
 
@@ -75,7 +79,7 @@ const site = new URL(Astro.site ?? 'https://artura-app.com').host;
         <button class="bq" type="button" data-print-btn>Print the card</button>
       </div>
       <p class="ea-ok" data-copied hidden>Copied.</p>
-      <p class="fn-note">Keep this page or the code somewhere safe: we don't send it by e-mail. Lost it? Write to <a href={`mailto:${SITE.email}`}>{SITE.email}</a> with your payment receipt.</p>
+      <p class="fn-note">It stays on this page (artura-app.com/gift, in this browser), but we don&apos;t send it by e-mail: keep a copy. Lost it? Write to <a href={`mailto:${SITE.email}`}>{SITE.email}</a> with your payment receipt.</p>
       <p class="fn-note" data-others hidden></p>
       <button class="ea-link" type="button" data-again>Buy another gift</button>
     </section>
