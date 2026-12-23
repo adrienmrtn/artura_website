@@ -1,5 +1,5 @@
 // /gift/: one payment for a year of Artura Pro, then the gift code (src/pages/gift.astro).
-// The buyer pays as the RevenueCat customer "gift_<code>", so the code itself proves the payment: api/gift-redeem.ts
+// The buyer pays as the RevenueCat customer "gift_<code>", so the code itself proves the payment: gift-api/gift-redeem/index.ts
 // finds that customer when the code is used on /redeem/. Codes are kept in this browser, never sent by e-mail.
 
 type Config = {
@@ -11,9 +11,9 @@ const config: Config = JSON.parse(document.body.dataset.config || '{}');
 const $ = <T extends HTMLElement = HTMLElement>(sel: string) => document.querySelector<T>(sel)!;
 const $$ = <T extends HTMLElement = HTMLElement>(sel: string) => [...document.querySelectorAll<T>(sel)];
 
-/** Product of the gift in RevenueCat Web Billing (also in api/gift-redeem.ts). */
+/** Product of the gift in RevenueCat Web Billing (also in gift-api/gift-redeem/index.ts). */
 const PRODUCT = 'artura_gift_1y';
-/** Letters and digits that can't be mistaken for one another. Same list as api/gift-redeem.ts. */
+/** Letters and digits that can't be mistaken for one another. Same list as gift-api/gift-redeem/index.ts. */
 const ALPHABET = 'ABCDEFGHJKMNPQRSTUVWXYZ23456789';
 const PENDING_KEY = 'artura.gift.pending';
 const GIFTS_KEY = 'artura.gifts';

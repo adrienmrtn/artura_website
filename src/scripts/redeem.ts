@@ -1,13 +1,13 @@
-// /redeem/: a gift code (from /gift/), then the account of the app, then api/gift-redeem.ts gives that account
+// /redeem/: a gift code (from /gift/), then the account of the app, then gift-api/gift-redeem gives that account
 // a year of Artura Pro (src/pages/redeem.astro).
 
 import { type AccountConfig, type WebUser, mountEmailAuth, platform, prepareApple, providers, renderGoogle, savedUser, saveUser, signInWithApple } from './account';
 
-const config: AccountConfig = JSON.parse(document.body.dataset.config || '{}');
+const config: AccountConfig & { giftApi?: string } = JSON.parse(document.body.dataset.config || '{}');
 const $ = <T extends HTMLElement = HTMLElement>(sel: string) => document.querySelector<T>(sel)!;
 const $$ = <T extends HTMLElement = HTMLElement>(sel: string) => [...document.querySelectorAll<T>(sel)];
 
-/** Same list as api/gift-redeem.ts. */
+/** Same list as gift-api/gift-redeem/index.ts. */
 const ALPHABET = 'ABCDEFGHJKMNPQRSTUVWXYZ23456789';
 
 function normalize(input: string): string | null {
@@ -88,7 +88,7 @@ const messages: Record<string, string> = {
 async function redeem(user: WebUser) {
   view('loading');
   try {
-    const res = await fetch('/api/gift-redeem/', {
+    const res = await fetch(config.giftApi || '', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ code, userId: user.id }),

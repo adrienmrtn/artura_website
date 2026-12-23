@@ -1,11 +1,14 @@
-// POST /api/gift-redeem: gives one year of Artura Pro to an account, in exchange for a gift code bought on /gift/.
+// POST gift-redeem (Supabase Edge Function): gives one year of Artura Pro to an account, in exchange for a gift code bought on /gift/.
 //
 // A gift is paid on /gift/ by a RevenueCat customer named "gift_<code>" (RevenueCat Web Billing, one-time product
 // GIFT_PRODUCT). The code is the proof of payment: this function finds that customer, checks it bought the gift and
 // that the gift was not used, marks it used, then grants the "premium" entitlement (promotional) to the account for
 // one year. The app and /learn/ count promotional Artura Pro like a web purchase.
 //
-// Needs REVENUECAT_SECRET_KEY (a RevenueCat v1 secret key, project "Artura") in the Vercel project's environment.
+// Deployed as the Edge Function "gift-redeem" of the Supabase project "qg-vik" (Vik Studios), whose secrets we can
+// set: REVENUECAT_SECRET_KEY, a RevenueCat v1 secret key of the project "Artura". GIFT_ALLOW_SANDBOX=1 lets test-card
+// gifts through, for a test only. The site calls it across origins (FUNNEL.giftApi in src/config.ts); no cookie or
+// credential travels, so any origin may call it, as a plain request could.
 
 const RC = 'https://api.revenuecat.com/v1';
 const GIFT_PRODUCT = 'artura_gift_1y';
@@ -15,7 +18,9 @@ const YEAR_MS = 365 * 24 * 3600 * 1000;
 const ALPHABET = 'ABCDEFGHJKMNPQRSTUVWXYZ23456789';
 const CODE_LENGTH = 10;
 
-declare const process: { env: Record<string, string | undefined> };
+/** The Deno runtime of Supabase Edge Functions (typed here so the site's TypeScript check also reads this file). */
+const Deno = (globalThis as unknown as { Deno: { env: { get(name: string): string | undefined }; serve(handler: (req: Request) => Response | Promise<Response>): void } }).Deno;
+const env = (name: string) => Deno.env.get(name);
 
 type Subscriber = {
   non_subscriptions?: Record<string, { is_sandbox?: boolean }[]>;
@@ -23,8 +28,9 @@ type Subscriber = {
   entitlements?: Record<string, { expires_date: string | null; product_identifier?: string } | undefined>;
 };
 
+const CORS = { 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Methods': 'POST, OPTIONS', 'Access-Control-Allow-Headers': 'Content-Type', 'Access-Control-Max-Age': '86400' };
 const json = (status: number, body: Record<string, unknown>) =>
-  new Response(JSON.stringify(body), { status, headers: { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' } });
+  new Response(JSON.stringify(body), { status, headers: { 'Content-Type': 'application/json', 'Cache-Control': 'no-store', ...CORS } });
 
 /** "artu-7kq2m-9xd4p", "ARTU 7KQ2M 9XD4P" or "7KQ2M9XD4P" all give "7KQ2M9XD4P"; null if it can't be a code. */
 export function normalizeCode(input: unknown): string | null {
@@ -38,7 +44,7 @@ export function normalizeCode(input: unknown): string | null {
 async function rc(path: string, init: RequestInit = {}) {
   const res = await fetch(`${RC}${path}`, {
     ...init,
-    headers: { Authorization: `Bearer ${process.env.REVENUECAT_SECRET_KEY}`, 'Content-Type': 'application/json', 'X-Platform': 'stripe', ...init.headers },
+    headers: { Authorization: `Bearer ${env('REVENUECAT_SECRET_KEY')}`, 'Content-Type': 'application/json', 'X-Platform': 'stripe', ...init.headers },
   });
   if (!res.ok) throw new Error(`RevenueCat ${init.method ?? 'GET'} ${path.split('/')[1]}: ${res.status}`);
   return res.json();
@@ -51,8 +57,8 @@ const setAttribute = (id: string, values: Record<string, string | null>) =>
     body: JSON.stringify({ attributes: Object.fromEntries(Object.entries(values).map(([k, v]) => [k, { value: v }])) }),
   });
 
-export async function POST(request: Request): Promise<Response> {
-  if (!process.env.REVENUECAT_SECRET_KEY) return json(503, { error: 'not_ready' });
+export async function redeem(request: Request): Promise<Response> {
+  if (!env('REVENUECAT_SECRET_KEY')) return json(503, { error: 'not_ready' });
   let body: { code?: unknown; userId?: unknown };
   try { body = await request.json(); } catch { return json(400, { error: 'bad_request' }); }
   const code = normalizeCode(body.code);
@@ -64,8 +70,8 @@ export async function POST(request: Request): Promise<Response> {
   try {
     const giftId = `gift_${code}`;
     const gift = await subscriber(giftId);
-    // Test-card purchases count on previews only.
-    const sandboxOk = process.env.VERCEL_ENV !== 'production';
+    // Test-card purchases are free: they count only while GIFT_ALLOW_SANDBOX is set, for a test.
+    const sandboxOk = env('GIFT_ALLOW_SANDBOX') === '1';
     const paid = (gift.non_subscriptions?.[GIFT_PRODUCT] ?? []).filter((p) => sandboxOk || !p.is_sandbox);
     if (!paid.length) return json(404, { error: 'invalid_code' });
 
@@ -98,3 +104,9 @@ export async function POST(request: Request): Promise<Response> {
     return json(502, { error: 'server' });
   }
 }
+
+Deno.serve((request) => {
+  if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: CORS });
+  if (request.method !== 'POST') return json(405, { error: 'method' });
+  return redeem(request);
+});

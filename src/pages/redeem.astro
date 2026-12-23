@@ -1,7 +1,7 @@
 ---
 /**
  * Use a gift code bought on /gift/: the code, then the account of the app (Apple, Google or e-mail), then a year of
- * Artura Pro on that account, in the app and on /learn/ (src/scripts/redeem.ts, api/gift-redeem.ts). Not indexed.
+ * Artura Pro on that account, in the app and on /learn/ (src/scripts/redeem.ts, gift-api/gift-redeem). Not indexed.
  */
 import '../styles/global.css';
 import '../styles/funnel.css';
@@ -13,7 +13,7 @@ import EmailAuth from '../components/EmailAuth.astro';
 const config = {
   rcKey: FUNNEL.rcKey, rcSandboxKey: FUNNEL.rcSandboxKey, liveHosts: FUNNEL.liveHosts,
   supabaseUrl: FUNNEL.supabaseUrl, supabaseKey: FUNNEL.supabaseKey, googleClientId: FUNNEL.googleClientId,
-  appleServicesId: FUNNEL.appleServicesId, appleReturn: FUNNEL.appleReturn,
+  appleServicesId: FUNNEL.appleServicesId, appleReturn: FUNNEL.appleReturn, giftApi: FUNNEL.giftApi,
 };
 ---
 <!doctype html>

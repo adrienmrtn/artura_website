@@ -58,10 +58,12 @@ export const FUNNEL = {
   /** Shown only while rcKey is empty. */
   sample: { yearly: 29.99, monthly: 6.99, currency: 'EUR', trialDays: 0 },
   /**
-   * A year of Artura Pro to give (/gift/, /redeem/, api/gift-redeem.ts): RevenueCat offering holding one package
-   * with the one-time Web Billing product "artura_gift_1y". Until it is there, /gift/ shows giftSample and no payment.
+   * A year of Artura Pro to give (/gift/, /redeem/): RevenueCat offering holding one package with the one-time Web
+   * Billing product "artura_gift_1y". Until it is there, /gift/ shows giftSample and no payment. giftApi: the function
+   * that opens a gift (gift-api/gift-redeem, a Supabase Edge Function of the project qg-vik; see gift-api/README.md).
    */
   giftOffering: 'gift_card',
+  giftApi: 'https://jvptwclrlxiyzahmqbbx.supabase.co/functions/v1/gift-redeem',
   giftSample: { price: 29.99, currency: 'EUR' },
   /** Meta pixel id (dataset "Artura", the one the app reports to). Empty: no pixel and no consent banner. */
   metaPixel: '1048866718250020',
