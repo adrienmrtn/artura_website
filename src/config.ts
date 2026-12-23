@@ -57,6 +57,12 @@ export const FUNNEL = {
   offering: 'web',
   /** Shown only while rcKey is empty. */
   sample: { yearly: 29.99, monthly: 6.99, currency: 'EUR', trialDays: 0 },
+  /**
+   * A year of Artura Pro to give (/gift/, /redeem/, api/gift-redeem.ts): RevenueCat offering holding one package
+   * with the one-time Web Billing product "artura_gift_1y". Until it is there, /gift/ shows giftSample and no payment.
+   */
+  giftOffering: 'gift_card',
+  giftSample: { price: 29.99, currency: 'EUR' },
   /** Meta pixel id (dataset "Artura", the one the app reports to). Empty: no pixel and no consent banner. */
   metaPixel: '1048866718250020',
   /**

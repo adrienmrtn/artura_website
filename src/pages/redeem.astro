@@ -1,0 +1,111 @@
+---
+/**
+ * Use a gift code bought on /gift/: the code, then the account of the app (Apple, Google or e-mail), then a year of
+ * Artura Pro on that account, in the app and on /learn/ (src/scripts/redeem.ts, api/gift-redeem.ts). Not indexed.
+ */
+import '../styles/global.css';
+import '../styles/funnel.css';
+import '../styles/lesson.css';
+import '../styles/gift.css';
+import { SITE, APP, FUNNEL } from '../config';
+import EmailAuth from '../components/EmailAuth.astro';
+
+const config = {
+  rcKey: FUNNEL.rcKey, rcSandboxKey: FUNNEL.rcSandboxKey, liveHosts: FUNNEL.liveHosts,
+  supabaseUrl: FUNNEL.supabaseUrl, supabaseKey: FUNNEL.supabaseKey, googleClientId: FUNNEL.googleClientId,
+  appleServicesId: FUNNEL.appleServicesId, appleReturn: FUNNEL.appleReturn,
+};
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Open your gift | {SITE.name}</title>
+  <meta name="description" content="Use your Artura gift code: a year of Artura Pro on iPhone, Android and the web." />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#ffffff" />
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="preload" href="/fonts/figtree-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+</head>
+<body class="fn lr gf" data-config={JSON.stringify(config)}>
+  <header class="lr-top">
+    <a class="fn-brand" href="/"><img src="/img/icon-192.png" alt="" width="28" height="28" />Artura</a>
+    <a class="gf-top-link" href="/gift/">Give Artura</a>
+  </header>
+
+  <main id="main" class="lr-main">
+    <!-- 1. The code -->
+    <section data-view="code" class="lr-center gf-col">
+      <div class="gf-card" aria-hidden="true">
+        <img src="/img/mona-mascot.webp" alt="" width="120" height="120" />
+        <span class="gf-card-kicker">A gift for you</span>
+        <b class="gf-card-title">A year of Artura Pro</b>
+        <span class="gf-card-ribbon"></span>
+      </div>
+      <h1 class="lr-h1">Open your gift</h1>
+      <p class="sub">Someone is giving you a year of Artura: a masterpiece a day, its story and its details, in 5 minutes.</p>
+      <form class="fn-form" data-code-form novalidate>
+        <label for="gf-code">Your gift code</label>
+        <input id="gf-code" class="gf-code-input" data-code-input type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="ARTU-XXXXX-XXXXX" required />
+        <p class="fn-error" data-code-error hidden></p>
+        <div class="fn-cta"><button class="bp" type="submit">Continue</button></div>
+      </form>
+    </section>
+
+    <!-- 2. The account -->
+    <section data-view="account" class="lr-center gf-col" hidden>
+      <img class="fn-mascot solo" src="/img/mona-mascot.webp" alt="" width="132" height="132" />
+      <h1 class="lr-h1">Your Artura account</h1>
+      <p class="sub">Sign in, or create your account in a few seconds. It's the one you'll use in the app, so choose the same way on your phone.</p>
+      <div class="gf-saved" data-saved hidden>
+        <button class="bp" type="button" data-use-saved></button>
+        <button class="ea-link" type="button" data-other>Use another account</button>
+      </div>
+      <div data-providers>
+        <div class="fn-social">
+          <button class="fn-apple" type="button" data-apple hidden>
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M16.37 12.6c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.77-3.32-1.8-1.41-.14-2.76.83-3.47.83-.72 0-1.83-.81-3-.79-1.55.02-2.97.9-3.77 2.28-1.6 2.79-.41 6.91 1.15 9.17.77 1.11 1.68 2.35 2.87 2.3 1.15-.05 1.59-.74 2.98-.74 1.39 0 1.78.74 3 .72 1.24-.02 2.02-1.13 2.78-2.24.88-1.28 1.24-2.52 1.26-2.59-.03-.01-2.42-.93-2.44-3.68ZM14.1 5.86c.63-.77 1.06-1.83.94-2.89-.91.04-2.02.61-2.67 1.37-.59.68-1.1 1.76-.96 2.8 1.02.08 2.05-.52 2.69-1.28Z"/></svg>
+            Continue with Apple
+          </button>
+          <div class="fn-google" data-google hidden></div>
+          <p class="fn-or"><span>or with your e-mail</span></p>
+        </div>
+        <EmailAuth id="gf-ea" />
+      </div>
+      <p class="fn-error" data-account-error hidden></p>
+      <button class="ea-link" type="button" data-back>← Change the code</button>
+    </section>
+
+    <section data-view="loading" class="lr-center" hidden><p class="sub">Opening your gift…</p></section>
+
+    <!-- 3. Done -->
+    <section data-view="done" class="lr-center gf-col" hidden>
+      <img class="fn-mascot solo" src="/img/mona-mascot.webp" alt="" width="132" height="132" />
+      <h1 class="lr-h1">Artura Pro is yours</h1>
+      <p class="sub" data-until></p>
+      <section class="lr-app gf-app" aria-labelledby="t-app">
+        <div class="lr-app-text">
+          <h2 id="t-app">Now, on your phone</h2>
+          <ol>
+            <li><b>Get Artura</b>, it's free.</li>
+            <li data-app-step></li>
+            <li><b>Artura Pro unlocks on its own.</b></li>
+          </ol>
+          <div class="lr-app-buttons">
+            <a class="bp" href={APP.appStore} target="_blank" rel="noopener" data-store="ios">Download on the App Store</a>
+            <a class="bq" href={APP.googlePlay} target="_blank" rel="noopener" data-store="android">Get it on Google Play</a>
+          </div>
+        </div>
+        <a class="lr-app-qr" href={APP.link} target="_blank" rel="noopener" data-app-qr>
+          <img src="/img/qr-get-the-app.svg" alt="QR code that opens Artura in your phone's app store" width="132" height="132" />
+          <span>Scan with your phone's camera</span>
+        </a>
+      </section>
+      <p class="fn-note">Or start right here: <a href="/learn/">the lessons on the web</a>.</p>
+    </section>
+  </main>
+
+  <script src="../scripts/redeem.ts"></script>
+</body>
+</html>

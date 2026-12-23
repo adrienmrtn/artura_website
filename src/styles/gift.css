@@ -1,0 +1,42 @@
+/* /gift/ and /redeem/: a year of Artura Pro to give (src/pages/gift.astro, src/pages/redeem.astro) */
+.gf-top-link { color: var(--blue-text); font-size: 15px; font-weight: 700; text-decoration: none; }
+.gf-col { max-width: 520px; }
+
+/* The gift card, drawn in CSS: night blue like the Pro cards, Mona, a gold ribbon */
+.gf-card { position: relative; overflow: hidden; display: flex; flex-direction: column; align-items: center; gap: 4px; margin: 6px auto 4px; width: 100%; max-width: 360px; padding: 22px 20px 24px; border-radius: 24px; background: radial-gradient(120% 90% at 50% 0%, #1d3266 0%, #0f1d3d 62%); color: #fff; box-shadow: var(--shadow-art); text-align: center; }
+.gf-card img { width: 96px; height: 96px; margin-bottom: 4px; }
+.gf-card-kicker { font-size: 12px; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: var(--yellow); }
+.gf-card-title { font-size: 24px; font-weight: 900; letter-spacing: -0.02em; }
+.gf-card-ribbon { position: absolute; top: 0; bottom: 0; right: 34px; width: 14px; background: linear-gradient(var(--yellow), #e09a00); opacity: 0.9; }
+.gf-card-ribbon::after { content: ''; position: absolute; top: 18px; left: -11px; width: 36px; height: 36px; border-radius: 50%; background: radial-gradient(circle at 40% 40%, #ffd466, var(--yellow) 60%, #c98a00); box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25); }
+.gf-card > *:not(.gf-card-ribbon) { position: relative; z-index: 1; }
+.gf-card.big { padding-bottom: 22px; }
+.gf-code { display: block; margin: 12px 0 6px; padding: 10px 16px; border-radius: 12px; background: #fff; color: #0f1d3d; font: 800 clamp(19px, 5.4vw, 24px) ui-monospace, 'SF Mono', Menlo, monospace; letter-spacing: 0.06em; user-select: all; }
+.gf-card-how { font-size: 13px; color: #dfe6f5; }
+.gf-card-how b { color: #fff; }
+
+.gf-perks { display: grid; gap: 10px; margin: 4px 0; padding: 0; list-style: none; text-align: left; }
+.gf-perks li { position: relative; padding-left: 30px; color: var(--ink-2); font-size: 16px; line-height: 1.45; }
+.gf-perks li b { color: var(--ink); }
+.gf-perks li::before { content: '✓'; position: absolute; left: 0; top: 1px; width: 20px; height: 20px; border-radius: 50%; display: grid; place-items: center; background: var(--green-soft); color: var(--green); font-size: 12px; font-weight: 900; }
+.gf-price { display: flex; align-items: baseline; justify-content: center; gap: 8px; margin-top: 4px; }
+.gf-price b { font-size: 32px; font-weight: 900; letter-spacing: -0.03em; }
+.gf-price span { color: var(--ink-2); font-size: 15px; }
+.gf .pays { justify-content: center; }
+
+.gf-actions { display: flex; flex-direction: column; gap: 10px; }
+.gf-actions .bp, .gf-actions .bq { width: 100%; }
+.gf-code-input { text-transform: uppercase; letter-spacing: 0.06em; font-weight: 700 !important; text-align: center; }
+.gf-saved { display: flex; flex-direction: column; gap: 10px; }
+.gf-saved[hidden], [data-providers][hidden] { display: none; }
+.gf-saved .bp { width: 100%; overflow: hidden; text-overflow: ellipsis; }
+.gf-app { margin-top: 6px; }
+.gf .lr-app-buttons [hidden], .gf .lr-app-qr[hidden] { display: none; }
+
+/* Printing the gift: the card alone, on a white page */
+@media print {
+  body.gf * { visibility: hidden; }
+  body.gf [data-print], body.gf [data-print] * { visibility: visible; }
+  body.gf [data-print] { position: absolute; top: 40px; left: 50%; transform: translateX(-50%); -webkit-print-color-adjust: exact; print-color-adjust: exact; box-shadow: none; }
+  .lr-top { display: none; }
+}

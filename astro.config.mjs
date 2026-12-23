@@ -16,7 +16,7 @@ export default defineConfig({
   integrations: [
     sitemap({
       // /start/ is the landing page of the ads and /learn/ the lessons of members: not pages for search engines.
-      filter: (page) => !page.includes('/404') && !page.includes('/start') && !page.includes('/learn'),
+      filter: (page) => !page.includes('/404') && !page.includes('/start') && !page.includes('/learn') && !page.includes('/redeem'),
       lastmod: new Date('2026-12-11'),
       // Pages that exist in several languages list each other (hreflang) in the sitemap too.
       i18n: { defaultLocale: 'en', locales: Object.fromEntries(LOCALES.map((l) => [l.code, l.tag])) },

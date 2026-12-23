@@ -1,0 +1,86 @@
+---
+/**
+ * Give a year of Artura Pro: one payment (RevenueCat Web Billing, one-time product), then a gift code to print or
+ * send. The person who gets it opens /redeem/ (src/scripts/gift.ts, api/gift-redeem.ts). Works for iPhone, Android
+ * and the web, whatever phone the buyer has.
+ */
+import '../styles/global.css';
+import '../styles/funnel.css';
+import '../styles/lesson.css';
+import '../styles/gift.css';
+import { SITE, FUNNEL } from '../config';
+import PayMethods from '../components/PayMethods.astro';
+
+const config = {
+  rcKey: FUNNEL.rcKey, rcSandboxKey: FUNNEL.rcSandboxKey, liveHosts: FUNNEL.liveHosts,
+  giftOffering: FUNNEL.giftOffering, giftSample: FUNNEL.giftSample,
+};
+const site = new URL(Astro.site ?? 'https://artura-app.com').host;
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Give Artura | {SITE.name}</title>
+  <meta name="description" content="Give a year of Artura Pro: a painting a day, its story and its details. One payment, no subscription, works on iPhone and Android." />
+  <meta name="theme-color" content="#ffffff" />
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="preload" href="/fonts/figtree-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+</head>
+<body class="fn lr gf" data-config={JSON.stringify(config)}>
+  <header class="lr-top">
+    <a class="fn-brand" href="/"><img src="/img/icon-192.png" alt="" width="28" height="28" />Artura</a>
+    <a class="gf-top-link" href="/redeem/">I have a code</a>
+  </header>
+
+  <main id="main" class="lr-main">
+    <!-- The offer -->
+    <section data-view="offer" class="lr-center gf-col">
+      <div class="gf-card" aria-hidden="true">
+        <img src="/img/mona-mascot.webp" alt="" width="120" height="120" />
+        <span class="gf-card-kicker">Gift card</span>
+        <b class="gf-card-title">A year of Artura Pro</b>
+        <span class="gf-card-ribbon"></span>
+      </div>
+      <h1 class="lr-h1">Give a year of art</h1>
+      <p class="sub">A masterpiece a day, its story and the details you'd walk past. For someone curious, on any phone.</p>
+      <ul class="gf-perks">
+        <li><b>A year of Artura Pro</b>: every lesson, the memory training and the daily widget.</li>
+        <li><b>iPhone or Android</b>, and the lessons on the web. Your phone doesn't matter.</li>
+        <li><b>One payment, no subscription</b>: it never renews and they have nothing to cancel.</li>
+      </ul>
+      <div class="gf-price"><b data-price>{FUNNEL.giftSample.price} €</b><span>one payment</span></div>
+      <div class="fn-cta"><button class="bp" type="button" data-buy>Buy the gift</button></div>
+      <p class="fn-error" data-error hidden></p>
+      <PayMethods />
+      <p class="fn-note">Right after paying you get a gift code to print, send or slip in a card. Questions? <a href={`mailto:${SITE.email}`}>{SITE.email}</a></p>
+    </section>
+
+    <!-- The gift code -->
+    <section data-view="done" class="lr-center gf-col" hidden>
+      <div class="gf-card big" data-print>
+        <img src="/img/mona-mascot.webp" alt="" width="120" height="120" />
+        <span class="gf-card-kicker">A gift for you</span>
+        <b class="gf-card-title">A year of Artura Pro</b>
+        <code class="gf-code" data-code></code>
+        <span class="gf-card-how">Open <b>{site}/redeem</b> and enter this code</span>
+        <span class="gf-card-ribbon"></span>
+      </div>
+      <h1 class="lr-h1">Your gift is ready</h1>
+      <p class="sub">Give this code to the person you're offering Artura to. It works once, and they have a year of Artura Pro from the day they use it.</p>
+      <div class="gf-actions">
+        <button class="bp" type="button" data-share>Send the gift</button>
+        <button class="bq" type="button" data-copy>Copy the code</button>
+        <button class="bq" type="button" data-print-btn>Print the card</button>
+      </div>
+      <p class="ea-ok" data-copied hidden>Copied.</p>
+      <p class="fn-note">Keep this page or the code somewhere safe: we don't send it by e-mail. Lost it? Write to <a href={`mailto:${SITE.email}`}>{SITE.email}</a> with your payment receipt.</p>
+      <p class="fn-note" data-others hidden></p>
+      <button class="ea-link" type="button" data-again>Buy another gift</button>
+    </section>
+  </main>
+
+  <script src="../scripts/gift.ts"></script>
+</body>
+</html>
