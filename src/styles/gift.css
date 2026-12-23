@@ -78,3 +78,5 @@
 .gf-personal { display: grid; gap: 8px; width: 100%; text-align: left; }
 .gf-personal input, .gf-personal textarea { width: 100%; padding: 12px 14px; border: 2px solid var(--lip); border-radius: 14px; background: #fff; font: 16px var(--font); color: var(--ink); }
 .gf-personal textarea { min-height: 76px; resize: vertical; }
+.gf-price { transition: opacity 0.25s; }
+.gf-price.gf-loading { opacity: 0; }

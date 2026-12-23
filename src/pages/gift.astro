@@ -50,7 +50,7 @@ const site = new URL(Astro.site ?? 'https://artura-app.com').host;
         <li><b>iPhone or Android</b>, and the lessons on the web. Your phone doesn't matter.</li>
         <li><b>One payment, no subscription</b>: it never renews and they have nothing to cancel.</li>
       </ul>
-      <div class="gf-price"><b data-price>{FUNNEL.giftSample.price} €</b><span>one payment</span></div>
+      <div class="gf-price gf-loading"><b data-price>{FUNNEL.giftSample.price} €</b><span>one payment</span></div>
       <div class="fn-cta"><button class="bp" type="button" data-buy>Buy the gift</button></div>
       <p class="fn-error" data-error hidden></p>
       <PayMethods />

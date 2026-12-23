@@ -74,7 +74,10 @@ async function purchasesFor(code: string) {
 
 /** The price of the gift from RevenueCat, loaded with a throwaway customer before the visitor taps. */
 async function loadPrice() {
-  if (preview || !key) return;
+  // The price in the visitor's currency comes from RevenueCat; the sample stays hidden meanwhile, so nobody sees
+  // euros turn into dollars.
+  const price = $('[data-price]').parentElement!;
+  if (preview || !key) { price.classList.remove('gf-loading'); return; }
   try {
     const { purchases } = await purchasesFor(nextCode);
     const offerings = await purchases.getOfferings();
@@ -82,6 +85,8 @@ async function loadPrice() {
     if (rcPackage) $('[data-price]').textContent = rcPackage.webBillingProduct.currentPrice.formattedPrice;
   } catch (e) {
     console.error(e);
+  } finally {
+    price.classList.remove('gf-loading');
   }
 }
 
