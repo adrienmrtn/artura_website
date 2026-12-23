@@ -24,6 +24,14 @@ const config = {
   <title>Open your gift | {SITE.name}</title>
   <meta name="description" content="Use your Artura gift code: a year of Artura Pro on iPhone, Android and the web." />
   <meta name="robots" content="noindex, nofollow" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Artura" />
+  <meta property="og:title" content="A gift for you: a year of Artura 🎁" />
+  <meta property="og:description" content="One masterpiece a day, its story and the details you'd walk past. Tap to open your gift." />
+  <meta property="og:image" content="https://artura-app.com/img/og-gift.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
   <meta name="theme-color" content="#ffffff" />
   <link rel="icon" type="image/png" href="/favicon.png" />
   <link rel="preload" href="/fonts/figtree-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
@@ -35,6 +43,29 @@ const config = {
   </header>
 
   <main id="main" class="lr-main">
+    <!-- 0. Opened from the link the buyer sent: the gift, to unwrap -->
+    <section data-view="welcome" class="lr-center gf-col gf-welcome" hidden>
+      <button class="gf-box" type="button" data-box aria-label="Open my gift">
+        <span class="gf-box-card" aria-hidden="true"><img src="/img/mona-mascot.webp" alt="" width="84" height="84" /><b>Artura Pro</b><span>1 year</span></span>
+        <span class="gf-box-lid" aria-hidden="true"><span class="gf-box-bow"></span></span>
+        <span class="gf-box-body" aria-hidden="true"></span>
+      </button>
+      <p class="gf-from"><b data-from>Someone</b> is giving you</p>
+      <h1 class="lr-h1">A year of art</h1>
+      <blockquote class="gf-msg" data-msg hidden></blockquote>
+      <div class="gf-peek" aria-hidden="true">
+        <img src="/img/mona-lisa.webp" alt="" width="96" height="120" />
+        <img src="/img/starry-night-thumb.webp" alt="" width="96" height="120" />
+        <img src="/img/great-wave.webp" alt="" width="96" height="120" />
+      </div>
+      <ul class="gf-perks">
+        <li><b>A masterpiece a day</b>, its story and the details you'd walk past, in 5 minutes.</li>
+        <li><b>Every lesson of Artura Pro</b> for a whole year, with nothing to pay or cancel.</li>
+        <li><b>On iPhone, Android</b> and the web.</li>
+      </ul>
+      <div class="fn-cta"><button class="bp" type="button" data-open>Open my gift 🎁</button></div>
+    </section>
+
     <!-- 1. The code -->
     <section data-view="code" class="lr-center gf-col">
       <div class="gf-card" aria-hidden="true">

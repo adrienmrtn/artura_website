@@ -44,3 +44,37 @@
 .gf-mine { width: 100%; padding: 14px 18px; border-radius: 16px; background: var(--wall); text-align: left; }
 .gf-mine ul { margin: 6px 0 0; padding: 0; list-style: none; display: grid; gap: 4px; }
 .gf-mine a { font: 700 16px ui-monospace, 'SF Mono', Menlo, monospace; letter-spacing: 0.04em; }
+
+/* ---------- Opening the gift (/redeem/ from the link) ---------- */
+.gf-welcome { gap: 14px; }
+.gf-box { position: relative; font: inherit; color: inherit; width: 190px; height: 190px; margin: 18px auto 0; padding: 0; border: 0; background: none; cursor: pointer; animation: gf-wiggle 2.4s ease-in-out infinite; }
+.gf-box-body { position: absolute; left: 12px; right: 12px; bottom: 0; height: 120px; border-radius: 14px; background: linear-gradient(90deg, transparent 43%, var(--yellow) 43%, var(--yellow) 57%, transparent 57%), radial-gradient(120% 90% at 50% 0%, #1d3266 0%, #0f1d3d 70%); box-shadow: 0 16px 30px rgba(15, 29, 61, 0.28); z-index: 2; }
+.gf-box-lid { position: absolute; left: 0; right: 0; top: 46px; height: 36px; border-radius: 12px; background: linear-gradient(90deg, transparent 43%, #ffc433 43%, #ffc433 57%, transparent 57%), #243c78; box-shadow: 0 4px 0 rgba(0, 0, 0, 0.18); z-index: 3; transition: transform 0.6s cubic-bezier(.2, 1.4, .4, 1), opacity 0.6s; }
+.gf-box-bow { position: absolute; left: 50%; top: -30px; width: 64px; height: 34px; transform: translateX(-50%); }
+.gf-box-bow::before, .gf-box-bow::after { content: ''; position: absolute; top: 0; width: 32px; height: 32px; border: 8px solid var(--yellow); border-radius: 50% 50% 0 50%; }
+.gf-box-bow::before { left: 0; transform: rotate(-20deg); }
+.gf-box-bow::after { right: 0; transform: scaleX(-1) rotate(-20deg); }
+.gf-box-card { position: absolute; left: 30px; right: 30px; top: 60px; display: flex; flex-direction: column; align-items: center; padding: 10px 8px; border-radius: 14px; background: #fff; color: var(--ink); font-size: 13px; box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18); z-index: 1; transition: transform 0.7s cubic-bezier(.2, 1.3, .4, 1) 0.15s; }
+.gf-box-card img { width: 60px; height: 60px; }
+.gf-box-card b { font-size: 16px; font-weight: 900; }
+.gf-box.open { animation: none; }
+.gf-box.open .gf-box-lid { transform: translate(40px, -120px) rotate(28deg); opacity: 0; }
+.gf-box.open .gf-box-card { transform: translateY(-95px) scale(1.15); z-index: 4; }
+@keyframes gf-wiggle { 0%, 70%, 100% { transform: rotate(0); } 75% { transform: rotate(-5deg); } 80% { transform: rotate(5deg); } 85% { transform: rotate(-3deg); } 90% { transform: rotate(2deg); } }
+.gf-from { margin: 8px 0 -8px; color: var(--ink-2); font-size: 17px; }
+.gf-from b { color: var(--ink); }
+.gf-msg { margin: 0; padding: 14px 18px; border-radius: 16px; background: var(--yellow-soft); color: var(--ink); font-size: 16px; font-style: italic; line-height: 1.45; quotes: '“' '”'; }
+.gf-msg::before { content: open-quote; }
+.gf-msg::after { content: close-quote; }
+.gf-peek { display: flex; justify-content: center; gap: 10px; margin: 4px 0; }
+.gf-peek img { width: 78px; height: 98px; object-fit: cover; border-radius: 10px; box-shadow: 0 6px 14px rgba(15, 29, 61, 0.18); }
+.gf-peek img:nth-child(1) { transform: rotate(-6deg); }
+.gf-peek img:nth-child(3) { transform: rotate(6deg); }
+.gf-confetti { position: fixed; z-index: 50; width: 8px; height: 12px; border-radius: 2px; pointer-events: none; animation: gf-pop 1.5s cubic-bezier(.1, .7, .3, 1) forwards; }
+@keyframes gf-pop { to { transform: translate(var(--x), calc(var(--y) + 260px)) rotate(var(--r)); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .gf-box { animation: none; } .gf-box-lid, .gf-box-card { transition: none; } }
+
+/* The buyer's name and note on the gift */
+.gf-personal { display: grid; gap: 8px; width: 100%; text-align: left; }
+.gf-personal input, .gf-personal textarea { width: 100%; padding: 12px 14px; border: 2px solid var(--lip); border-radius: 14px; background: #fff; font: 16px var(--font); color: var(--ink); }
+.gf-personal textarea { min-height: 76px; resize: vertical; }

@@ -17,7 +17,7 @@ function normalize(input: string): string | null {
 }
 const pretty = (code: string) => `ARTU-${code.slice(0, 5)}-${code.slice(5)}`;
 
-function view(name: 'code' | 'account' | 'loading' | 'done') {
+function view(name: 'welcome' | 'code' | 'account' | 'loading' | 'done') {
   $$('[data-view]').forEach((v) => (v.hidden = v.dataset.view !== name));
   window.scrollTo(0, 0);
 }
@@ -125,11 +125,49 @@ function done(user: WebUser, expires: string | null) {
 
 // ---------- Start: /redeem/?code=ARTU-… comes from the link the buyer sent.
 
-const fromLink = normalize(new URLSearchParams(location.search).get('code') || '');
+const params = new URLSearchParams(location.search);
+const fromLink = normalize(params.get('code') || '');
 if (fromLink) {
   code = fromLink;
   input.value = pretty(fromLink);
+  // Who offers it and their note, if the buyer wrote them (shown as text only).
+  const from = (params.get('from') || '').trim().slice(0, 40);
+  const note = (params.get('msg') || '').trim().slice(0, 200);
+  if (from) $('[data-from]').textContent = from;
+  say($('[data-msg]'), note);
   // The code stays out of the address bar and the history.
   history.replaceState(null, '', location.pathname);
-  showAccount();
+  view('welcome');
+  let opened = false;
+  const open = () => {
+    if (opened) return;
+    opened = true;
+    $('[data-box]').classList.add('open');
+    confetti();
+    setTimeout(showAccount, matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 1400);
+  };
+  $('[data-box]').addEventListener('click', open);
+  $('[data-open]').addEventListener('click', open);
+}
+
+/** A short burst of paper confetti over the gift. */
+function confetti() {
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const box = $('[data-box]').getBoundingClientRect();
+  const colors = ['#ffb000', '#0061ef', '#ff5a5f', '#22b573', '#ffffff'];
+  for (let i = 0; i < 70; i++) {
+    const bit = document.createElement('i');
+    bit.className = 'gf-confetti';
+    bit.style.left = `${box.left + box.width / 2}px`;
+    bit.style.top = `${box.top + box.height / 3}px`;
+    bit.style.background = colors[i % colors.length];
+    const angle = Math.random() * Math.PI * 2;
+    const dist = 90 + Math.random() * 180;
+    bit.style.setProperty('--x', `${Math.cos(angle) * dist}px`);
+    bit.style.setProperty('--y', `${Math.sin(angle) * dist - 120}px`);
+    bit.style.setProperty('--r', `${Math.random() * 720 - 360}deg`);
+    bit.style.animationDelay = `${Math.random() * 120}ms`;
+    document.body.append(bit);
+    setTimeout(() => bit.remove(), 1800);
+  }
 }

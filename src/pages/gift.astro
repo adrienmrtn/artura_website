@@ -73,6 +73,12 @@ const site = new URL(Astro.site ?? 'https://artura-app.com').host;
       </div>
       <h1 class="lr-h1">Your gift is ready</h1>
       <p class="sub">Give this code to the person you're offering Artura to. It works once, and they have a year of Artura Pro from the day they use it.</p>
+      <form class="gf-personal" data-personal>
+        <label for="gf-from">From <span class="muted">(optional)</span></label>
+        <input id="gf-from" data-from type="text" maxlength="40" autocomplete="given-name" placeholder="Your first name" />
+        <label for="gf-msg">A little note <span class="muted">(optional)</span></label>
+        <textarea id="gf-msg" data-msg maxlength="200" placeholder="Merry Christmas! I know you'll love it."></textarea>
+      </form>
       <div class="gf-actions">
         <button class="bp" type="button" data-share>Send the gift</button>
         <button class="bq" type="button" data-copy>Copy the code</button>

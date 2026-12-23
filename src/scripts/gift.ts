@@ -35,7 +35,15 @@ export const pretty = (code: string) => `ARTU-${code.slice(0, 5)}-${code.slice(5
 const pending = (): string | null => read<string | null>(PENDING_KEY, null);
 /** The code of the next gift bought here: the customer the price is loaded with is the one who pays. */
 let nextCode = pending() ?? newCode();
-const redeemLink = (code: string) => `${location.origin}/redeem/?code=${pretty(code)}`;
+/** The link the friend opens: the code, and the buyer's first name and note when written. */
+function redeemLink(code: string) {
+  const q = new URLSearchParams({ code: pretty(code) });
+  const from = $<HTMLInputElement>('[data-personal] [data-from]').value.trim();
+  const note = $<HTMLTextAreaElement>('[data-personal] [data-msg]').value.trim();
+  if (from) q.set('from', from);
+  if (note) q.set('msg', note);
+  return `${location.origin}/redeem/?${q}`;
+}
 
 function view(name: 'offer' | 'done') {
   $$('[data-view]').forEach((v) => (v.hidden = v.dataset.view !== name));
@@ -137,7 +145,7 @@ function showCode(code: string) {
 }
 
 const message = (code: string) =>
-  `A gift for you: a year of Artura Pro, a masterpiece a day explained in 5 minutes. Open ${redeemLink(code)} (or go to ${location.host}/redeem and enter the code ${pretty(code)}).`;
+  `🎁 I'm giving you a year of Artura: a masterpiece a day and its story, in 5 minutes. Open your gift here: ${redeemLink(code)}\n(or go to ${location.host}/redeem and enter the code ${pretty(code)})`;
 
 $('[data-copy]').addEventListener('click', async () => {
   try { await navigator.clipboard.writeText(pretty(shown)); $('[data-copied]').hidden = false; } catch { /* the code stays on screen */ }
@@ -147,7 +155,7 @@ const canShare = typeof navigator.share === 'function';
 if (!canShare) share.textContent = 'Copy the message';
 share.addEventListener('click', async () => {
   if (canShare) {
-    try { await navigator.share({ title: 'A year of Artura', text: message(shown) }); } catch { /* closed */ }
+    try { await navigator.share({ title: 'A gift for you: a year of Artura 🎁', text: message(shown) }); } catch { /* closed */ }
     return;
   }
   try { await navigator.clipboard.writeText(message(shown)); $('[data-copied]').hidden = false; } catch { /* nothing */ }
