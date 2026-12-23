@@ -157,6 +157,13 @@
         "a": "Tvoj napredak pohranjuje se na tvojem uređaju. Artura također ne prikazuje oglase."
       }
     ],
-    "faqMore": "Imaš još pitanja?"
+    "faqMore": "Imaš još pitanja?",
+    "giftBand": {
+      "kicker": "Poklon-kartica",
+      "title": "Poklonite godinu umjetnosti",
+      "text": "Jedna uplata, bez pretplate. Primatelj dobiva kod koji na godinu dana otključava sve lekcije Artura Pro na iPhoneu, Androidu i webu.",
+      "button": "Pokloni Arturu",
+      "redeem": "Imate poklon-kod?"
+    }
   }
 }

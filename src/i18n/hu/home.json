@@ -157,6 +157,13 @@
         "a": "Az előrehaladásod az eszközödön tárolódik. Az Arturában ráadásul nincsenek reklámok."
       }
     ],
-    "faqMore": "Van másik kérdésed?"
+    "faqMore": "Van másik kérdésed?",
+    "giftBand": {
+      "kicker": "Ajándékkártya",
+      "title": "Ajándékozz egy év művészetet",
+      "text": "Egyszeri fizetés, előfizetés nélkül. A megajándékozott kap egy kódot, amely egy évre feloldja az Artura Pro összes leckéjét iPhone-on, Androidon és a weben.",
+      "button": "Ajándékozd az Arturát",
+      "redeem": "Van ajándékkódod?"
+    }
   }
 }

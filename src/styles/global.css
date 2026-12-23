@@ -543,3 +543,19 @@ cite { font-style: italic; }
   .loupe { transition: none; }
   .gallery .pic img { transition: none; }
 }
+
+/* ---------- Gift band (home) ---------- */
+.giftband { display: grid; grid-template-columns: minmax(0, 280px) minmax(0, 1fr); gap: 48px; align-items: center; padding: 40px; border-radius: 32px; background: var(--wall); }
+.giftband-card { position: relative; overflow: hidden; display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 24px 20px; border-radius: 24px; background: radial-gradient(120% 90% at 50% 0%, #1d3266 0%, #0f1d3d 62%); color: #fff; text-align: center; transform: rotate(-3deg); box-shadow: 0 18px 40px rgba(15, 29, 61, 0.25); }
+.giftband-card > *:not(.giftband-ribbon) { position: relative; z-index: 1; }
+.giftband-card b { font-size: 24px; font-weight: 900; letter-spacing: -0.02em; }
+.giftband-kicker { font-size: 12px; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: var(--yellow); }
+.giftband-ribbon { position: absolute; top: 0; bottom: 0; right: 30px; width: 14px; background: linear-gradient(var(--yellow), #e09a00); opacity: 0.9; }
+.giftband-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; font-weight: 600; }
+@media (max-width: 760px) {
+  .giftband { grid-template-columns: 1fr; gap: 28px; padding: 28px 20px; text-align: center; }
+  .giftband-card { width: 100%; max-width: 260px; margin: 0 auto; }
+  .giftband-actions { justify-content: center; }
+  .giftband .h2, .giftband .sub { text-align: center; margin-inline: auto; }
+  .giftband-actions .bp { width: 100%; }
+}

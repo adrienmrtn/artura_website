@@ -157,6 +157,13 @@
         "a": "Tavo pažanga saugoma tavo įrenginyje. Be to, Artura nerodo reklamų."
       }
     ],
-    "faqMore": "Turi kitą klausimą?"
+    "faqMore": "Turi kitą klausimą?",
+    "giftBand": {
+      "kicker": "Dovanų kortelė",
+      "title": "Padovanokite metus meno",
+      "text": "Vienas mokėjimas, jokios prenumeratos. Gavėjas gauna kodą, kuris metams atrakina visas Artura Pro pamokas „iPhone“, „Android“ ir internete.",
+      "button": "Padovanoti Artura",
+      "redeem": "Turite dovanų kodą?"
+    }
   }
 }

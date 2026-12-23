@@ -157,6 +157,13 @@
         "a": "Dine fremskridt gemmes på din enhed. Artura viser heller ingen reklamer."
       }
     ],
-    "faqMore": "Et andet spørgsmål?"
+    "faqMore": "Et andet spørgsmål?",
+    "giftBand": {
+      "kicker": "Gavekort",
+      "title": "Giv et år med kunst",
+      "text": "Én betaling, intet abonnement. Modtageren får en kode, der låser op for alle lektioner i Artura Pro i et år på iPhone, Android og nettet.",
+      "button": "Giv Artura",
+      "redeem": "Har du en gavekode?"
+    }
   }
 }

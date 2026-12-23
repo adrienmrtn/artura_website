@@ -157,6 +157,13 @@
         "a": "O teu progresso fica guardado no teu dispositivo. A Artura também não mostra anúncios."
       }
     ],
-    "faqMore": "Outra pergunta?"
+    "faqMore": "Outra pergunta?",
+    "giftBand": {
+      "kicker": "Cartão-oferta",
+      "title": "Ofereça um ano de arte",
+      "text": "Um único pagamento, sem subscrição. A pessoa recebe um código que desbloqueia todas as lições do Artura Pro durante um ano, no iPhone, Android e na web.",
+      "button": "Oferecer Artura",
+      "redeem": "Tem um código de oferta?"
+    }
   }
 }

@@ -157,6 +157,13 @@
         "a": "Tu progreso se guarda en tu dispositivo. Además, Artura no muestra anuncios."
       }
     ],
-    "faqMore": "¿Tienes otra pregunta?"
+    "faqMore": "¿Tienes otra pregunta?",
+    "giftBand": {
+      "kicker": "Tarjeta regalo",
+      "title": "Regala un año de arte",
+      "text": "Un solo pago, sin suscripción. Recibe un código que desbloquea todas las lecciones de Artura Pro durante un año, en iPhone, Android y la web.",
+      "button": "Regalar Artura",
+      "redeem": "¿Tienes un código regalo?"
+    }
   }
 }

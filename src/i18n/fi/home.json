@@ -157,6 +157,13 @@
         "a": "Edistymisesi tallentuu laitteellesi. Arturassa ei myöskään ole mainoksia."
       }
     ],
-    "faqMore": "Onko sinulla muuta kysyttävää?"
+    "faqMore": "Onko sinulla muuta kysyttävää?",
+    "giftBand": {
+      "kicker": "Lahjakortti",
+      "title": "Lahjoita vuosi taidetta",
+      "text": "Yksi maksu, ei tilausta. Saaja saa koodin, joka avaa kaikki Artura Pron oppitunnit vuodeksi iPhonella, Androidilla ja verkossa.",
+      "button": "Lahjoita Artura",
+      "redeem": "Onko sinulla lahjakoodi?"
+    }
   }
 }

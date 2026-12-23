@@ -157,6 +157,13 @@
         "a": "Tavs progress tiek glabāts tavā ierīcē. Artura arī nerāda reklāmas."
       }
     ],
-    "faqMore": "Vēl kāds jautājums?"
+    "faqMore": "Vēl kāds jautājums?",
+    "giftBand": {
+      "kicker": "Dāvanu karte",
+      "title": "Uzdāvini gadu mākslas",
+      "text": "Viens maksājums, bez abonementa. Saņēmējs iegūst kodu, kas uz gadu atbloķē visas Artura Pro nodarbības iPhone, Android un tīmeklī.",
+      "button": "Dāvināt Artura",
+      "redeem": "Vai tev ir dāvanu kods?"
+    }
   }
 }

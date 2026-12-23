@@ -157,6 +157,13 @@
         "a": "Je voortgang wordt op je eigen apparaat opgeslagen. Artura toont ook geen advertenties."
       }
     ],
-    "faqMore": "Nog een vraag?"
+    "faqMore": "Nog een vraag?",
+    "giftBand": {
+      "kicker": "Cadeaukaart",
+      "title": "Geef een jaar kunst cadeau",
+      "text": "Eén betaling, geen abonnement. Diegene krijgt een code die een jaar lang alle lessen van Artura Pro ontgrendelt, op iPhone, Android en het web.",
+      "button": "Artura cadeau doen",
+      "redeem": "Heb je een cadeaucode?"
+    }
   }
 }

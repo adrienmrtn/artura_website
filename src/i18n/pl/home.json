@@ -157,6 +157,13 @@
         "a": "Twoje postępy zapisują się na Twoim urządzeniu. Artura nie pokazuje też reklam."
       }
     ],
-    "faqMore": "Masz inne pytanie?"
+    "faqMore": "Masz inne pytanie?",
+    "giftBand": {
+      "kicker": "Karta podarunkowa",
+      "title": "Podaruj rok sztuki",
+      "text": "Jedna płatność, bez subskrypcji. Obdarowana osoba dostaje kod, który na rok odblokowuje wszystkie lekcje Artura Pro na iPhonie, Androidzie i w sieci.",
+      "button": "Podaruj Arturę",
+      "redeem": "Masz kod podarunkowy?"
+    }
   }
 }

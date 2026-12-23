@@ -157,6 +157,13 @@
         "a": "Váš postup se ukládá ve vašem zařízení. Artura také nezobrazuje žádné reklamy."
       }
     ],
-    "faqMore": "Máte další otázku?"
+    "faqMore": "Máte další otázku?",
+    "giftBand": {
+      "kicker": "Dárková karta",
+      "title": "Darujte rok umění",
+      "text": "Jedna platba, žádné předplatné. Obdarovaný dostane kód, který na rok odemkne všechny lekce Artura Pro na iPhonu, Androidu i na webu.",
+      "button": "Darovat Arturu",
+      "redeem": "Máte dárkový kód?"
+    }
   }
 }

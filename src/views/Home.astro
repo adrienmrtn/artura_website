@@ -254,6 +254,25 @@ const graph = [
     </div>
   </section>
 
+  <section class="sec wrap" aria-labelledby="t-gift">
+    <div class="giftband">
+      <div class="giftband-card" aria-hidden="true">
+        <img src="/img/mona-mascot.webp" alt="" width="96" height="96" loading="lazy" decoding="async" />
+        <span class="giftband-kicker">{h.giftBand.kicker}</span>
+        <b>Artura Pro</b>
+        <span class="giftband-ribbon"></span>
+      </div>
+      <div class="stack">
+        <h2 id="t-gift" class="h2">{h.giftBand.title}</h2>
+        <p class="sub">{h.giftBand.text}</p>
+        <div class="giftband-actions">
+          <a class="bp" href="/gift/">🎁 {h.giftBand.button}</a>
+          <a class="u" href="/redeem/">{h.giftBand.redeem}</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <Faq qa={faq} lang={lang}>
     <p class="muted">{h.faqMore} <a class="u" href={`mailto:${SITE.email}`}>{SITE.email}</a></p>
   </Faq>

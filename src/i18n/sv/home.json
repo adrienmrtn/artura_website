@@ -157,6 +157,13 @@
         "a": "Dina framsteg sparas på din enhet. Artura visar dessutom inga annonser."
       }
     ],
-    "faqMore": "Har du en annan fråga?"
+    "faqMore": "Har du en annan fråga?",
+    "giftBand": {
+      "kicker": "Presentkort",
+      "title": "Ge bort ett år av konst",
+      "text": "En betalning, ingen prenumeration. Mottagaren får en kod som låser upp alla lektioner i Artura Pro i ett år, på iPhone, Android och webben.",
+      "button": "Ge bort Artura",
+      "redeem": "Har du en presentkod?"
+    }
   }
 }

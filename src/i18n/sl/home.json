@@ -157,6 +157,13 @@
         "a": "Tvoj napredek se shranjuje v tvoji napravi. Artura tudi ne prikazuje oglasov."
       }
     ],
-    "faqMore": "Imaš še kakšno vprašanje?"
+    "faqMore": "Imaš še kakšno vprašanje?",
+    "giftBand": {
+      "kicker": "Darilna kartica",
+      "title": "Podarite leto umetnosti",
+      "text": "Eno plačilo, brez naročnine. Obdarovanec dobi kodo, ki za eno leto odklene vse lekcije Artura Pro na iPhonu, Androidu in spletu.",
+      "button": "Podari Arturo",
+      "redeem": "Imate darilno kodo?"
+    }
   }
 }

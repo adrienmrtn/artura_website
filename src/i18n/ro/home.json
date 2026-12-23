@@ -157,6 +157,13 @@
         "a": "Progresul tău este salvat pe dispozitivul tău. Artura nu afișează nici reclame."
       }
     ],
-    "faqMore": "Ai altă întrebare?"
+    "faqMore": "Ai altă întrebare?",
+    "giftBand": {
+      "kicker": "Card cadou",
+      "title": "Oferă un an de artă",
+      "text": "O singură plată, fără abonament. Persoana primește un cod care deblochează toate lecțiile Artura Pro timp de un an, pe iPhone, Android și web.",
+      "button": "Oferă Artura",
+      "redeem": "Ai un cod cadou?"
+    }
   }
 }

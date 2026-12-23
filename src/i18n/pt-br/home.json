@@ -157,6 +157,13 @@
         "a": "O seu progresso fica salvo no seu aparelho. E o Artura também não exibe anúncios."
       }
     ],
-    "faqMore": "Outra pergunta?"
+    "faqMore": "Outra pergunta?",
+    "giftBand": {
+      "kicker": "Cartão-presente",
+      "title": "Dê um ano de arte de presente",
+      "text": "Um único pagamento, sem assinatura. A pessoa recebe um código que libera todas as aulas do Artura Pro por um ano, no iPhone, Android e na web.",
+      "button": "Presentear Artura",
+      "redeem": "Tem um código de presente?"
+    }
   }
 }

@@ -157,6 +157,13 @@
         "a": "İlerlemen cihazında saklanır. Artura ayrıca hiç reklam göstermez."
       }
     ],
-    "faqMore": "Başka bir sorun mu var?"
+    "faqMore": "Başka bir sorun mu var?",
+    "giftBand": {
+      "kicker": "Hediye kartı",
+      "title": "Bir yıllık sanat hediye edin",
+      "text": "Tek ödeme, abonelik yok. Alıcı, iPhone, Android ve web’de Artura Pro’nun tüm derslerini bir yıl boyunca açan bir kod alır.",
+      "button": "Artura’yı hediye et",
+      "redeem": "Hediye kodun mu var?"
+    }
   }
 }

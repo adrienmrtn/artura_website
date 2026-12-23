@@ -157,6 +157,13 @@
         "a": "Dein Fortschritt wird auf deinem Gerät gespeichert. Außerdem zeigt Artura keine Werbung."
       }
     ],
-    "faqMore": "Noch eine Frage?"
+    "faqMore": "Noch eine Frage?",
+    "giftBand": {
+      "kicker": "Geschenkkarte",
+      "title": "Verschenke ein Jahr Kunst",
+      "text": "Eine Zahlung, kein Abo. Die beschenkte Person erhält einen Code, der ein Jahr lang alle Lektionen von Artura Pro freischaltet – auf iPhone, Android und im Web.",
+      "button": "Artura verschenken",
+      "redeem": "Du hast einen Geschenkcode?"
+    }
   }
 }

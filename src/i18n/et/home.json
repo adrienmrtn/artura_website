@@ -157,6 +157,13 @@
         "a": "Sinu edusammud salvestatakse sinu seadmesse. Lisaks ei näita Artura reklaame."
       }
     ],
-    "faqMore": "Mõni muu küsimus?"
+    "faqMore": "Mõni muu küsimus?",
+    "giftBand": {
+      "kicker": "Kinkekaart",
+      "title": "Kingi aasta kunsti",
+      "text": "Üks makse, tellimuseta. Saaja saab koodi, mis avab aastaks kõik Artura Pro tunnid iPhone’is, Androidis ja veebis.",
+      "button": "Kingi Artura",
+      "redeem": "Kas sul on kinkekood?"
+    }
   }
 }

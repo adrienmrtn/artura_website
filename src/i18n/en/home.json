@@ -157,6 +157,13 @@
         "a": "Your progress is stored on your device. Artura also shows no ads."
       }
     ],
-    "faqMore": "Another question?"
+    "faqMore": "Another question?",
+    "giftBand": {
+      "kicker": "Gift card",
+      "title": "Give a year of art",
+      "text": "One payment, no subscription. They get a code that unlocks every lesson of Artura Pro for a year, on iPhone, Android and the web.",
+      "button": "Give Artura",
+      "redeem": "Got a gift code?"
+    }
   }
 }
