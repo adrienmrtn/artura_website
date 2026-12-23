@@ -88,7 +88,7 @@ const messages: Record<string, string> = {
 async function redeem(user: WebUser) {
   view('loading');
   try {
-    const res = await fetch('/api/gift-redeem', {
+    const res = await fetch('/api/gift-redeem/', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ code, userId: user.id }),
