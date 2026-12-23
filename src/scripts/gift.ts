@@ -47,7 +47,10 @@ function view(name: 'offer' | 'done') {
 type RC = typeof import('@revenuecat/purchases-js');
 let rcPackage: import('@revenuecat/purchases-js').Package | null = null;
 const live = config.liveHosts.includes(location.hostname);
-const key = live ? config.rcKey : config.rcSandboxKey;
+// ?test: test cards (Stripe sandbox), also on the live site. Such a gift opens only while the function's
+// GIFT_ALLOW_SANDBOX=1 is set (see gift-api/README.md), so it can't give Artura Pro for free.
+const testCards = new URLSearchParams(location.search).has('test');
+const key = live && !testCards ? config.rcKey : config.rcSandboxKey;
 // ?preview: the page with the sample price and no payment.
 const preview = new URLSearchParams(location.search).has('preview') && !live;
 
