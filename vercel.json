@@ -5,6 +5,15 @@
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
   "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/get/",
+      "has": [{ "type": "header", "key": "user-agent", "value": ".*Android.*" }],
+      "destination": "https://play.google.com/store/apps/details?id=com.vikstudios.artura",
+      "permanent": false
+    },
+    { "source": "/get/", "destination": "https://apps.apple.com/app/artura-art-learning/id6767235995", "permanent": false }
+  ],
   "headers": [
     {
       "source": "/((?!start|learn|reset|gift|redeem).*)",

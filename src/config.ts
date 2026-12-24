@@ -20,8 +20,8 @@ export const APP = {
   bundleId: 'com.vikstudios.artura',
   /** App Store URL, without a country code so Apple opens the visitor's own store. Set to null to show "Coming soon". */
   appStore: 'https://apps.apple.com/app/artura-art-learning/id6767235995' as string | null,
-  /** Smart link: opens the App Store on iPhone and Google Play on Android. public/img/qr-get-the-app.svg encodes it. */
-  link: 'https://taap.it/artura',
+  /** Opens Google Play on Android and the App Store elsewhere: redirects in vercel.json. public/img/qr-get-the-app.svg encodes it. */
+  link: 'https://artura-app.com/get/',
   /** App Store id, for the Safari Smart App Banner. */
   appStoreId: '6767235995' as string | null,
   /** Google Play URL. Set to null if the listing is not public yet. */
